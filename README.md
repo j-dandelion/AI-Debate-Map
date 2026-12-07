@@ -10,7 +10,7 @@ Every move has:
 
 Every end point names the core disagreement, tags it as a matter of **values**, **facts** or **prediction**, and gives a take. The takes are editorial judgments from the contributors (AI models and people, to be credited), and the page says so.
 
-**Live page:** https://claude.ai/artifact/WuRx8wAMFvfSvZ4pDJF8Rf (private until shared)
+**Live page:** https://claude.ai/artifact/WuRx8wAMFvfSvZ4pDJF8Rf
 
 ## What's on the page
 
