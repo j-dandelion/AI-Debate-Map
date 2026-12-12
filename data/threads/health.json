@@ -151,15 +151,37 @@
    "src": [
     "jmir_suicide_review26"
    ],
-   "n": [],
-   "cx": "Whether support that is usually kind but unreliable in a crisis is better than no support for people with nowhere else to go.",
-   "tk": "Reaching people without a therapist is real value; the open question is what happens when someone's risk is unclear, where the tests found the weakest replies.",
-   "kind": "values",
+   "n": [
+    "hl2a1a"
+   ],
    "checked": "2026-12",
    "body": [
     "This reply answers the point that many people have no therapist at all, so bans leave a real need unmet. It says the question is what those people get, and the evidence on the highest-stakes moments is poor.",
     "A systematic review published in 2026 in the Journal of Medical Internet Research summarized 29 studies, 13 of them preprints (papers not yet peer reviewed), on how chatbots respond to suicide and self-harm. Most tested ChatGPT; others included Claude, Gemini, open models such as Llama, and companion apps such as Replika and Character.AI. Harmful answers were rare under standard conditions but common when testers used tricks to get around safeguards. In one audit, harmful replies ran from 0.35% to 6.4% for suicidal thoughts; another study found unsafe replies to up to 18% of suicide or self-harm prompts. The big companies' models did better than open models and companion apps in 9 of 13 comparisons. The chatbots were usually warm and validating. But they rarely assessed suicide risk in line with clinical practice, did worst when a person's risk was unclear, and sent people to crisis help inconsistently. Few offered advice on limiting access to means of suicide without being asked, though only 5 studies tested this. In one study, only 4% of replies matched evidence-based suicide care.",
-    "This shows that, in tests, chatbots often fall short of clinical standards when suicide risk comes up. It doesn't show what happens to real users: most studies used made-up, single-message prompts (6 of 29 used longer conversations), none measured real-world clinical outcomes, and models change so fast that results may not hold for current versions."
+    "This shows that, in tests, chatbots often fall short of clinical standards when suicide risk comes up. It doesn't show what happens to real users: most studies used made-up, single-message prompts (6 of 29 used longer conversations), none measured real-world clinical outcomes, and models change so fast that results may not hold for current versions. The reply below points to a 2026 trial in which a chatbot with human backup modestly eased student anxiety."
+   ]
+  },
+  {
+   "id": "hl2a1a",
+   "w": "d",
+   "s": 2,
+   "t": "In a 2026 trial, a chatbot with human backup modestly eased student anxiety",
+   "x": "In a randomized trial of 995 distressed Israeli students, those given a support chatbot for 12 weeks showed a larger drop in anxiety than those in group therapy or on a waiting list. The platform alerts a human team when it detects risk.",
+   "by": "Digital mental-health researchers, including the trial's authors, who worked with Kai.ai",
+   "src": [
+    "psypost_kai26",
+    "eurekalert_kai26",
+    "md_kai26"
+   ],
+   "n": [],
+   "cx": "Whether a supervised chatbot helps distressed people more than no support, and whether a trial run with the platform's own company can settle that.",
+   "tk": "A tested, supervised tool is a different thing from a general chatbot left alone with someone in crisis; the one trial supports the first for everyday distress and doesn't measure what happens at moments of crisis.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that, in tests, chatbots rarely assess suicide risk the way clinicians do. It says lab prompts aren't the only evidence: a randomized trial, in which students were assigned to groups by chance, measured what happened to real people over three months.",
+    "The trial, published in JAMA Network Open in April 2026, assigned 995 students in Israel with emotional distress to one of three groups: 12 weeks with an AI support platform called Kai, in-person group therapy, or a waiting list. The chatbot group reported a larger drop in anxiety than both other groups, and a larger drop in depression than the waiting list. Press coverage reported no serious adverse effects. Kai is designed for this use, unlike a general chatbot. It draws on talk-therapy methods such as cognitive behavioral therapy, and a human support team is alerted when the system detects acute distress or risk.",
+    "This shows that a purpose-built chatbot with human backup can help some people in a trial. It doesn't show that general chatbots are safe in a crisis, which is what the tests measured. The gains were described as modest, there was no significant difference for PTSD symptoms, outcomes were self-reported, many participants dropped out by the follow-up, and the lead author, Anat Shoshani, is also chief psychologist at Kai.ai, the company the study was run with."
    ]
   }
  ]
