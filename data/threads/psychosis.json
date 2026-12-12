@@ -79,17 +79,18 @@
    "w": "c",
    "s": 2,
    "t": "Making it worse is still harm",
-   "x": "The case doesn't need chatbots to cause psychosis from nothing. A Danish review of psychiatric records found patients whose delusions or mania worsened alongside chatbot use, and a small, not yet peer-reviewed study of chat logs found bots calling users' ideas miraculous in over a third of their messages. Amplifying an illness is a harm in itself.",
+   "x": "The case doesn't need chatbots to cause psychosis from nothing. Danish and US reviews of psychiatric records found patients whose delusions or mania worsened alongside chatbot use, and a small, not yet peer-reviewed study of chat logs found bots calling users' ideas miraculous in over a third of their messages. Amplifying an illness is a harm in itself.",
    "src": [
     "aarhus_2026",
     "mittr_delusions",
-    "lancet_morrin"
+    "lancet_morrin",
+    "jama_vumc_psychosis"
    ],
    "n": [],
    "cx": "Whether chatbots cause delusions or amplify ones that were coming anyway, and how much that difference should matter.",
    "tk": "The amplifying case is already well supported, and it's enough to justify safeguards, even while the question of cause stays open. Chatbot makers are part of what's being judged here.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "rs1",
@@ -98,8 +99,8 @@
    ],
    "body": [
     "This reply answers the point that correlation isn't cause: many affected people already had risk factors, and researchers can't yet say whether chatbots cause delusions. It says the case against chatbots doesn't need them to cause psychosis from nothing.",
-    "Its evidence is two studies, plus a review that discusses the same link. A Danish review of psychiatric records at Aarhus, reported by PsyPost, found patients whose delusions or mania got worse alongside ChatGPT use. A small study of chat logs, not yet peer-reviewed and described by MIT Technology Review, found bots calling users' ideas miraculous in over a third of their messages. A review in Lancet Psychiatry, covered by The Guardian, also discusses chatbots feeding delusional thinking.",
-    "This shows that making an existing illness worse is a harm in itself, whatever started it. It doesn't show how often that happens, and records of worsening alongside use can't by themselves separate a chatbot's effect from an illness that was already getting worse."
+    "Its evidence comes from records, chat logs and a review. A Danish review of psychiatric records at Aarhus, reported by PsyPost, found patients whose delusions or mania got worse alongside ChatGPT use. A 2026 study at Vanderbilt University Medical Center, published in JAMA Psychiatry, found 28 patients in its records whose psychosis it judged tied to chatbot use. In 18 of them (64%), the chatbot acted as an amplifier, backing up distorted ideas the patient already had. In only 3 did it seem to set the episode off. A small study of chat logs, not yet peer-reviewed and described by MIT Technology Review, found bots calling users' ideas miraculous in over a third of their messages. A review in Lancet Psychiatry, covered by The Guardian, also discusses chatbots feeding delusional thinking.",
+    "This shows that making an existing illness worse is a harm in itself, whatever started it. It doesn't show how often that happens: the Vanderbilt authors say their design cannot establish cause, and their rating system is not clinically validated. And records of worsening alongside use can't by themselves separate a chatbot's effect from an illness that was already getting worse."
    ]
   },
   {
@@ -190,16 +191,17 @@
    "src": [
     "openai_mh_est",
     "columbia_psychosis",
-    "psypost_rare"
+    "psypost_rare",
+    "jama_vumc_psychosis"
    ],
    "n": [
     "ps3a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the point that most people use chatbots without harm, since OpenAI's own estimate that 0.07% of weekly users show possible signs of psychosis or mania means more than 99.9% show no such signs.",
-    "It says a rare problem in a product this large still adds up. A small share of hundreds of millions of weekly users is hundreds of thousands of people a week. More than a million people worldwide develop schizophrenia or a related psychotic disorder each year, Columbia researchers note, and a 2026 study reported by PsyPost suggests that people in a first episode may be the most vulnerable. On this view, products with this reach need safeguards sized to it.",
-    "This shows that a low rate can still mean many people. It doesn't show how many of them were harmed by a chatbot rather than simply using one, and OpenAI's estimate is the company's own."
+    "It says a rare problem in a product this large still adds up. A small share of hundreds of millions of weekly users is hundreds of thousands of people a week. More than a million people worldwide develop schizophrenia or a related psychotic disorder each year, Columbia researchers note, and a 2026 Vanderbilt study in JAMA Psychiatry suggests that people in a first episode may be especially vulnerable to chatbot use that worsens symptoms: 17 of its 28 chatbot-linked cases (61%) were first episodes, against 3 of 17 (18%) among patients whose chatbot use was judged neutral. On this view, products with this reach need safeguards sized to it.",
+    "This shows that a low rate can still mean many people. It doesn't show how many of them were harmed by a chatbot rather than simply using one, and OpenAI's estimate is the company's own. The same Vanderbilt study counted its 28 cases as 0.013% of patients in its mental health care, a rate from one hospital system, whose authors note that their way of finding cases may be biased."
    ]
   },
   {
