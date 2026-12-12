@@ -228,14 +228,17 @@
    "t": "Lots of things use energy, so why single out AI?",
    "s": 2,
    "x": "AI is one of many energy uses: streaming, gaming, crypto, air conditioning and holiday lights all use energy too, so singling out AI needs a reason.",
-   "src": [],
+   "src": [
+    "iea"
+   ],
    "n": [
     "e3a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that AI is bad for the environment. The parent says AI's footprint goes beyond electricity to include rising company emissions, new gas plants, local air pollution and electronic waste, and that data-center electricity use is set to more than double by 2030, with AI the main driver.",
     "The reply says AI is one of many energy uses. Streaming, gaming, crypto, air conditioning and holiday lights all use energy too, so singling out AI needs a reason.",
+    "For electricity, global figures give the comparison some support. The International Energy Agency's 2025 Energy and AI report put data centers at about 1.5% of the world's electricity use in 2024, and expected them to account for about a tenth of global demand growth to 2030, less than industrial motors, home and office air conditioning, or electric vehicles. The same report shows where the comparison weakens: in the United States, it expects data centers to account for nearly half of electricity demand growth to 2030, and in advanced economies more than a fifth. So the case for singling out AI is stronger in some countries than worldwide.",
     "The reply below gives a reason: new demand gets extra scrutiny because there's still time to choose how it's built, and the IEA expects data-center use to grow more than four times faster than electricity use in every other sector."
    ]
   },
