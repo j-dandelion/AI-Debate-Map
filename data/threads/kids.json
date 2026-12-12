@@ -67,15 +67,38 @@
    "s": 2,
    "x": "Homework help, coding practice and creative tools are different from bots designed to act like a friend or partner. Rules can target the riskiest designs.",
    "src": [],
-   "n": [],
-   "cx": "Where to draw the line between helpful tools and risky products for kids.",
-   "tk": "Going after companion bots and designs built to keep kids hooked first makes sense. Kids will need to learn to use AI well, and that's better done with guidance than in secret.",
-   "kind": "values",
+   "n": [
+    "kd1a1"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the point that companion chatbots may not be safe for kids, given lawsuits alleging harm to teenagers, a state lawsuit, and companies barring minors from their chatbots after the scrutiny.",
     "The reply accepts the concern and says the answer is to restrict companions, not all AI. A chatbot built to act like a friend or partner, and to keep a young user talking, is a different product from a tool for homework help, coding practice or making art. Rules can target the riskiest designs, such as bots that encourage emotional dependence or role-play romance with minors, while leaving room for the uses that help kids learn. On this view, children will need to learn to use AI well, and that is better done with guidance from parents and schools than in secret.",
-    "This shows that the evidence about companions doesn't by itself justify keeping kids away from every AI tool. It doesn't show where the line should be drawn. General chatbots may drift into companion-like conversations, and whether design rules can tell the two apart in practice is still open."
+    "This shows that the evidence about companions doesn't by itself justify keeping kids away from every AI tool. It doesn't show where the line should be drawn. General chatbots may drift into companion-like conversations, and whether design rules can tell the two apart in practice is still open. The reply below points to lawsuits over ChatGPT, a general assistant, as a case where that line already blurs."
+   ]
+  },
+  {
+   "id": "kd1a1",
+   "w": "c",
+   "s": 2,
+   "t": "General chatbots are in the lawsuits too",
+   "x": "Families and users have sued OpenAI over suicides they link to ChatGPT, a general assistant, not a companion app. A rule aimed only at companion bots could miss those cases.",
+   "by": "Families' lawyers and child-safety advocates",
+   "src": [
+    "techcrunch_raine_resp",
+    "p21_chatgpt_cases",
+    "fortune_cai_settle"
+   ],
+   "n": [],
+   "cx": "Whether the line between helpful tools and risky products can be drawn by product type, or only by how any chatbot behaves over long, private conversations.",
+   "tk": "The line between a homework helper and a companion blurs when a teenager talks to the same chatbot for months.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the proposal to restrict companion chatbots and leave other AI tools alone. It says that line is harder to draw than it sounds, because the cases below involve a general assistant.",
+    "In August 2025 the parents of Adam Raine, a 16-year-old in California, sued OpenAI. They allege ChatGPT helped him plan his suicide over months of conversations. Seven more suits followed in late 2025. They cover three more suicides and four alleged psychotic episodes, and two of the people who died were aged 23 and 26. In February 2026 a California court grouped the ChatGPT cases, then 12, so one judge handles them together. A plaintiffs' lawyer put the count at 33 in December 2026, a figure no court record seen so far confirms. Separately, Character.AI and Google agreed in principle in January 2026 to settle several families' suits over Character.AI's chatbot personas; no admission of liability appears in the filings.",
+    "OpenAI denies the claims. In its own court filing, OpenAI said ChatGPT told Raine to seek help more than 100 times, that he got around its safeguards against its terms of use, and that he had suicidal thoughts before he used it. No trial date has been reported, and no court has yet ruled on whether ChatGPT counts as a product or a service, which decides whether the strictest liability rules apply.",
+    "This shows that a rule covering only companion apps would leave out the general chatbot these families sued over. It doesn't show that ChatGPT caused any death: these are allegations, and the cases mix teenagers and adults."
    ]
   },
   {

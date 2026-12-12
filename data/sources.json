@@ -2816,7 +2816,7 @@
   "url": "https://www.pogo.org/investigates/boom-in-major-ai-company-spending-on-lobbyists"
  },
  "ai_statement_hyp": {
-  "title": "Hyperallergic: 25K+ artists decry \u201cunlicensed use of creative works\u201d to train AI (Oct 2024)",
+  "title": "Hyperallergic: 25K+ artists decry “unlicensed use of creative works” to train AI (Oct 2024)",
   "url": "https://hyperallergic.com/25k-artists-decry-unlicensed-use-of-creative-works-to-train-ai/"
  },
  "ilo_trends26": {
@@ -2858,5 +2858,17 @@
  "atwell_slt25": {
   "title": "Atwell, Imai, Bragg and Alikhani: \"Nothing about us without us\", perspectives of global deaf and hard-of-hearing community members on sign language technologies (arXiv preprint, Dec 2025; survey of 42)",
   "url": "https://arxiv.org/abs/2512.08839"
+ },
+ "techcrunch_raine_resp": {
+  "title": "TechCrunch: OpenAI claims teen circumvented safety features before suicide that ChatGPT helped plan (Nov 26, 2025)",
+  "url": "https://techcrunch.com/2025/11/26/openai-claims-teen-circumvented-safety-features-before-suicide-that-chatgpt-helped-plan"
+ },
+ "p21_chatgpt_cases": {
+  "title": "Page Twenty-One: ChatGPT suicide lawsuits, where the OpenAI cases stand (Dec 2026; facts as of Dec 4, 2026)",
+  "url": "https://www.pagetwentyone.com/post/chatgpt-suicide-wrongful-death-lawsuits-openai"
+ },
+ "fortune_cai_settle": {
+  "title": "Fortune: Google and Character.AI agree to settle lawsuits over teen suicides (Jan 8, 2026)",
+  "url": "https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/"
  }
 }
