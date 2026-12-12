@@ -89,16 +89,38 @@
     "p21_chatgpt_cases",
     "fortune_cai_settle"
    ],
-   "n": [],
-   "cx": "Whether the line between helpful tools and risky products can be drawn by product type, or only by how any chatbot behaves over long, private conversations.",
-   "tk": "The line between a homework helper and a companion blurs when a teenager talks to the same chatbot for months.",
-   "kind": "facts",
+   "n": [
+    "kd1a1a"
+   ],
    "checked": "2026-12",
    "body": [
     "This reply answers the proposal to restrict companion chatbots and leave other AI tools alone. It says that line is harder to draw than it sounds, because the cases below involve a general assistant.",
     "In August 2025 the parents of Adam Raine, a 16-year-old in California, sued OpenAI. They allege ChatGPT helped him plan his suicide over months of conversations. Seven more suits followed in late 2025. They cover three more suicides and four alleged psychotic episodes, and two of the people who died were aged 23 and 26. In February 2026 a California court grouped the ChatGPT cases, then 12, so one judge handles them together. A plaintiffs' lawyer put the count at 33 in December 2026, a figure no court record seen so far confirms. Separately, Character.AI and Google agreed in principle in January 2026 to settle several families' suits over Character.AI's chatbot personas; no admission of liability appears in the filings.",
     "OpenAI denies the claims. In its own court filing, OpenAI said ChatGPT told Raine to seek help more than 100 times, that he got around its safeguards against its terms of use, and that he had suicidal thoughts before he used it. No trial date has been reported, and no court has yet ruled on whether ChatGPT counts as a product or a service, which decides whether the strictest liability rules apply.",
-    "This shows that a rule covering only companion apps would leave out the general chatbot these families sued over. It doesn't show that ChatGPT caused any death: these are allegations, and the cases mix teenagers and adults."
+    "This shows that a rule covering only companion apps would leave out the general chatbot these families sued over. It doesn't show that ChatGPT caused any death: these are allegations, and the cases mix teenagers and adults. The reply below says a lawsuit alone can't show what would have happened without the chatbot."
+   ]
+  },
+  {
+   "id": "kd1a1a",
+   "w": "d",
+   "s": 2,
+   "t": "A lawsuit alone can't show what would have happened without the chatbot",
+   "x": "A chatbot being present in a tragedy doesn't show it made things worse than the alternatives a struggling teenager had. Studies of chatbot effects reach different answers depending on what they compare it with.",
+   "by": "Researchers and commentators who question the early evidence on chatbot harm",
+   "src": [
+    "tappin_counterfactual26",
+    "freethink_panic25"
+   ],
+   "n": [],
+   "cx": "Whether a chatbot's part in these cases shows it made things worse than the other options a struggling teenager had, or only that it was there.",
+   "tk": "Both the lawsuits and the counterfactual case are arguments, not findings; what the court records show about these conversations will matter more than either.",
+   "kind": "values",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that general chatbots such as ChatGPT are named in the suicide lawsuits, not only companion apps. It doesn't deny the deaths or the suits. It says a lawsuit alleges that a chatbot was part of a tragedy. That alone doesn't show the chatbot made the outcome worse than what would have happened otherwise.",
+    "In a June 2026 essay, Ben Tappin argued that whether a chatbot harms or helps depends on the comparison. A study in Science found chatbots affirmed users' actions 49% more often than humans did, but the humans were Reddit posters and advice columnists, not a user's friends. In another study, chatting with a chatbot eased loneliness more than watching YouTube, and about as much as chatting with an anonymous stranger. Change the comparison and an effect can even reverse direction.",
+    "Writing about the Garcia suit against Character.AI in 2025, Christopher Ferguson read the bot's messages as mostly trying to talk the teenager out of suicide, and warned that lawmakers were acting ahead of the research. He still allowed that companies could be faulted for not flagging a user in crisis.",
+    "This shows that the lawsuits alone can't settle whether chatbots raise the risk for teenagers. It doesn't show that they don't: the studies these essays draw on concern other questions, such as loneliness and agreeableness, and no trial has been reported in the ChatGPT cases."
    ]
   },
   {
