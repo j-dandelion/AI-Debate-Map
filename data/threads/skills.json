@@ -184,14 +184,17 @@
   {
    "id": "s2",
    "w": "c",
-   "t": "In practice many students use it as a substitute",
+   "t": "In practice some students use it as a substitute",
    "s": 2,
-   "x": "In practice, many students use AI as a substitute rather than as support. Students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know.",
-   "src": [],
+   "x": "In practice, some students use AI as a substitute, not as support. In a Pew survey, one in ten US teens said they do all or most of their schoolwork with chatbots' help, and 59% said using AI to cheat is a regular occurrence at their school.",
+   "src": [
+    "pew_teens",
+    "detectors"
+   ],
    "n": [
     "s2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "tu1",
@@ -200,8 +203,8 @@
    ],
    "body": [
     "This reply answers the point that it depends how you use AI. The parent says that in the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement, and it recommends using AI as support and advises against using it as a substitute.",
-    "The reply says that in practice many students use it as a substitute. It says students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know.",
-    "The reply below says schools need to change how they test: oral exams, in-class writing and projects that use AI openly."
+    "The reply says that in practice some students use it as a substitute. In Pew Research Center's survey of 1,458 US teens, fielded in September and October 2025 and published in February 2026, 54% said they had used chatbots to get help with schoolwork, and one in ten said they do all or most of their schoolwork with chatbots' help. Most teens also say AI cheating is a regular occurrence at their school: 59% agree, about a third say it happens extremely or very often, 14% say students rarely or never cheat this way, and 15% are unsure. AI detectors can be biased against some writers. A Stanford study found that seven detectors flagged 61% of essays by non-native English speakers as AI-written, while being nearly perfect on essays by US eighth-graders. On this view, grades become a weaker signal of what students know.",
+    "This suggests that many teens see AI cheating as routine at their school. It doesn't show how much learning is lost. The survey measures what teens say they do and think happens, and \"help\" with schoolwork can mean anything from checking an answer to writing the whole essay. The reply below says schools need to change how they test: oral exams, in-class writing and projects that use AI openly."
    ]
   },
   {
@@ -217,7 +220,7 @@
    ],
    "checked": "2026-11",
    "body": [
-    "This reply answers the point that many students use AI as a substitute rather than support, hand in AI-written work that teachers can't reliably spot, and so make grades a weaker signal of what they know.",
+    "This reply answers the point that some students use AI as a substitute rather than support, hand in AI-written work that teachers can't reliably spot, and so make grades a weaker signal of what they know.",
     "The reply says schools need to change how they test. Oral exams, writing done in class, and projects that use AI openly and ask students to explain their choices all show what a student can do, whatever tools exist at home. On this view, the problem is less the technology than assessments built for a world without it. Take-home essays graded only on the final text are easier to fake, so they could carry less weight.",
     "This shows a practical response that doesn't depend on catching students. It doesn't show it is easy. Oral exams and supervised writing take more teacher time, and larger classes may struggle to use them. The replies below add that teachers already use AI themselves, and that AI detectors can wrongly flag some students."
    ]
