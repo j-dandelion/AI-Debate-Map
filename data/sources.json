@@ -2870,5 +2870,13 @@
  "fortune_cai_settle": {
   "title": "Fortune: Google and Character.AI agree to settle lawsuits over teen suicides (Jan 8, 2026)",
   "url": "https://fortune.com/2026/01/08/google-character-ai-settle-lawsuits-teenage-child-suicides-chatbots/"
+ },
+ "pymnts_ic3_2025": {
+  "title": "PYMNTS: FBI flags $893 million in AI-driven scams (Apr 7, 2026; on the FBI's 2025 Internet Crime Report)",
+  "url": "https://www.pymnts.com/news/security-and-risk/2026/fbi-flags-893-million-in-ai-driven-scams/"
+ },
+ "secureworld_ic3_ai": {
+  "title": "SecureWorld: FBI says AI-enabled fraud topped $893M in 2025, real toll likely far higher (2026)",
+  "url": "https://www.secureworld.io/industry-news/ai-enabled-fraud-topped-893m-fbi"
  }
 }

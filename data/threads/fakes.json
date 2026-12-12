@@ -114,17 +114,39 @@
     "surfshark_nov26_origins",
     "surfshark_nov26"
    ],
-   "n": [],
-   "cx": "How much responsibility toolmakers carry for misuse they can predict.",
-   "tk": "Toolmakers carry real responsibility here. 'Crime is old' is true, and it isn't much of a defense.",
-   "kind": "values",
+   "n": [
+    "d1a1a1"
+   ],
    "checked": "2026-12",
    "why": "Sound logic about making harm cheaper; the reply it answers is weak.",
    "body": [
     "This reply answers the claim that fraud existed before AI and deepfakes are just a new tool for an old crime. It agrees the crime is old and says the cost is what changed: a convincing copy of a boss's or a child's voice used to be beyond small-time scammers, and making a harm cheap and easy to repeat is a real change.",
     "Consumer Reports tested six popular voice-cloning products in 2025 and found that four of them, including ElevenLabs, let its researchers clone a voice from publicly available audio without meaningful safeguards against misuse; Descript and Resemble AI were the two exceptions. Many such tools need only a short clip of someone speaking.",
     "The scale has grown with it. Surfshark, a VPN company that compiles publicly reported cases, counted 768 fraud incidents involving deepfakes from 2020 to September 2026, with an estimated $3.91 billion lost. It also found deepfake incidents of all kinds higher in every quarter of 2026 than in the same quarter of 2025.",
-    "The reply shows cheap tools make an old crime easier to commit widely. It doesn't show how much of today's fraud would happen anyway without them."
+    "The reply shows cheap tools make an old crime easier to commit widely. It doesn't show how much of today's fraud would happen anyway without them. The reply below says reported AI fraud is a small share of reported losses: about 4% of US cybercrime losses reported to the FBI in 2025."
+   ]
+  },
+  {
+   "id": "d1a1a1",
+   "w": "d",
+   "s": 2,
+   "t": "Reported AI fraud is a small share of reported losses",
+   "x": "In the FBI's 2025 count, complaints that mentioned AI made up about $893 million of $20.9 billion in reported cybercrime losses, roughly 4%. Most reported losses came from complaints with no AI tag.",
+   "by": "AI defenders",
+   "src": [
+    "pymnts_ic3_2025",
+    "secureworld_ic3_ai"
+   ],
+   "n": [],
+   "cx": "Whether AI's share of fraud is small, or only hard to see in reports that depend on victims noticing it.",
+   "tk": "The FBI figure is a floor from the first year it was counted; later reports may show more than this one.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that making a crime cheaper matters, because cloned voices and faked videos put old scams within reach of more criminals. It doesn't deny that. It says the losses measured so far are a small part of reported cybercrime losses.",
+    "The FBI's Internet Crime Complaint Center counted AI separately for the first time in its 2025 report, released in April 2026. It logged 22,364 complaints that mentioned AI, with $893 million in losses. That year it received about 1 million complaints in all, reporting $20.9 billion in losses, so the AI-tagged share was roughly 4%. In investment fraud, which cost about $8.6 billion, AI was tied to under 8% of losses.",
+    "On this view, rules aimed only at AI tools would leave most reported losses untouched, and the bigger gains may lie in fighting fraud as a whole.",
+    "This shows that AI is not yet behind most reported fraud losses in the US. It doesn't show the true share: the FBI figures count only cases where victims noticed an AI role and said so, and coverage of the report calls them a minimum. Victims often can't tell a cloned voice or a faked video from the real thing. And with one year of data, the figures say nothing yet about the trend."
    ]
   },
   {
