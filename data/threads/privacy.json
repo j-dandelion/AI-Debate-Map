@@ -92,15 +92,18 @@
    "w": "d",
    "t": "It's no different from social media and search",
    "s": 2,
-   "x": "Big tech has collected data for decades. AI isn't unique.",
-   "src": [],
+   "x": "Big tech has collected data for years. AI isn't unique.",
+   "src": [
+    "ftc_6b24"
+   ],
    "n": [
     "p2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI collects your private data by pointing to precedent. The reply says big tech has collected data for decades, through social media and search, and that AI is not unique in doing so.",
+    "This reply answers the claim that AI collects your private data by pointing to precedent. The reply says big tech has collected data for years, through social media and search, and that AI is not unique in doing so.",
     "The reply's point is that data collection by AI follows what social media and search companies have long done. The parent describes chats, documents and scraped personal information becoming training data and being kept for years.",
+    "There is evidence for the precedent. In September 2024, the US Federal Trade Commission released a staff report on nine social media and video streaming companies, including Meta, YouTube, TikTok's owner ByteDance, Amazon and X. The commission voted 5-0 to issue it. It found they collected data about both users and non-users, including from data brokers, could keep it indefinitely, and fed personal information into automated systems. People had little or no way to opt out of how those systems used their data. That supports the claim that large-scale collection predates chatbots, at least for social media; the report doesn't cover search. It cuts both ways, though: the FTC treated those practices as a problem, so the precedent shows AI isn't unique, not that the practice is harmless.",
     "The reply below says AI is different in a different way: people tell chatbots more. It lists health worries, relationship problems and work secrets, and says chats are more personal than searches, and that AI agents can now read your email and files."
    ]
   },
