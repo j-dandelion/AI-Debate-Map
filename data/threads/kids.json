@@ -132,14 +132,17 @@
    "t": "They'll need these skills",
    "s": 2,
    "x": "AI will be part of most jobs. Teaching kids to use it critically is better than banning it and leaving them to figure it out alone.",
-   "src": [],
+   "src": [
+    "wef_foj25"
+   ],
    "n": [
     "kd2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the question of whether kids should use AI with an argument from the future. AI will be part of most jobs, so teaching kids to use it critically is better than banning it and leaving them to figure it out alone.",
     "The reply argues that banning leaves kids to figure AI out alone, while teaching them to use it critically is better. The parent notes that many teens already use chatbots without their parents knowing.",
+    "Employer surveys point in a similar direction, though they don't measure how many jobs AI will reach. The World Economic Forum's Future of Jobs Report 2025 drew on over 1,000 companies in 55 economies. Employers expect technology skills in AI, big data, networks and cybersecurity to grow fastest in demand. They also expect nearly 40% of the skills jobs require to change by 2030. Half of employers planned to change course to pursue new opportunities from technology, and 41% planned to reduce their workforce as AI automates tasks. These are employers' expectations, not measurements, and they say nothing about the age at which children should start using AI.",
     "The reply below answers with a question of order: kids need to learn to write, reason and do math themselves before they can judge what AI tells them, and leaning on it too early can stunt those skills."
    ]
   },
