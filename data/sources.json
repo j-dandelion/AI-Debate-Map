@@ -2894,5 +2894,9 @@
  "schneier_openssl26": {
   "title": "Schneier on Security: AI found twelve new vulnerabilities in OpenSSL (Feb 18, 2026)",
   "url": "https://www.schneier.com/?p=71630"
+ },
+ "jmir_suicide_review26": {
+  "title": "Kelly, Franz, Guttman et al.: Generative AI chatbot responses to suicide and self-harm, a systematic review (Journal of Medical Internet Research, vol. 28, 2026; 29 studies)",
+  "url": "https://www.jmir.org/2026/1/e103517/PDF"
  }
 }

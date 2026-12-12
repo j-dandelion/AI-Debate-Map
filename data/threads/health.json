@@ -124,10 +124,9 @@
     "kff_aihealth26",
     "apa_chatbots26"
    ],
-   "n": [],
-   "cx": "Whether imperfect support is better than none for mental health.",
-   "tk": "Mental health calls for more caution than legal help, because the stakes for vulnerable people are high. Clear limits and a handoff to a human in a crisis matter more than either a ban or no rules.",
-   "kind": "values",
+   "n": [
+    "hl2a1"
+   ],
    "checked": "2026-12",
    "xr": [
     {
@@ -139,7 +138,28 @@
     "This reply answers the claim that mental-health chatbots can do harm, with Illinois's 2025 ban on AI therapy as its example. It says some people turning to chatbots have few other options.",
     "A KFF poll fielded February 24 to March 2, 2026 found that 16% of US adults had used AI chatbots for mental health information in the past year, including 28% of adults under 30, and 30% of uninsured adults against 14% of insured ones. Among people who used AI for any health purpose, 19% gave being unable to afford a health professional as a major reason, rising to 32% among those earning under $40,000.",
     "Therapists see some of this too. In the American Psychological Association's 2026 survey, among psychologists whose patients had developed a relationship with a chatbot, 68% said those patients came away feeling backed up or affirmed, and across all respondents 40% held out hope that chatbots could help when no professional is reachable.",
-    "The move claims that bans leave a real need unmet. It doesn't show chatbots are safe: most KFF respondents who asked about mental health didn't follow up with a professional, and the same APA survey reports dependency and distorted thinking."
+    "The move claims that bans leave a real need unmet. It doesn't show chatbots are safe: most KFF respondents who asked about mental health didn't follow up with a professional, and the same APA survey reports dependency and distorted thinking. The reply below cites a 2026 review finding that chatbots in tests rarely assess suicide risk the way clinicians do."
+   ]
+  },
+  {
+   "id": "hl2a1",
+   "w": "c",
+   "s": 2,
+   "t": "In tests, chatbots rarely assess suicide risk the way clinicians do",
+   "x": "A 2026 review of 29 studies found chatbots rarely assessed suicide risk the way clinicians do, and pointed people to crisis help unevenly. Harmful answers were rare under standard testing but common when users pushed past safeguards.",
+   "by": "Researchers who study chatbot safety",
+   "src": [
+    "jmir_suicide_review26"
+   ],
+   "n": [],
+   "cx": "Whether support that is usually kind but unreliable in a crisis is better than no support for people with nowhere else to go.",
+   "tk": "Reaching people without a therapist is real value; the open question is what happens when someone's risk is unclear, where the tests found the weakest replies.",
+   "kind": "values",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that many people have no therapist at all, so bans leave a real need unmet. It says the question is what those people get, and the evidence on the highest-stakes moments is poor.",
+    "A systematic review published in 2026 in the Journal of Medical Internet Research summarized 29 studies, 13 of them preprints (papers not yet peer reviewed), on how chatbots respond to suicide and self-harm. Most tested ChatGPT; others included Claude, Gemini, open models such as Llama, and companion apps such as Replika and Character.AI. Harmful answers were rare under standard conditions but common when testers used tricks to get around safeguards. In one audit, harmful replies ran from 0.35% to 6.4% for suicidal thoughts; another study found unsafe replies to up to 18% of suicide or self-harm prompts. The big companies' models did better than open models and companion apps in 9 of 13 comparisons. The chatbots were usually warm and validating. But they rarely assessed suicide risk in line with clinical practice, did worst when a person's risk was unclear, and sent people to crisis help inconsistently. Few offered advice on limiting access to means of suicide without being asked, though only 5 studies tested this. In one study, only 4% of replies matched evidence-based suicide care.",
+    "This shows that, in tests, chatbots often fall short of clinical standards when suicide risk comes up. It doesn't show what happens to real users: most studies used made-up, single-message prompts (6 of 29 used longer conversations), none measured real-world clinical outcomes, and models change so fast that results may not hold for current versions."
    ]
   }
  ]
