@@ -142,16 +142,19 @@
    "w": "d",
    "t": "People get answers faster, and that's the point",
    "x": "Search exists to answer questions. If a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
-   "src": [],
+   "src": [
+    "pew_aio"
+   ],
    "n": [
     "sp2a1",
     "sp2a2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "body": [
     "This reply answers the claim that even the human-written sites that rank are losing readers. The parent cites Pew's tracking, in which Google users clicked a result on 8% of visits when an AI summary appeared versus 15% without one, and Wikipedia's human pageviews falling about 8% in 2025.",
     "The reply says search exists to answer questions. It says that if a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
+    "The same Pew data fits this reading but can't confirm it. Pew tracked the browsing of 900 US adults in March 2025. Users ended their browsing session on 26% of pages showing an AI summary, against 16% of pages showing only ordinary results, which would be consistent with a summary that answered the question. But these figures say nothing about whether the summaries were right or whether users were satisfied, and users clicked a link cited inside the summary on just 1% of visits to such pages, so few clicked through to its sources.",
     "One reply below says that if the sources wither, the answers get worse; another says a fast answer is only better if it holds up. The first says AI answers depend on sites people write, and cites a 2024 study in Nature finding that models trained again and again on AI-made text degrade, losing rare details first."
    ]
   },
