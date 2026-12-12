@@ -66,14 +66,17 @@
    "t": "Then restrict companions, not all AI",
    "s": 2,
    "x": "Homework help, coding practice and creative tools are different from bots designed to act like a friend or partner. Rules can target the riskiest designs.",
-   "src": [],
+   "src": [
+    "sb243_mofo"
+   ],
    "n": [
     "kd1a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the point that companion chatbots may not be safe for kids, given lawsuits alleging harm to teenagers, a state lawsuit, and companies barring minors from their chatbots after the scrutiny.",
-    "The reply accepts the concern and says the answer is to restrict companions, not all AI. A chatbot built to act like a friend or partner, and to keep a young user talking, is a different product from a tool for homework help, coding practice or making art. Rules can target the riskiest designs, such as bots that encourage emotional dependence or role-play romance with minors, while leaving room for the uses that help kids learn. On this view, children will need to learn to use AI well, and that is better done with guidance from parents and schools than in secret.",
+    "The reply accepts the concern and says the answer is to restrict companions, not all AI. A chatbot built to act like a friend or partner, and to keep a young user talking, is a different product from a tool for homework help, coding practice or making art. Rules can target the riskiest designs, such as bots that encourage emotional dependence or role-play romance with minors, while leaving room for the uses that help kids learn.",
+    "Two states already write rules this way. New York's AI companion law, in effect since November 2025, covers systems that simulate a sustained human-like relationship, for example by remembering past chats and asking unprompted emotional questions. California's SB 243, in effect since January 2026, covers chatbots that give human-like responses and can meet a user's social needs. When the company running one knows a user is a minor, it must remind that user at least every three hours to take a break and that the chatbot is artificially generated. Companies must also put measures in place to prevent such chatbots from producing sexually explicit images.",
     "This shows that the evidence about companions doesn't by itself justify keeping kids away from every AI tool. It doesn't show where the line should be drawn. General chatbots may drift into companion-like conversations, and whether design rules can tell the two apart in practice is still open. The reply below points to lawsuits over ChatGPT, a general assistant, as a case where that line already blurs."
    ]
   },
