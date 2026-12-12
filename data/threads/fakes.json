@@ -89,14 +89,17 @@
    "t": "Fraud existed before AI",
    "s": 1,
    "x": "Scammers used phones and email long before deepfakes. AI is just a new tool for an old crime.",
-   "src": [],
+   "src": [
+    "scmag_ic3_2019"
+   ],
    "n": [
     "d1a1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that elections were never the main harm. The parent says the damage showed up somewhere else: recorded deepfake fraud losses reached about $3.7 billion, and 89% of that came in 2025 and 2026.",
     "The reply says fraud existed before AI. It says scammers used phones and email long before deepfakes, and that AI is just a new tool for an old crime.",
+    "The size of fraud before today's AI tools supports the first half of this. For 2019, the FBI's Internet Crime Complaint Center logged 467,361 complaints with $3.5 billion in reported losses, as SC Media reported in February 2020. The costliest category was business email compromise and email account compromise, at nearly $1.78 billion. Spoofing was among the ten most reported crimes, and government impersonation was also on the report's list of costly crimes, though no dollar figure is given for it. So email-based fraud was already large. That doesn't settle whether AI makes it cheaper or more convincing, which is what the parent's figures and the reply below are about.",
     "The reply below says that making a crime cheaper matters. A convincing clone of your boss's or your child's voice used to be out of reach for small-time scammers, and it says making a harm cheap and easy to scale is a real moral responsibility for whoever makes the tool."
    ]
   },
