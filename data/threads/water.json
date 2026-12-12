@@ -140,7 +140,7 @@
    "body": [
     "This reply answers the claim that data centers drain water from communities. The parent says cooling uses water, mostly treated drinking water drawn from local public systems, and that about a quarter of data centers sit in areas already under water stress.",
     "The reply says communities push back, so the system works. It says local opposition can stop a harmful drain before it happens, and that in the first three months of 2026 local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
-    "The reply below says pushback after plans are filed is a late check and offers no protection. It says each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings, and that a system that depends on communities blocking projects one by one is not the same as one that protects them in advance."
+    "The reply below says pushback after plans are filed is a late check and offers no protection. It says each of those 75 projects had to be fought one at a time, by local opponents, and that a system that depends on communities blocking projects one by one is not the same as one that protects them in advance."
    ]
   },
   {
@@ -148,15 +148,18 @@
    "w": "c",
    "t": "Pushback after plans are filed is a late check and offers no protection",
    "s": 2,
-   "x": "Each of those 75 projects had to be fought one at a time, by residents who showed up at zoning meetings. A system that depends on communities blocking projects one by one is not the same as one that protects them in advance.",
-   "src": [],
+   "x": "Each of those 75 projects had to be fought one at a time, by local opponents. A system that depends on communities blocking projects one by one is not the same as one that protects them in advance.",
+   "src": [
+    "tnw_dcw26"
+   ],
    "n": [
     "w2a1"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the point that communities push back, so the system works: in the first three months of 2026, local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
-    "The reply says that kind of pushback comes late and protects few people in advance. Each of those projects had to be fought separately, by residents who showed up at zoning meetings. Places with fewer people able to organize, or less warning, may not get the same result. On this view, a system that relies on communities blocking projects one at a time is different from rules that check water supply before anything is approved, and only the second counts as protection.",
+    "The reply says that kind of pushback comes late and protects few people in advance. Each of those projects had to be fought separately, by local opponents. Places with fewer people able to organize, or less warning, may not get the same result. On this view, a system that relies on communities blocking projects one at a time is different from rules that check water supply before anything is approved, and only the second counts as protection.",
+    "The tracker behind the 75-project figure, Data Center Watch, run by the research firm 10a Labs, gives a sense of the effort involved. As TNW reported in June 2026, it counted 833 active local groups opposing data centers by March 2026, up from 396 at the end of 2025, with water use among their concerns. It also found that some opposition starts even before a project is formally filed, which means the check doesn't always come late. Moratorium bills were introduced in 11 states, but none statewide had passed; Maine's was vetoed.",
     "This shows that local opposition is a check that depends on who is paying attention, not a safeguard. It doesn't show that rules made in advance are missing everywhere. The reply below says some states have started moving water checks to before approval, so how far this gap remains depends on where a project is built."
    ]
   },
