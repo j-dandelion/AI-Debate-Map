@@ -215,12 +215,14 @@
    "t": "Productivity creates demand for work elsewhere",
    "s": 2,
    "x": "Productivity gains raise demand for labor elsewhere: cheaper services, new products and more output overall mean total jobs need not fall even if some tasks are automated.",
-   "src": [],
+   "src": [
+    "autor_net"
+   ],
    "n": [
     "j2a",
     "j2b"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "pd0",
@@ -229,6 +231,7 @@
    ],
    "body": [
     "The claim draws on an argument economists make about past automation. When machines make something cheaper to produce, people can buy more of it or spend the savings elsewhere, and that spending creates demand for other work, so total employment need not fall even if some tasks disappear. Cheaper services and new products are the examples given.",
+    "The long record gives this mixed support. A study by economist David Autor and colleagues, published in the Quarterly Journal of Economics and covered by MIT News in April 2024, covers US work from 1940 to 2018. It finds that about 60% of US jobs are in new types of work that emerged since 1940. It also suggests that large-scale consumer demand drives technological innovation. And it finds that overall, and especially since 1980, technology replaced more US jobs than it created, with automation's negative effects on employment more than twice as large in 1980 to 2018 as in 1940 to 1980.",
     "It is an argument about the economy as a whole, rather than about any one worker. It says nothing about whether the people who lose a job are the ones who get the new ones, how long the shift takes, or how well the new work pays. The reply presses on who gains from the extra output, for example the owners of the businesses and equipment involved, rather than workers.",
     "It also rests on a pattern from past automation that may or may not hold for AI, which can do many different kinds of tasks. How well this applies to AI is still debated."
    ]
