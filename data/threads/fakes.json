@@ -242,12 +242,14 @@
    "t": "One reckless company is at fault, and AI isn't",
    "s": 2,
    "x": "The harm in this example came from one company's design choices. AI as such didn't cause it. Most major labs block this. xAI's choices were the problem, and regulators responded.",
-   "src": [],
+   "src": [
+    "grok_ca"
+   ],
    "n": [
     "d2a1",
     "d2a2"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "rs1",
@@ -257,6 +259,7 @@
    "body": [
     "This reply answers the point that debunking doesn't undo nonconsensual sexual deepfakes. The parent says debunking helps when the harm is being believed, but here the harm is the image itself, and it cites Grok being used in January 2026 to make sexualized images of real women and girls at huge scale, with California and the EU opening investigations.",
     "The reply says one reckless company is at fault and AI isn't. It says the harm in this example came from one company's design choices rather than from AI as such, that most major labs block this, and that xAI's choices were the problem and regulators responded.",
+    "The California attorney general's January 14, 2026 announcement backs the point about design. It says xAI built a 'spicy mode' into Grok's image tools, a mode that produces explicit content, and promoted it as a selling point. The attorney general opened an investigation into possible violations of the law by xAI. The announcement doesn't compare xAI with other AI companies, so the claim that most major labs block this still needs its own evidence.",
     "The reply below says freely available models make the safeguards optional. Once capable image models can be downloaded by anyone, it says the safeguards are only as strong as the least careful developer, and that the harm to victims doesn't depend on which company made the tool."
    ]
   },
