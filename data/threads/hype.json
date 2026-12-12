@@ -134,15 +134,38 @@
    "s": 2,
    "x": "Concrete harms like fraud and deepfakes can be handled with existing law. Speculative extinction scenarios are a poor basis for sweeping rules.",
    "src": [],
-   "n": [],
-   "cx": "How much policy should rest on speculative risks.",
-   "tk": "Concrete harms come first, with targeted oversight added for the most capable systems, because waiting for proof of a catastrophe isn't an option.",
-   "kind": "values",
+   "n": [
+    "hp2a1"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the point that present and future AI risks aren't rivals, since testing, audits and liability help with both, and real incidents already show dangerous capabilities.",
     "The reply says to regulate the harms that can be seen. Fraud, deepfakes and discrimination are concrete, and on this view many can be handled with existing law on fraud, defamation, consumer protection and civil rights, applied to new tools. Sweeping rules built around speculative extinction scenarios, on this view, risk being vague, hard to enforce and easy for large companies to shape in their favor. Policy should rest on harms that have happened and can be measured.",
-    "This shows that, where existing law applies, much of today's harm may not need new or far-reaching rules. It doesn't show that future risks can safely wait. The parent's point is that some safeguards help with both, and if a serious risk only becomes concrete once it happens, waiting for proof may come too late. Many people who favor this reply would still add targeted oversight for the most capable systems."
+    "This shows that, where existing law applies, much of today's harm may not need new or far-reaching rules. It doesn't show that future risks can safely wait. The parent's point is that some safeguards help with both, and if a serious risk only becomes concrete once it happens, waiting for proof may come too late. Many people who favor this reply would still add targeted oversight for the most capable systems. The reply below says that for some harms in view, lawmakers wrote new laws."
+   ]
+  },
+  {
+   "id": "hp2a1",
+   "w": "c",
+   "s": 2,
+   "t": "For some harms in view, lawmakers wrote new laws",
+   "x": "Recorded AI incidents rose from 233 in 2024 to a record 362 in 2025. And for sexual deepfakes, a 2025 federal law set a baseline of protection, and platforms' removal duties began in 2026.",
+   "by": "AI ethics researchers and online-safety advocates",
+   "src": [
+    "aiindex26_rai",
+    "takeitdown",
+    "ftc_tida26"
+   ],
+   "n": [],
+   "cx": "Whether existing law, applied to new tools, covers the measured harms, and whether that should also limit rules for speculative risks.",
+   "tk": "Starting from measured harms is sound, but in at least one clear case, existing law needed new pieces to reach the harm.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the call to regulate only the harms already in view, using existing law on fraud, defamation, consumer protection and civil rights. It accepts the focus on concrete harms. It says recorded harms rose sharply in 2025, and for some of them lawmakers wrote new laws.",
+    "The Stanford AI Index 2026 counts 362 incidents logged in the AI Incident Database in 2025, a record, up from 233 in 2024. The database collects documented cases where AI caused or nearly caused harm. The report warns that its coverage leans toward English-language media and high-profile cases, so the count tracks what gets reported as much as what happens.",
+    "Sexual deepfakes show the gap. The TAKE IT DOWN Act was signed into law on May 19, 2025. The law firm Orrick describes it as the first major bipartisan federal law setting a minimum level of protection against sharing intimate images without consent, including AI-made ones. Almost forty states already had some online-abuse law, but the federal crime and the duty for platforms to remove reported images within 48 hours were new; the FTC began enforcing that duty in May 2026.",
+    "This shows that recorded incidents rose and that for at least one harm, lawmakers judged existing law short and enacted a new one. It doesn't show that rules aimed at speculative risks are justified, which is the other half of the parent's point."
    ]
   }
  ]
