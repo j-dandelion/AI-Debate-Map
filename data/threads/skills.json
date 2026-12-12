@@ -76,15 +76,18 @@
    "t": "Calculators and GPS didn't make us dumber",
    "s": 2,
    "x": "People hand skills off to tools all the time and spend their attention elsewhere.",
-   "src": [],
+   "src": [
+    "ellington_calc00"
+   ],
    "n": [
     "s1a",
     "s1b"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that relying on AI weakens people's thinking by pointing to past tools. The reply says people hand skills off to tools all the time and spend their attention elsewhere, and that calculators and GPS did not make us dumber.",
     "On this view, handing off writing or problem-solving is the same kind of trade as handing off arithmetic or navigation.",
+    "For calculators, there is research behind the claim. A 2000 University of Tennessee doctoral meta-analysis by Aimee Ellington combined 53 studies of calculators in precollege math classes. When students could use calculators on tests, their basic calculation (\"operational\") and problem-solving skills improved significantly at all grades and ability levels. Problem solving also improved in all grades after calculators were used in teaching. When tested without calculators, paper-and-pencil skills improved for low-ability students and average high school students, and operational skills of average students in grades K-8 and high-ability students were neither helped nor hindered. Calculator users also had better attitudes toward mathematics. The studies cover school mathematics, including problem solving, not writing, and predate generative AI.",
     "One reply below says writing and reasoning are not like arithmetic: writing is how people figure out what they think. Another says heavier GPS use went with worse spatial memory. The first reply cites a small MIT study that measured brain activity (54 participants, a preprint), in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report, which notes early evidence that relying on AI weakens critical thinking."
    ]
   },
