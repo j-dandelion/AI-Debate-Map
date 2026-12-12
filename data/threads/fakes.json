@@ -194,19 +194,21 @@
    "w": "c",
    "s": 2,
    "t": "Calling a scandal report fake can pay off",
-   "x": "Counting fakes that changed votes misses the other side of the problem. In five experiments with over 15,000 Americans, politicians who falsely called a written report of a scandal 'fake news' kept more support than those who stayed silent or apologized. The tactic mostly failed against video evidence.",
+   "x": "Counting fakes that changed votes misses the other side of the problem. In five experiments with over 15,000 Americans, politicians who falsely called a written report of a scandal 'fake news' kept more support than those who stayed silent or apologized. The tactic mostly failed against video in that study, though a smaller 2026 experiment found leadership ratings rose on video too.",
    "src": [
     "schiff_liars25",
-    "isps_liars25"
+    "isps_liars25",
+    "grohmann_liars26"
    ],
    "checked": "2026-12",
    "body": [
     "This reply answers the claim that the election fear hasn't materialized, because AI's measurable effect on votes has been small. It says that measure looks only at fakes that fool people, and misses what the existence of fakes lets politicians do with genuine reports.",
     "Its evidence is a study by Kaylyn Jackson Schiff, Daniel Schiff and Natália Bueno, published in the American Political Science Review in 2025. In five survey experiments, planned in advance and run in 2021 and 2022, more than 15,000 US adults read or watched a report of a politician's scandal, followed by different responses. When the politician falsely claimed the story was fake news or a deepfake, support for them rose for text reports, by about 0.2 standard deviations, a small effect, and the claims did better than either staying silent or apologizing. It worked across partisan groups. Against video evidence, the claims were largely ineffective, and they did not lower general trust in the media.",
-    "This shows a route by which fakes can matter for elections without anyone believing a fake. It doesn't show the effect in a real campaign, and the failure against video suggests clear footage may still hold up."
+    "A smaller 2026 German experiment tested video directly. 182 German adults watched a real clip of a US politician slurring, framed as drunkenness at work. When the politician then claimed the clip was a deepfake, viewers rated their leadership higher than when the politician apologized, and, in an exploratory analysis, the gap ran through viewers coming to doubt the real video. It did not lower media trust directly. The study had no silent comparison, one kind of scandal, and politicians the viewers didn't know.",
+    "This shows a route by which fakes can matter for elections without anyone believing a fake. It doesn't show the effect in a real campaign. Whether clear footage holds up is now less certain: the large study found video mostly resisted the tactic; the small one found leadership ratings rose after the denial."
    ],
    "cx": "Whether the main election harm of fakes is being believed, or giving cover to deny what is true.",
-   "tk": "The experiments show denial pays against written reports, not against video. How much that matters depends on how much political evidence comes as text.",
+   "tk": "Denial pays against written reports, and one small study suggests it can raise perceived leadership on video too. How much that matters in a real campaign is still untested.",
    "kind": "facts",
    "n": []
   },
