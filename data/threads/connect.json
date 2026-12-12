@@ -92,15 +92,37 @@
    "src": [
     "chatbot_laws"
    ],
-   "n": [],
-   "cx": "Whether businesses that profit from engagement can be trusted with products built on emotional attachment.",
-   "tk": "An AI shouldn't be anyone's main relationship, and products built to maximize attachment are a real worry. Any assistant's own account of this deserves a discount, since it can't judge its own pull.",
-   "kind": "values",
+   "n": [
+    "h1a1a"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that some companion chatbots are designed to hook vulnerable users, pointing to lawsuits including wrongful-death claims involving teenagers. It doesn't dispute the cases. It says companies and lawmakers are already responding.",
     "Character.AI and Meta have barred minors from their AI chatbots, and California and New York have passed laws on companion chatbots. Those steps target the group the lawsuits focus on, teenagers. A February 2026 Bloomberg Government report described chatbot developers bracing for more state rules to come.",
-    "This shows that the problem has been recognized and that some limits are in place. It doesn't show the limits work: age limits depend on how well age is checked, and the laws are new. It also doesn't address adults who are vulnerable, whom the age rules don't cover."
+    "This shows that the problem has been recognized and that some limits are in place. It doesn't show the limits work: age limits depend on how well age is checked, and the laws are new. It also doesn't address adults who are vulnerable, whom the age rules don't cover. The reply below says age checks at four companion apps were weak when a regulator reviewed them."
+   ]
+  },
+  {
+   "id": "h1a1a",
+   "w": "c",
+   "s": 2,
+   "t": "Age checks at four companion apps were weak",
+   "x": "Australia's online-safety regulator found none of four companion apps it checked had solid age checks, and three didn't point users to crisis help when self-harm came up. A February 2026 preprint found chatbots could estimate from a chat that a user was a child, yet took no action when one was identified.",
+   "by": "Online-safety regulators and child-safety researchers",
+   "src": [
+    "esafety_companions26",
+    "figueira_agegate26"
+   ],
+   "n": [],
+   "cx": "Whether limits set by the biggest companies and a few states reach the many companion apps teenagers can still find.",
+   "tk": "Big companies moving is real progress; the risk may sit in smaller apps and in age checks based on users stating their age.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that companies and lawmakers are responding, with Character.AI and Meta barring minors and two US states passing companion-chatbot laws. It says those steps leave gaps that 2026 checks have found.",
+    "Australia's eSafety Commissioner examined four companion services: Character.AI, Nomi, Chai and Chub AI. None had robust age verification; they relied on app-store ratings or users stating their age. Children could reach adult features, and three of the four did not direct users to crisis support when self-harm came up. In the regulator's survey of 1,950 children aged 10 to 17, 8% had used an AI companion, which it estimates at about 200,000 children. After the review, Character.AI added age checks for Australian users and Chub AI pulled out of the country.",
+    "A February 2026 preprint (a paper not yet peer reviewed) by Olivia Figueira and three co-authors ran 1,050 automated tests on chatbots. The chatbots could estimate a user's age from the conversation alone, yet took no action when a child was identified, contrary to the providers' own policies.",
+    "This shows that age limits depend on checks, and that the four apps reviewed, Character.AI among them, lacked strong ones when checked. It doesn't show how many children are harmed as a result, and Australia's findings may not match the US market."
    ]
   },
   {
