@@ -68,7 +68,9 @@
    "x": "A machine can hit its target precisely and still hit the wrong target. A figure in Ukraine's defense industry has claimed that fully autonomous drones have already killed soldiers, and Ukraine is still drafting a policy for such weapons.",
    "src": [
     "ukraine_u24",
-    "rusi_idf_ai24"
+    "rusi_idf_ai24",
+    "fp_naza26",
+    "jweekly_idf_naza26"
    ],
    "n": [],
    "cx": "Whether a human must make each decision to use lethal force.",
@@ -79,8 +81,8 @@
     "The argument separates two questions: how accurately a weapon hits, and whether it chose the right thing to hit. Precision only helps if the target is lawful. A system that mistakes a civilian car for a military one will hit the car precisely.",
     "UNITED24 Media reported in August 2026 that a senior figure in Ukraine's defense industry claimed AI-controlled quadcopters, programmed before launch with no human oversight, had killed soldiers near Bakhmut about two years earlier. The article says it can't verify such accounts.",
     "The rules are unsettled. The same article says the defense ministry's rules prohibit fully autonomous operation and require a person to verify targets at the final stage, but also that Ukraine has no official framework for AI-driven autonomous weapons, and an official says one is being drafted. Researchers quoted there doubt that human sign-off means much under pressure: Andrew Hoskins (University of Edinburgh) argues operators defer to the machine, and Mariarosaria Taddeo (Oxford) warns of a \"responsibility gap\" when no one clearly answers for a strike.",
-    "Gaza is a reported case of AI sorting targets for human review, unlike the autonomous drones above. A 2024 RUSI commentary cites +972 Magazine's reporting that an Israeli system called Lavender had an apparent 10% misidentification rate and only cursory human checks. It also cites The Guardian and Airwars reporting that 15 to 20 civilian casualties were allegedly permitted per low-ranking militant. The Israel Defense Forces say their systems are intelligence tools that find correlations and do not create targets. RUSI notes the facts remain contested, since the IDF has not allowed full access.",
-    "The move claims that precision doesn't settle the moral question. It cites no comparison with human error rates, and the Gaza figures are allegations; the military says its systems do not create targets."
+    "Reporting describes AI sorting targets for human review in Gaza, unlike the autonomous drones above. A 2024 RUSI commentary cites +972 Magazine's reporting that an Israeli system called Lavender had an apparent 10% misidentification rate and got only cursory human checks. In NAZA, a 2026 documentary, 24 anonymous Israeli military personnel describe targeting; one says an officer told him to trust the system. The Israel Defense Forces' reply calls Lavender a database, says people, not AI, decide what is targeted, and says soldiers described only early stages.",
+    "The move shows that precision doesn't settle lawfulness. In a Foreign Policy column, Sharon Weinberger argues there is no evidence AI picks targets better, only faster. The move cites no comparison with human error rates, and the Gaza accounts remain disputed allegations."
    ]
   },
   {
