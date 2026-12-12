@@ -2882,5 +2882,17 @@
  "jama_vumc_psychosis": {
   "title": "Bergson, Vassall, Wright et al.: Characterizing artificial intelligence psychosis in a large medical setting (JAMA Psychiatry research letter, Vanderbilt University Medical Center; online Oct 7, 2026)",
   "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2854891"
+ },
+ "helpnet_gtig_nov26": {
+  "title": "Help Net Security: Google finds AI agent writing and launching exploits with no human in the loop (Nov 17, 2026; on a Google Threat Intelligence Group and Mandiant report)",
+  "url": "https://www.helpnetsecurity.com/2026/11/17/ai-powered-cyberattacks-gtig-report/"
+ },
+ "tnw_vulncheck26": {
+  "title": "The Next Web: VulnCheck finds AI-discovered vulnerabilities exploited at about the usual rate (Jul 28, 2026)",
+  "url": "https://thenextweb.com/news/ai-discovered-vulnerabilities-exploitation-vulncheck-anthropic-ledger?type=Security"
+ },
+ "schneier_openssl26": {
+  "title": "Schneier on Security: AI found twelve new vulnerabilities in OpenSSL (Feb 18, 2026)",
+  "url": "https://www.schneier.com/?p=71630"
  }
 }

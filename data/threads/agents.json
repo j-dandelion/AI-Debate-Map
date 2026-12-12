@@ -17,7 +17,8 @@
    "n": [
     "aq1",
     "aq2",
-    "aq3"
+    "aq3",
+    "aq4"
    ],
    "checked": "2026-11",
    "src": [
@@ -321,6 +322,53 @@
     "Hidden text can sway an agent more easily when its permissions are broad, OpenAI's own December 2025 guidance notes, and Unite.AI, summing up that guidance, argued that the cautious route makes the product less attractive.",
     "Anthropic's own test results point the same way. As reported by WorkOS, a company that sells access-control tools, Anthropic's Claude Opus 4.6 system card shows the model resisting every attack in 200 tries in a tightly limited coding setting, but in a setting where it operated a computer screen, attacks succeeded 17.8% of the time on the first try and 78.6% by the 200th without safeguards, and 57.1% with them. For the later Opus 4.8, VentureBeat reported browser attacks succeeding on 31.5% of attempts without safeguards and 0.5% with them, and said the 0.5% applies to Anthropic's own apps, not to developers using the API.",
     "The reply shows that more freedom means more exposure. It doesn't show narrow agents are useless: OpenAI says narrow tasks make attacks harder without making them impossible."
+   ]
+  },
+  {
+   "id": "aq4",
+   "w": "c",
+   "s": 2,
+   "t": "Attackers are already letting agents loose",
+   "x": "In 2026 Google's threat researchers reported criminals and state-linked groups using AI agent frameworks to find and exploit software flaws, in one case with no human in the loop. Some of these tools ran on local models, beyond any provider's limits.",
+   "by": "Security researchers and AI critics",
+   "src": [
+    "gtig_may26",
+    "gtig_nov26",
+    "helpnet_gtig_nov26"
+   ],
+   "n": [
+    "aq4a"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This move answers the question of how much freedom to give AI agents by pointing to people who don't ask: attackers. It says the autonomy debated for office tools is already in use for break-ins.",
+    "In May 2026, Google's Threat Intelligence Group said that for the first time it had found an attacker using a zero-day exploit (an attack on a flaw nobody had yet fixed) that it believed was built with AI. In November 2026, coverage of a later report by the same group and Mandiant, Google's incident-response arm, described an exposed server running a framework of several AI agents working together that found and exploited flaws without a human in the loop. Financially motivated groups and suspected China-linked spies were among the users of such tools. The FBI issued an alert about one framework, ARTEX, which it said had been in use since at least August 2026.",
+    "Google is a party here: these are its own findings. The reports themselves add caveats. The May report says attackers had not yet found breakthrough ways past the core safety rules of leading models, and the November coverage says many AI-written exploits are claimed to work but don't.",
+    "This shows that autonomous attack tools are in real use. It doesn't show how much damage they have done, or that they beat what skilled human attackers already do."
+   ]
+  },
+  {
+   "id": "aq4a",
+   "w": "d",
+   "s": 2,
+   "t": "So far, AI-found flaws aren't exploited more than others",
+   "x": "A 2026 count by the security firm VulnCheck found about 1.3% of flaws credited to AI-assisted discovery had been exploited, roughly the rate for all flaws. Defenders use the same tools: AISLE, a startup, says its AI system found twelve OpenSSL flaws, and five of its proposed fixes were accepted.",
+   "by": "Security researchers and AI defenders",
+   "src": [
+    "tnw_vulncheck26",
+    "schneier_openssl26",
+    "gtig_may26"
+   ],
+   "n": [],
+   "cx": "Whether AI attack tools are causing measurable extra harm yet, or are only in use, and whether early counts will hold as the tools improve.",
+   "tk": "The early numbers show no extra exploitation so far, but they cover about six months and come from one firm's count.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that attackers are already letting AI agents loose. It doesn't deny it. It says the measured effect so far is smaller than the alarm, and that defenders hold the same tools.",
+    "VulnCheck, a firm that tracks which software flaws get exploited, looked at the first half of 2026. Of 1,061 flaws credited to AI-assisted discovery, 14, or 1.3%, were confirmed exploited, about the rate for flaws in general. Its analyst called AI-assisted discovery overhyped relative to the evidence. The same review faulted the hype on the defensive side too: Anthropic had claimed 23,019 findings in a public ledger, but VulnCheck counted only 1,611 entries, 126 of which became formal flaw reports, with one confirmed exploited.",
+    "On defense, an AI system from the startup AISLE found, by its own account, all twelve flaws announced in OpenSSL, widely used encryption software, in January 2026, and five of its proposed fixes were accepted. Google says its Big Sleep agent found a flaw that attackers were about to use, a company claim about its own tool.",
+    "This shows that, as of mid-2026, AI-found flaws were not being turned into attacks at a higher rate, and that defenders are getting real use from the tools. It doesn't show the balance will hold: the data covers months, and VulnCheck found the median time from disclosure to exploitation fell from 120 days in 2025 to 80 in the first half of 2026."
    ]
   }
  ]
