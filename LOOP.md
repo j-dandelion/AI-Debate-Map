@@ -143,6 +143,7 @@ Reviewers and runs keep catching the same problems. Check for these before revie
 - **Building from a dirty tree.** Build dist/ only from a clean tree: stash unreviewed edits first, or the published page carries unreviewed text.
 - **Reviewer subagents and tools.** Reviewers have created stray reminders, tried `send_later` and made unconfirmed end-conversation calls (Dec 2, 2026), even when told to read files only. Use the tool line in `loop/review.md`, which names those tools. Reviewers also read diff hunks of sources.json as broken JSON; `check.js` is the parser to trust.
 - **Two units sharing `data/sources.json`.** If two units are in progress and both add sources, commit each unit with only its own keys (back up the file, remove the other unit's keys, commit, restore).
+- **Fix scripts in a chain.** Run a review-fix script with `&&` before `git add` and the commit, or put the commit in a separate step after checking the script printed its success line. On Dec 12, 2026 a fix script stopped on an assert, the next lines ran anyway, and a data commit claiming the fixes went out without them (fixed one commit later, before republishing).
 - **Fetching.** WebFetch only URLs that came up in a search result in this session. Other URLs can need an approval nobody is there to give.
 
 ## Cross-debate links (`xr`)

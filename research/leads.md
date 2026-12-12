@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 12, 2026, harms run)
+
+Done this run (see docs/loop-log.md): harm evidence added in kids, fakes, psychosis, agents, health, connect, hype, military, bias, tutor and skills. Notes in `research/notes/harms-2026-12-12.md`. Bias b2 and tutor tu1a and skills s2 now have sources (item 3 below shrinks to 96 unsourced moves).
+
+1. **Read the primary papers behind two new moves.** health hl2a1a rests on press coverage of the JAMA Network Open trial (doi 10.1001/jamanetworkopen.2026.6713; get effect sizes, adverse events and the conflict-of-interest statement); military ml1a cites RUSI's 2024 summary, so add +972 Magazine's original and any 2025 or 2026 follow-up (OECD incident pages 2026-09-20-41d4 and 2026-03-13-f240 turned up in search; check what they cite).
+2. **Harms still thin on the map.** AI-enabled cyberattack costs (Mandiant LLMJacking 2026: fraudulent charges over $100,000 a day, worst $1M); OECD AI Incidents Monitor counts next to the AIID's 362; Lyons v. OpenAI Foundation (federal, Apr 13, 2026, not dismissed); APA Monitor Sept 2026 on AI psychosis. Skills s1's calculator claim needs a source (Hembree and Dessart 1986 meta-analysis is the usual one; read it first).
+3. **Watch the ChatGPT cases (JCCP 5431).** Rulings on product vs. service and Section 230 will change kids kd1a1 and kd1a1a; the 33-case count is a lawyer's figure. Recheck in Q1 2027. FBI's 2026 IC3 report (about April 2027) will be the second year of AI-tagged fraud, which fakes d1a1a1 says is needed for a trend.
+
 ### Start here (Dec 5, 2026, morning run)
 
 Done this run: the rsi source check (every lab figure read against its page), the depth queue (bodies 641 of 641), and from the lists below: bubble_circ, the Bostrom 2003 source, ps3a's figure, ok1's MIT wording, ab1's Goldman time frame, p1a's why, water w3's figure, mc2a1a's title and rehearing date, ok3, ar1a2a and labor l2 sourcing, kd1 (to solid), p2a1 (sourced, summary narrowed), wr4b's tax figures (the $404 billion corporate figure matched no source; replaced with CBO's fiscal 2026 totals), and sources plus template bodies for six favorable moves that had none (aiart ar2a, power k1, productivity pd2a, wall wl2, energy e2 (weak to solid), fakes d3 (weak to solid), capture cp2a, power k2, bias b1, connect h1), sp1a1's and hp2a's titles.
