@@ -122,19 +122,22 @@
   {
    "id": "b2",
    "w": "d",
-   "t": "Models have gotten much better",
-   "s": 1,
-   "x": "Labs test for bias now, and newer models do better on those tests.",
-   "src": [],
+   "t": "In a 2026 hiring test, newer models stopped favoring White applicants",
+   "s": 2,
+   "x": "In one 2026 preprint testing 14 models, the pro-White hiring gap shown by the 2023 model gave way to no gap or a gap favoring Black applicants in every model released from 2024 on.",
+   "src": [
+    "llm_hire_audit26"
+   ],
    "n": [
     "b2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the claim that AI bakes in discrimination. The parent says models trained on human data repeat human bias in hiring, lending and policing.",
-    "The reply says models have gotten much better. It says labs test for bias now, and that newer models do better on those tests.",
-    "The reply below says they're better on the tests they're trained for. It says standard tests catch obvious bias, that subtler bias in one specific use, like a particular employer's screening process, only shows up when you test in that setting, and that every model in one 2025 benchmark showed some bias."
-   ]
+    "This reply answers the claim that AI bakes in discrimination, since models trained on human data repeat human bias in hiring, lending and policing. It says the models have changed since the early studies.",
+    "A June 2026 preprint by Zhenyu Gao, Wenxi Jiang and Yutong Yan tested 14 language models from eight companies, released between May 2023 and April 2026, on about 24,000 paired postings each. The only 2023 model, OpenAI's GPT-3.5, favored White candidates by about 2 percentage points, the same direction as classic studies of human recruiters. Every model released in 2024 or later showed either no racial gap or a gap favoring Black candidates. In OpenAI's own line, the gap went from 2.1 points for White candidates in 2023 to about zero in a 2026 model. The paper says the pattern is not confined to one company; its sample spans OpenAI, Anthropic, Meta, Google, xAI, DeepSeek, Alibaba and Zhipu.",
+    "This shows that the specific bias early studies found has faded in newer models on this test. It doesn't show newer models are neutral: the authors describe a reversal in direction, with gaps favoring Black candidates of up to 3 points and, on gender, favoring women or showing no gap. The paper is not yet peer reviewed. The reply below says models improve on the tests they're trained for, and that bias in a specific use only shows up when that use is checked."
+   ],
+   "by": "AI developers and some researchers"
   },
   {
    "id": "b2a",
@@ -153,9 +156,9 @@
    "kind": "values",
    "checked": "2026-12",
    "body": [
-    "This reply answers the claim that models have gotten much better on bias tests. It says standard tests catch obvious bias, while subtler bias in one specific use, such as a particular employer's screening, only shows up when someone checks that use.",
+    "This reply answers the claim that, in a 2026 hiring test, newer models stopped favoring White applicants. It says standard tests catch obvious bias, while subtler bias in one specific use, such as a particular employer's screening, only shows up when someone checks that use.",
     "2026 research shows the gap. Stanford researchers studying one hiring vendor's AI screening across many employers found substantial racial disparities, with significant adverse impact on Black and Asian applicants, a result a general benchmark could miss. A study reported by MIT Technology Review in July 2026 put language models in a simulated hiring test where every candidate was equally likely to succeed at every job; the models quickly began steering groups into different jobs based on early outcomes, stereotyping more than the human participants in the original study. Offering a bonus for diverse hiring cut the bias a great deal.",
-    "A 2026 audit of 14 language models found hiring bias varied with each model's age, maker and size, which suggests a test result for one model says little about the next.",
+    "A 2026 audit of 14 language models found hiring bias changed direction between model generations, from favoring White candidates to favoring Black candidates or showing no gap, and may vary with model size within one family. A test result for one model says little about the next.",
     "The reply shows passing benchmarks isn't the same as being fair in real use. It doesn't show newer models aren't fairer; it shows each use needs its own check."
    ]
   }
