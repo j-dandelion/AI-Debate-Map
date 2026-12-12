@@ -113,16 +113,37 @@
     "esafety_companions26",
     "figueira_agegate26"
    ],
-   "n": [],
-   "cx": "Whether limits set by the biggest companies and a few states reach the many companion apps teenagers can still find.",
-   "tk": "Big companies moving is real progress; the risk may sit in smaller apps and in age checks based on users stating their age.",
-   "kind": "facts",
+   "n": [
+    "h1a1a1"
+   ],
    "checked": "2026-12",
    "body": [
     "This reply answers the point that companies and lawmakers are responding, with Character.AI and Meta barring minors and two US states passing companion-chatbot laws. It says those steps leave gaps that 2026 checks have found.",
     "Australia's eSafety Commissioner examined four companion services: Character.AI, Nomi, Chai and Chub AI. None had robust age verification; they relied on app-store ratings or users stating their age. Children could reach adult features, and three of the four did not direct users to crisis support when self-harm came up. In the regulator's survey of 1,950 children aged 10 to 17, 8% had used an AI companion, which it estimates at about 200,000 children. After the review, Character.AI added age checks for Australian users and Chub AI pulled out of the country.",
     "A February 2026 preprint (a paper not yet peer reviewed) by Olivia Figueira and three co-authors ran 1,050 automated tests on chatbots. The chatbots could estimate a user's age from the conversation alone, yet took no action when a child was identified, contrary to the providers' own policies.",
-    "This shows that age limits depend on checks, and that the four apps reviewed, Character.AI among them, lacked strong ones when checked. It doesn't show how many children are harmed as a result, and Australia's findings may not match the US market."
+    "This shows that age limits depend on checks, and that the four apps reviewed, Character.AI among them, lacked strong ones when checked. It doesn't show how many children are harmed as a result, and Australia's findings may not match the US market. The reply below says the four apps changed after the review."
+   ]
+  },
+  {
+   "id": "h1a1a1",
+   "w": "d",
+   "s": 2,
+   "t": "After Australia's review, four companion apps changed",
+   "x": "After Australia's review, Character.AI added age checks for Australian users, Nomi promised more, Chai put companion chats behind a subscription, and Chub AI left the country. Codes with fines of up to A$49.5 million now back the rules.",
+   "by": "Online-safety regulators and supporters of targeted rules",
+   "src": [
+    "esafety_companions26"
+   ],
+   "n": [],
+   "cx": "Whether rules enforced one country at a time change what companion apps do, or only push them to leave or rename.",
+   "tk": "The Australian case shows some apps changed under a regulator's review; the open question is the apps no regulator looks at.",
+   "kind": "facts",
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that age checks at four companion apps were weak when Australia's online-safety regulator reviewed them. It accepts the findings. It says the same review shows that targeted rules, enforced, change what apps do.",
+    "The regulator reports a change at each of the four apps. Character.AI introduced age assurance, meaning checks on a user's age, for Australian users. Nomi committed to adding more. Chai now requires a subscription to chat with its companions, and Chub AI blocked Australian users and withdrew from the country. Australia's Age-Restricted Material Codes, its rules on age-restricted content, are now in force, and an app that breaches a direction to comply can face civil penalties of up to A$49.5 million.",
+    "On this view, the gaps the regulator found are a case for enforcing rules like these elsewhere, not proof that limits on companion apps can't work.",
+    "This shows that the four apps made changes after the regulator's review. It doesn't show that the review alone caused them, or that the new checks work, and an app that leaves one country, as Chub AI did, can still serve children elsewhere."
    ]
   },
   {
