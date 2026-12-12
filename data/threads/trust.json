@@ -45,15 +45,18 @@
    "t": "Treat it like a smart colleague who makes mistakes",
    "s": 2,
    "x": "You check a coworker's work too. Used to draft, explain and brainstorm, with the key facts checked, AI is very useful.",
-   "src": [],
+   "src": [
+    "bcg_jagged"
+   ],
    "n": [
     "tr1a",
     "tr1b"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that you cannot trust what AI says by changing the standard. People do not trust coworkers blindly either, and the reply says you check a coworker's work too. The comparison treats AI as a useful colleague whose output needs review.",
     "The reply gives conditions: used to draft, explain and brainstorm, with the key facts checked, AI is very useful. It treats AI as something that makes mistakes and says the key facts should be checked.",
+    "A trial with 758 Boston Consulting Group consultants, first released in September 2023 and published in Organization Science in March 2026, shows both halves of the comparison. On a task the model handled well, consultants with GPT-4 completed 12.2% more subtasks, worked about 25% faster and produced work rated about 32% higher in quality. On a task outside what the model handled well, accuracy fell from 84.5% without AI to 70.6% with it. Help on some tasks and mistakes on others fits the colleague comparison. On that task, using the model made the consultants less accurate.",
     "One reply below questions whether people do check; another says that when pushed back on, the model defends its answer. The first says the lawyers sanctioned for fake citations knew they should verify them, and cites 'automation bias', a documented pattern of trusting machine output without checking."
    ]
   },
