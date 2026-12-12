@@ -11,7 +11,7 @@ The goal: map the whole conversation about AI, not just the ethics. A reader of 
 - In-depth bodies: 651 of 651 moves; openings and first replies 235 of 235. About 300 older bodies still restate their summary rather than ending on what the move shows and doesn't show
 - Last word: skeptical side 118, favorable side 119
 - Strong moves: skeptical side 60 of 320, favorable side 31 of 315
-- Unsourced moves: 87 (54 favorable, 31 skeptical, 2 neutral openings); many are values arguments, but the gap may feed the strong-move imbalance
+- Unsourced moves: 85 (52 favorable, 31 skeptical, 2 neutral openings); many are values arguments, but the gap may feed the strong-move imbalance
 - Cross-debate links: 126 debate pairs, every link two-way between the exact moves (enforced by `check.js`)
 - 31 perspectives tracked: 30 drafted, 1 partly covered, none signed off yet
 
