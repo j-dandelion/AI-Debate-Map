@@ -42,7 +42,46 @@
     "Lab leaders, speaking about their own companies' work, give short timelines. In a January 2026 essay, Anthropic's chief executive, Dario Amodei, wrote that what he calls powerful AI, smarter than a Nobel Prize winner across most relevant fields, could be as little as one to two years away, though it could also be considerably further out. At the World Economic Forum that month, Google DeepMind's Demis Hassabis gave a 50% chance of AGI (human-level AI) within the decade, though not from models built like today's, and in a later talk said one or two more breakthroughs may be needed. A summary of an October Wall Street Journal profile gives his current view as two to three years.",
     "Forecasters have moved too. A review by 80,000 Hours, a nonprofit focused on careers and AI risk, found that the groups it tracked had shortened their estimates in recent years. On Metaculus, a forecasting site, the median fell from about 50 years away in 2020 to a 50% chance by 2033, as of February 2026, though it rose by about two years in the latest year. Measured capability compounds as well: METR, an outside evaluator, finds that the length of software tasks AI agents can complete about half the time doubled roughly every seven months from 2019 to 2025, and faster since 2023.",
     "The move claims a few years is a serious possibility, not a certainty. The same review rates none of these forecasts as especially dependable, the leaders define AGI differently, and METR's tasks are mostly software work. The replies take up the track record and the incentives behind the leaders' claims."
-   ]
+   ],
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The shortest timelines come from lab leaders speaking about their own companies' work."
+    }
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "safety"
+    ],
+    "vx": "Take a fast-moving technology seriously before it arrives.",
+    "a": [
+     {
+      "t": "Forecasts of AGI timing carry real information",
+      "hit": "ag1"
+     },
+     {
+      "t": "Lab leaders' timelines aren't mainly shaped by their interests",
+      "hit": "ag2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Metaculus median fell from about 50 years away to 2033",
+      "q": "agq2"
+     },
+     {
+      "t": "Agents' task length doubled about every seven months, 2019 to 2025",
+      "q": "agq1"
+     }
+    ],
+    "ch": "Capability gains stalling, or forecasters pushing dates out.",
+    "p": [
+     {
+      "t": "Human-level AI within a few years is a serious possibility"
+     }
+    ]
+   }
   },
   {
    "id": "ag1",
@@ -61,7 +100,26 @@
     "This reply answers the claim that human-level AI is only a few years away. The parent says lab leaders talk about AGI within years, forecasters keep moving their dates earlier, and measured capabilities keep compounding.",
     "The reply says these forecasts have no track record. It says there's no agreed definition of AGI and no history of settled AGI forecasts to check anyone's accuracy against, and that RAND notes the field lacks the basic tools to calibrate these predictions.",
     "The reply below says uncertain isn't the same as far off. It says Metaculus forecasters, as of February 2026, put a 25% chance on general AI by 2029 and 50% by 2033, and that you don't need a precise date to prepare."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Claims about the future should be checkable.",
+    "a": [
+     {
+      "t": "Without a track record, forecasts deserve little weight",
+      "hit": "ag1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "No agreed AGI definition or settled AGI forecasts exist",
+      "q": "agq3"
+     }
+    ],
+    "ch": "Resolved forecasts showing good accuracy."
+   }
   },
   {
    "id": "ag1a",
@@ -81,7 +139,35 @@
     "The reply accepts that no AGI forecast has a track record, and argues that uncertainty cuts both ways. If the date can't be pinned down, it could come sooner as easily as later, and preparing for a risk doesn't require knowing exactly when it arrives.",
     "Forecasting groups give a sense of the range. On Metaculus, a forecasting site, the community put a 25% chance on general AI by 2029 (up from 2027 a year earlier) and 50% by 2033, as of February 2026, according to a review by 80,000 Hours. The review adds that the question may ask too much on robotics and too little on long, independent work, and that the people forecasting may care unusually much about AI. A 2023 survey of published AI researchers put a 50% chance on high-level machine intelligence by 2047, 13 years earlier than the 2022 survey.",
     "The move claims timelines are uncertain but not necessarily distant, which it says is enough to justify preparing now. It doesn't claim any of these dates is reliable."
-   ]
+   ],
+   "q": "agq4",
+   "an": {
+    "v": [
+     "safety",
+     "progress"
+    ],
+    "vx": "Prepare for a possibility even without a date.",
+    "a": [
+     {
+      "t": "Preparing now costs less than being caught out"
+     }
+    ],
+    "f": [
+     {
+      "t": "Metaculus: 25% chance by 2029, 50% by 2033",
+      "q": "agq4"
+     },
+     {
+      "t": "Researchers' 2023 median was 2047, 13 years earlier than 2022"
+     }
+    ],
+    "ch": "Evidence that early preparation wastes effort or misfires.",
+    "p": [
+     {
+      "t": "Timelines are uncertain but not necessarily distant"
+     }
+    ]
+   }
   },
   {
    "id": "ag2",
@@ -109,6 +195,31 @@
     "The reply says the labs have reasons to hype. Talk of AGI (human-level AI) helps raise money and recruit talent, critics argue it inflates company valuations, and it says executives' timelines have slipped before.",
     "2026 gave both readings something to work with. OpenAI said in September that its own measurements showed it had reached its announced goal of an 'automated research intern' by that month, and it named March 2028 as its target for an automated AI researcher. That same month, Anthropic's chief executive, in his own essay, urged the industry to slow how fast its models improve, and OpenAI's Sam Altman said he agreed and would match Anthropic's first pledge. Skeptics can read warnings like these as another way of signaling power; others see an odd sales pitch, since the essay backs regulation covering all major US AI developers.",
     "The reply below says outside evaluators report fast progress too. It says it isn't only companies saying this, and that outside evaluators like METR and the International AI Safety Report also document fast capability gains."
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Weigh claims by the incentives of those making them.",
+    "a": [
+     {
+      "t": "Timelines mainly reflect labs' fundraising interests",
+      "hit": "ag2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI says its own measurements show it met its 2026 research goal"
+     }
+    ],
+    "ch": "Outside measurements confirming the labs' claims."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "That OpenAI reached its research-intern goal comes from OpenAI's own measurements."
+    }
    ]
   },
   {
@@ -142,7 +253,131 @@
     "METR, which tests AI systems for the labs and others, measures how long a software task, in human working time, an AI agent can complete about half the time. In its January 2026 update, that length had doubled about every seven months from 2019 to 2025, and about every 131 days, roughly four months, since 2023. The International AI Safety Report 2026, written by more than 100 experts led by Yoshua Bengio, found that capabilities kept improving, with reasoning models (systems that work through problems step by step) gaining in math, coding and science.",
     "These evaluators aren't fully separate from the labs. METR's evaluations run under standard confidentiality agreements. For its June 2026 report on OpenAI's GPT-5.6 Sol, OpenAI's communications and legal team had to approve the post, and OpenAI could have blocked conclusions that relied on non-public information; METR says the review covered confidentiality, not its safety findings, and that the evaluation shouldn't count as robust oversight. The sources found don't say what terms apply to evaluations of other labs' models. METR also notes that few of its tasks remain beyond the newest models, and the safety report finds progress uneven, with agents still unreliable on long, multi-step work.",
     "The move claims that outside groups also document fast progress, though not wholly independently of the labs. It doesn't show that the trend will continue, or that it leads to human-level AI."
-   ]
+   ],
+   "q": "agq1",
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Trust outside measurement over company claims.",
+    "a": [
+     {
+      "t": "Outside evaluators count, though not wholly separate from the labs"
+     }
+    ],
+    "f": [
+     {
+      "t": "Task length doubled about every four months since 2023",
+      "q": "agq1"
+     },
+     {
+      "t": "OpenAI had to approve METR's post on its model",
+      "q": "agq1"
+     }
+    ],
+    "ch": "Fully independent evaluations finding slower progress."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "agq1",
+   "kind": "facts",
+   "q": "Are measured AI capabilities still improving fast?",
+   "level": "leans",
+   "says": "Leans yes, unevenly",
+   "basis": "METR finds the length of software tasks AI agents can complete about half the time doubled roughly every seven months from 2019 to 2025, and about every four months since 2023. The International AI Safety Report 2026, by more than 100 experts, found capabilities kept improving in math, coding and science, but progress is uneven and agents remain unreliable on long, multi-step work. METR's tasks are mostly software work. METR notes few of its tasks remain beyond the newest models, and OpenAI had to approve its June 2026 post on an OpenAI model.",
+   "quality": "outside evaluators, not fully independent of the labs; mostly software tasks",
+   "change": "Measured capability gains stalling across evaluations.",
+   "src": [
+    "metr_th",
+    "iasr_ip",
+    "metr_sol"
+   ],
+   "indep": [
+    "iasr_ip"
+   ],
+   "moves": {
+    "ag2a": "fits",
+    "ag0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "agq2",
+   "kind": "facts",
+   "q": "Have forecasters moved their AGI dates earlier?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "A review by 80,000 Hours found the forecasting groups it tracked had shortened their estimates. On Metaculus, the median fell from about 50 years away in 2020 to a 50% chance by 2033 as of February 2026, though it rose about two years in the latest year.",
+   "quality": "forecasts, which the same review doesn't rate as especially dependable",
+   "change": "Forecasting groups pushing dates later.",
+   "src": [
+    "agi_80k"
+   ],
+   "indep": [
+    "agi_80k"
+   ],
+   "moves": {
+    "ag0": "fits",
+    "ag1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "agq3",
+   "kind": "facts",
+   "q": "Do AGI forecasts have a track record to judge them by?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "There's no agreed definition of AGI and no history of settled AGI forecasts. RAND notes the field lacks basic tools to calibrate these predictions, and 80,000 Hours rates none of the forecasts it reviewed as especially dependable.",
+   "quality": "expert reviews of forecasting methods",
+   "change": "A body of resolved AGI-related forecasts with measured accuracy.",
+   "src": [
+    "agi_rand",
+    "agi_80k"
+   ],
+   "indep": [
+    "agi_rand",
+    "agi_80k"
+   ],
+   "moves": {
+    "ag1": "fits",
+    "ag1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "agq4",
+   "kind": "prediction",
+   "q": "Will human-level AI arrive within a few years?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Lab leaders give timelines from one to three years to within the decade, with different definitions. Metaculus puts 25% by 2029 and 50% by 2033. These forecasts have no track record, and METR's trend measure covers mostly software tasks.",
+   "change": "Systems matching people across most work, or a long stall in capability gains.",
+   "src": [
+    "agi_davos",
+    "agi_80k",
+    "agi_rand"
+   ],
+   "moves": {
+    "ag0": "fits",
+    "ag1a": "fits",
+    "ag2a": "partly",
+    "ag1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "agq5",
+   "kind": "values",
+   "q": "How should people prepare for a possibility whose timing can't be pinned down?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ag1a": "fits"
+   }
   }
  ]
 }
