@@ -14,7 +14,7 @@
    "w": "d",
    "t": "AI is already safer than people at some jobs",
    "s": 3,
-   "x": "Across 271 million driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities. Researchers at the insurance-funded IIHS also found its cars crash less often.",
+   "x": "Across 271 million driverless miles, Waymo reports 82% fewer injury crashes than human drivers in the same cities would be expected to have. Researchers at the insurance-funded IIHS also found its cars crash less often.",
    "src": [
     "waymo",
     "waymo_sep26",
@@ -39,7 +39,45 @@
     "Its main evidence is Waymo's driverless taxis. Waymo reports that across 271 million miles with no human driver, through June 2026, in Phoenix, the San Francisco Bay Area, Los Angeles, Austin and Atlanta, its cars were involved in 82% fewer injury crashes and 95% fewer crashes causing serious injury or death than human drivers in the same areas would be expected to have. These are the company's own figures.",
     "An outside check points the same way. The Insurance Institute for Highway Safety, which is funded by insurers, compared crash rates in four cities over 2021 to 2024, using about 50 million driverless miles, and found Waymo's rate of crashes of the kind people report to the police was 68% lower than human drivers' in the same areas and years, with 81% fewer injury crashes per mile. The work is a preprint submitted to a journal, IIHS relied on Waymo for the mileage, and its president framed the cars as safer only on a limited scale.",
     "The opening shows strong results for one company in a few cities. It doesn't show the same holds elsewhere or for other companies, and the replies below question who measures and how far the results travel."
-   ]
+   ],
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The 82% and 95% figures are Waymo's own analysis of its own cars; the outside IIHS check used Waymo's mileage."
+    }
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "progress"
+    ],
+    "vx": "Fewer people hurt is the measure that matters.",
+    "a": [
+     {
+      "t": "Waymo's figures are measured fairly",
+      "hit": "sf1"
+     },
+     {
+      "t": "Results in a few cities show what AI can do",
+      "hit": "sf1b"
+     },
+     {
+      "t": "Crash rates capture the main safety risks",
+      "hit": "sf2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Waymo reports 82% fewer injury crashes than expected, across 271 million miles",
+      "q": "sfq1"
+     },
+     {
+      "t": "IIHS found 68% fewer likely police-reportable crashes per mile",
+      "q": "sfq1"
+     }
+    ],
+    "ch": "Independent data showing driverless cars crash as often as people."
+   }
   },
   {
    "id": "sf1",
@@ -67,7 +105,27 @@
     "Even the outside check leans on the company. Axios reported that Waymo stands alone among major robotaxi firms in releasing its driverless mileage on its own initiative, and the insurer-funded IIHS study took Waymo's mileage from the company itself, alongside federal highway data for human drivers. Without that mileage, outsiders struggle to turn crash counts into crash rates. IIHS also had to clean up the reported crashes first, discarding roughly a quarter as duplicates, incidents off public roads or events that weren't really crashes, and it pressed for stronger federal reporting rules.",
     "The point isn't that the numbers are false. It is that a claim about public safety should rest on data the public can check, collected the same way for every company, and that today it doesn't.",
     "The reply shows the evidence depends heavily on one company's disclosures. It doesn't show the results are wrong, and the reply below notes that the outside study reached a similar conclusion."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "truth"
+    ],
+    "vx": "Public safety claims should rest on data the public can check.",
+    "a": [
+     {
+      "t": "Company data may be skewed in the company's favor",
+      "hit": "sf1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Waymo alone among major robotaxi firms releases its mileage",
+      "q": "sfq2"
+     }
+    ],
+    "ch": "Required, common reporting that lets outsiders check the company's figures."
+   }
   },
   {
    "id": "sf1a",
@@ -89,7 +147,31 @@
     "The Insurance Institute for Highway Safety, a research group supported by auto insurers, published the study in July 2026. It started from the crash reports that Waymo, Cruise, Zoox and others are required to file with federal regulators for 2021 to 2024. It removed about a quarter of them: duplicates, cases where the automated system wasn't engaged, crashes off public roads, and events that weren't real crashes. It kept only crashes likely to be reported to police, and compared Waymo's roughly 50 million driverless miles with about 222 billion miles driven by people in the same places over the same period.",
     "Per mile, Waymo's cars were involved in 68% fewer such crashes overall and 81% fewer injury crashes. The gap was 76% in Phoenix, 71% in Los Angeles and 35% in San Francisco; in Austin, with a small sample, Waymo's rate was 4% higher. Waymo gave its mileage voluntarily, since companies aren't required to report it.",
     "This shows that the safety finding doesn't rest only on Waymo's own analysis. It doesn't show that the result holds for other companies or other cities, and IIHS itself called the evidence limited in scale and said the federal reporting system isn't good enough for a large expansion."
-   ]
+   ],
+   "q": "sfq1",
+   "an": {
+    "v": [
+     "safety",
+     "truth"
+    ],
+    "vx": "A result an outside study reproduces deserves weight.",
+    "a": [
+     {
+      "t": "Waymo's mileage can be taken on trust"
+     }
+    ],
+    "f": [
+     {
+      "t": "81% fewer injury crashes per mile in the IIHS study",
+      "q": "sfq1"
+     },
+     {
+      "t": "Austin's crash rate was 4% higher on a small sample",
+      "q": "sfq1"
+     }
+    ],
+    "ch": "An independent mileage source giving a different rate."
+   }
   },
   {
    "id": "sf1b",
@@ -112,7 +194,30 @@
     "Waymo's own comparison leaves out freeways, and its human-driver baseline is weighted toward the places Waymo operates. The insurer-funded IIHS study looked at crashes in four cities from 2021 to 2024, years before Waymo's newest expansion, limited its conclusions to Waymo's small-scale service, and relied on Waymo for mileage. Outcomes also differed between cities; in Austin the crash rate came out 4% higher than for human drivers, on a small sample.",
     "Crash rates also miss other kinds of trouble. In July 2026 the head of the US road-safety regulator, NHTSA, wrote to driverless-car companies about a recurring problem of their vehicles getting in the way of police and other first responders.",
     "The reply shows the evidence is narrower than the headline numbers suggest. It doesn't show the cars are less safe elsewhere; it shows that hasn't yet been measured."
-   ]
+   ],
+   "q": "sfq3",
+   "an": {
+    "v": [
+     "safety",
+     "truth"
+    ],
+    "vx": "Don't generalize from a few favorable places.",
+    "a": [
+     {
+      "t": "Driving conditions elsewhere differ enough to change results"
+     }
+    ],
+    "f": [
+     {
+      "t": "Waymo's benchmark leaves out freeways",
+      "q": "sfq3"
+     },
+     {
+      "t": "NHTSA wrote to companies about cars getting in first responders' way"
+     }
+    ],
+    "ch": "Comparable results from other cities, freeways and companies."
+   }
   },
   {
    "id": "sf2",
@@ -134,7 +239,22 @@
    "body": [
     "This reply says that even if AI crashes less often overall, automated systems can make mistakes no human would. It also says it is harder to know who is accountable when they do, since fault could lie with the maker, the operator or the user. Its claim concerns the kind of failure and who answers for it, and leaves aside the totals, which the parent reports as favorable to AI.",
     "The reply below accepts the point about unusual failures and says the total number of people hurt should count most, as long as each failure is investigated and fixed. The replies differ on how much weight to give the way a harm happens, and who answers for it, compared with how many people are hurt."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "How harm happens, and who answers for it, matters.",
+    "a": [
+     {
+      "t": "Strange failures are harder to foresee and fix",
+      "hit": "sf2a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that unusual failures are rare and quickly fixed."
+   }
   },
   {
    "id": "sf2a",
@@ -152,7 +272,102 @@
     "This reply answers the point that when AI fails it fails strangely, making mistakes no human would, and that it is harder to know who is accountable when it does.",
     "The reply says fewer injuries overall is what matters. If an automated system hurts fewer people in total than the human-run alternative, then its occasional strange failure is a price worth paying, as long as each one is investigated and fixed. People already accept this trade with many technologies, judging a system by its overall safety record even when it fails in unusual ways. On this view, judging a system by its worst odd case, rather than by the total harm it prevents, would keep a more dangerous status quo in place.",
     "This shows why total harm is a strong way to compare a new system with the old one. It doesn't settle the parent's accountability point: someone still has to be responsible for the strange failures, and investigating them only works if the system can be examined. It also assumes the overall safety record is measured well, which for new systems may take time."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Total harm prevented is what counts most.",
+    "a": [
+     {
+      "t": "Each failure can be investigated and fixed"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that strange failures add up to serious harm."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "sfq1",
+   "kind": "facts",
+   "q": "Do Waymo's driverless cars crash less often than human drivers where they operate?",
+   "level": "leans",
+   "says": "Leans yes, in the cities studied",
+   "basis": "Waymo's own analysis of 271 million driverless miles reports 82% fewer injury crashes than human drivers would be expected to have in the same areas. The insurer-funded IIHS, using federal crash reports for 2021 to 2024 and about 50 million miles reported by Waymo itself, found 68% fewer likely police-reportable crashes per mile and 81% fewer injury crashes. Results varied by city: Austin's rate was 4% higher on a small sample.",
+   "quality": "one outside study, a preprint, relying on Waymo's mileage; company data for the rest",
+   "change": "Independent studies with their own mileage data finding no safety gap.",
+   "src": [
+    "waymo",
+    "waymo_sep26",
+    "waymo_iihs",
+    "iihs_preprint"
+   ],
+   "indep": [
+    "waymo_iihs"
+   ],
+   "moves": {
+    "sf0": "fits",
+    "sf1": "partly",
+    "sf1a": "fits",
+    "sf1b": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sfq2",
+   "kind": "facts",
+   "q": "Can the public check driverless-car safety the same way for every company?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "Every company files the same federal crash reports; the gap is mileage, which they aren't required to report and which turns crash counts into rates. Axios reported that Waymo alone among major robotaxi firms releases its mileage. IIHS discarded about a quarter of the filed reports and pressed for stronger federal reporting rules.",
+   "quality": "reporting rules and two outside accounts",
+   "change": "A requirement for every company to report driverless mileage in a common format.",
+   "src": [
+    "axios_iihs_waymo",
+    "waymo_iihs"
+   ],
+   "indep": [
+    "axios_iihs_waymo",
+    "waymo_iihs"
+   ],
+   "moves": {
+    "sf1": "fits",
+    "sf1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sfq3",
+   "kind": "facts",
+   "q": "Do the safety results hold beyond Waymo's current cities and roads?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The IIHS study covers four cities from 2021 to 2024 and limits its conclusions to Waymo's small-scale service. Waymo's benchmark leaves out freeways. Other companies don't publish driverless mileage, so their crash rates can't be compared the same way.",
+   "change": "Comparable studies of other companies, freeways and new cities.",
+   "src": [
+    "waymo_iihs",
+    "waymo",
+    "gcn_iihs_waymo"
+   ],
+   "moves": {
+    "sf0": "partly",
+    "sf1b": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sfq4",
+   "kind": "values",
+   "q": "How should fewer total injuries weigh against strange failures and unclear blame?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "sf2": "fits",
+    "sf2a": "fits"
+   }
   }
  ]
 }
