@@ -39,7 +39,7 @@
    "body": [
     "This opening argues that AI can give people with disabilities quick help with everyday tasks, and blind and low-vision people are one clear case. Apps that describe a photo on demand let them read mail, check labels and describe their surroundings without waiting for a human volunteer.",
     "Two studies presented at the CHI 2026 conference looked at this in daily life. In a Maryland study, 11 blind participants used Be My AI, the AI feature of the Be My Eyes app, for 10 days. The AI gave near-instant answers, compared with waiting for volunteer help, and users rated 83% of their 418 interactions successful. In a two-week Cornell diary study, 20 blind and low-vision people used an app built on GPT-4o to read labels, identify products and describe scenes, mostly at home. They rated it somewhat satisfying (4.13 of 5) and trustworthy (3.76 of 5), and its photo descriptions were highly accurate, with 92% containing no invented details.",
-    "The replies argue that the AI still makes mistakes and that cheap AI help could become an excuse to cut human support. In the Cornell study, 22% of answers were incorrect, and 22% of follow-up responses contained invented details; in one case the AI said there was no visible blue mold on cheese that had mold. Both studies were small, and all the Cornell participants were expert users. This shows that people who rely on these tools find them useful for everyday tasks. It doesn't show they are reliable enough to trust alone."
+    "The replies argue that the AI still makes mistakes and that cheap AI help could become an excuse to cut human support. In the Cornell study, 22.2% of the AI's answers to follow-up questions contained false information, and it declined to answer 10.8%; in one case the AI said there was no visible blue mold on cheese that had mold. Both studies were small, and all the Cornell participants were expert users. This shows that people who rely on these tools find them useful for everyday tasks. It doesn't show they are reliable enough to trust alone."
    ],
    "an": {
     "v": [
@@ -71,7 +71,7 @@
    "w": "c",
    "t": "It still gets things wrong",
    "s": 2,
-   "x": "Users report the AI sometimes invents details, misjudges people's age or gender, and buries the answer in long descriptions.",
+   "x": "Users report the AI sometimes adds details that aren't there and gives broad descriptions that miss what they need.",
    "src": [
     "bemyai"
    ],
@@ -81,7 +81,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI is an accessibility breakthrough. The parent says blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
-    "The reply says it still gets things wrong. Users report that the AI sometimes invents details, misjudges people's age or gender, and buries the answer in long descriptions.",
+    "The reply says it still gets things wrong. In a study of 14 visually impaired Be My AI users, participants reported it adding nonexistent details to scenes, such as an object said to be behind one participant. They also found it often gave broad descriptions without focusing on what they wanted, such as describing a 'wall with door' instead of reading an office number.",
     "The reply below says users know and adapt. It says studies find blind users double-check and decide when to call a human instead, and that imperfect independence still beats waiting."
    ],
    "an": {
@@ -114,7 +114,8 @@
    "src": [
     "umd_sayitmyway",
     "umich_misfit",
-    "cornell_diary26"
+    "cornell_diary26",
+    "bemyai"
    ],
    "n": [],
    "cx": "Who should decide whether an imperfect tool is good enough.",
@@ -123,7 +124,7 @@
    "checked": "2026-12",
    "body": [
     "This reply answers the point that AI visual assistants still get things wrong. It says blind users know that and work with it: they double-check what matters and decide when to call a human instead, and imperfect independence still beats waiting for help.",
-    "Recent studies show users actively managing the tools. In a University of Maryland study presented at CHI 2026, 11 blind participants used Be My AI in the lab and then in daily life for 10 days; most of their interactions succeeded, and they tried ways to shorten wordy answers and focus the AI on the detail that mattered, partly to build trust in what it said. A 2024 University of Michigan study of 26 blind people looked at how they verify AI errors that can be hard to check without sight.",
+    "Recent studies show users actively managing the tools. In a University of Maryland study presented at CHI 2026, 11 blind participants used Be My AI in the lab and then in daily life for 10 days; most of their interactions succeeded, and they tried ways to shorten wordy answers and focus the AI on the detail that mattered, partly to build trust in what it said. A 2024 University of Michigan study of 26 blind people looked at how they verify AI errors that can be hard to check without sight. In the earlier Be My AI study of 14 users, participants checked suspected errors by consulting a human assistant or their own knowledge, and called human volunteers when the AI didn't serve their goal.",
     "The errors are real, though. In a Cornell diary study, also at CHI 2026, the AI gave wrong answers to 22.2% of follow-up questions and declined to answer 10.8%.",
     "The reply shows users adapt, and that most of their interactions succeeded. It doesn't show adapting catches every error, since some mistakes are hard to detect without sight."
    ],
@@ -152,7 +153,7 @@
    "w": "c",
    "t": "On-demand AI can become the excuse to withdraw human help",
    "s": 2,
-   "x": "The same instant, cheap help can be used to justify cutting the human support it replaces. Disability advocates worry that cheap AI will be used to cut human support workers, interpreters and caregivers.",
+   "x": "The same instant, cheap help can be used to justify cutting the human support it replaces. In one small survey, some deaf and hard-of-hearing people worried sign-language AI will replace interpreters.",
    "src": [
     "atwell_slt25"
    ],
