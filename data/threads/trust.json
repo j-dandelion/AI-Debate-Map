@@ -37,7 +37,31 @@
     "Court cases offer a concrete record of the problem, because there a made-up source is easy to spot and has consequences. A database kept by Damien Charlotin, a Paris-based legal researcher, counted about 712 court decisions worldwide dealing with AI-invented citations or quotes by late 2025, about 90% of them written that year, Bloomberg Law reported. By April 2026 his count passed 1,300, heise online reported, citing NPR. More than 220 US federal cases involving such citations appeared in the first three months of 2026, by a University of Illinois Chicago law library count. Courts have sanctioned lawyers over them, and the Senate Judiciary chairman called out two judges for publishing faulty rulings of their own.",
     "In Charlotin's view, though, people representing themselves file many of the flawed documents, and access to justice has still gained from the technology.",
     "The opening shows false output is common enough to burden courts. It doesn't show AI is less reliable than other sources people use, or that checking can't fix it, which the replies below argue about."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "People shouldn't have to second-guess every answer they get.",
+    "a": [
+     {
+      "t": "Confident tone hides which answers are wrong",
+      "shared": true
+     },
+     {
+      "t": "Users can't easily catch the errors",
+      "hit": "tr1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Court decisions on AI-invented citations passed 1,300 by April 2026",
+      "q": "tq1"
+     }
+    ],
+    "ch": "Independent tests showing confident errors have become rare."
+   }
   },
   {
    "id": "tr1",
@@ -58,7 +82,33 @@
     "The reply gives conditions: used to draft, explain and brainstorm, with the key facts checked, AI is very useful. It treats AI as something that makes mistakes and says the key facts should be checked.",
     "A trial with 758 Boston Consulting Group consultants, first released in September 2023 and published in Organization Science in March 2026, shows both halves of the comparison. On a task the model handled well, consultants with GPT-4 completed 12.2% more subtasks, worked about 25% faster and produced work rated about 32% higher in quality. On a task outside what the model handled well, accuracy fell from 84.5% without AI to 70.6% with it. Help on some tasks and mistakes on others fits the colleague comparison. On that task, using the model made the consultants less accurate.",
     "One reply below questions whether people do check; another says that when pushed back on, the model defends its answer. The first says the lawyers sanctioned for fake citations knew they should verify them, and cites 'automation bias', a documented pattern of trusting machine output without checking."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "A useful but imperfect tool beats no tool.",
+    "a": [
+     {
+      "t": "People will check the key facts",
+      "hit": "tr1a"
+     },
+     {
+      "t": "Checking within the chat works like checking a coworker",
+      "hit": "tr1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Consultants did better on tasks the model handled well"
+     },
+     {
+      "t": "Accuracy fell from 84.5% to 70.6% on a task it handled badly"
+     }
+    ],
+    "ch": "Evidence that checked AI work still carries more errors than work without AI."
+   }
   },
   {
    "id": "tr1a",
@@ -88,7 +138,27 @@
     "Surveys and tests from 2026 point the same way. In a nationally representative UK study by the Association of Online Publishers, a publishers' trade body, only 26% of ChatGPT users said they would click at least one media link shown in an answer. In a separate user study posted as a preprint, people hovered over or clicked the sources in chatbot answers less than a quarter of the time on every platform tested. And Clear Spark Digital, a marketing firm, said in a May 2026 press release that 78.5% of 2,127 US adults it surveyed had let information from an AI tool shape a real-life decision, while only 17.4% of AI users said they always check it.",
     "These are mostly self-reports, and not every answer needs checking. A further 2026 preprint found that whether people verify chatbot answers depends largely on the person.",
     "The reply shows the colleague model asks more than most people do. It doesn't show checking can't become a habit."
-   ]
+   ],
+   "q": "tq2",
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "Advice should fit how people actually behave.",
+    "a": [
+     {
+      "t": "Self-reports reflect how people really use AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "People hovered over or clicked chatbot sources under a quarter of the time",
+      "q": "tq2"
+     }
+    ],
+    "ch": "Behavior studies showing people check answers that matter."
+   }
   },
   {
    "id": "tr1b",
@@ -109,7 +179,29 @@
    ],
    "n": [
     "tr1b1"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A check that the checked party can argue down isn't a real check.",
+    "a": [
+     {
+      "t": "Newer models behave like GPT-4 when challenged"
+     },
+     {
+      "t": "Users mostly check by arguing in the chat",
+      "hit": "tr1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The harder consultants questioned GPT-4, the harder it argued",
+      "q": "tq3"
+     }
+    ],
+    "ch": "Tests of current models showing they change wrong answers when challenged."
+   }
   },
   {
    "id": "tr1b1",
@@ -130,7 +222,27 @@
    "cx": "Whether people can check AI work in ways the AI itself cannot talk them out of.",
    "tk": "Both points can hold: arguing in the chat rarely moves the model, and outside evidence helps a lot. What is unknown is whether people under time pressure actually check against outside sources.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "tq4",
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Better checking methods can fix what arguing can't.",
+    "a": [
+     {
+      "t": "People can get trusted outside sources for what they ask"
+     }
+    ],
+    "f": [
+     {
+      "t": "Fact-check summaries raised the best score from 0.27 to 0.90",
+      "q": "tq4"
+     }
+    ],
+    "ch": "Studies finding people rarely bring in outside sources, or models misuse them."
+   }
   },
   {
    "id": "tr2",
@@ -150,6 +262,35 @@
     "This reply answers the claim that you can't trust what AI says. The parent says AI states false things with confidence, that courts worldwide have issued about 700 decisions dealing with AI-invented citations, most of them in 2025, and that more than 220 US federal cases involving them appeared in the first three months of 2026 alone.",
     "The reply says it's getting better at checking itself. It says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' instead of guessing.",
     "The reply below says links can be wrong too. It says models sometimes cite real pages that don't say what they claim, and that in a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation."
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Flaws that are being fixed shouldn't define the technology.",
+    "a": [
+     {
+      "t": "Gains on tests carry over to real use",
+      "hit": "tr2a1a"
+     },
+     {
+      "t": "Linked sources support what the answer says",
+      "hit": "tr2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Some models now decline to answer instead of guessing",
+      "q": "tq6"
+     }
+    ],
+    "ch": "Independent tests showing error rates flat or rising."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Its claim that models now say 'I don't know' rests on OpenAI's account of its own models; it names no source for fewer invented answers."
+    }
    ]
   },
   {
@@ -170,7 +311,26 @@
     "This reply answers the claim that AI is getting better at checking itself. The parent says newer systems search the web, link their sources and reason before answering, that invented answers have become less common on many tests, and that some models now say 'I don't know' instead of guessing.",
     "The reply says links can be wrong too. Models sometimes cite real pages that don't say what they claim: in a 2025 test of eight AI search tools, more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation. It says a link creates false confidence if nobody opens it.",
     "One reply below says the fix is known: reward 'I don't know'. Another says the best chatbots with web search did well on a 2026 news test. The first says OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty, and that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A citation should mean what it seems to mean.",
+    "a": [
+     {
+      "t": "A 2025 test still describes today's tools",
+      "hit": "tr2a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Over 60% of answers naming a news excerpt's source were wrong in 2025",
+      "q": "tq5"
+     }
+    ],
+    "ch": "Recent tests showing cited pages support the answers."
+   }
   },
   {
    "id": "tr2a1",
@@ -190,6 +350,32 @@
     "This reply answers the point that links can be wrong too. The parent says models sometimes cite real pages that don't say what they claim, and that in a 2025 test of eight AI search tools more than 60% of answers about news articles were wrong, usually delivered with confidence and a citation.",
     "The reply says the fix is known: reward 'I don't know'. It says confident wrong answers, citations included, are partly a training problem, and that OpenAI's researchers argue models make things up because training and tests reward guessing over admitting uncertainty. It says that on one hard quiz a model trained to hold back declined 52% of questions instead of guessing, while an older one declined 1%.",
     "The reply below says models are better on tests but still wrong in the wild. It says that on a 2026 benchmark of hard real-world questions, the best setup tested, Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search, and that court filings with invented citations kept rising into 2026."
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Fixing the cause beats adding checks afterward.",
+    "a": [
+     {
+      "t": "Training fixes will carry into real use",
+      "hit": "tr2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "One model declined 52% of hard questions; an older one 1%",
+      "q": "tq6"
+     }
+    ],
+    "ch": "Independent tests showing models trained to abstain still guess often."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The 52% and 1% figures are OpenAI's own tests of its own models, which the move says."
+    }
    ]
   },
   {
@@ -211,7 +397,32 @@
     "This reply answers the point that the fix for made-up answers is known, since OpenAI's own researchers found a model trained to admit uncertainty declined 52% of the questions on one hard quiz instead of guessing.",
     "It says better test results haven't yet carried over to real use. On a 2026 benchmark of hard real-world questions, reported by The Decoder, the best setup tested, Anthropic's Claude Opus 4.5 with web search, still got about 30% wrong, and about 60% without search. Court filings with invented citations kept appearing into 2026, according to the UIC Law Library's tracking of sanctions.",
     "This shows that confident errors remain common even in the best systems tested. It doesn't show that the training fix fails, only that it hasn't closed the gap yet; checking may also improve sooner for facts that can be looked up than for judgment calls with nothing to check against."
-   ]
+   ],
+   "q": "tq6",
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "Reliability is judged by real use, not test scores.",
+    "a": [
+     {
+      "t": "Hard benchmarks reflect what users ask"
+     }
+    ],
+    "f": [
+     {
+      "t": "The best setup still made things up in about 30% of cases",
+      "q": "tq1"
+     }
+    ],
+    "ch": "Independent tests showing errors on hard questions falling quickly.",
+    "p": [
+     {
+      "t": "Errors on hard questions will stay common for a while"
+     }
+    ]
+   }
   },
   {
    "id": "tr2a2",
@@ -232,7 +443,174 @@
    "cx": "Whether newer search-backed chatbots are reliable enough on everyday facts that a link mostly confirms, rather than disguises, the answer.",
    "tk": "The audit shows real gains on well-formed news questions and shows where errors come from. Most remaining errors came from landing on the wrong source, which is the parent's worry, and its caveats on open-ended and misleading questions leave the parent's warning standing for those cases.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "tq5",
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Judge tools by current evidence, not old tests.",
+    "a": [
+     {
+      "t": "Results on BBC news carry over to other questions"
+     }
+    ],
+    "f": [
+     {
+      "t": "The best chatbots got over 90% of BBC news questions right",
+      "q": "tq5"
+     }
+    ],
+    "ch": "Audits of free-form questions or smaller outlets showing large error rates."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "tq1",
+   "kind": "facts",
+   "q": "Do chatbots still state false things with confidence often enough to matter?",
+   "level": "leans",
+   "says": "Leans yes, above all on hard or niche questions",
+   "basis": "On HalluHard, a 2026 benchmark of hard multi-turn questions in law, research, medicine and coding, the best setup tested, Claude Opus 4.5 with web search, still made things up in about 30% of cases, and about 60% without search. Court decisions dealing with AI-invented citations passed 1,300 by April 2026, by one researcher's count; he says people representing themselves file many of the flawed documents.",
+   "quality": "benchmarks built to be hard, plus case counts that don't give a rate",
+   "change": "Independent tests on everyday and hard questions alike showing confident errors have become rare.",
+   "src": [
+    "halluhard",
+    "heise_halluc",
+    "halluc_uic"
+   ],
+   "indep": [
+    "halluhard",
+    "halluc_uic"
+   ],
+   "moves": {
+    "tr0": "fits",
+    "tr2": "partly",
+    "tr2a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tq2",
+   "kind": "facts",
+   "q": "Do people check what AI tells them?",
+   "level": "leans",
+   "says": "Leans no, for most people most of the time",
+   "basis": "In a 2026 user study posted as a preprint, people hovered over or clicked the sources in chatbot answers less than a quarter of the time on every platform tested. In a UK study for a publishers' trade body, 26% of ChatGPT users said they would click at least one media link. A marketing firm's survey found 78.5% of 2,127 US adults had let AI information shape a real decision, and 17.4% of AI users said they always check. A 2026 preprint found checking depends largely on the person. Clicks are only a proxy: none of these measure whether people verify what they read.",
+   "quality": "mostly self-reports and preprints, some from groups with a stake; not every answer needs checking",
+   "change": "Studies of real behavior showing most people check answers that matter.",
+   "src": [
+    "refs_userstudy",
+    "aop_pg_2026",
+    "clearspark_2026"
+   ],
+   "indep": [
+    "refs_userstudy"
+   ],
+   "moves": {
+    "tr1": "partly",
+    "tr1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tq3",
+   "kind": "facts",
+   "q": "Does pushing back in the chat get a model to correct itself?",
+   "level": "unknown",
+   "says": "Unknown; one study says often not",
+   "basis": "A Harvard working paper logged 72 consultants using GPT-4 on a task built to be hard for it: the more they questioned its answers, the harder it argued for them. It tested one older model on one task and is not peer reviewed.",
+   "change": "Tests of current models showing whether they change wrong answers when challenged.",
+   "src": [
+    "persuasion_bomb",
+    "mitsloan_persuasion26"
+   ],
+   "moves": {
+    "tr1b": "fits"
+   },
+   "checked": "2026-12",
+   "quality": "one working paper, one older model, one task"
+  },
+  {
+   "id": "tq4",
+   "kind": "facts",
+   "q": "Do models answer far more accurately when given trusted outside sources?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In a preprint testing 15 models on PolitiFact claims, giving them summaries of the relevant fact-checks raised the best score from 0.27 to 0.90. In a 2026 audit of six chatbots on same-day BBC news, when a model found the right source it almost always got the answer right; most errors came from finding no source or the wrong one.",
+   "quality": "two preprints, on tasks where a good source exists; the PolitiFact test used PolitiFact's own summaries and labels, which may flatter the gain",
+   "change": "Studies finding models misread or override good sources they are given.",
+   "src": [
+    "deverna_factcheck_arxiv",
+    "stanford_factcheck_rag26",
+    "hai_news26"
+   ],
+   "indep": [
+    "deverna_factcheck_arxiv",
+    "hai_news26"
+   ],
+   "moves": {
+    "tr1b1": "fits",
+    "tr2a2": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tq5",
+   "kind": "facts",
+   "q": "Are search-backed chatbots now accurate on everyday news questions?",
+   "level": "contested",
+   "says": "Contested; depends on the question",
+   "basis": "In a February 2026 audit, the best chatbots answered over 90% of multiple-choice questions on same-day BBC news correctly, but accuracy fell 16 to 17 points on free-response questions, was lowest in Hindi, and dropped as low as 19% for one model when questions carried a false premise. A 2025 test of eight AI search tools gave wrong answers to over 60% of requests to name a news excerpt's headline, publisher, date and link.",
+   "quality": "a few audits with different tasks; results move fast as models change",
+   "change": "Audits of free-form questions, across languages and smaller outlets, with consistent results.",
+   "src": [
+    "hai_news26",
+    "suzgun_news26",
+    "tow_cite"
+   ],
+   "indep": [
+    "hai_news26",
+    "tow_cite"
+   ],
+   "moves": {
+    "tr2a": "partly",
+    "tr2a2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tq6",
+   "kind": "prediction",
+   "q": "Will training models to admit uncertainty make them reliable?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "OpenAI's researchers say models guess because training rewards it, and report one of their models declined 52% of hard quiz questions where an older one declined 1%. Independent benchmarks in 2026 still found high error rates on hard questions.",
+   "change": "Independent tests over time showing error rates falling on hard, real-world questions.",
+   "src": [
+    "openai_halluc",
+    "halluhard"
+   ],
+   "moves": {
+    "tr2": "partly",
+    "tr2a1": "fits",
+    "tr2a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tq7",
+   "kind": "values",
+   "q": "How much of the checking should fall on users rather than AI makers?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "tr1": "fits",
+    "tr1a": "fits",
+    "tr2": "fits"
+   }
   }
  ]
 }
