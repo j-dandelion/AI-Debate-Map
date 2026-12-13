@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 13, 2026, approach v2)
+
+The owner approved approach v2 (`docs/approach-v2.md`): factual questions get evidence verdicts, values questions stay balanced, moves get an anatomy. Schema, checks, page and the first debate (psychosis) are live (artifact version 214). The plan says to pause after the first harms debate for the owner's look; if the owner is happy, continue:
+
+1. **Verdict units for the other harms debates,** in this order: kids, connect, health, skills, trust, fakes. Each unit: `qs` with sources re-read, `q` on factual end points, anatomies for the opening and first replies (and critic or defender replies so both sides get equal care), flags only where earned. Run a blind second verdict (Haiku, level hidden) on every leans or settled verdict. `gen/v2_psychosis.py` and its fixes file are the template.
+2. **Fix the psychosis texts the reviewer flagged** (outside this unit): ps1's summary and ps1a's body say "many affected people already had risk factors", but APA reports many cases with no prior psychiatric history; ps3's summary says 99.9% "show no such signs" (OpenAI counts possible signs and says they're hard to detect); uncited: "more than 170 mental health experts" (ps2), "including GPT-5" (ps2a), SB 243 and New York (ps3a1). The APA piece credits the JAMA Psychiatry ChatGPT study to both Shen and Girgis; check the citation.
+3. **Add a symmetry report to check.js:** per debate with `qs`, count answered moves, `against` fits and flags by side, so lopsided treatment shows up (reviewer suggestion). Also a negative-case fixture for the new checks, so CI fails if one breaks.
+
 ### Start here (Dec 12, 2026, harms run)
 
 Done this run (see docs/loop-log.md): harm evidence added in kids, fakes, psychosis, agents, health, connect, hype, military, bias, tutor and skills. Notes in `research/notes/harms-2026-12-12.md`. Bias b2 and tutor tu1a and skills s2 now have sources (item 3 below shrinks to 96 unsourced moves).

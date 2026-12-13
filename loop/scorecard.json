@@ -393,5 +393,43 @@
    "checkWarnings": 0,
    "checkOk": true
   }
+ },
+ {
+  "date": "2026-12-13",
+  "label": "approach v2: plan, schema, page, psychosis verdicts",
+  "agent": "Claude (Anthropic)",
+  "minutes": 31,
+  "units": 6,
+  "reviewerFixes": 24,
+  "rejected": 7,
+  "stopped": null,
+  "metrics": {
+   "debates": 63,
+   "moves": 651,
+   "endPoints": 237,
+   "sources": 742,
+   "openAgainst": 27,
+   "openFor": 20,
+   "openQuestion": 16,
+   "bodies": 651,
+   "firstTwoBodies": 235,
+   "firstTwo": 235,
+   "strongC": 60,
+   "movesC": 320,
+   "strongD": 31,
+   "movesD": 315,
+   "lastWordC": 118,
+   "lastWordD": 119,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 126,
+   "linkPairsTwoWay": 126,
+   "firstPerson": 1,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]
