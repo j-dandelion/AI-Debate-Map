@@ -38,7 +38,30 @@
     "Governments have voted to address the issue. The UN General Assembly passed resolution 80/57 on December 1, 2025 by 164 votes to 6, with 7 abstentions. In September 2026, an expert group under the Convention on Certain Conventional Weapons (CCW), the treaty that already restricts weapons such as blinding lasers and some landmines, agreed on a set of elements for a possible instrument.",
     "Turning that into a treaty has stalled. The CCW works by consensus, and at its review conference in November 2026 Russia blocked agreement on the agenda and rules over a dispute about observers, so most of the work happened in informal talks. The conference didn't open negotiations. It told the expert group to \"elaborate, by consensus, an instrument, without prejudging its nature\" over 2027 and 2028, and to recommend then whether it should be binding. The campaign group Mines Action Canada says more than 95 states spoke in favor of negotiating a treaty and were overruled.",
     "The move claims that a person should make the final decision to kill, and points to broad votes to address these weapons. It doesn't say what a country should do while others keep building them; the reply about a country under attack argues it can't afford to wait."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "accountability"
+    ],
+    "vx": "A person who can answer for it should decide to kill.",
+    "a": [
+     {
+      "t": "Autonomy removes meaningful human judgment"
+     },
+     {
+      "t": "Rules can be agreed before it's too late",
+      "hit": "ml2"
+     }
+    ],
+    "f": [
+     {
+      "t": "The UN General Assembly voted 164 to 6 to address these weapons",
+      "q": "mq3"
+     }
+    ],
+    "ch": "None from evidence alone: this is a moral line."
+   }
   },
   {
    "id": "ml1",
@@ -58,7 +81,27 @@
     "The evidence comes from Ukraine. A CSIS report by Kateryna Bondar (2025) says front-line operators put the success rate of cheap first-person-view (FPV) drone missions at 10% to 15%, and 30% to 50% for skilled pilots. The report's headline comparison runs from about 10% to 20% without autonomous navigation to about 70% to 80% with it, roughly three to four times more likely to succeed. In the cases the report describes, the operator confirms the target and locks on, and the onboard system flies the final approach, even if jamming cuts the link. One maker's autonomy module costs about $50 to $100.",
     "The figures come from interviews with Ukrainian officers, operators and manufacturers, not from independent tests, and the report doesn't say how success was measured. The report also says fully autonomous warfare isn't yet on the battlefield.",
     "The move claims the accuracy gain is real and that a blanket ban would give it up. It doesn't show that hitting the chosen target more often means fewer civilians harmed. The reply below argues that hitting precisely and choosing the right target are different things."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "care for the vulnerable"
+    ],
+    "vx": "Fewer missed strikes means fewer civilians harmed.",
+    "a": [
+     {
+      "t": "More accurate strikes mean less harm to civilians",
+      "hit": "ml1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Strike success is about 10-20% without autonomous navigation, 70-80% with it",
+      "q": "mq1"
+     }
+    ],
+    "ch": "Data showing autonomous strikes harm civilians as often or more."
+   }
   },
   {
    "id": "ml1a",
@@ -83,14 +126,33 @@
     "The rules are unsettled. The same article says the defense ministry's rules prohibit fully autonomous operation and require a person to verify targets at the final stage, but also that Ukraine has no official framework for AI-driven autonomous weapons, and an official says one is being drafted. Researchers quoted there doubt that human sign-off means much under pressure: Andrew Hoskins (University of Edinburgh) argues operators defer to the machine, and Mariarosaria Taddeo (Oxford) warns of a \"responsibility gap\" when no one clearly answers for a strike.",
     "Reporting describes AI sorting targets for human review in Gaza, unlike the autonomous drones above. A 2024 RUSI commentary cites +972 Magazine's reporting that an Israeli system called Lavender had an apparent 10% misidentification rate and got only cursory human checks. In NAZA, a 2026 documentary, 24 anonymous Israeli military personnel describe targeting; one says an officer told him to trust the system. The Israel Defense Forces' reply calls Lavender a database, says people, not AI, decide what is targeted, and says soldiers described only early stages.",
     "The move shows that precision doesn't settle lawfulness. In a Foreign Policy column, Sharon Weinberger argues there is no evidence AI picks targets better, only faster. The move cites no comparison with human error rates, and the Gaza accounts remain disputed allegations."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "accountability"
+    ],
+    "vx": "Hitting precisely matters only if the target is right.",
+    "a": [
+     {
+      "t": "Human sign-off weakens under battlefield pressure"
+     }
+    ],
+    "f": [
+     {
+      "t": "A defense-industry figure claimed autonomous drones killed soldiers; unverified",
+      "q": "mq2"
+     }
+    ],
+    "ch": "Evidence that autonomous systems pick lawful targets as reliably as people."
+   }
   },
   {
    "id": "ml2",
    "w": "d",
    "t": "A country under attack can't afford to wait",
    "s": 2,
-   "x": "Ukraine uses more than 70 AI-enabled systems to strike Russian targets while defending itself. A country under attack can't disarm on its own.",
+   "x": "Ukraine says it uses more than 70 AI-enabled systems to strike Russian targets while defending itself. A country under attack can't disarm on its own.",
    "src": [
     "ukraine_mod"
    ],
@@ -108,6 +170,30 @@
     "This reply answers the claim that machines must never decide to kill. The parent says AI weapons that choose and attack targets on their own take human judgment out of killing, that the UN General Assembly voted 164 to 6 in December 2025 to address them, and that a November 2026 review conference agreed only to keep working toward rules through 2028.",
     "The reply says a country under attack can't afford to wait. It says Ukraine uses more than 70 AI-enabled systems to strike Russian targets while defending itself, and that a country under attack can't disarm on its own.",
     "The reply below says that's exactly why a treaty is needed. It says that without shared rules, every side feels forced to automate further, and that the treaties on landmines and chemical weapons are earlier examples of binding limits on weapons."
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "A nation has the right to defend itself with what works.",
+    "a": [
+     {
+      "t": "Unilateral limits would hand the attacker an edge",
+      "hit": "ml2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Ukraine says it uses more than 70 AI-enabled strike systems"
+     }
+    ],
+    "ch": "Evidence that limits on autonomy don't weaken a defender."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The count is Ukraine's defense ministry's own claim about its own forces, with no outside count."
+    }
    ]
   },
   {
@@ -144,7 +230,113 @@
     "The reply turns the urgency argument around. If each side automates because the other does, no country can safely stop on its own, and that is the situation shared rules are meant to solve. The move points to the treaties on landmines and chemical weapons as earlier examples of binding limits that states accepted.",
     "Support for rules is real. In September 2026, Human Rights Watch counted 76 states calling for negotiations, 70 of them parties to the Convention on Certain Conventional Weapons (CCW), the treaty under which the talks take place. The International Committee of the Red Cross, quoted by UNITED24 Media, calls for a new binding treaty that would prohibit especially unpredictable systems, and doesn't seek a total ban on autonomy.",
     "The move claims a treaty is the answer to the arms-race pressure, not a casualty of it. It doesn't show that states at war would accept or keep such rules. In November 2026 the CCW's review conference agreed only to keep working on an instrument through 2028, without deciding whether it will be binding."
-   ]
+   ],
+   "q": "mq3",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Shared rules can stop a race no one can quit alone.",
+    "a": [
+     {
+      "t": "States at war will accept and keep such rules"
+     }
+    ],
+    "f": [
+     {
+      "t": "76 states call for negotiations, per Human Rights Watch",
+      "q": "mq3"
+     }
+    ],
+    "ch": "States openly breaking or refusing rules once agreed.",
+    "p": [
+     {
+      "t": "A binding treaty can be agreed and kept in wartime"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "mq1",
+   "kind": "facts",
+   "q": "Does autonomous final-approach navigation make drone strikes more likely to hit?",
+   "level": "leans",
+   "says": "Leans yes, by Ukrainian operators' accounts",
+   "basis": "A 2025 CSIS report, based on interviews with Ukrainian officers, operators and makers, puts drone strike success at about 10% to 20% without autonomous navigation and about 70% to 80% with it. In the cases described, an operator confirms the target before the system flies the last stretch.",
+   "quality": "one think-tank report built on interviews, not measured trials",
+   "change": "Measured battlefield data showing little gain from autonomous navigation.",
+   "src": [
+    "ukraine_csis"
+   ],
+   "indep": [
+    "ukraine_csis"
+   ],
+   "moves": {
+    "ml1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "mq2",
+   "kind": "facts",
+   "q": "Have fully autonomous weapons already killed people?",
+   "level": "unknown",
+   "says": "Unknown; claimed but not verified",
+   "basis": "A senior figure in Ukraine's defense industry claimed AI-controlled drones with no human oversight killed soldiers near Bakhmut about two years earlier; the outlet that reported it says it can't verify such accounts.",
+   "change": "Verified accounts or official confirmation of a strike chosen without human sign-off.",
+   "src": [
+    "ukraine_u24"
+   ],
+   "moves": {
+    "ml1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "mq3",
+   "kind": "prediction",
+   "q": "Will states agree to binding rules on autonomous weapons?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The UN General Assembly voted 164 to 6 in December 2025 to address these weapons, and 76 states call for negotiations, per Human Rights Watch. But the treaty body works by consensus, and its November 2026 review conference only kept its expert group working through 2028, without opening negotiations.",
+   "change": "Formal treaty negotiations opening, with major military powers taking part.",
+   "src": [
+    "laws_un",
+    "ccw_apils",
+    "laws_hrw"
+   ],
+   "moves": {
+    "ml0": "partly",
+    "ml2a": "fits",
+    "ml2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "mq4",
+   "kind": "values",
+   "q": "Must a person make each decision to use lethal force?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ml0": "fits",
+    "ml1": "fits",
+    "ml1a": "fits"
+   }
+  },
+  {
+   "id": "mq5",
+   "kind": "values",
+   "q": "Should a country under attack accept limits its enemy might ignore?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ml2": "fits",
+    "ml2a": "fits"
+   }
   }
  ]
 }
