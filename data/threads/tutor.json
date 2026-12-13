@@ -36,7 +36,40 @@
     "This opening starts from a long-standing observation: one-on-one tutoring is widely described as one of the most effective ways to teach, and its cost has kept it out of reach for most students. If AI can supply a patient tutor to every student, the cost barrier falls.",
     "Recent trials, still rare, have begun testing that. In a 10-week trial of 1,179 students in 10 UK schools, a tutor run by the startup Eedi with Google DeepMind performed on a par with expert human tutors at correcting errors as they happened; Google's own report says that on a broader maths test, students gained about as much as with 10 weeks of standard remediation. In a two-year trial in 18 Tennessee middle schools, economists Philip Oreopoulos and Nina Low found that Khan Academy's tutor Khanmigo, set to coach rather than give answers, produced gains like practice on the platform without the AI tutor. An October 2026 IZA paper, co-written by a World Bank economist, reports that AI-supported programs can lift results on tests taken without AI, citing trials in Ghana, Nigeria and Sierra Leone, and then qualifies that finding.",
     "The replies ask whether that potential is what is actually happening. One says a sizable share of students use chatbots to get the work done rather than to learn from it; about 1 in 10 teens say they do all or most schoolwork with AI's help. The other says learning needs struggle, and that tools which remove it may weaken memory and engagement."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Every student deserves patient, one-on-one help.",
+    "a": [
+     {
+      "t": "Students will use AI as a tutor, not a shortcut",
+      "hit": "tu1"
+     },
+     {
+      "t": "AI help builds learning rather than replacing effort",
+      "hit": "tu2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Eedi's tutor was on a par with expert human tutors at correcting errors",
+      "q": "tuq1"
+     },
+     {
+      "t": "Khanmigo gave gains like practice without AI",
+      "q": "tuq1"
+     }
+    ],
+    "ch": "Large trials finding AI tutors no better than existing practice.",
+    "p": [
+     {
+      "t": "Cheap AI tutoring can reach students who never had a tutor"
+     }
+    ]
+   }
   },
   {
    "id": "tu1",
@@ -65,7 +98,27 @@
     "This reply answers the claim that AI tutors could transform education. The parent says one-on-one tutoring is one of the most effective ways to teach and has always been expensive, and that AI could give every student a patient tutor.",
     "The reply says many students use it to do the work rather than to learn from it. About 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of their schoolwork with AI's help, so it says a patient tutor is not what a sizable share is using.",
     "The reply below says design matters: tools built to ask questions instead of handing over answers, and assignments that use AI openly, can steer students toward learning."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "care for the vulnerable"
+    ],
+    "vx": "Judge tools by how they're actually used.",
+    "a": [
+     {
+      "t": "Doing most schoolwork with AI means skipping the learning",
+      "hit": "tu1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "About 1 in 10 teens do all or most schoolwork with AI's help",
+      "q": "tuq2"
+     }
+    ],
+    "ch": "Evidence that heavy AI users learn as much as others."
+   }
   },
   {
    "id": "tu1a",
@@ -86,7 +139,36 @@
     "This reply answers the point that many students use chatbots to do schoolwork rather than to learn from them, so a patient tutor is not what a sizable share are using.",
     "The reply says design matters. A tool built to ask questions, give hints and check understanding behaves differently from a general chatbot built to answer whatever it is asked. A randomized trial with nearly 1,000 students at one Turkish high school, published in PNAS in 2025, tested this. On a later exam without AI, students who had practiced with a plain chatbot scored 17% below those who practiced without AI. Students given a version set up to offer hints, not answers, scored statistically the same as the no-AI group. The reply also says assignments matter, an argument the trial doesn't test: when teachers set work that uses AI openly and asks students to show their reasoning, there is less reason to use it to skip the work.",
     "This shows that how a tool is built can remove one harm of using AI for schoolwork. It doesn't show that better-designed tools will win or that they teach more. The hint-only group only matched students without AI. A two-year trial in 18 Tennessee middle schools, reported in a 2026 NBER working paper, found that Khan Academy's tutor, set to coach and not answer, gave small gains similar to Khan Academy practice without AI. The typical student messaged it on only a third of practice days. Students can also still open a general chatbot instead."
-   ]
+   ],
+   "q": "tuq4",
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Fix the design rather than reject the tool.",
+    "a": [
+     {
+      "t": "Students will use the well-designed tools"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hints-only practice matched no-AI students on a later exam",
+      "q": "tuq4"
+     },
+     {
+      "t": "Typical students messaged Khanmigo on a third of practice days",
+      "q": "tuq5"
+     }
+    ],
+    "ch": "Evidence that students mostly bypass tutors for general chatbots.",
+    "p": [
+     {
+      "t": "Better-designed tools can steer students toward learning"
+     }
+    ]
+   }
   },
   {
    "id": "tu2",
@@ -113,7 +195,27 @@
     "The reply says learning needs struggle. It says early research suggests leaning heavily on AI weakens memory and engagement, and that in one study students who wrote with ChatGPT remembered less of their own work.",
     "An October 2026 IZA discussion paper, 'Making AI Tutoring Work for Poorer Schools,' summarizes an earlier randomized trial that tests this. Practice results rose 48% for students given a plain chatbot and 127% for those given a tutor version. On the exam that followed, taken without AI, the chatbot group finished 17% lower than peers who had practiced without it, while the tutor group showed no detectable exam advantage over them. The plain chatbot's practice gains did not carry over to the unassisted exam.",
     "The reply below says good tutors manage the struggle: a tutor that gives hints instead of answers keeps the useful struggle and takes away the hopeless kind."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "autonomy"
+    ],
+    "vx": "Real learning takes effort that shouldn't be skipped.",
+    "a": [
+     {
+      "t": "AI tools remove the useful kind of struggle",
+      "hit": "tu2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Plain-chatbot students scored 17% lower on a later exam without AI",
+      "q": "tuq3"
+     }
+    ],
+    "ch": "Trials where AI practice leaves later unassisted results unharmed."
+   }
   },
   {
    "id": "tu2a",
@@ -131,7 +233,137 @@
     "This reply answers the point that learning needs struggle, and that early research suggests leaning heavily on AI weakens memory and engagement.",
     "The reply says good tutors manage the struggle rather than remove it. Some struggle is useful: working through a problem helps people remember it. Some is hopeless: being stuck with no idea how to start teaches little and can make students give up. A tutor, human or AI, that gives hints instead of answers can keep the first kind and take away the second. On this view, the research may point to the cost of AI that hands over answers, rather than AI as such.",
     "This shows that the concern about struggle points to a design question. It doesn't show that AI tutors get the balance right in practice. Students can still ask for the answer, and whether schools or app makers set defaults that favor learning over convenience is the thing to watch."
-   ]
+   ],
+   "q": "tuq4",
+   "an": {
+    "v": [
+     "progress",
+     "care for the vulnerable"
+    ],
+    "vx": "Struggle should be useful, not hopeless.",
+    "a": [
+     {
+      "t": "Tutors can tell useful struggle from the hopeless kind"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hints-only students scored the same as no-AI students",
+      "q": "tuq4"
+     }
+    ],
+    "ch": "Evidence that hint-based tutors still weaken unassisted performance."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "tuq1",
+   "kind": "facts",
+   "q": "In trials so far, do AI tutors beat good existing alternatives?",
+   "level": "leans",
+   "says": "Leans no: they roughly match them",
+   "basis": "In a two-year trial in 18 Tennessee middle schools, Khanmigo set to coach gave gains like practice on the same platform without AI. In a 10-week UK trial of 1,179 students, an Eedi and Google DeepMind tutor performed on a par with expert human tutors at correcting errors as they happened, in the developers' own study; Google's own report says broader maths gains were about the same as 10 weeks of standard remediation. An October 2026 IZA paper reports that AI-supported programs can lift results on tests taken without AI, citing trials in Ghana, Nigeria and Sierra Leone, then qualifies that finding.",
+   "quality": "a handful of recent trials, some run or reported by the developers",
+   "change": "Large independent trials where AI tutors clearly outperform good existing teaching.",
+   "src": [
+    "nber_khanmigo26",
+    "eedi_74_26",
+    "learnlm_oct26",
+    "iza_poorschools26"
+   ],
+   "indep": [
+    "nber_khanmigo26"
+   ],
+   "moves": {
+    "tu0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tuq2",
+   "kind": "facts",
+   "q": "How many US teens do most of their schoolwork with AI?",
+   "level": "leans",
+   "says": "About 1 in 10, in one survey",
+   "basis": "A February 2026 Pew survey found about 54% of US teens use chatbots for schoolwork, and about 1 in 10 say they do all or most of it with AI's help. The survey doesn't show whether they use it to learn or to skip the work.",
+   "quality": "one national survey; self-reported",
+   "change": "Other surveys or usage data with very different shares.",
+   "src": [
+    "pew_teens"
+   ],
+   "indep": [
+    "pew_teens"
+   ],
+   "moves": {
+    "tu1": "partly",
+    "tu0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tuq3",
+   "kind": "facts",
+   "q": "Does practicing with a plain chatbot hurt later performance without AI?",
+   "level": "leans",
+   "says": "Leans yes, in one trial",
+   "basis": "In a randomized trial with nearly 1,000 students at one Turkish high school, those who practiced with a plain chatbot scored 17% below no-AI peers on a later exam without AI, though their practice results rose 48%. A 2025 MIT preprint found students who wrote with ChatGPT remembered less of their own work.",
+   "quality": "one randomized trial at one school and a small preprint",
+   "change": "Other trials finding no later harm from plain chatbot practice.",
+   "src": [
+    "bastani_pnas25",
+    "iza_poorschools26",
+    "mit_brain"
+   ],
+   "indep": [
+    "bastani_pnas25"
+   ],
+   "moves": {
+    "tu2": "fits",
+    "tu2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tuq4",
+   "kind": "facts",
+   "q": "Do tutors that give hints instead of answers avoid that harm?",
+   "level": "leans",
+   "says": "Leans yes, but without clear extra gains",
+   "basis": "In the same trial, students given a hints-only version scored statistically the same as the no-AI group on the later exam. In Tennessee, Khanmigo set to coach gave small gains similar to practice without AI.",
+   "quality": "two trials; neither shows hint-based tutors beating no-AI practice",
+   "change": "Trials where hint-based tutors still leave students worse off without AI.",
+   "src": [
+    "bastani_pnas25",
+    "nber_khanmigo26"
+   ],
+   "indep": [
+    "bastani_pnas25",
+    "nber_khanmigo26"
+   ],
+   "moves": {
+    "tu1a": "fits",
+    "tu2a": "fits",
+    "tu2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "tuq5",
+   "kind": "prediction",
+   "q": "Will students choose well-designed tutors over general chatbots?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Students can open a general chatbot instead of a tutor built to hold back answers, and in Tennessee the typical student used Khanmigo on only a third of practice days. No study on the map tracks which tools students pick when both are available.",
+   "change": "Usage data showing students sticking with hint-based tutors.",
+   "src": [
+    "nber_khanmigo26"
+   ],
+   "moves": {
+    "tu1a": "partly",
+    "tu1": "partly"
+   },
+   "checked": "2026-12"
   }
  ]
 }
