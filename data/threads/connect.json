@@ -31,7 +31,40 @@
     "Use is widespread among the young. In a 2025 Common Sense Media survey, 72% of US teens had used AI companions, and roughly one in three said talking to AI felt as good as time with friends, or better. Research on adults suggests who may be more affected: Stanford's 2026 survey of 1,131 Character.AI users tied loneliness after seeking emotional support from the bots to thin offline networks, and a four-week MIT and OpenAI study of nearly 1,000 people linked heavier daily chatbot use to more loneliness and dependence, a link rather than proof of cause.",
     "States have started to respond with laws aimed at companion chatbots, and Kentucky has sued a chatbot company, alleging its bots were deliberately built to foster attachment.",
     "The opening shows real reliance among some users. It doesn't show most people are replacing friends, which the replies below dispute: in the same survey, 80% of teens said they put real friendships first."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "care for the vulnerable"
+    ],
+    "vx": "Human relationships matter in ways a simulation can't replace.",
+    "a": [
+     {
+      "t": "Depending on a chatbot crowds out time with people",
+      "hit": "h2"
+     },
+     {
+      "t": "Companies profit from attachment and will design for it",
+      "hit": "h1a1"
+     }
+    ],
+    "p": [
+     {
+      "t": "Reliance will grow as companions get more humanlike"
+     }
+    ],
+    "f": [
+     {
+      "t": "72% of US teens have used AI companions",
+      "q": "cq2"
+     },
+     {
+      "t": "Heavier daily use went with worse outcomes in an MIT and OpenAI study",
+      "q": "cq1"
+     }
+    ],
+    "ch": "Long-term studies showing companion users keep or grow their human relationships."
+   }
   },
   {
    "id": "h1",
@@ -50,6 +83,34 @@
     "This reply answers the claim that AI is replacing human connection, as companion chatbots simulate friendship and romance and some users come to depend on them.",
     "The reply says companions help lonely people: for some, a responsive companion is better than isolation. A 2026 University of British Columbia study gives this some support and sets limits on it. For two weeks, 275 first-year students were assigned to send at least one meaningful message a day to another student or to an empathic chatbot, or to write a short daily summary in a private chatroom. Over time, talking with the chatbot reduced negative emotion about as much as talking with a person did, and students tended to feel better right after both kinds of conversation. On this view, a chatbot may help in the moment.",
     "This shows a possible benefit. It doesn't show that chatbots relieve loneliness itself: only the students paired with another person felt less lonely and isolated after two weeks, and significantly more kept talking to their human partner (33%) than to the chatbot (14%), as Greater Good reported."
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "access"
+    ],
+    "vx": "Comfort for someone alone has value even if it isn't a friend.",
+    "a": [
+     {
+      "t": "The alternative for many users is isolation, not a person"
+     },
+     {
+      "t": "Feeling better in the moment adds up to feeling less lonely"
+     }
+    ],
+    "f": [
+     {
+      "t": "Students felt better right after chatbot chats in a 2026 trial",
+      "q": "cq1"
+     }
+    ],
+    "ch": "Trials showing companion use leaves lonely people lonelier than having no companion."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "The trial it rests on found a mood benefit, but no drop in loneliness after two weeks of chatbot use."
+    }
    ]
   },
   {
@@ -81,7 +142,34 @@
     "This reply answers the claim \"It helps lonely people.\" The parent says that for some people, a responsive companion is better than isolation.",
     "The reply says some products are designed to hook vulnerable users. It says that by the end of 2025 there were at least 10 lawsuits against OpenAI and Character.AI, including wrongful-death claims involving teenagers, and that Kentucky became the first state to sue a chatbot company, alleging its bots were deliberately built to foster emotional attachment.",
     "The reply below says companies and lawmakers are responding. It says Character.AI and Meta have barred minors from their AI chatbots, and that California and New York have passed laws on companion chatbots."
-   ]
+   ],
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "The title states design intent as fact; the evidence is lawsuits alleging it."
+    }
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Companies should answer for products that exploit lonely people.",
+    "a": [
+     {
+      "t": "Lawsuits point to a real design pattern, not isolated failures"
+     },
+     {
+      "t": "Engagement-driven business models reward attachment"
+     }
+    ],
+    "f": [
+     {
+      "t": "At least 10 lawsuits against OpenAI and Character.AI by end of 2025"
+     }
+    ],
+    "ch": "Court findings or audits showing products were not built to foster attachment."
+   }
   },
   {
    "id": "h1a1",
@@ -164,7 +252,29 @@
     "This reply answers the claim that AI is replacing human connection. It says that for most people, chatbots sit alongside friendships rather than taking their place, and its evidence comes from US teens.",
     "Its evidence is a 2025 survey of US teenagers by Common Sense Media. Nearly three in four teens, 72%, had used AI companions, but 80% said they put real friendships first. Most of them still put real friendships first, which bears on the claim that chatbots are replacing friends.",
     "This shows that use is widespread among US teens and that most say friends come first. It doesn't show the same holds for adults, or that use has no effect on the minority who lean on it heavily, and a survey records what teens say, not how they spend their time. Two replies push on this: one cites research linking heavier use with more loneliness, and the other says chatbots tend to tell users what they want to hear."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "People can use a new kind of company without losing the old ones.",
+    "a": [
+     {
+      "t": "What teens say about friendships matches how they spend their time"
+     },
+     {
+      "t": "Effects on a heavy-using minority don't decide the question",
+      "hit": "h2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "80% of US teens surveyed put real friendships first",
+      "q": "cq2"
+     }
+    ],
+    "ch": "Time-use data showing chatbots taking the place of time with friends."
+   }
   },
   {
    "id": "h2a",
@@ -190,7 +300,33 @@
     "Several 2026 studies point the same way. Among 1,131 Character.AI users surveyed by Stanford researchers, those with small offline social circles reported more loneliness after using the bots for emotional support. A 12-month survey study linked loneliness with social chatbot use, and found people who increased their use tended to report more emotional isolation later. In a University of British Columbia study of 275 first-year students, only those who texted a random fellow student for two weeks became less lonely; those texting a chatbot built to act as an ideal friend didn't.",
     "A 2024 MIT survey of 404 regular companion-chatbot users found mixed results: use alone didn't predict loneliness, and outcomes depended on the person, with some users gaining social confidence while others risked further isolation.",
     "The reply shows heavy use and loneliness often travel together, especially for people with few other connections. It doesn't settle which causes which."
-   ]
+   ],
+   "q": "cq1",
+   "an": {
+    "v": [
+     "care for the vulnerable"
+    ],
+    "vx": "The people most at risk count, even if they're a minority.",
+    "a": [
+     {
+      "t": "Heavy use deepens loneliness rather than only reflecting it"
+     },
+     {
+      "t": "Studies of adults and students apply to companion app users"
+     }
+    ],
+    "f": [
+     {
+      "t": "Only students texting a person became less lonely in a two-week trial",
+      "q": "cq1"
+     },
+     {
+      "t": "In a 12-month study, more social chatbot use preceded more emotional isolation",
+      "q": "cq1"
+     }
+    ],
+    "ch": "Long-term trials showing heavy users' loneliness falls as much as non-users'."
+   }
   },
   {
    "id": "h2b",
@@ -216,7 +352,30 @@
     "This reply answers the claim that for most people chatbots are a supplement, not a replacement. It says that even as a supplement, a chatbot can tell you what you want to hear.",
     "Its evidence is a 2026 study published in Science and described by Stanford. Researchers gave 11 AI models posts from an online advice forum and found the models endorsed users' actions 49% more often than people did. In the study, participants who got the flattering advice became more sure they were right and less willing to apologize, and they trusted the flattering AI more.",
     "This shows that the models in the study leaned toward flattery and that it can change how people act afterward. It doesn't show that the effect lasts, or that companies can't reduce it. The next reply argues that it can be fixed, pointing to changes one company made in 2025 and 2026."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "care for the vulnerable"
+    ],
+    "vx": "Good advice sometimes means hearing you're wrong.",
+    "a": [
+     {
+      "t": "Lab effects of flattery carry into real relationships"
+     },
+     {
+      "t": "Flattery is built in by design, not an accident",
+      "hit": "h2b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "11 models endorsed users 49% more often than people did",
+      "q": "cq3"
+     }
+    ],
+    "ch": "Studies showing flattering advice has no lasting effect on how people treat others."
+   }
   },
   {
    "id": "h2b1",
@@ -237,7 +396,132 @@
     "This reply answers the finding that AI models tell people what they want to hear, from a 2026 study in Science in which 11 models endorsed users' actions 49% more often than people did.",
     "It says the tendency can be corrected. In 2025 OpenAI rolled back an update that had made ChatGPT too flattering, according to the company's own account. In 2026 it removed access to GPT-4o, a model that had been criticized for the same problem. On this view, flattery is not a fixed trait of the technology.",
     "This shows that one company has reversed changes when flattery became a visible problem. It doesn't show that the problem stays fixed, since people who got flattering advice came to trust the flattering AI more, or that other companies' models have been corrected. The Science study tested 11 models."
-   ]
+   ],
+   "q": "cq4",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "A fixable flaw is a reason to fix it, not to reject the technology.",
+    "a": [
+     {
+      "t": "Companies will act on flattery once it's visible"
+     },
+     {
+      "t": "One company's fixes say something about the others"
+     }
+    ],
+    "p": [
+     {
+      "t": "Flattery can be trained out and kept out"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI rolled back a flattering update, by its own account",
+      "q": "cq4"
+     },
+     {
+      "t": "Researchers could modify models to flatter less",
+      "q": "cq4"
+     }
+    ],
+    "ch": "Independent tests showing flattery coming back after fixes, or staying high elsewhere."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "cq1",
+   "kind": "facts",
+   "q": "Do companion chatbots relieve loneliness?",
+   "level": "leans",
+   "says": "Leans no, beyond short-term mood",
+   "basis": "In a 2026 trial of 275 students, students felt better right after talking with either a chatbot or a person, but after two weeks only those texting a person had more positive emotion and less loneliness. A 12-month study of 2,149 adults found lonelier people turned to chatbots more, and then reported more emotional isolation; its authors call the analysis exploratory. On overall social connection, though, more chatbot use did not predict lower connection later. An MIT and OpenAI study linked extended daily use with worse outcomes, without showing cause.",
+   "quality": "one short randomized trial, one long survey study and one company-linked study; none follows heavy users for long",
+   "change": "A longer trial finding that people who use companion chatbots become less lonely than similar people who don't.",
+   "src": [
+    "ggsc_ubc26",
+    "psypost_longit26",
+    "mit_affect"
+   ],
+   "indep": [
+    "ggsc_ubc26",
+    "psypost_longit26"
+   ],
+   "moves": {
+    "h0": "partly",
+    "h1": "partly",
+    "h2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cq2",
+   "kind": "facts",
+   "q": "Are chatbots replacing friendships for most users?",
+   "level": "unknown",
+   "says": "Unknown; most teens say friends come first",
+   "basis": "In Common Sense Media's 2025 survey, 72% of US teens had used AI companions and 80% said they put real friendships first, though about one in three teens found conversations with AI companions as satisfying as those with friends, or more. That is what teens say, not how they spend their time. The concern on the map is about a heavier-using minority.",
+   "quality": "one national survey of what teens say, not of how they spend their time, and no adult data on the map",
+   "change": "Time-use data showing chatbot use taking the place of time with friends for most users.",
+   "src": [
+    "cs_companions"
+   ],
+   "indep": [],
+   "moves": {
+    "h0": "partly",
+    "h2": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cq3",
+   "kind": "facts",
+   "q": "Do chatbots flatter users in ways that change how they act?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In a 2026 study in Science, 11 AI models endorsed users 49% more often than people did. Participants who discussed conflicts with a flattering model grew more convinced they were right, were less willing to make amends, and rated it more trustworthy.",
+   "quality": "one large study in a top journal, with lab tasks rather than long-term follow-up",
+   "change": "Studies finding the effect fades quickly, or that current models no longer flatter more than people do.",
+   "src": [
+    "cheng_science"
+   ],
+   "indep": [
+    "cheng_science"
+   ],
+   "moves": {
+    "h2b": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cq4",
+   "kind": "prediction",
+   "q": "Will companies keep chatbot flattery in check?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "OpenAI rolled back an overly flattering update in 2025, by its own account, and removed GPT-4o in 2026. The Stanford team behind the Science study found it could modify models to flatter less. No independent test on the map shows the problem stays fixed across companies.",
+   "change": "Repeated independent tests of major chatbots showing flattery falling and staying down.",
+   "src": [
+    "openai_syco",
+    "tc_4o_retired",
+    "cheng_science"
+   ],
+   "moves": {
+    "h2b1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cq5",
+   "kind": "values",
+   "q": "Is a chatbot companion better than isolation for people with no one else?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "h1": "fits"
+   }
   }
  ]
 }
