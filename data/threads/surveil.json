@@ -44,14 +44,42 @@
     "Matching errors already have names attached. By June 2026 the ACLU counted at least 15 people in the US wrongfully arrested after a bad facial-recognition match, and in September 2026 the Policing Project, a legal research group, said it knew of 16. Most of the known cases involve Black people. In July 2025 officers took Angela Lipps, a Tennessee grandmother, into custody at gunpoint on a warrant over bank thefts in North Dakota, a state her lawsuit says she had no connection to. She spent months in jail before prosecutors dropped all charges that December.",
     "Crowd scanning is spreading too. Over one year, South Wales Police's cameras checked about 820,000 faces, and in January 2026 the Home Office said live facial-recognition vans would grow from 10 to 50, with £26 million for a national system. No vote in Parliament has authorized mass facial-recognition surveillance, and police have acknowledged that no law is written specifically for it; the government is consulting on a legal framework.",
     "The move claims the tools already cause documented harm and are spreading faster than the rules that govern them. It doesn't give an overall error rate. The replies argue that the tools also catch wanted people and that the wrongful arrests come from how police use them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "privacy",
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Being in public shouldn't mean being tracked.",
+    "a": [
+     {
+      "t": "The tools' harms outweigh what they catch",
+      "hit": "sv1"
+     },
+     {
+      "t": "Errors come from the tool, not just its use",
+      "hit": "sv2"
+     }
+    ],
+    "f": [
+     {
+      "t": "At least 15 documented US wrongful arrests after bad matches",
+      "q": "svq1"
+     },
+     {
+      "t": "UK live-scanning vans are set to grow from 10 to 50"
+     }
+    ],
+    "ch": "Evidence that arrests from matches are rarely wrong and rules keep the tools narrow."
+   }
   },
   {
    "id": "sv1",
    "w": "d",
    "t": "It also catches dangerous people",
    "s": 2,
-   "x": "Live facial recognition used by West Yorkshire Police in England led to 82 arrests of wanted suspects in under a year, including people linked to serious crimes.",
+   "x": "West Yorkshire Police say their live facial recognition led to 82 arrests of wanted suspects in under a year, including people linked to serious crimes.",
    "src": [
     "frt_westyorks"
    ],
@@ -61,8 +89,33 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI supercharges surveillance and policing. The parent says police in the US have made at least 15 documented wrongful arrests after acting on bad facial-recognition matches, mostly of Black people, and that in England and Wales vans that scan crowds for wanted faces are set to grow from 10 to 50.",
-    "The reply says it also catches dangerous people. Live facial recognition used by West Yorkshire Police in England led to 82 arrests of wanted suspects in under a year, including people linked to serious crimes.",
+    "The reply says it also catches dangerous people. West Yorkshire Police say their live facial recognition led to 82 arrests of wanted suspects in under a year, including people linked to serious crimes.",
     "The reply below says whether it works isn't the question: surveillance can work and still give the state too much power, and it says tools that track everyone in public change what it means to be free in public, whoever runs them."
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Catching dangerous people protects the public.",
+    "a": [
+     {
+      "t": "Catching wanted people settles whether the tool is worth using",
+      "hit": "sv1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "West Yorkshire's system led to 82 arrests in under a year",
+      "q": "svq3"
+     }
+    ],
+    "ch": "Independent evaluations finding few arrests that wouldn't have happened anyway."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The arrest figures come from police, with no independent check of how many would have happened anyway."
+    }
    ]
   },
   {
@@ -92,7 +145,26 @@
     "Critics in Britain make this case. Big Brother Watch, a civil-liberties group, says live recognition turns every passer-by into \"a walking barcode\". Shami Chakrabarti, a Labour peer and former director of the rights group Liberty, says police use has been largely unregulated and warns of false matches. The National Police Chiefs' Council's lead on facial recognition, Lindsey Chiswick, says the tool has located thousands of wanted offenders or people breaching bail, and the policing minister cited 580 Metropolitan Police arrests over the past year. The Home Office says the algorithm has been independently tested and is used only in specific circumstances with oversight.",
     "The European Union has taken a related stance in law. Since February 2, 2025, its AI Act has generally banned police use of real-time remote biometric identification, such as face recognition, in publicly accessible places. There are three exceptions: searching for specific victims or missing people, averting a specific and imminent threat to life or a terrorist attack, and locating suspects of offences punishable by at least four years in prison. Even those uses need a national law that allows them and prior approval from a judge or independent authority; in an emergency, approval must be sought within 24 hours.",
     "The move claims that identifying everyone in public is a harm in itself, apart from accuracy. It's a claim about values, so error rates can't settle it either way."
-   ]
+   ],
+   "an": {
+    "v": [
+     "privacy",
+     "autonomy",
+     "human dignity"
+    ],
+    "vx": "Freedom in public matters even when surveillance works.",
+    "a": [
+     {
+      "t": "The capability is a harm whoever controls it"
+     }
+    ],
+    "f": [
+     {
+      "t": "The EU AI Act generally bans real-time police face scanning in public"
+     }
+    ],
+    "ch": "None from evidence: this is a values claim."
+   }
   },
   {
    "id": "sv2",
@@ -112,7 +184,27 @@
     "This reply answers the claim that AI supercharges surveillance and policing. The parent says police in the US have made at least 15 documented wrongful arrests after acting on bad facial-recognition matches, mostly of Black people, and that in England and Wales vans that scan crowds for wanted faces are set to grow from 10 to 50.",
     "The reply says to fix how police use it and to leave the tool itself alone. It says the wrongful arrests happened because police treated a match as proof, and that Detroit's settlement barred arrest warrants based only on a facial-recognition lead plus a photo lineup.",
     "The reply below says rules wear down under pressure. It says policies only work if officers follow them, that a Washington Post review found 15 of 23 police departments with detailed records had arrested people on a match with no other evidence, and that San Francisco banned government use of the tools, with Boston and Portland adding similar limits."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Fix the misuse and keep the useful tool.",
+    "a": [
+     {
+      "t": "Police will follow rules against arresting on a match",
+      "hit": "sv2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Detroit's settlement barred warrants based on a match plus a lineup",
+      "q": "svq2"
+     }
+    ],
+    "ch": "Evidence that binding rules like Detroit's still fail."
+   }
   },
   {
    "id": "sv2a",
@@ -142,7 +234,119 @@
     "A Washington Post investigation published in January 2025 found 75 US police departments using facial recognition. Of the 23 that gave detailed records, 15 departments in 12 states had arrested people identified through a match with no independent evidence tying them to the crime. The Post also found officers making such arrests in departments whose rules barred them. Biometric Update, a trade publication, read the same findings as a problem with police more than with the software.",
     "The usual safeguard can also fail. In its Dillon case, the ACLU says a wrong match usually resembles the suspect, which can steer a witness who chooses among photos. That is the combination Detroit's settlement banned. Some cities have gone further than Detroit: San Francisco's 2019 prohibition on city use came first, and Boston and Portland later adopted comparable limits.",
     "The move claims that policies alone haven't prevented these arrests. It doesn't show that a binding, enforced rule like Detroit's has failed."
-   ]
+   ],
+   "q": "svq2",
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Safeguards should be judged by practice, not on paper.",
+    "a": [
+     {
+      "t": "Internal policies predict how binding rules will work"
+     }
+    ],
+    "f": [
+     {
+      "t": "15 of 23 departments arrested on a match with no other evidence",
+      "q": "svq2"
+     }
+    ],
+    "ch": "Audits showing binding rules end arrests on a match alone."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "svq1",
+   "kind": "facts",
+   "q": "Have bad facial-recognition matches led to wrongful arrests?",
+   "level": "settled",
+   "says": "Yes, in documented cases",
+   "basis": "By June 2026 the ACLU counted at least 15 people in the US wrongfully arrested after a bad match, and the Policing Project knew of 16 by September; most involved Black people. Cases include a Detroit settlement and a Tennessee woman jailed for months before charges were dropped. No overall error rate is known.",
+   "quality": "documented cases from advocacy groups, courts and press; counts, not rates",
+   "change": "Court findings that the documented arrests weren't caused by the matches.",
+   "src": [
+    "frt_aclu",
+    "frt_detroit",
+    "frt_lipps",
+    "frt_reason"
+   ],
+   "indep": [
+    "frt_lipps",
+    "frt_reason"
+   ],
+   "moves": {
+    "sv0": "fits",
+    "sv2": "fits",
+    "sv2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "svq2",
+   "kind": "facts",
+   "q": "Do police rules against arresting on a match alone hold up in practice?",
+   "level": "leans",
+   "says": "Leans no, for internal policies",
+   "basis": "A Washington Post investigation published in January 2025 found 15 of 23 police departments with detailed records had arrested people on a match with no independent evidence, including some whose rules barred it. No study on the map tests a binding, enforced rule like Detroit's settlement.",
+   "quality": "one investigation of departments that shared records",
+   "change": "Audits showing departments with binding rules no longer arrest on a match alone.",
+   "src": [
+    "frt_wapo_fortune",
+    "frt_wapo_bu"
+   ],
+   "indep": [
+    "frt_wapo_fortune"
+   ],
+   "moves": {
+    "sv2": "partly",
+    "sv2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "svq3",
+   "kind": "facts",
+   "q": "Does live facial recognition help police catch wanted people?",
+   "level": "unknown",
+   "says": "Police figures say yes; no independent check",
+   "basis": "West Yorkshire Police's live system led to 82 arrests of wanted suspects in under a year, and the UK policing minister cited 580 Metropolitan Police arrests over a year. These are police and government figures; no independent study on the map weighs arrests against false matches or crime rates.",
+   "quality": "arrest counts reported by police and government, not independent evaluations",
+   "change": "Independent evaluations finding few arrests that wouldn't have happened anyway.",
+   "src": [
+    "frt_westyorks",
+    "lfr_ind"
+   ],
+   "moves": {
+    "sv1": "fits",
+    "sv1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "svq4",
+   "kind": "values",
+   "q": "How much privacy in public should people give up to catch suspects?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "sv0": "fits",
+    "sv1": "fits",
+    "sv1a": "fits"
+   }
+  },
+  {
+   "id": "svq5",
+   "kind": "values",
+   "q": "Should police facial recognition be banned or governed by rules?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "sv2": "fits",
+    "sv2a": "fits"
+   }
   }
  ]
 }
