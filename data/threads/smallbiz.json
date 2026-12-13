@@ -28,7 +28,35 @@
     "This opening argues that AI lowers the cost of starting a business. The claim is that one person can now handle design, copywriting, coding and bookkeeping that used to take a team, so people with an idea but little money or staff can get started.",
     "One sign is the rise of solo founders among startups. Carta, which runs equity-management software for startups, reported in December 2025 that the share of new US startups led by a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025. Its 2026 report puts the 2025 figure for startups founded on Carta at about 36%, up from 31% in 2024 (the 2025 report gave 30%). The 2025 report's authors say AI lets one person get more done with limited hours, and co-author Peter Walker says technology has made it cheaper to found a company.",
     "This shows that more founders are starting companies alone. It doesn't show that AI caused the shift, which the report suggests rather than measures, or that these companies do well: solo-led startups were 30% of new startups founded in 2024 but got 14.7% of the money raised that year in priced funding rounds, where investors set a price per share. Both reports are Carta's own, and neither covers small businesses in general. The replies argue that what anyone can do is worth less, and that the gains go to the platforms."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "autonomy"
+    ],
+    "vx": "More people should be able to start something of their own.",
+    "a": [
+     {
+      "t": "Cheaper tools keep their value when everyone has them",
+      "hit": "sb1"
+     },
+     {
+      "t": "Founders keep control rather than depend on platforms",
+      "hit": "sb2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Carta: solo-founder share rose from 23.7% (2019) to 36.3% (early 2025)",
+      "q": "sbq1"
+     },
+     {
+      "t": "Solo-led startups got 14.7% of 2024 priced-round money",
+      "q": "sbq2"
+     }
+    ],
+    "ch": "Independent data showing no rise in businesses started alone."
+   }
   },
   {
    "id": "sb1",
@@ -47,7 +75,27 @@
     "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
     "The reply says that if anyone can do it, it's worth less. It says that when everyone has the same tools, the work gets cheaper and more crowded, and that on freelance platforms, demand for easily automated writing and coding jobs fell sharply after ChatGPT arrived.",
     "The reply below says the advantage moves to knowing what to build. It says that on Upwork, high-value contracts did better while cheap, repetitive work shrank, and that knowing what to build, and for whom, still matters."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Cheaper work can mean lower pay for people who do it.",
+    "a": [
+     {
+      "t": "Lower prices mostly hurt the people doing the work",
+      "hit": "sb1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Demand for automatable writing and coding jobs fell after ChatGPT",
+      "q": "sbq3"
+     }
+    ],
+    "ch": "Evidence that freelancers' total earnings held up after ChatGPT."
+   }
   },
   {
    "id": "sb1a",
@@ -67,7 +115,33 @@
     "This reply answers the point that when everyone has the same AI tools, work gets cheaper and more crowded, as a Management Science study found when demand for easily automated freelance writing and coding fell after ChatGPT arrived.",
     "It says the value moves rather than disappears. Upwork's own research on its platform found that high-value contracts did better while cheap, repetitive work shrank. Upwork runs the marketplace, so these are its own figures. On this view, what AI makes cheap is the routine part of the job; knowing what to build, and for whom, still matters.",
     "This shows that some work gains value as other work loses it. It doesn't show that the people who lost the cheap work are the ones who gained the high-value contracts, or that most small businesses can move up."
-   ]
+   ],
+   "q": "sbq4",
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Upwork's findings about high-value work on its own marketplace come from Upwork."
+    }
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "creativity"
+    ],
+    "vx": "Judgment about what to build is what's worth paying for.",
+    "a": [
+     {
+      "t": "People losing cheap work can move to higher-value work"
+     }
+    ],
+    "f": [
+     {
+      "t": "Upwork reports high-value contracts did better on its platform",
+      "q": "sbq4"
+     }
+    ],
+    "ch": "Independent data showing high-value work isn't growing."
+   }
   },
   {
    "id": "sb2",
@@ -96,7 +170,27 @@
     "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
     "The reply says the platforms take the gains. It says small businesses that depend on a few AI and cloud providers are renting their capabilities, that those providers can raise prices or change terms, and that three providers handle about 88% of US business use of AI through their APIs, the connections that let other companies' software call their AI models.",
     "The reply below says open models are one way out: open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "fairness"
+    ],
+    "vx": "Small firms shouldn't depend on a few powerful suppliers.",
+    "a": [
+     {
+      "t": "Providers will use their position to raise prices",
+      "hit": "sb2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Three providers handle about 88% of US business AI use through APIs",
+      "q": "sbq5"
+     }
+    ],
+    "ch": "Evidence of easy switching and steady prices among AI providers."
+   }
   },
   {
    "id": "sb2a",
@@ -120,7 +214,126 @@
     "This reply answers the point that small businesses relying on a few AI and cloud providers are renting their capabilities, and that those providers can raise prices or change terms.",
     "The reply says open models are one way out. Open-weight models can be downloaded and run by anyone, on their own hardware or with a hosting company of their choice. A small business that uses one can switch suppliers, keep its data in house and avoid sudden changes to a single provider's prices or rules. On this view, keeping open models viable gives smaller firms a real alternative and puts pressure on the big providers to keep their terms fair.",
     "This shows that dependence on a few platforms isn't the only option. It doesn't show that open models are a full answer. Running them can take skills and hardware that many small firms lack, so many would still rely on a hosting company, and whether open models keep pace with the best closed ones is still an open question."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "Keep real alternatives open for smaller players.",
+    "a": [
+     {
+      "t": "Small firms can run or host open models"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that open models fall far behind or are too hard to run.",
+    "p": [
+     {
+      "t": "Open models will stay close enough to the best closed ones"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "sbq1",
+   "kind": "facts",
+   "q": "Are more startups being founded by one person?",
+   "level": "unknown",
+   "says": "Unknown: one company's data shows a rise",
+   "basis": "Carta, which runs equity software for startups, reports the share of new US startups with a single founder rose from 23.7% in 2019 to 36.3% in the first half of 2025. Both reports use Carta's own platform data, and neither covers small businesses in general. No independent count is on the map.",
+   "change": "Census or other independent data on solo-founded businesses.",
+   "src": [
+    "carta_solo25",
+    "carta_owner26"
+   ],
+   "moves": {
+    "sb0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sbq2",
+   "kind": "facts",
+   "q": "Is AI the reason more founders start alone?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The authors of Carta's 2025 report say AI lets one person get more done, but the report doesn't measure AI's effect. Solo-led startups were 30% of new startups founded in 2024 (31% in Carta's 2026 report) but got 14.7% of money raised that year in priced rounds, where investors set a price per share.",
+   "change": "Studies linking founders' AI use to starting alone.",
+   "src": [
+    "carta_solo25"
+   ],
+   "moves": {
+    "sb0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sbq3",
+   "kind": "facts",
+   "q": "Did demand for easily automated freelance work fall after ChatGPT?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "A study in Management Science found demand for easily automated writing and coding jobs on online freelance platforms fell sharply after ChatGPT arrived.",
+   "quality": "one peer-reviewed study of online platforms",
+   "change": "Other platform studies finding no drop in automatable work.",
+   "src": [
+    "mgmtsci"
+   ],
+   "indep": [
+    "mgmtsci"
+   ],
+   "moves": {
+    "sb1": "fits",
+    "sb1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sbq4",
+   "kind": "facts",
+   "q": "Are higher-value freelance contracts growing as cheap work shrinks?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Upwork's own research on its platform found high-value contracts did better while cheap, repetitive work shrank. Upwork runs the marketplace, and no independent study on the map checks it.",
+   "change": "Independent platform data on contract values since 2022.",
+   "src": [
+    "upwork"
+   ],
+   "moves": {
+    "sb1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sbq5",
+   "kind": "facts",
+   "q": "Is business use of AI models concentrated in a few providers?",
+   "level": "unknown",
+   "says": "Unknown: one report says about 88%",
+   "basis": "A World Economic Forum piece reports that three providers handle about 88% of US business use of AI through their APIs. The map has no primary source for the figure.",
+   "change": "Independent market data on which providers businesses use.",
+   "src": [
+    "open_wef"
+   ],
+   "moves": {
+    "sb2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sbq7",
+   "kind": "values",
+   "q": "Is cheaper, more crowded work a gain or a loss for small businesses?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "sb1": "fits",
+    "sb1a": "fits",
+    "sb0": "partly"
+   }
   }
  ]
 }
