@@ -445,7 +445,9 @@ details.anat>summary{padding:7px 12px;font-size:12.5px;letter-spacing:.06em;text
 .ast{display:inline-block;font-size:12px;border-radius:6px;padding:0 6px;margin-left:4px}
 .ast.hit{border:1px solid var(--love);color:var(--love);background:none;cursor:pointer;font:inherit;font-size:12px}
 .ast.open{border:1px dashed var(--hl-high);color:var(--soft)}.ast.shared{border:1px solid var(--hl-high);color:var(--soft)}
-@media(max-width:520px){.apart{grid-template-columns:minmax(0,1fr)}}
+.lv,.qn,.qt{flex-shrink:0}
+.vstrip>summary .vsn{flex-wrap:wrap;gap:4px 10px}.vsi{display:inline-flex;gap:4px;align-items:center}
+@media(max-width:520px){.apart{grid-template-columns:minmax(0,1fr)}.vrow,.vmine .vrow{grid-template-columns:28px minmax(0,1fr)}.vrow>.lv{grid-column:2;grid-row:2;justify-self:start;white-space:normal;text-align:left}.vrow>.qn{grid-column:1;grid-row:1}.vrow>div{grid-column:2;grid-row:1}.vrow details,.vfit{grid-column:2}}
 </style>
 </head>
 <body>
@@ -671,7 +673,7 @@ function usable(){
  return {left,top,right,bottom,w:Math.max(160,tr.clientWidth-left-right),h:Math.max(140,tr.clientHeight-top-bottom)};
 }
 let stripFor=null;
-function renderStrip(t){const v=$("#vstrip"),qs=qsOf(t.root);v.hidden=!qs.length||isPhone();if(stripFor===t)return;stripFor=t;if(!qs.length){v.innerHTML="";return}v.innerHTML=`<summary>Where the evidence points <span class="vsn">${qs.map(q=>`<span class="qn">${qNum(t.root,q)}</span>${lvPill(q)}`).join("")}</span></summary><div class="vrows">${stripRows(t.root)}</div>`;v.open=store.get("vstrip")==="1"}
+function renderStrip(t){const v=$("#vstrip"),qs=qsOf(t.root);v.hidden=!qs.length||isPhone();if(stripFor===t)return;stripFor=t;if(!qs.length){v.innerHTML="";return}v.innerHTML=`<summary>Where the evidence points <span class="vsn">${qs.map(q=>`<span class="vsi"><span class="qn">${qNum(t.root,q)}</span>${lvPill(q)}</span>`).join("")}</span></summary><div class="vrows">${stripRows(t.root)}</div>`;v.open=store.get("vstrip")==="1"}
 $("#vstrip").addEventListener("toggle",()=>{store.set("vstrip",$("#vstrip").open?"1":"0");drawTree()});
 let lastThread=null;
 function drawTree(){
