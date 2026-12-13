@@ -53,7 +53,36 @@
     "This reply answers the question of whether a town should welcome a new data center. It says yes, mainly for the tax revenue: data centers pay large tax bills, which can let a local government cut its tax rate.",
     "Its main example is Loudoun County, Virginia. The county says its data-center tax revenue let it cut its property tax rate from $1.145 to $0.805 per $100 of value between 2016 and 2026. At the state level, Virginia's government cites an estimate by its legislative watchdog that data centers support 74,000 jobs and $9.1 billion of the state's economy.",
     "This shows what a large cluster can do for a local budget. It doesn't show what a single new data center would do for a typical town, since it covers one county. The county's figures are its own, and the state's job figure is an estimate for all of Virginia. The next reply looks at how much of the revenue states give back in tax breaks."
-   ]
+   ],
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Loudoun County's account of its own data-center revenue comes from the county itself."
+    }
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "progress"
+    ],
+    "vx": "Lower property taxes serve residents.",
+    "a": [
+     {
+      "t": "Little of the revenue is given back in tax breaks",
+      "hit": "dc1a"
+     },
+     {
+      "t": "One large cluster's gains carry over to a typical town"
+     }
+    ],
+    "f": [
+     {
+      "t": "Loudoun cut its property tax rate from $1.145 to $0.805",
+      "q": "dcq2"
+     }
+    ],
+    "ch": "Figures showing tax breaks cost more than the revenue they bring."
+   }
   },
   {
    "id": "dc1a",
@@ -75,7 +104,30 @@
     "This reply answers the claim that data centers pay large tax bills, with Loudoun County, Virginia, as the main example. It says states give some of that money back through tax breaks.",
     "Its first figure is from Virginia: the state gave up $1.6 billion in data-center tax exemptions in fiscal 2025, up 118% in a year, as reported by The Register. A Good Jobs First study, described by Bloomberg Government, found at least 10 states each losing more than $100 million a year to such breaks, over $3 billion in total. And Loudoun County itself expects its data-center revenue to level off within 5 to 10 years.",
     "This shows that a county's gain and a state's cost can both be true at once, and that the gain may stop growing. It doesn't show that the breaks cost more than the revenue and jobs they bring in, since the sources report a county's revenue and states' tax losses without netting the two against each other."
-   ]
+   ],
+   "q": "dcq2",
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Count what taxpayers give up, not only what they get.",
+    "a": [
+     {
+      "t": "State tax breaks offset much of the local gain"
+     }
+    ],
+    "f": [
+     {
+      "t": "Virginia gave up $1.6 billion in data-center exemptions in fiscal 2025",
+      "q": "dcq2"
+     },
+     {
+      "t": "Loudoun expects data-center revenue to level off in 5 to 10 years"
+     }
+    ],
+    "ch": "A study showing the breaks pay for themselves."
+   }
   },
   {
    "id": "dc2",
@@ -94,7 +146,31 @@
     "This reply answers the question of whether a town should welcome a new data center. It says the jobs case is weak: a large data center adds few jobs.",
     "Its evidence is a 2026 Brookings study of about 1,500 US data centers. In a typical case, a county's first large data center added roughly 100 to 200 jobs, and local wages didn't rise. Home prices in those counties rose 2% to 5%.",
     "This shows a data center isn't a large direct source of jobs. It doesn't settle whether a town should accept one, because jobs are only part of the case: the trade-off is tax revenue against land, power, water and tax breaks. The next reply points to growth in related tech jobs that the same study found over a decade."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "A project should bring good jobs to the people nearby.",
+    "a": [
+     {
+      "t": "Direct job counts are a fair test of local benefit",
+      "hit": "dc2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A first large data center adds roughly 100 to 200 jobs",
+      "q": "dcq3"
+     },
+     {
+      "t": "Home prices rose 2% to 5% in those counties",
+      "q": "dcq3"
+     }
+    ],
+    "ch": "Studies finding large job or wage gains."
+   }
   },
   {
    "id": "dc2a",
@@ -114,7 +190,104 @@
     "This reply answers the finding that a county's first large data center adds roughly 100 to 200 jobs in a typical case, with no rise in local wages.",
     "It points to a longer-term trend in the same Brookings study of about 1,500 US data centers. Over a decade, data-processing jobs in those counties rose 56%, and telecom jobs 43%. On this view, a data center can draw related work to a county over time, beyond the jobs inside the building.",
     "This shows some growth in related jobs over a decade. It doesn't show how many jobs that is in absolute terms, or that the data center caused it. By the study's own numbers, the jobs case remains modest."
-   ]
+   ],
+   "q": "dcq3",
+   "an": {
+    "v": [
+     "progress",
+     "livelihood"
+    ],
+    "vx": "Look at long-run growth, not only the building's staff.",
+    "a": [
+     {
+      "t": "The data center caused the related job growth"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data-processing jobs rose 56% and telecom jobs 43% over a decade",
+      "q": "dcq3"
+     }
+    ],
+    "ch": "Evidence the related growth happened without the data center."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "dcq1",
+   "kind": "facts",
+   "q": "Has public opinion turned against local data centers?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In Change Research polls of US registered voters, support for a data center in the voter's own area fell from 51% in March 2025 to about 25% in April 2026, and opposition rose from 26% to about 65%. Data Center Watch, a project of the firm 10a Labs, tracks actions rather than opinion; it counted at least 75 projects worth about $130 billion blocked or delayed by local opposition in the first quarter of 2026, a record for its tracking.",
+   "quality": "one polling series and one project tracker",
+   "change": "Other polls finding most residents support local data centers.",
+   "src": [
+    "changeres_dc26",
+    "nbc_dcwatch_q1"
+   ],
+   "indep": [
+    "changeres_dc26",
+    "nbc_dcwatch_q1"
+   ],
+   "moves": {
+    "dc0": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "dcq2",
+   "kind": "facts",
+   "q": "Do states' data-center tax breaks outweigh the revenue they bring?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Virginia gave up $1.6 billion in data-center tax exemptions in fiscal 2025, and a Good Jobs First study found at least 10 states each losing over $100 million a year. Loudoun County says its data-center revenue let it cut its property tax rate from $1.145 to $0.805 per $100. No source on the map nets the two against each other.",
+   "change": "A study netting tax breaks against revenue and jobs.",
+   "src": [
+    "register_va",
+    "gjf_bgov",
+    "loudoun_dc"
+   ],
+   "moves": {
+    "dc1": "partly",
+    "dc1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "dcq3",
+   "kind": "facts",
+   "q": "Does a large data center bring many local jobs?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "A 2026 Brookings study of about 1,500 US data centers found a county's first large one added roughly 100 to 200 jobs in a typical case, with no rise in local wages; home prices rose 2% to 5%. Over a decade, data-processing jobs in those counties rose 56% and telecom jobs 43%, without absolute numbers or a shown cause. Virginia's legislative watchdog estimates data centers support 74,000 jobs statewide, an estimate for the whole state.",
+   "quality": "one large study",
+   "change": "Studies finding large direct or related job gains.",
+   "src": [
+    "brookings_dcjobs"
+   ],
+   "indep": [
+    "brookings_dcjobs"
+   ],
+   "moves": {
+    "dc2": "fits",
+    "dc2a": "partly",
+    "dc1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "dcq4",
+   "kind": "values",
+   "q": "How should a town weigh tax revenue against land, power and water?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "dc0": "fits",
+    "dc1": "partly",
+    "dc2": "partly"
+   }
   }
  ]
 }
