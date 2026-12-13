@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 13, 2026, second v2 run)
+
+Ten more debates have verdicts and anatomies (connect, health, skills, trust, fakes, bias, privacy, surveil, labor, military; see docs/loop-log.md). The gen scripts in `gen/v2_*.py` are the template; small debates take about 4 minutes with review.
+
+1. **Continue v2 on the rest,** largest value first: energy, water, jobs, copy, art, then the 5-node debates (accessibility, agi, capture, conscious, dctown, ethical, hypocrisy, open, privilege, responsible, slowing, smallbiz, tool, tutor). Values-heavy debates (conscious, ethical, tool) may need mostly values questions.
+2. **Recheck ratings against new verdicts:** privacy p1a is strong while pq2 is unknown; fakes d2a still says "most major labs block this" with no source (flagged overstated); surveil sv2 is strong with a solid best reply. Also bias b0's body ("maker" and OpenAI's 2024 model) against the preprint, and privacy p0/p1a body wording.
+3. **Fill the unknowns with studies where they exist:** AI vs human hiring screeners (bias bq6), how personal chats are vs searches (privacy pq4), AI data-work pay vs local jobs (labor lq3), independent evaluations of live facial recognition (surveil svq3).
+
 ### Start here (Dec 13, 2026, approach v2)
 
 The owner approved approach v2 (`docs/approach-v2.md`): factual questions get evidence verdicts, values questions stay balanced, moves get an anatomy. Schema, checks, page and the first debate (psychosis) are live (artifact version 214). The plan says to pause after the first harms debate for the owner's look; if the owner is happy, continue:
