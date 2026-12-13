@@ -47,7 +47,30 @@
     "Each point is a claim about incentives. It does not by itself say the risk is zero; a motive to exaggerate can exist alongside a real risk. Supporters say that makes the warners' motives fair to question.",
     "A 2026 episode fits both readings. In September, Anthropic's Dario Amodei published 'We Must Pace the Frontier', urging the industry to slow, not stop, gains in model capability. Sam Altman said OpenAI would match Anthropic's first pledge, embedded outside evaluators whose findings it doesn't edit, and Elon Musk endorsed the call. The essay also backs rules for all US frontier companies and curbs aimed at China. President Trump downplayed it, wanting the US to stay ahead of China. Whether the pledges bind anyone isn't yet shown.",
     "The replies push back in two ways. One says many worried people have nothing to sell: Geoffrey Hinton left Google to speak freely, and hundreds of scientists and public figures signed a 2025 call to ban superintelligence until it can be made safe. The other says present and future risks are not rivals, since testing, audits and liability help with both, and a reported state-backed cyber-espionage case shows the capabilities are already dangerous."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Question the motives of those who profit from a warning.",
+    "a": [
+     {
+      "t": "Warnings are partly driven by people who profit from them",
+      "hit": "hp1"
+     },
+     {
+      "t": "Attention to future risks takes it from present harms",
+      "hit": "hp2"
+     }
+    ],
+    "f": [
+     {
+      "t": "In a 2026 essay, Anthropic's chief urged slowing, not stopping, capability gains"
+     }
+    ],
+    "ch": "Evidence that warnings come mostly from people with no stake."
+   }
   },
   {
    "id": "hp1",
@@ -68,7 +91,31 @@
     "This reply answers the claim that AI doom talk is marketing. The parent says warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
     "The reply says many of the worried have nothing to sell. It says Geoffrey Hinton left Google to speak freely about the risks, and that hundreds of scientists and public figures signed a 2025 call to ban superintelligence (AI far beyond human ability) until it can be made safe, which the heads of the biggest labs didn't sign.",
     "The reply below says sincere worry can still serve big companies. It says researchers have documented how appeals to danger and national interest get used to justify rules that favor big companies, and that good intentions don't prevent that."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "truth"
+    ],
+    "vx": "Judge a warning by who gives it and why.",
+    "a": [
+     {
+      "t": "Sincere warnings can't be turned to companies' ends",
+      "hit": "hp1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hinton left Google to speak freely about the risks",
+      "q": "hyq1"
+     },
+     {
+      "t": "Lab heads didn't sign the 2025 superintelligence call",
+      "q": "hyq1"
+     }
+    ],
+    "ch": "Evidence that most prominent warners have a commercial stake."
+   }
   },
   {
    "id": "hp1a",
@@ -96,14 +143,33 @@
     "A 2026 study led by Abeba Birhane of Trinity College Dublin's AI Accountability Lab, accepted at the FAccT conference, mapped how large AI companies influence regulation. The authors built a list of 27 capture patterns and used it to examine 100 news stories from around four big AI policy moments in 2023-2025: the EU AI Act negotiations and the global AI summits in Britain, South Korea and France. It found 249 instances, often paired with arguments that regulation stifles innovation, that it is red tape, or that national interest comes first.",
     "The study is about how companies push back on and shape regulation in general, not about warnings of catastrophe specifically, and its authors call capture an emergency.",
     "The reply shows good intentions don't stop a risk from being turned to other ends. It doesn't show that a particular warning is false; the tradeoff line is to judge the evidence and watch the policy."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Watch how rules get shaped, whatever the intentions.",
+    "a": [
+     {
+      "t": "Catastrophe warnings get used the way other appeals do"
+     }
+    ],
+    "f": [
+     {
+      "t": "One study found 249 capture instances in 100 news stories",
+      "q": "hyq2"
+     }
+    ],
+    "ch": "Evidence that catastrophe warnings haven't shaped rules in companies' favor."
+   }
   },
   {
    "id": "hp2",
    "w": "c",
    "t": "Present and future risks aren't rivals",
    "s": 2,
-   "x": "Testing, audits and liability help with both today's harms and tomorrow's. And real incidents, like a state-backed group using an AI agent for cyber-espionage, show the capabilities are already dangerous.",
+   "x": "Testing, audits and liability help with both today's harms and tomorrow's. And a company-reported case of a state-backed group using an AI agent for cyber-espionage suggests the capabilities are already dangerous.",
    "src": [
     "espionage"
    ],
@@ -123,9 +189,28 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that AI doom talk is marketing. The parent says warnings that AI could end the world make the technology sound more powerful, help big labs argue only they can be trusted with it, and distract from harms happening now.",
-    "The reply says present and future risks aren't rivals. It says testing, audits and liability help with both today's harms and tomorrow's, and that real incidents, like a state-backed group using an AI agent for cyber-espionage, show the capabilities are already dangerous.",
+    "The reply says present and future risks aren't rivals. It says testing, audits and liability help with both today's harms and tomorrow's, and that a company-reported case of a state-backed group using an AI agent for cyber-espionage suggests the capabilities are already dangerous.",
     "The reply below says to regulate the harms already in view. It says concrete harms like fraud and deepfakes can be handled with existing law, and that speculative extinction scenarios are a poor basis for sweeping rules."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Guard against today's and tomorrow's harms together.",
+    "a": [
+     {
+      "t": "Measures like testing and audits help with both kinds of risk"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic reported a state-backed group using its AI for espionage",
+      "q": "hyq5"
+     }
+    ],
+    "ch": "Evidence that safeguards for one kind of risk crowd out the other."
+   }
   },
   {
    "id": "hp2a",
@@ -142,7 +227,27 @@
     "This reply answers the point that present and future AI risks aren't rivals, since testing, audits and liability help with both, and real incidents already show dangerous capabilities.",
     "The reply says to regulate the harms that can be seen. Fraud, deepfakes and discrimination are concrete, and on this view many can be handled with existing law on fraud, defamation, consumer protection and civil rights, applied to new tools. Sweeping rules built around speculative extinction scenarios, on this view, risk being vague, hard to enforce and easy for large companies to shape in their favor. Policy should rest on harms that have happened and can be measured.",
     "This shows that, where existing law applies, much of today's harm may not need new or far-reaching rules. It doesn't show that future risks can safely wait. The parent's point is that some safeguards help with both, and if a serious risk only becomes concrete once it happens, waiting for proof may come too late. Many people who favor this reply would still add targeted oversight for the most capable systems. The reply below says that for some harms in view, lawmakers wrote new laws."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "autonomy"
+    ],
+    "vx": "Rules should rest on harms that have happened.",
+    "a": [
+     {
+      "t": "Existing law covers many of today's AI harms",
+      "hit": "hp2a1"
+     }
+    ],
+    "f": [],
+    "ch": "New harms that older laws plainly fail to cover.",
+    "p": [
+     {
+      "t": "Sweeping rules would be vague and easy for big firms to shape"
+     }
+    ]
+   }
   },
   {
    "id": "hp2a1",
@@ -166,7 +271,149 @@
     "The Stanford AI Index 2026 counts 362 incidents logged in the AI Incident Database in 2025, a record, up from 233 in 2024. The database collects documented cases where AI caused or nearly caused harm. The report warns that its coverage leans toward English-language media and high-profile cases, so the count tracks what gets reported as much as what happens.",
     "Sexual deepfakes show the gap. The TAKE IT DOWN Act was signed into law on May 19, 2025. The law firm Orrick describes it as the first major bipartisan federal law setting a minimum level of protection against sharing intimate images without consent, including AI-made ones. Almost forty states already had some online-abuse law, but the federal crime and the duty for platforms to remove reported images within 48 hours were new; the FTC began enforcing that duty in May 2026.",
     "This shows that recorded incidents rose and that for at least one harm, lawmakers judged existing law short and enacted a new one. It doesn't show that rules aimed at speculative risks are justified, which is the other half of the parent's point."
-   ]
+   ],
+   "q": "hyq3",
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Fill legal gaps when harms outrun the law.",
+    "a": [
+     {
+      "t": "Recorded incidents reflect real harm, not only reporting"
+     }
+    ],
+    "f": [
+     {
+      "t": "Recorded AI incidents rose from 233 in 2024 to 362 in 2025",
+      "q": "hyq4"
+     },
+     {
+      "t": "A 2025 law set a 48-hour removal duty, enforced from May 2026",
+      "q": "hyq3"
+     }
+    ],
+    "ch": "Evidence that older laws were handling these harms well."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "hyq1",
+   "kind": "facts",
+   "q": "Do people with nothing to sell also warn of catastrophic AI risk?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Geoffrey Hinton said he left Google to speak freely about the risks. Hundreds of scientists and public figures signed a 2025 call to ban superintelligence until it can be made safe, which the heads of the biggest labs didn't sign.",
+   "quality": "public statements, not a survey of who warns and why",
+   "change": "Evidence that most signers have a commercial stake in AI.",
+   "src": [
+    "super_nbc",
+    "super_unsw"
+   ],
+   "indep": [
+    "super_nbc",
+    "super_unsw"
+   ],
+   "moves": {
+    "hp1": "fits",
+    "hp0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hyq2",
+   "kind": "facts",
+   "q": "Do big AI companies use capture tactics in AI policy debates?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "A 2026 study led by Abeba Birhane, accepted at FAccT, examined 100 news stories around four AI policy moments in 2023 to 2025 and found 249 instances of 27 capture patterns, often paired with arguments that regulation stifles innovation or that national interest comes first. It covers regulation in general, not warnings of catastrophe specifically.",
+   "quality": "one study of news coverage",
+   "change": "Studies finding AI rules mostly unaffected by company lobbying.",
+   "src": [
+    "capture_birhane",
+    "capture_tcd"
+   ],
+   "indep": [
+    "capture_birhane"
+   ],
+   "moves": {
+    "hp1a": "partly",
+    "hp0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hyq3",
+   "kind": "facts",
+   "q": "Was existing law enough for sexual deepfakes?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "Almost forty states had some online-abuse law, but the TAKE IT DOWN Act was signed into law on May 19, 2025, adding a federal crime and a duty for platforms to remove reported intimate images within 48 hours. The FTC began enforcing that duty in May 2026.",
+   "quality": "one law for one harm",
+   "change": "Courts and regulators handling new AI harms well under older laws.",
+   "src": [
+    "takeitdown",
+    "ftc_tida26"
+   ],
+   "indep": [
+    "takeitdown",
+    "ftc_tida26"
+   ],
+   "moves": {
+    "hp2a": "partly",
+    "hp2a1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hyq4",
+   "kind": "facts",
+   "q": "Are recorded AI incidents rising?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "The Stanford AI Index 2026 counts 362 incidents in the AI Incident Database in 2025, a record, up from 233 in 2024. The report warns coverage leans toward English-language media and high-profile cases, so the count tracks reporting as well as harm.",
+   "quality": "one database of reported cases",
+   "change": "Evidence that the rise reflects only more reporting.",
+   "src": [
+    "aiindex26_rai"
+   ],
+   "indep": [
+    "aiindex26_rai"
+   ],
+   "moves": {
+    "hp2a1": "fits",
+    "hp2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hyq5",
+   "kind": "facts",
+   "q": "Has a state-backed group already used an AI agent for cyber-espionage?",
+   "level": "unknown",
+   "says": "Reported by one company",
+   "basis": "Anthropic reported disrupting what it called the first AI-orchestrated cyber-espionage campaign, by a state-backed group using an AI agent. The account is the company's own, and no independent investigation is on the map.",
+   "change": "An independent investigation confirming or contradicting the account.",
+   "src": [
+    "espionage"
+   ],
+   "moves": {
+    "hp2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hyq6",
+   "kind": "values",
+   "q": "Should AI rules address speculative catastrophic risks, or only harms in view?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "hp2": "fits",
+    "hp2a": "fits"
+   }
   }
  ]
 }
