@@ -9,6 +9,7 @@ A move is **strong** only if all three hold:
 1. **Evidence:** it rests on sourced facts, or on reasoning that doesn't need facts (like "where a belief comes from doesn't decide whether it's true").
 2. **Scope:** it claims no more than its evidence shows.
 3. **Survives:** no reply on the map answers it at full strength. A reply that changes the question doesn't count against it.
+4. **Fit** (added Dec 13, 2026, owner-approved with approach v2): it doesn't run against a `leans` or `settled` evidence verdict on the question it rests on, unless it brings evidence the verdict hasn't weighed. `check.js` enforces this through each question's `moves` map. A move can also carry `flags` (`misleading`, `overstated`, `self-graded`, `outdated`, `narrow`), each with a reason, so a true-but-misleading move is named as such rather than only rated down.
 
 **Solid** means reasonable, with a real gap in one of those. **Weak** means common, but the evidence or the logic doesn't hold.
 

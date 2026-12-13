@@ -44,7 +44,8 @@ Add an optional `"by"` to a move to say which camp usually makes it, for example
 - **Sourced:** any figure or event needs a source, and figures carry their date.
 - **Rated honestly:** 3 means it holds up well against the best reply. 2 means it's reasonable but has real gaps. 1 means it's common but weak.
 - **Reasoning-only strong moves:** a strong move whose strength comes from logic that needs no facts (for example "where a belief comes from doesn't decide whether it's true") can set `lg: true` and skip the source. Its `why` must say that it is reasoning. Any move that makes a factual claim needs a source.
-- **Fair endings:** a branch ends where the other side has no strong reply left, not where the writer stopped. If one side keeps getting the last word, add a `balance` note to the debate explaining why.
+- **Fair endings:** a branch ends where the other side has no strong reply left, not where the writer stopped. On a values question, if one side keeps getting the last word, add a `balance` note explaining why. On a factual question, the last word goes where the evidence goes: link the end point to its verdict with `q` (see `docs/approach-v2.md`).
+- **Weigh, don't balance:** factual questions get an evidence verdict (`qs` on the debate), even when it favors one side. Values questions get none. Every verdict says what would change it, and the same standard applies to every side and every company.
 - **Plain language:** no jargon without a short explanation.
 
 ## Adding or signing off a perspective

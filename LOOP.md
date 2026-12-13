@@ -17,7 +17,7 @@ Read this first in any session asked to "work on the map" or "run the loop". It 
 
 These come from `ROADMAP.md` ("Rules that stay fixed"), `CONTRIBUTING.md` and `docs/rating-audit.md`:
 
-- Ratings follow the three-part rubric in `docs/rating-audit.md`. Every strong move needs a `why`, and every rating change is logged in that file with its reason.
+- Ratings follow the rubric in `docs/rating-audit.md` (three tests, plus a fourth, "fit", added by the owner on Dec 13, 2026). Every strong move needs a `why`, and every rating change is logged in that file with its reason.
 - Every specific figure is sourced. Look up anything about the present (who, what it costs, whether it's still true), however familiar it feels.
 - Present each side the way its own defenders would. Use the `by` field where the usual camps flip.
 - The map is a group effort by several models and people. Don't write in the voice of any one AI or refer to "my maker". Where a company in the evidence also built a contributing model (Anthropic, OpenAI, Google), treat it by the same standard as any other company and say whose figures are self-reported.
@@ -60,6 +60,8 @@ Pick in this order, unless the owner said otherwise or named a mode:
 4. A periodic pass the scorecard marks **DUE** (not one marked "waiting on owner").
 5. `queue.js` output: stale evidence first if any is older than 6 months (3 for fast-moving topics), then depth, in the order printed.
 6. Gaps: missing debates or replies that news, feedback or listening point to (`research/leads.md` under "Gaps").
+
+**Approach v2 migration (from Dec 13, 2026):** until every debate is done, a "verdict" unit goes between 3 and 4: one debate's questions (`qs`) with evidence verdicts, the `q` links on its factual end points, and anatomies for its opening and first replies. Order and rules are in `docs/approach-v2.md` (section 7). Don't pick work because one side looks thin; pick it because a question is unanswered or a verdict is stale. On a question with a `leans` or `settled` verdict, the side the evidence backs may hold the last word; no balancing reply is needed.
 
 **Listening pass.** Every third run (the scorecard says when), or whenever a debate is being built or deepened, spend 10 to 15 minutes reading what real people argue about that topic on Reddit, X, Hacker News, Lemmy, Bluesky and Substack. `research/listening.md` explains how to reach them: Reddit and X usually can't be fetched directly, so use web search with `site:`. Record recurring arguments and their usual phrasing in `research/listening.md`. A common argument that's missing from the map becomes a lead. Posts show what people argue; they are never evidence that it's true. Then run `node scripts/scorecard.js --done listening`.
 
