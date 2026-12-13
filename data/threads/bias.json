@@ -42,7 +42,31 @@
     "Hiring has much of the evidence. A 2024 University of Washington study had AI models rank resumes carrying names associated with different races and genders, and found they favored names associated with white people and with men. In May 2026, Stanford researchers reported an early large-scale look at hiring algorithms in practice, based on one vendor's recommendations across many employers; they found substantial racial disparities, with significant adverse impact on Black and Asian applicants, and warned that as one vendor comes to dominate screening in an industry, candidates may be more likely to be shut out everywhere.",
     "The picture isn't fixed. A 2026 preprint auditing 14 language models found the direction of bias depended on the model's age, maker and size: in OpenAI's models, a small tilt toward white candidates in 2023 became a small tilt toward Black candidates in 2024 and none in 2026.",
     "The opening shows biased outcomes from AI hiring tools are documented. It doesn't show they are worse than the human decisions they replace, which the replies below take up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "People shouldn't lose chances because of the group they belong to.",
+    "a": [
+     {
+      "t": "Bias in training data carries into decisions",
+      "hit": "b2"
+     },
+     {
+      "t": "Bias at scale is worse than scattered human bias",
+      "hit": "b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "One vendor's screening showed adverse impact on Black and Asian applicants",
+      "q": "bq1"
+     }
+    ],
+    "ch": "Real-world audits showing AI screening is fairer than the people it replaces."
+   }
   },
   {
    "id": "b1",
@@ -61,7 +85,34 @@
     "This reply answers the claim that AI bakes in discrimination, since models trained on human data repeat human bias in hiring, lending and policing.",
     "The reply says humans are biased too, a point it makes on its own rather than from this research, and that AI can be audited. A model can be run on thousands of test cases and its patterns measured, which no one can do with a hiring manager's gut. The research the parent relies on shows this at work. University of Washington researchers ran three language models through more than three million comparisons of over 550 real resumes against job listings, varying 120 first names associated with white and Black men and women. The models favored white-associated names 85% of the time and Black-associated names 9% of the time. On this view, that kind of test is exactly what makes AI's bias possible to find and, in principle, to fix.",
     "This shows that bias in AI systems can be measured at scale. It doesn't show that it gets fixed: the same study found the bias, not a cure, and the reply below says such audits are rarely required."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Bias in AI should be measured so it can be corrected.",
+    "a": [
+     {
+      "t": "Audits will actually be run",
+      "hit": "b1a"
+     },
+     {
+      "t": "Human screeners are at least as biased"
+     }
+    ],
+    "f": [
+     {
+      "t": "Models favored white-associated names 85% of the time in a 2024 test",
+      "q": "bq1"
+     },
+     {
+      "t": "No study on the map compares AI and human screening directly",
+      "q": "bq6"
+     }
+    ],
+    "ch": "Evidence that audited AI stays as biased as unaudited AI."
+   }
   },
   {
    "id": "b1a",
@@ -88,7 +139,29 @@
     "This reply answers the claim that humans are biased too, and AI can be audited. The parent says you can test a model on thousands of cases and measure what it does, and that you can't audit a hiring manager's gut.",
     "The reply says it could be audited, but mostly isn't. It says that apart from one New York City law, there's no requirement for independent audits of hiring AI, and that in one study people given an AI's recommendations copied its biases.",
     "The reply below says to require audits. It says the fix is rules, without giving up a tool that could end up fairer than people."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Fairness has to be checked, not just possible.",
+    "a": [
+     {
+      "t": "Without rules, companies won't audit"
+     }
+    ],
+    "f": [
+     {
+      "t": "In December 2025 the state Comptroller called the city's enforcement ineffective",
+      "q": "bq3"
+     },
+     {
+      "t": "In one study, people given AI recommendations copied its biases"
+     }
+    ],
+    "ch": "Evidence that voluntary audits are common and acted on."
+   }
   },
   {
    "id": "b1a1",
@@ -117,7 +190,31 @@
     "New York City's Local Law 144 appears to be the only US rule that requires them, and it shows how much the details matter. It has required employers using automated hiring tools to get an independent bias audit each year and post a summary. According to Bloomberg Law, its strict definition of automated decisions let most employers conclude it didn't cover them. In December 2025, the New York State Comptroller's audit of enforcement from July 2023 to June 2025 called the city's system ineffective: the agency had trouble spotting non-compliance, its complaint handling was inadequate, and applicants were often unaware AI was screening them. The agency agreed to most of the recommendations.",
     "Illinois now requires employers to tell candidates when AI is used, without audit rules, and Colorado's requirement has been described as ambiguous.",
     "The reply shows audits are a workable demand. New York's experience suggests audit rules need a broad definition, public results and active enforcement."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Fix a useful tool with rules rather than give it up.",
+    "a": [
+     {
+      "t": "Audit rules can be written and enforced well"
+     }
+    ],
+    "f": [
+     {
+      "t": "Bloomberg Law reported most employers concluded New York City's law didn't cover them",
+      "q": "bq3"
+     }
+    ],
+    "ch": "Evidence that broader, enforced audit rules still fail to reduce bias.",
+    "p": [
+     {
+      "t": "Well-enforced audits will make hiring AI fairer than people"
+     }
+    ]
+   }
   },
   {
    "id": "b2",
@@ -137,7 +234,27 @@
     "A June 2026 preprint by Zhenyu Gao, Wenxi Jiang and Yutong Yan tested 14 language models from eight companies, released between May 2023 and April 2026, on about 24,000 paired postings each. The only 2023 model, OpenAI's GPT-3.5, favored White candidates by about 2 percentage points, the same direction as classic studies of human recruiters. Every model released in 2024 or later showed either no racial gap or a gap favoring Black candidates. In OpenAI's own line, the gap went from 2.1 points for White candidates in 2023 to about zero in a 2026 model. The paper says the pattern is not confined to one company; its sample spans OpenAI, Anthropic, Meta, Google, xAI, DeepSeek, Alibaba and Zhipu.",
     "This shows that the specific bias early studies found has faded in newer models on this test. It doesn't show newer models are neutral: the authors describe a reversal in direction, with gaps favoring Black candidates of up to 3 points and, on gender, favoring women or showing no gap. The paper is not yet peer reviewed. The reply below says models improve on the tests they're trained for, and that bias in a specific use only shows up when that use is checked."
    ],
-   "by": "AI developers and some researchers"
+   "by": "AI developers and some researchers",
+   "an": {
+    "v": [
+     "progress",
+     "fairness"
+    ],
+    "vx": "Judge today's tools on today's evidence.",
+    "a": [
+     {
+      "t": "Resume tests reflect how models behave in real hiring",
+      "hit": "b2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Every model from 2024 on showed no gap or one favoring Black candidates",
+      "q": "bq2"
+     }
+    ],
+    "ch": "Audits of current models in real use finding a gap favoring White applicants."
+   }
   },
   {
    "id": "b2a",
@@ -160,7 +277,140 @@
     "2026 research shows the gap. Stanford researchers studying one hiring vendor's AI screening across many employers found substantial racial disparities, with significant adverse impact on Black and Asian applicants, a result a general benchmark could miss. A study reported by MIT Technology Review in July 2026 put language models in a simulated hiring test where every candidate was equally likely to succeed at every job; the models quickly began steering groups into different jobs based on early outcomes, stereotyping more than the human participants in the original study. Offering a bonus for diverse hiring cut the bias a great deal.",
     "A 2026 audit of 14 language models found hiring bias changed direction between model generations, from favoring White candidates to favoring Black candidates or showing no gap, and may vary with model size within one family. A test result for one model says little about the next.",
     "The reply shows passing benchmarks isn't the same as being fair in real use. It doesn't show newer models aren't fairer; it shows each use needs its own check."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Each use should prove itself fair where it's used.",
+    "a": [
+     {
+      "t": "Benchmarks miss bias that appears in specific settings",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "One vendor's tool showed racial disparities across many employers",
+      "q": "bq1"
+     }
+    ],
+    "ch": "Evidence that benchmark results predict fairness in real deployments."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "bq1",
+   "kind": "facts",
+   "q": "Do AI hiring tools in real use produce racially unequal outcomes?",
+   "level": "leans",
+   "says": "Leans yes, in the cases studied",
+   "basis": "In May 2026, Stanford researchers studying one hiring vendor's recommendations across many employers found substantial racial disparities, with significant adverse impact on Black and Asian applicants. Earlier lab tests, such as a 2024 University of Washington study, found language models favored white-associated names 85% of the time and Black-associated names 9%.",
+   "quality": "one real-world study of one vendor, plus lab tests on older models",
+   "change": "Audits across several vendors finding no adverse impact in real use.",
+   "src": [
+    "hai_hiring_2026",
+    "uw_bias"
+   ],
+   "indep": [
+    "hai_hiring_2026",
+    "uw_bias"
+   ],
+   "moves": {
+    "b0": "fits",
+    "b2": "partly",
+    "b2a": "fits",
+    "b1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bq2",
+   "kind": "facts",
+   "q": "Have newer language models stopped favoring White applicants in resume tests?",
+   "level": "leans",
+   "says": "Leans yes, with some gaps now the other way",
+   "basis": "A June 2026 preprint tested 14 models released from 2023 to 2026: the 2023 model favored White candidates by about 2 points, and every model from 2024 on showed no racial gap or a gap favoring Black candidates, of up to 3 points.",
+   "quality": "one preprint, not yet peer reviewed, on a standard resume test rather than real use",
+   "change": "Other audits of current models finding a gap favoring White applicants.",
+   "src": [
+    "llm_hire_audit26"
+   ],
+   "indep": [
+    "llm_hire_audit26"
+   ],
+   "moves": {
+    "b0": "partly",
+    "b2": "fits",
+    "b2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bq3",
+   "kind": "facts",
+   "q": "Are hiring AI tools required to be independently audited?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "New York City's Local Law 144 appears to be the only US rule requiring independent bias audits, and Bloomberg Law reports most employers concluded it didn't cover them. In December 2025 the New York State Comptroller called the city's enforcement ineffective. Illinois requires notice but no audits.",
+   "quality": "legal reporting and one government audit; voluntary private audits are hard to count",
+   "change": "Evidence that most hiring AI is covered by an audit rule, or audited voluntarily.",
+   "src": [
+    "osc_ll144",
+    "bl_auditlaws",
+    "dla_ll144"
+   ],
+   "indep": [
+    "osc_ll144",
+    "bl_auditlaws"
+   ],
+   "moves": {
+    "b1": "partly",
+    "b1a": "fits",
+    "b1a1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bq6",
+   "kind": "facts",
+   "q": "Are AI hiring tools less biased than the people they replace?",
+   "level": "unknown",
+   "says": "Unknown; no study on the map compares them",
+   "basis": "The studies on the map test AI tools or models on their own. The 2026 resume audit compares its 2023 model's tilt with classic studies of human recruiters, but no study measures the same hiring done both ways.",
+   "change": "Studies comparing outcomes of AI and human screening of the same applicants.",
+   "src": [
+    "llm_hire_audit26"
+   ],
+   "moves": {
+    "b0": "partly",
+    "b1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bq4",
+   "kind": "values",
+   "q": "Should AI be used now and fixed later, or proven fair first?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "b1a1": "fits",
+    "b2a": "fits"
+   }
+  },
+  {
+   "id": "bq5",
+   "kind": "values",
+   "q": "Should AI be judged against perfect fairness or against biased people?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "b0": "partly",
+    "b1": "fits"
+   }
   }
  ]
 }
