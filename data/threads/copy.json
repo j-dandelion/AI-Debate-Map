@@ -40,7 +40,42 @@
     "The claim is that AI models were trained on books, art, articles and code gathered without permission or payment. One measure of how contested this is: the Copyright Alliance counted over 70 infringement lawsuits by copyright owners against AI companies as of its year-end 2025 review, and says the number filed in 2025 more than doubled from about 30 at the end of 2024. The Copyright Alliance is an advocacy group for copyright owners, so its framing and its criticism of some rulings come from one side.",
     "The cases cover many media: authors against several AI companies, record labels against music generators such as Suno and Udio, film studios (Disney, Universal and Warner Bros.) against Midjourney, and news and reference publishers against Perplexity. More than a dozen cases against OpenAI are centralized before one judge in New York. Counts of lawsuits show how many owners object. They don't show who is legally right. The replies lay out what courts have decided so far.",
     "The word 'stolen' is a moral and legal claim. The replies from the other side argue that training on lawfully obtained works has been held to be fair use, that humans also learn from other people's work, and that licensing deals are spreading."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "creativity"
+    ],
+    "vx": "People should be asked and paid before their work is used.",
+    "a": [
+     {
+      "t": "Training without permission is wrongful, whatever courts decide",
+      "hit": "c1b1"
+     },
+     {
+      "t": "A model's learning differs from a person's",
+      "hit": "c2"
+     },
+     {
+      "t": "Licensing deals don't make the earlier taking right",
+      "hit": "c3"
+     },
+     {
+      "t": "The disputed works were needed to build these models",
+      "hit": "c4"
+     }
+    ],
+    "f": [
+     {
+      "t": "Over 70 copyright suits against AI companies by end of 2025 (Copyright Alliance count)"
+     },
+     {
+      "t": "A judge found downloading pirated books wasn't fair use",
+      "q": "cyq2"
+     }
+    ],
+    "ch": "Courts and creators broadly accepting training as fair use."
+   }
   },
   {
    "id": "c1",
@@ -62,7 +97,31 @@
     "In Bartz v. Anthropic, Judge Alsup found in June 2025 that training on lawfully purchased books was fair use, describing the use as 'exceedingly' transformative. A second ruling that month, Kadrey v. Meta, also found the training fair use, but the Copyright Alliance describes that ruling as narrow and resting on the plaintiffs' lack of evidence. (Anthropic, maker of Claude, was the defendant in Bartz.)",
     "The rulings are not uniform. In Thomson Reuters v. Ross, a district court rejected a fair-use defense, and on September 29, 2026 the Third Circuit affirmed, in what law firms describe as the first federal appellate decision on fair use in AI training. Ross's tool was a legal-search product, a different kind of tool from a generative model, and the opinion does not decide whether training a generative model on books or other expressive works is fair use.",
     "So 'courts say training is fair use' is accurate for two district-court rulings on generative models; the one appellate ruling so far went the other way on a non-generative tool, so it is incomplete as a statement of the law. The critic replies cover the pirated-library part of Bartz, which Alsup did not find to be fair use, and the point that one judge's ruling isn't binding precedent."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Follow what courts actually decide.",
+    "a": [
+     {
+      "t": "District rulings show where the law is heading",
+      "hit": "c1b"
+     },
+     {
+      "t": "Lawfully bought copies cover how the data was gathered",
+      "hit": "c1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Bartz: training on bought books was fair use",
+      "q": "cyq1"
+     }
+    ],
+    "ch": "An appeals court ruling against generative training."
+   }
   },
   {
    "id": "c1a",
@@ -91,7 +150,27 @@
     "The reply points to the part of the Bartz case the company lost. Judge Alsup ruled that training on books Anthropic had bought was fair use (the US defense that allows some copying without permission), but that downloading millions of titles from the pirate sites Library Genesis and Pirate Library Mirror was not, and that question could have gone to trial before Anthropic settled.",
     "On July 20, 2026, Judge Araceli Martínez-Olguín gave final approval to a $1.5 billion settlement, about $3,000 for each of more than 480,000 works. Anthropic must destroy the downloaded files and any copies made from them, subject to legal duties to preserve evidence. By Anthropic's own account to the court, neither pirate set went into a model it released commercially.",
     "So for part of what one company collected, 'stolen' is more than a figure of speech: a judge found the downloading wasn't fair use, and the company paid. The move doesn't show the same for other companies' data, or that the pirated books ended up in a released model."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Wrongs should be named for what they are.",
+    "a": [
+     {
+      "t": "The law can't fully catch and price this kind of wrong",
+      "hit": "c1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "$1.5 billion, about $3,000 per book for 480,000+ works",
+      "q": "cyq2"
+     }
+    ],
+    "ch": "Courts finding the downloads lawful."
+   }
   },
   {
    "id": "c1a1",
@@ -111,7 +190,26 @@
     "The reply argues the case shows the law working. Authors sued, a judge found that part of the copying wasn't fair use, and the company paid a sum that lawyers on both sides describe as a US record for copyright.",
     "The payout was large by the law's own yardstick. The court noted that about $3,000 per book is four times the $750 legal minimum for ordinary infringement. The court also cut the lawyers' fees to about 6.8% of the fund, so most of the money goes to authors and publishers.",
     "The move claims that existing copyright law can catch and price this kind of wrong. It doesn't show that creators outside this case will be paid, which the reply below takes up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "The law catching a wrong shows the system works.",
+    "a": [
+     {
+      "t": "This case's outcome will deter others",
+      "hit": "c1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "About $3,000 per book is four times the $750 legal minimum"
+     }
+    ],
+    "ch": "Evidence the law can't price this kind of copying."
+   }
   },
   {
    "id": "c1a1a",
@@ -134,7 +232,31 @@
     "The reply argues that paying after a lawsuit isn't the same as the system working. A settlement isn't a verdict, so it binds no other court or company, and the ruling behind it came from a single trial court.",
     "The deal is also narrow. The release reaches back only to August 25, 2025, and covers Anthropic's earlier acquisition and copying of works on the list. Claims about AI output, and about works not on the list, are left open. Dozens of other cases are still being fought, over news articles, art and music as well as books.",
     "The move claims the settlement doesn't settle the wider question or reach most creators. Its forecast that most creators whose work was scraped will never be paid is a prediction; it depends on cases that haven't been decided."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "care for the vulnerable"
+    ],
+    "vx": "Justice for a few isn't justice for most.",
+    "a": [
+     {
+      "t": "Other companies' cases won't end the same way"
+     }
+    ],
+    "f": [
+     {
+      "t": "The settlement's release covers only listed works",
+      "q": "cyq4"
+     }
+    ],
+    "ch": "Courts or deals paying most creators whose work was used.",
+    "p": [
+     {
+      "t": "Most scraped creators may never be paid"
+     }
+    ]
+   }
   },
   {
    "id": "c1b",
@@ -158,7 +280,29 @@
     "In September 2026 the Third Circuit, the first federal appeals court to rule on AI training, upheld a finding that the legal research company ROSS couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. The court distinguished ROSS's tool because it can't generate original expression, and didn't decide the question for generative AI. Meanwhile the New York Times case against OpenAI and Microsoft, and the artists' case against Stability AI and Midjourney, haven't been decided.",
     "Outputs are a separate question: the Anthropic settlement, for one, left claims about AI output open. Courts outside the US are also deciding. In November 2025 a Munich court ruled that ChatGPT's memorizing of nine German song lyrics, and its reproducing them in answers, infringed copyright, and that Germany's text and data mining exception didn't cover lyrics kept in the model.",
     "The move claims the legal question is open. It doesn't claim any US court has found generative training unlawful; none has so far."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Don't treat an open legal question as settled.",
+    "a": [
+     {
+      "t": "Pending generative cases may go the other way",
+      "hit": "c1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The first appeals ruling, Sept 2026, rejected fair use for ROSS",
+      "q": "cyq1"
+     },
+     {
+      "t": "Outside the US, a Munich court found ChatGPT's memorized lyrics infringed"
+     }
+    ],
+    "ch": "Appeals courts upholding fair use for generative training."
+   }
   },
   {
    "id": "c1b1",
@@ -180,7 +324,26 @@
     "The reply argues that calling training theft gets ahead of the law. In the US, whether a use is fair is decided by courts, and the two judges who have ruled on training generative models sided with the companies on training itself, on the records before them. Chhabria called his own ruling limited and said a stronger market-harm case could have changed the result.",
     "The record so far supports a narrower charge. A judge found that downloading pirated books wasn't fair use, and an appeals court ruled against one AI training use in September 2026, for a legal research tool that doesn't generate text. Neither ruling found that training a generative model on lawfully obtained work is unlawful.",
     "The move claims that, until courts rule against generative training, 'theft' is an accusation and not a finding. It doesn't answer whether training is fair to creators, which is a separate question from what the law permits."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness"
+    ],
+    "vx": "An accusation isn't a finding.",
+    "a": [
+     {
+      "t": "Legal and moral questions can be kept apart"
+     }
+    ],
+    "f": [
+     {
+      "t": "No US court has found generative training on lawful copies unlawful",
+      "q": "cyq1"
+     }
+    ],
+    "ch": "A US court ruling generative training unlawful."
+   }
   },
   {
    "id": "c2",
@@ -203,7 +366,27 @@
     "The analogy is that every artist studied other artists, and that a model, like a person, learns patterns and styles from what it sees instead of storing copies. On this view, being influenced by existing work is how creative fields have always developed, and treating training as copying would make ordinary learning suspect.",
     "The analogy depends on what 'learning' means for a model. The claim that models learn patterns instead of copies is the defender's description; courts have treated the question as part of the fair-use analysis, and the two June 2025 district-court rulings found training on lawfully obtained books transformative, while another court rejected fair use in a different case involving an AI legal-research tool. The rulings turn on specific facts. The analogy itself does not decide them.",
     "The critic's reply is that scale and replacement change things: an artist influenced by many others doesn't compete with all of them at once, for free and on demand in each one's own style, and fair-use law itself weighs harm to the original's market."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "progress"
+    ],
+    "vx": "Learning from others is how creativity works.",
+    "a": [
+     {
+      "t": "Model training works like human learning",
+      "hit": "c2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Two 2025 district rulings found training transformative",
+      "q": "cyq1"
+     }
+    ],
+    "ch": "Evidence that models memorize and reproduce specific works."
+   }
   },
   {
    "id": "c2a",
@@ -233,7 +416,26 @@
     "This reply answers the defense that humans learn from other people's work too: every artist studied other artists, and models learn patterns rather than copies. It accepts the comparison up to a point and says the difference is scale.",
     "An artist influenced by 50 others doesn't compete with all 50 at once. A model trained on their work can be prompted to imitate any one of them, for free and on demand. That matters legally as well as morally. US fair-use law weighs, among other factors, the harm a new use does to the market for the original, and the reply cites a January 2026 review by the law firm Cleary Gottlieb of the open questions in US generative AI copyright litigation.",
     "This shows a real way that a model differs from a human learner, and why the difference could matter in court. It doesn't show how courts will weigh it, or how much any given artist's market has actually shrunk."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Creators shouldn't be undercut by tools built from their work.",
+    "a": [
+     {
+      "t": "Market harm to a style counts like harm to a work",
+      "hit": "c2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Fair-use law weighs harm to the original's market"
+     }
+    ],
+    "ch": "Evidence that artists' markets haven't shrunk."
+   }
   },
   {
    "id": "c2a1",
@@ -251,7 +453,25 @@
     "This reply answers the point that a model, unlike a human artist, can compete with all its sources at once, for free and on demand, and that fair-use law weighs harm to the original's market.",
     "The reply says competition isn't copying. Copyright protects specific works, such as a particular drawing or article. On this view, it doesn't protect a style, a genre or a way of working. Imitating a style is how genres form, and human artists have always competed with the people who influenced them. A cheaper source of similar work can hurt an artist's income without infringing anything. On this view, the market harm that fair use asks about is harm from copies of the work itself, not from new work in the same style.",
     "This shows that, under current law, imitating a style is generally not infringement. It doesn't settle whether that line still fits a tool that can mass-produce a living artist's style on request. Courts and lawmakers may yet draw new lines."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "autonomy"
+    ],
+    "vx": "Styles belong to everyone.",
+    "a": [
+     {
+      "t": "Current copyright lines fit mass-produced imitation"
+     }
+    ],
+    "f": [
+     {
+      "t": "Copyright protects specific works, not styles"
+     }
+    ],
+    "ch": "Courts or lawmakers extending protection to style imitation."
+   }
   },
   {
    "id": "c3",
@@ -277,7 +497,27 @@
     "The claim is that licensing is becoming the normal way to resolve these disputes. The Copyright Alliance's 2025 review lists, among others: a settlement and license agreements between Universal Music Group and Udio (October 29), a settlement between Warner Music Group and Udio (November 19), and a settlement between Warner Music Group and Suno in November, after which Suno plans a new licensed model in 2026. It also reports that Perplexity partnered with Getty Images.",
     "The largest settlement in the sources is Bartz v. Anthropic: $1.5 billion, about $3,000 for each of 482,460 books downloaded from shadow libraries (per the Copyright Alliance), announced in September 2025 and given final approval on July 20, 2026 by Judge Araceli Martínez-Olguín (per The Next Web). It resolved only the claims about pirated copies, leaving the training question untouched.",
     "Two cautions. Deals show what parties will pay to settle, which can reflect litigation risk as much as a sense of what the law requires. And, as the critic's reply puts it, the deals go to big rights-holders rather than individual creators."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "fairness"
+    ],
+    "vx": "Contracts are a fair way to settle who gets paid.",
+    "a": [
+     {
+      "t": "Deals show terms both sides accept as fair",
+      "hit": "c3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Bartz settlement: about $3,000 each for 482,460 books",
+      "q": "cyq2"
+     }
+    ],
+    "ch": "Deals collapsing or courts rejecting the licensing model."
+   }
   },
   {
    "id": "c3a",
@@ -298,7 +538,26 @@
     "The reply says the deals go mostly to large rights-holders. A record label, a stock-image agency or a big publisher can negotiate with an AI company and get paid. An independent illustrator or blogger whose work was scraped is not a party to these deals. The reply adds that opting out after training has happened isn't consent: the work has already been used. On this view, licensing settles terms between big companies while leaving most individual creators where they were.",
     "There is a partial counterexample in the parent's own evidence. The Bartz v. Anthropic settlement was a court settlement rather than a negotiated license, and paid about $3,000 for each of 482,460 pirated books, though it resolved only claims about pirated copies, not the training question.",
     "This shows that the spread of licensing deals doesn't yet answer, for most creators, the argument that they should have been asked first. It doesn't show that licensing can't reach individuals, through shared licensing schemes or group settlements, and whether it will is still open."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "autonomy"
+    ],
+    "vx": "Consent should come before use, for everyone.",
+    "a": [
+     {
+      "t": "Individual creators can't get into these deals"
+     }
+    ],
+    "f": [
+     {
+      "t": "Deals named are with labels, publishers and stock-image sites",
+      "q": "cyq4"
+     }
+    ],
+    "ch": "Licensing schemes that pay individual creators."
+   }
   },
   {
    "id": "c4",
@@ -318,7 +577,27 @@
     "The evidence is the Common Pile v0.1, an 8 TB collection of openly licensed text drawn from 30 sources, described in an arXiv paper. The authors trained two 7-billion-parameter models on it, Comma v0.1-1T (1 trillion tokens) and Comma v0.1-2T (2 trillion tokens), and report that both reach competitive performance with models trained on unlicensed text under similar computing budgets, naming Llama 1 and 2 7B as examples.",
     "The inference drawn is that the disputed works matter less to what such models can do than critics assume. Two cautions follow from the paper's own framing: the comparison models are older, 7-billion-parameter ones, so the result doesn't show that the largest current models could be built the same way, and 'competitive' is the authors' description, which the abstract doesn't quantify. The abstract also presents earlier openly licensed datasets as too small or low quality, so the work is as much a demonstration of what careful collection can do as a claim about necessity.",
     "The critic's reply is that if openly licensed text is enough for decent models, taking disputed works was a choice rather than a necessity, citing the pirated-library downloads in Bartz v. Anthropic and the later purchase and scanning of print books."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Judge a charge by what it actually changed.",
+    "a": [
+     {
+      "t": "Small-model results say something about large ones",
+      "hit": "c4b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Openly licensed 7B models were, per their authors, competitive with older ones",
+      "q": "cyq3"
+     }
+    ],
+    "ch": "Evidence that disputed data was essential at scale."
+   }
   },
   {
    "id": "c4a",
@@ -340,7 +619,30 @@
     "This reply answers the point that if openly licensed text is enough to build decent models, taking disputed works was a choice rather than a necessity. It says the evidence shows openly licensed text is enough to match older models, not today's best ones, so the case that the disputed works weren't needed is weaker than it looks.",
     "The Common Pile v0.1 paper (2025) trained two 7-billion-parameter models only on public-domain and openly licensed text. Its authors report that they matched models from 2023 and 2024 trained with a similar amount of computing, such as Meta's Llama 1 and 2 at the same size. For the current best, the authors point to Qwen3, trained on 18 to 36 times more data, and say recent models tend to outperform theirs. An earlier attempt, the SILO models of 2023, trained only on a smaller collection of low-risk text and did significantly worse.",
     "This shows that matching today's leading models on openly licensed text alone hasn't been demonstrated. It doesn't show that the disputed works were necessary either, since the evidence covers only 7-billion-parameter models. And even if they were useful, that wouldn't settle whether taking them from pirate sites was lawful, which is a separate question."
-   ]
+   ],
+   "q": "cyq3",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Compare against today's models, not yesterday's.",
+    "a": [
+     {
+      "t": "Today's best models were trained on far more data than open text offers"
+     }
+    ],
+    "f": [
+     {
+      "t": "The authors say Qwen3 trained on 18 to 36 times more data",
+      "q": "cyq3"
+     },
+     {
+      "t": "SILO models on low-risk text did significantly worse",
+      "q": "cyq3"
+     }
+    ],
+    "ch": "An openly licensed model matching current leaders."
+   }
   },
   {
    "id": "c4b",
@@ -362,7 +664,139 @@
     "This reply answers the finding that models trained only on public-domain and openly licensed text were competitive with older models trained on unlicensed text.",
     "It turns that finding around. If openly licensed text is enough to build decent models, it says, then taking disputed works was a choice, not a necessity. Its example is Anthropic, which downloaded millions of books from pirate sites and agreed to pay $1.5 billion to settle claims over roughly 482,000 of them; a judge approved the settlement in July 2026. The court's ruling also notes that the company later bought and scanned print books, so lawful sources were available to it.",
     "This shows that at least one major developer used pirated copies when lawful options existed. It doesn't show that the openly licensed models match today's leading ones, since the study compared them with older models."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Choosing a wrong when a right option exists is worse.",
+    "a": [
+     {
+      "t": "Lawful sources were practical at the needed scale",
+      "hit": "c4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic later bought and scanned print books"
+     }
+    ],
+    "ch": "Evidence that lawful sources couldn't supply enough data."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "cyq1",
+   "kind": "facts",
+   "q": "Have US courts held that training generative models on lawfully obtained works is fair use?",
+   "level": "leans",
+   "says": "Leans yes, in two district courts so far",
+   "basis": "In Bartz v. Anthropic (June 2025), Judge Alsup ruled training on books the company had bought was fair use because it was transformative; Kadrey v. Meta also found training fair use, in a ruling the Copyright Alliance calls narrow. The only appellate ruling, the Third Circuit in September 2026, rejected fair use for a legal-research tool that doesn't generate text, and didn't decide the generative question. The biggest generative cases, including NYT v. OpenAI, are undecided.",
+   "quality": "two trial-court rulings; no appellate ruling on generative models",
+   "change": "An appeals court ruling that generative training isn't fair use.",
+   "src": [
+    "bartz_order",
+    "lawsuits",
+    "ballard_ross",
+    "cleary"
+   ],
+   "indep": [
+    "bartz_order",
+    "ballard_ross",
+    "cleary"
+   ],
+   "moves": {
+    "c1": "fits",
+    "c1b": "partly",
+    "c1b1": "fits",
+    "c0": "partly",
+    "c2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cyq2",
+   "kind": "facts",
+   "q": "Was downloading pirated books for an AI library fair use?",
+   "level": "leans",
+   "says": "Leans no, in the one ruling",
+   "basis": "In Bartz v. Anthropic, Judge Alsup found that downloading millions of books from pirate sites was not fair use. Anthropic settled for $1.5 billion, about $3,000 for each of more than 480,000 works, approved in July 2026. A settlement isn't a verdict and binds no one else.",
+   "quality": "one trial-court ruling and a settlement",
+   "change": "An appeals court finding such copying fair use.",
+   "src": [
+    "bartz",
+    "bartz_order",
+    "jurist",
+    "bartz_ag"
+   ],
+   "indep": [
+    "bartz_order",
+    "jurist"
+   ],
+   "moves": {
+    "c1a": "fits",
+    "c4b": "partly",
+    "c1a1": "fits",
+    "c0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cyq3",
+   "kind": "facts",
+   "q": "Can models trained only on openly licensed text match today's best?",
+   "level": "unknown",
+   "says": "Not yet shown either way",
+   "basis": "The Common Pile v0.1 models (7 billion parameters) were, by their authors' account, competitive with budget-matched models from 2023 and 2024 such as Llama 1 and 2, but the authors say recent models like Qwen3, trained on 18 to 36 times more data, tend to do better. The 2023 SILO models, trained on a smaller low-risk collection, did significantly worse.",
+   "change": "A leading-scale model trained only on openly licensed text matching current models.",
+   "src": [
+    "common_pile",
+    "silo"
+   ],
+   "moves": {
+    "c4": "partly",
+    "c4a": "fits",
+    "c4b": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cyq4",
+   "kind": "prediction",
+   "q": "Will most creators whose work was used in training be paid?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Licensing deals so far are with publishers, record labels and stock-image sites; critics say they reach large rights-holders, not individuals. The Bartz settlement covers listed works and pirated copies only. Dozens of other cases remain open.",
+   "change": "Collective licensing or court rulings that reach individual creators.",
+   "src": [
+    "lawsuits",
+    "bartz_ag",
+    "cleary"
+   ],
+   "moves": {
+    "c1a1a": "fits",
+    "c3": "partly",
+    "c3a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cyq5",
+   "kind": "values",
+   "q": "Should creators be asked and paid before their work trains AI?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "c0": "fits",
+    "c2": "fits",
+    "c2a": "fits",
+    "c2a1": "fits",
+    "c3a": "fits",
+    "c1b1": "partly",
+    "c1a1a": "partly"
+   }
   }
  ]
 }
