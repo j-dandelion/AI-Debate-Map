@@ -46,7 +46,31 @@
     "Some studies point that way. In a randomized trial with 120 undergraduates, some were assigned to study with ChatGPT and others with traditional methods, and knowledge was tested by surprise 45 days later; per the paper, AI help may ease early learning yet weaken the effort that lasting learning needs. A January 2026 survey study by Oregon State University researchers linked students' trusting, routine use of generative AI to lower cognitive engagement in their STEM courses, including reflection, the drive to understand and critical thinking.",
     "Other evidence is more mixed. In a 2026 randomized experiment with more than 1,000 students, run by Bocconi University researchers with OpenAI's economic research team, giving students ChatGPT raised the polish and logical coherence of their answers, while a causal-reasoning exercise yielded more unique ideas; the two helped in different ways. OpenAI took part in that study.",
     "The studies suggest routine reliance on AI may carry a learning cost. They don't show that every use does, which the replies below argue about."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "progress"
+    ],
+    "vx": "People should keep the ability to think for themselves.",
+    "a": [
+     {
+      "t": "Skills that aren't practiced fade",
+      "shared": true
+     },
+     {
+      "t": "Writing and problem-solving are skills worth keeping",
+      "hit": "s1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Plain-chatbot students scored 17% lower once AI was removed",
+      "q": "sq1"
+     }
+    ],
+    "ch": "Long-term studies showing heavy AI users think as well without it as others."
+   }
   },
   {
    "id": "s0b",
@@ -68,7 +92,30 @@
    "cx": "Whether the tools people actually use will be built to coach, and whether people will use them that way.",
    "tk": "The trial is strong evidence that design matters. It supports guarded tools in schools, but not the stronger claim that AI will make people sharper.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "sq3",
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Tools can be built to support learning instead of replacing it.",
+    "a": [
+     {
+      "t": "Design decides whether a tool helps or harms learning"
+     },
+     {
+      "t": "Students will use the coaching tools when offered"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hint-only students matched the no-AI group on the later exam",
+      "q": "sq2"
+     }
+    ],
+    "ch": "Evidence that students mostly bypass coaching tools for answer-giving ones."
+   }
   },
   {
    "id": "s1",
@@ -89,6 +136,35 @@
     "On this view, handing off writing or problem-solving is the same kind of trade as handing off arithmetic or navigation.",
     "For calculators, there is research behind the claim. A 2000 University of Tennessee doctoral meta-analysis by Aimee Ellington combined 53 studies of calculators in precollege math classes. When students could use calculators on tests, their basic calculation (\"operational\") and problem-solving skills improved significantly at all grades and ability levels. Problem solving also improved in all grades after calculators were used in teaching. When tested without calculators, paper-and-pencil skills improved for low-ability students and average high school students, and operational skills of average students in grades K-8 and high-ability students were neither helped nor hindered. Calculator users also had better attitudes toward mathematics. The studies cover school mathematics, including problem solving, not writing, and predate generative AI.",
     "One reply below says writing and reasoning are not like arithmetic: writing is how people figure out what they think. Another says heavier GPS use went with worse spatial memory. The first reply cites a small MIT study that measured brain activity (54 participants, a preprint), in which ChatGPT users showed the weakest engagement and the worst recall of what they had written, and the 2026 International AI Safety Report, which notes early evidence that relying on AI weakens critical thinking."
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Handing work to tools frees attention for other things.",
+    "a": [
+     {
+      "t": "Offloading writing is like offloading arithmetic",
+      "hit": "s1a"
+     },
+     {
+      "t": "Calculators and GPS left the skills they replaced intact",
+      "hit": "s1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2000 meta-analysis of 53 studies found calculators improved school math problem solving"
+     }
+    ],
+    "ch": "Evidence that AI offloading costs more than calculators did."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "The cited research covers calculators in school math; the GPS evidence is mixed, as the replies show."
+    }
    ]
   },
   {
@@ -108,6 +184,31 @@
    ],
    "n": [
     "s1b1"
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "A tool that wears down a skill deserves caution.",
+    "a": [
+     {
+      "t": "The GPS finding generalizes beyond one small sample",
+      "hit": "s1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "More GPS use went with a steeper memory decline in 13 retested",
+      "q": "sq4"
+     }
+    ],
+    "ch": "A larger study finding no link between GPS use and spatial memory."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "The 2020 study had 50 drivers, and only 13 were retested three years later, which the move says."
+    }
    ]
   },
   {
@@ -130,7 +231,26 @@
    "cx": "Whether a skill lost to a tool is a real loss, or a fair trade for attention spent elsewhere.",
    "tk": "Both studies find some link; the newer ones show it is uneven and that GPS use goes with more driving among weak navigators. Whether that trade is worth it is a judgment, not a finding.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "Losing a skill you no longer need can be a fair trade.",
+    "a": [
+     {
+      "t": "Driving more is a benefit that offsets weaker navigation"
+     }
+    ],
+    "f": [
+     {
+      "t": "895 older drivers using GPS more did no worse on objective tests",
+      "q": "sq4"
+     }
+    ],
+    "ch": "Long-term studies showing GPS users lose navigation skill they later need."
+   }
   },
   {
    "id": "s1a",
@@ -161,6 +281,34 @@
     "This reply answers the claim that people hand skills to tools like calculators and GPS all the time without getting dumber. It says writing and reasoning are different from arithmetic, because writing is how people work out what they think.",
     "It cites two sources. In a small MIT Media Lab study that measured brain activity, with 54 participants, ChatGPT users showed the weakest engagement and the worst recall of what they had written. The study was released as a preprint in June 2025, before peer review. The 2026 International AI Safety Report, as covered by heise, also notes early evidence that relying on AI weakens critical thinking and encourages automation bias, the habit of trusting AI output without checking it.",
     "This shows a reason for concern that offloading writing may cost more than offloading arithmetic. It doesn't show lasting harm: the MIT study is small and was not peer-reviewed when released, and the safety report calls the evidence early. The next reply points out that, in the same study, people who wrote on their own first and then used AI to revise showed strong engagement."
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "autonomy"
+    ],
+    "vx": "Working out what you think is part of thinking.",
+    "a": [
+     {
+      "t": "Writing is how people figure out what they think"
+     },
+     {
+      "t": "The harm is the same however people use AI",
+      "hit": "s1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "ChatGPT users showed the weakest engagement in a 54-person preprint"
+     }
+    ],
+    "ch": "Larger studies showing no lasting effect of AI writing help on recall or reasoning."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "Its main study had 54 participants and was a preprint, which the move says."
+    }
    ]
   },
   {
@@ -182,6 +330,31 @@
     "The reply says it depends how you use it. In the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement, so the reply recommends using AI as support and advises against using it as a substitute.",
     "The evidence here is limited, and the authors themselves called their results preliminary in June 2025. The MIT work is a preprint: 54 people took part in the first three sessions, and only 18 returned for the fourth, where groups swapped conditions and the write-first comparison was made. A revised version went up in December 2025, with no journal publication listed. That same month, four researchers posted a comment pointing to the small sample, whether the analyses can be reproduced, the EEG (brain-recording) analysis, and inconsistent reporting, and said some results could be read more conservatively.",
     "The reply below says that in practice many students use AI as a substitute. It says students hand in AI-written work, teachers can't reliably tell, and grades become a weaker signal of what students know."
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "progress"
+    ],
+    "vx": "How people use a tool matters more than whether they use it.",
+    "a": [
+     {
+      "t": "People will write first and use AI to revise",
+      "hit": "s2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Write-first participants showed strong engagement in the same study"
+     }
+    ],
+    "ch": "Evidence that write-first use doesn't protect recall or reasoning."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "The write-first comparison rests on the 18 people who returned for the fourth session."
+    }
    ]
   },
   {
@@ -208,7 +381,33 @@
     "This reply answers the point that it depends how you use AI. The parent says that in the same MIT study, people who wrote on their own first and then used AI to revise showed strong engagement, and it recommends using AI as support and advises against using it as a substitute.",
     "The reply says that in practice some students use it as a substitute. In Pew Research Center's survey of 1,458 US teens, fielded in September and October 2025 and published in February 2026, 54% said they had used chatbots to get help with schoolwork, and one in ten said they do all or most of their schoolwork with chatbots' help. Most teens also say AI cheating is a regular occurrence at their school: 59% agree, about a third say it happens extremely or very often, 14% say students rarely or never cheat this way, and 15% are unsure. AI detectors can be biased against some writers. A Stanford study found that seven detectors flagged 61% of essays by non-native English speakers as AI-written, while being nearly perfect on essays by US eighth-graders. On this view, grades become a weaker signal of what students know.",
     "This suggests that many teens see AI cheating as routine at their school. It doesn't show how much learning is lost. The survey measures what teens say they do and think happens, and \"help\" with schoolwork can mean anything from checking an answer to writing the whole essay. The reply below says schools need to change how they test: oral exams, in-class writing and projects that use AI openly."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "truth"
+    ],
+    "vx": "Grades should reflect what students actually know.",
+    "a": [
+     {
+      "t": "Teens' reports of cheating reflect real behavior"
+     },
+     {
+      "t": "Current testing can't adapt fast enough",
+      "hit": "s2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "One in ten US teens do all or most schoolwork with chatbot help",
+      "q": "sq3"
+     },
+     {
+      "t": "59% of teens say AI cheating is regular at their school"
+     }
+    ],
+    "ch": "Evidence that AI use for schoolwork is mostly light help."
+   }
   },
   {
    "id": "s2a",
@@ -226,7 +425,25 @@
     "This reply answers the point that some students use AI as a substitute rather than support, hand in AI-written work that teachers can't reliably spot, and so make grades a weaker signal of what they know.",
     "The reply says schools need to change how they test. Oral exams, writing done in class, and projects that use AI openly and ask students to explain their choices all show what a student can do, whatever tools exist at home. On this view, the problem is less the technology than assessments built for a world without it. Take-home essays graded only on the final text are easier to fake, so they could carry less weight.",
     "This shows a practical response that doesn't depend on catching students. It doesn't show it is easy. Oral exams and supervised writing take more teacher time, and larger classes may struggle to use them. The replies below add that teachers already use AI themselves, and that AI detectors can wrongly flag some students."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Assessment should fit the world students live in.",
+    "a": [
+     {
+      "t": "Schools have time and staff for oral and in-class tests"
+     }
+    ],
+    "f": [
+     {
+      "t": "Oral exams and in-class writing take more teacher time"
+     }
+    ],
+    "ch": "Evidence that redesigned tests don't measure learning better."
+   }
   },
   {
    "id": "s2a1",
@@ -250,7 +467,29 @@
     "Teacher use is now widespread. In Walton Family Foundation and Gallup surveys, six in ten public school teachers used AI for their work in 2024-25, and weekly users estimated saving 5.9 hours a week; in the 2025-26 school year, 59% of K-12 educators said they used AI tools. A Gallup survey of 2,069 public K-12 teachers, fielded in February and March 2026, found 18% had received any formal guidance from administrators. At Northeastern in 2025, a student who found ChatGPT output in a professor's notes sought a refund of over $8,000; the university declined.",
     "The student side has shifted, though. In Gallup's Voices of Gen Z survey, reported by Education Week in April 2026, the share of its K-12 students who said their schools had AI rules for schoolwork rose in a year from 51% to nearly three-quarters, and about two-thirds of those students said AI is allowed in class.",
     "The move claims that teachers using AI while restricting students looks like a double standard. It doesn't show the restriction is wrong, and the reply below argues that teachers already know the material while students are there to learn it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Rules should apply to the adults who make them.",
+    "a": [
+     {
+      "t": "Teachers' and students' uses are comparable",
+      "hit": "s2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "59% of K-12 educators used AI in 2025-26"
+     },
+     {
+      "t": "18% of teachers had any formal AI guidance in early 2026"
+     }
+    ],
+    "ch": "Evidence that students accept different rules for teachers."
+   }
   },
   {
    "id": "s2a1a",
@@ -273,7 +512,26 @@
     "Gallup's figures show what teachers use it for. Among K-12 educators, 59% reported AI use during 2025-26, for tasks such as preparing lessons, making materials, assessments, grading, feedback or paperwork, in a 2026 Walton Family Foundation and Gallup survey. In the 2025 survey, 75% of teachers said they never used it to grade.",
     "The line is less clear where AI touches students directly. Grading and feedback are on that list, and in a February-March 2026 survey of 2,069 public-school teachers, 58% reported no guidance on using AI for them.",
     "The reply suggests the two uses can serve different ends. It doesn't settle grading, where AI use reaches students directly."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Learning a skill and using it are different jobs.",
+    "a": [
+     {
+      "t": "Students learn less when AI does the work",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "75% of teachers said they never used AI to grade, in 2025"
+     }
+    ],
+    "ch": "Evidence that teachers' AI use reaches students, as in grading, in ways that matter."
+   }
   },
   {
    "id": "s2a2",
@@ -293,7 +551,172 @@
     "This reply answers the point that schools need to change how they test, with oral exams, in-class writing and projects that use AI openly.",
     "It points to a harm from relying on AI detectors in the meantime. A Stanford study, reported by Stanford's Institute for Human-Centered AI, found that seven AI detectors flagged 61% of essays by non-native English speakers as AI-written, while being nearly perfect on essays by US eighth-graders. The same tools that rarely misjudged one group of students wrongly flagged most of the other group's work. On this view, a detector's score is not safe grounds for accusing a student.",
     "This shows that detectors are an unreliable stopgap that falls hardest on some students. It doesn't argue against changing how work is tested; if anything, it supports the point that testing itself should change."
+   ],
+   "q": "sq5",
+   "an": {
+    "v": [
+     "fairness",
+     "care for the vulnerable"
+    ],
+    "vx": "No student should be accused on an unreliable score.",
+    "a": [
+     {
+      "t": "Schools rely on detector scores to accuse students"
+     }
+    ],
+    "f": [
+     {
+      "t": "Detectors flagged 61% of non-native speakers' essays as AI-written",
+      "q": "sq5"
+     }
+    ],
+    "ch": "Tests of current detectors showing low false-flag rates for all groups."
+   },
+   "flags": [
+    {
+     "f": "outdated",
+     "why": "The study tested detectors available in 2023."
+    }
    ]
   }
- ]
+ ],
+ "qs": [
+  {
+   "id": "sq1",
+   "kind": "facts",
+   "q": "Does practicing with an answer-giving chatbot leave students worse off once it's taken away?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In a randomized trial with nearly 1,000 Turkish high school students, published in PNAS in 2025, those who practiced math with a plain GPT-4 chat scored 17% lower on a later exam without AI than students who used books and notes; most of them used it to get answers. A trial with 120 undergraduates, tested by surprise 45 days later, reported that AI help may ease early learning yet weaken the effort lasting learning needs.",
+   "quality": "one large field trial in one school and subject, plus smaller studies; outcomes are short-term tests",
+   "change": "Trials finding no drop in unaided performance after open chatbot use, in other subjects and schools.",
+   "src": [
+    "bastani_pnas25",
+    "crutch_rct"
+   ],
+   "indep": [
+    "bastani_pnas25"
+   ],
+   "moves": {
+    "s0": "fits",
+    "s0b": "fits",
+    "s1": "partly",
+    "s1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sq2",
+   "kind": "facts",
+   "q": "Do tutors built to give hints instead of answers avoid that loss?",
+   "level": "leans",
+   "says": "Leans yes, but without a gain",
+   "basis": "In the same PNAS trial, students using a hint-only tutor scored the same as the no-AI group on the later exam: the loss was gone, but there was no gain. A two-year trial in Tennessee middle schools found Khan Academy's coaching tutor gave small gains similar to practice without AI, and the typical student messaged it on only a third of practice days.",
+   "quality": "two trials, one a working paper; neither finds the coaching design beats teaching without AI",
+   "change": "Trials finding coaching tutors also cause losses, or clear gains over teaching without AI.",
+   "src": [
+    "bastani_pnas25",
+    "nber_khanmigo26"
+   ],
+   "indep": [
+    "bastani_pnas25",
+    "nber_khanmigo26"
+   ],
+   "moves": {
+    "s0b": "fits",
+    "s1a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sq3",
+   "kind": "prediction",
+   "q": "Will students mostly use AI tools built to coach rather than answer?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "In the Tennessee trial, the typical student messaged the coaching tutor on only a third of practice days. In Pew's 2025 survey, one in ten US teens said they do all or most of their schoolwork with chatbots' help. No study on the map tracks which kinds of tools students choose outside class.",
+   "change": "Data on which AI tools students use for schoolwork, and how.",
+   "src": [
+    "nber_khanmigo26",
+    "pew_teens"
+   ],
+   "moves": {
+    "s0b": "partly",
+    "s2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sq4",
+   "kind": "facts",
+   "q": "Does relying on GPS weaken people's spatial memory?",
+   "level": "contested",
+   "says": "Contested",
+   "basis": "A 2020 Montreal study of 50 drivers linked more GPS use to worse spatial memory, with a steeper decline over three years in the 13 retested. 2024 studies found heavier GPS dependence went with worse scores on an objective navigation test. A 2025 study of 895 older drivers found no difference on objective cognitive tests, and a small 2026 study found a link only for people who navigate by map. All are correlations.",
+   "quality": "small or correlational studies with different measures",
+   "change": "A larger long-term study that measures navigation skill before and after people take up GPS.",
+   "src": [
+    "gps_spatial20",
+    "topete_gps24",
+    "plos_gps25",
+    "cosit_gps26"
+   ],
+   "indep": [
+    "gps_spatial20",
+    "plos_gps25"
+   ],
+   "moves": {
+    "s1": "partly",
+    "s1b": "fits",
+    "s1b1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sq5",
+   "kind": "facts",
+   "q": "Do AI-writing detectors wrongly flag some groups of students?",
+   "level": "leans",
+   "says": "Leans yes, in tests from 2023",
+   "basis": "A Stanford study found seven detectors flagged on average 61% of 91 essays by non-native English speakers as AI-written, while being near-perfect on essays by US eighth-graders; 97% were flagged by at least one detector. The study tested detectors available in 2023.",
+   "quality": "one study with a small essay set, on detectors tested in 2023",
+   "change": "Independent tests of current detectors showing low false-flag rates for non-native writers.",
+   "src": [
+    "detectors"
+   ],
+   "indep": [
+    "detectors"
+   ],
+   "moves": {
+    "s2": "partly",
+    "s2a2": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "sq6",
+   "kind": "values",
+   "q": "Is a skill lost to a tool a real loss, or a fair trade?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "s0": "fits",
+    "s1": "fits",
+    "s1b": "fits",
+    "s1b1": "fits"
+   }
+  },
+  {
+   "id": "sq7",
+   "kind": "values",
+   "q": "Should teachers and students be held to the same rules on AI?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "s2a1": "fits",
+    "s2a1a": "fits"
+   }
+  }
+ ],
+ "balance": "The favorable side has the last word in three branches, while the evidence verdicts above lean toward the worry about answer-giving chatbots, and coaching designs avoided the loss without showing a gain. The detector branch ends on the critics' side and follows its verdict."
 }
