@@ -38,7 +38,31 @@
     "The amounts vary enormously by site. A September 2026 brief from the Pacific Institute, a water research group, put a single facility's daily use anywhere from 270 gallons to 3.9 million; for a typical facility, it said, 74% of the water withdrawn is consumed and no longer available within the basin. Under current water intensity, a 2026 preprint puts new US capacity needs through 2030 at 697 to 1,451 million gallons a day, a range its authors set beside New York City's daily supply.",
     "Power plants add more. Ceres, a sustainability nonprofit, estimated in August 2026 that generating electricity for data centers in seven states drew about 3.4 trillion gallons of freshwater a year; in Arizona, 79% of that generation was in water-stressed areas. Ceres counts withdrawals, the full volume a plant depends on, so this isn't a consumption figure; an Arizona State University estimate of the indirect water actually consumed nationwide is much lower.",
     "The opening shows real local strain in water-stressed areas. It doesn't show data centers are large water users nationally, which the replies below dispute."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "care for the vulnerable"
+    ],
+    "vx": "Communities' water shouldn't be spent without their say.",
+    "a": [
+     {
+      "t": "Data centers use enough water nationally to matter",
+      "hit": "w3"
+     },
+     {
+      "t": "Local checks won't stop harmful projects",
+      "hit": "w2"
+     }
+    ],
+    "f": [
+     {
+      "t": "About a quarter of data centers sit in water-stressed areas",
+      "q": "wq2"
+     }
+    ],
+    "ch": "Evidence that new sites avoid stressed areas or use little water."
+   }
   },
   {
    "id": "w1",
@@ -57,6 +81,30 @@
     "This reply answers the claim that data centers drain water from communities. The parent says cooling uses water, mostly treated drinking water drawn from local public systems, and that about a quarter of data centers sit in areas already under water stress.",
     "The reply says that per prompt, it's about five drops of water. It says Google measured 0.26 mL per typical prompt, and that worldwide, data-center water use is small next to farming or manufacturing.",
     "The reply below says that figure leaves out the power plant's water. It cites researcher Shaolei Ren, who points out that Google counts on-site cooling but not the water used off-site to generate the electricity, which can be a large share, and it adds that global totals also hide strain on particular towns."
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge water use by its real size.",
+    "a": [
+     {
+      "t": "On-site cooling is the whole footprint",
+      "hit": "w1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google measured 0.26 mL per typical prompt"
+     }
+    ],
+    "ch": "Independent figures showing per-prompt water far higher."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The 0.26 mL figure is Google's own measurement of its own product, counting on-site water only."
+    }
    ]
   },
   {
@@ -76,7 +124,27 @@
     "This reply answers the claim that per prompt, it's about five drops of water. The parent says Google measured 0.26 mL per typical prompt, and that worldwide, data-center water use is small next to farming or manufacturing.",
     "The reply says that leaves out the power plant's water. It cites researcher Shaolei Ren, who points out that Google counts on-site cooling but not the water used off-site to generate the electricity, which can be a large share. It adds that global totals also hide strain on particular towns.",
     "The reply below says that makes it a question of where data centers are built. It says national totals are modest next to farming and power plants and the problem is particular sites in the wrong places, and that some newer sites cool with closed loops or recycled water, which uses very little."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "truth"
+    ],
+    "vx": "Count all the water, not the friendliest share.",
+    "a": [
+     {
+      "t": "National totals hide local strain",
+      "hit": "w1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Power-plant water was about 211 billion gallons in 2023, per Berkeley Lab",
+      "q": "wq3"
+     }
+    ],
+    "ch": "Grid data showing power-plant water is small."
+   }
   },
   {
    "id": "w1a1",
@@ -96,7 +164,27 @@
     "This reply answers the point that Google counts on-site cooling water but not the water used off-site to generate the electricity. The parent cites researcher Shaolei Ren, who says the off-site share can be large, and that global totals also hide strain on particular towns.",
     "The reply says it's then a question of where data centers are built. National totals are modest next to farming and power plants, and it says the problem is particular sites in the wrong places, while some newer sites cool with closed loops or recycled water, which uses very little.",
     "The reply below says siting is going badly. It cites a June 2026 Guardian analysis finding that about two-thirds of the 809 data centers planned in the US are headed for areas that had drought in the past year, and says host towns' water systems can face costly upgrades and communities often can't get basic water figures before projects are approved."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "accountability"
+    ],
+    "vx": "Fix siting rather than oppose the technology.",
+    "a": [
+     {
+      "t": "Siting can be steered away from dry places",
+      "hit": "w1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "US data centers used about 17 billion gallons on site in 2023",
+      "q": "wq1"
+     }
+    ],
+    "ch": "Evidence that new sites keep going where water is scarce."
+   }
   },
   {
    "id": "w1a1a",
@@ -122,7 +210,26 @@
     "A Guardian analysis in June 2026, using project data from Cleanview and the federal drought monitoring system, found that 517 of 809 planned US data centers, about two-thirds, are in places that had drought conditions over the past year; a similar share of existing data centers already sit in drought-hit areas. Lower land costs and tax incentives were cited as reasons big tech firms gravitate to dry, thinly populated areas. At the time, more than 60% of the lower 48 states was in some level of drought, the widest extent in the modern record.",
     "Communities also struggle to learn what they're signing up for. The Pacific Institute noted in September 2026 that basic information about data centers is limited, and a 2026 paper on public water systems warned that meeting data centers' peak demand can strain host towns' infrastructure.",
     "Planned projects aren't guaranteed to be built, and some newer sites recirculate much of their cooling water. The reply shows the industry is heading where water is scarce; it doesn't show each project will strain local supply."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "fairness"
+    ],
+    "vx": "Towns deserve facts before projects are approved.",
+    "a": [
+     {
+      "t": "Planned projects will mostly be built as planned"
+     }
+    ],
+    "f": [
+     {
+      "t": "517 of 809 planned US data centers sit in recent drought areas",
+      "q": "wq2"
+     }
+    ],
+    "ch": "Evidence that rules are steering projects away from dry places."
+   }
   },
   {
    "id": "w2",
@@ -141,7 +248,26 @@
     "This reply answers the claim that data centers drain water from communities. The parent says cooling uses water, mostly treated drinking water drawn from local public systems, and that about a quarter of data centers sit in areas already under water stress.",
     "The reply says communities push back, so the system works. It says local opposition can stop a harmful drain before it happens, and that in the first three months of 2026 local opposition blocked or delayed 75 major US data-center projects worth about $130 billion.",
     "The reply below says pushback after plans are filed is a late check and offers no protection. It says each of those 75 projects had to be fought one at a time, by local opponents, and that a system that depends on communities blocking projects one by one is not the same as one that protects them in advance."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "progress"
+    ],
+    "vx": "Local democracy can stop harmful projects.",
+    "a": [
+     {
+      "t": "Local opposition is enough to protect communities",
+      "hit": "w2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Local opposition blocked or delayed 75 projects in early 2026"
+     }
+    ],
+    "ch": "Harmful projects going ahead despite local opposition."
+   }
   },
   {
    "id": "w2a",
@@ -161,7 +287,26 @@
     "The reply says that kind of pushback comes late and protects few people in advance. Each of those projects had to be fought separately, by local opponents. Places with fewer people able to organize, or less warning, may not get the same result. On this view, a system that relies on communities blocking projects one at a time is different from rules that check water supply before anything is approved, and only the second counts as protection.",
     "The tracker behind the 75-project figure, Data Center Watch, run by the research firm 10a Labs, gives a sense of the effort involved. As TNW reported in June 2026, it counted 833 active local groups opposing data centers by March 2026, up from 396 at the end of 2025, with water use among their concerns. It also found that some opposition starts even before a project is formally filed, which means the check doesn't always come late. Moratorium bills were introduced in 11 states, but none statewide had passed; Maine's was vetoed.",
     "This shows that local opposition is a check that depends on who is paying attention, not a safeguard. It doesn't show that rules made in advance are missing everywhere. The reply below says some states have started moving water checks to before approval, so how far this gap remains depends on where a project is built."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "care for the vulnerable"
+    ],
+    "vx": "Protection shouldn't depend on who can organize.",
+    "a": [
+     {
+      "t": "Places with less capacity to organize lose out",
+      "hit": "w2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "833 local groups opposed data centers by March 2026"
+     }
+    ],
+    "ch": "Evidence that all communities get advance water checks."
+   }
   },
   {
    "id": "w2a1",
@@ -181,7 +326,27 @@
    "cx": "Whether community pushback shows the system works or shows it doesn't.",
    "tk": "Pushback stops some projects, and a few states now check water before approval. Whether those early checks are strong enough is still untested, and a count of blocked projects can't show whether harmful ones still get through.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "wq5",
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Build the check into approval.",
+    "a": [
+     {
+      "t": "New state checks will be strong enough"
+     }
+    ],
+    "f": [
+     {
+      "t": "California bars some approvals until a water assessment is filed",
+      "q": "wq5"
+     }
+    ],
+    "ch": "Projects approved under the new rules still straining water supply."
+   }
   },
   {
    "id": "w3",
@@ -203,7 +368,27 @@
     "This reply answers the claim that data centers drain water from the communities around them. It says that, counted on site, all US data centers together use far less water than golf courses or home lawns.",
     "Its numbers come from three sources. Lawrence Berkeley National Laboratory estimated that US data centers directly consumed about 17 billion gallons of water in 2023. The golf industry's own 2024 survey, released by its superintendents' association, puts US golf course irrigation at about 531 billion gallons a year, or about 1.45 billion a day. A 2021 EPA fact sheet puts residential outdoor use, mainly watering lawns and gardens, at 8 to 9 billion gallons a day.",
     "This shows that national on-site totals are small next to other familiar uses. It doesn't settle the local question, since a single site can strain one town's supply whatever the national total. It also leaves out the water used at power plants to make data centers' electricity, which the same lab put at about 211 billion gallons in 2023. The next reply presses on that gap."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Keep data-center water in proportion.",
+    "a": [
+     {
+      "t": "On-site use is the fair comparison",
+      "hit": "w3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Golf course irrigation is about 531 billion gallons a year",
+      "q": "wq1"
+     }
+    ],
+    "ch": "Totals that include power-plant water rivaling the largest uses."
+   }
   },
   {
    "id": "w3a",
@@ -227,7 +412,26 @@
     "This reply answers the claim that, counted on site, all US data centers use far less water than golf courses or lawns. It says the comparison leaves out three things: water used at power plants, where the water comes from, and how fast data-center use is growing.",
     "On the first, the Lawrence Berkeley National Laboratory put on-site use at about 17 billion gallons in 2023, but the water used at power plants to supply data centers at about 211 billion, roughly twelve times as much. On the second, a 2026 analysis found golf courses got only about 7 to 9% of their irrigation water from municipal supplies between 2005 and 2024. Data centers mostly draw on local public systems. Lawns are often watered from those systems too, so this point bears more on golf than on lawns. On the third, the lab projects on-site use could double or quadruple by 2028 while golf use is falling, and one analysis that counts power-plant water has data centers passing golf courses by about 2028.",
     "This shows that the on-site comparison understates data centers' pull on public supplies and its possible growth. It doesn't show how much of the power-plant water comes from stressed local sources, which varies by grid and region."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "fairness"
+    ],
+    "vx": "Count where water comes from and how fast use grows.",
+    "a": [
+     {
+      "t": "Newer designs won't cut use much",
+      "hit": "w3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Golf got 7 to 9% of its irrigation water from municipal supplies, 2005-2024"
+     }
+    ],
+    "ch": "Evidence that data-center water growth stays slow."
+   }
   },
   {
    "id": "w3a1",
@@ -248,6 +452,32 @@
     "This reply answers the point that comparisons of data centers with golf courses and lawns leave out water used at power plants, local supply and growth. It speaks to water used on site; the reply below takes up the power plants.",
     "The reply says newer cooling designs can cut water use on site. In closed-loop systems the water or other fluid stays sealed in pipes, so nearly all of it is reused, according to Data Center Knowledge. Microsoft says its newest standard sends liquid straight to each chip in a closed loop with no evaporation. It says that on its hottest days it switches to evaporative cooling, where part of the water evaporates, and that the water cycles through the system two to five times before the rest is typically sent to the local wastewater plant. It also says it uses recycled or reclaimed water where available. These are Microsoft's own statements about its own sites.",
     "This shows that high on-site water use is a design choice that can be reduced. It doesn't show that most data centers have made that choice. Data Center Knowledge reports that most still use evaporative cooling and don't reuse their water, largely because of how those systems work, and that sealed systems cost more to build and often use more electricity. The reply below says that extra power has its own water cost at the power plant."
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "the environment"
+    ],
+    "vx": "High water use is a design choice that can change.",
+    "a": [
+     {
+      "t": "Water-saving designs cut total water use, not just on-site use",
+      "hit": "w3a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Most existing data centers use evaporative cooling and rarely reuse water",
+      "q": "wq4"
+     }
+    ],
+    "ch": "Industry data showing little uptake of water-saving designs."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Its design claims are Microsoft's own statements about its own sites, which the move says."
+    }
    ]
   },
   {
@@ -269,7 +499,171 @@
    "cx": "Whether the industry's water use will follow its best new designs or today's average facility.",
    "tk": "Both points hold: newer cooling saves water on site, and the power behind it carries a water cost that depends on the grid. Which matters more varies by location.",
    "kind": "prediction",
-   "n": []
+   "n": [],
+   "q": "wq4",
+   "an": {
+    "v": [
+     "the environment",
+     "truth"
+    ],
+    "vx": "Count the whole footprint, including the power plant.",
+    "a": [
+     {
+      "t": "Saved water on site is offset by power-plant water"
+     }
+    ],
+    "f": [
+     {
+      "t": "Meta's electricity water was about 24 times its direct use",
+      "q": "wq3"
+     }
+    ],
+    "ch": "Evidence that water-saving sites draw power from low-water plants.",
+    "p": [
+     {
+      "t": "Average facilities, not best designs, will set water use"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "wq1",
+   "kind": "facts",
+   "q": "Is US data-center water use small next to other national uses?",
+   "level": "leans",
+   "says": "Leans yes nationally, not always locally",
+   "basis": "Lawrence Berkeley National Laboratory estimated US data centers directly consumed about 17 billion gallons in 2023, plus about 211 billion at power plants. A 2021 EPA fact sheet puts residential outdoor use at 8 to 9 billion gallons a day, and the golf industry's own 2024 survey puts course irrigation at about 531 billion a year. Even with power-plant water, data centers' total of about 228 billion a year is under half the golf figure. A single site can still strain one town's supply.",
+   "quality": "national estimates from a federal lab and EPA, with an industry figure for golf; local strain isn't captured",
+   "change": "National estimates putting data centers' total water use near the largest uses.",
+   "src": [
+    "lbnl_dc",
+    "epa_outdoor",
+    "gcsaa_2024"
+   ],
+   "indep": [
+    "lbnl_dc",
+    "epa_outdoor"
+   ],
+   "moves": {
+    "w1": "partly",
+    "w1a1": "fits",
+    "w3": "fits",
+    "w3a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "wq2",
+   "kind": "facts",
+   "q": "Are many data centers being built in dry or water-stressed areas?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "A June 2026 Guardian analysis found 517 of 809 planned US data centers in places that had drought in the past year, with a similar share of existing ones. WEF reports about a quarter of data centers sit in water-stressed areas. Planned projects aren't all built.",
+   "quality": "one press analysis of planned projects and a global estimate",
+   "change": "Data showing new sites mostly avoid stressed basins or use little water there.",
+   "src": [
+    "toms_hw_drought",
+    "wef"
+   ],
+   "indep": [
+    "toms_hw_drought",
+    "wef"
+   ],
+   "moves": {
+    "w0": "fits",
+    "w1a1": "partly",
+    "w1a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "wq3",
+   "kind": "facts",
+   "q": "Does the water used to make data centers' power exceed what they use on site?",
+   "level": "leans",
+   "says": "Leans yes, depending on the grid",
+   "basis": "Lawrence Berkeley National Laboratory put US data centers' power-plant water at about 211 billion gallons in 2023 against about 17 billion on site. Meta's own 2024 figures put water tied to its electricity at about 24 times its direct use, counted differently. Dry-cooled gas plants use little water.",
+   "quality": "one federal-lab estimate plus a company's figures; depends heavily on plant type",
+   "change": "Grid-level estimates showing power-plant water small next to on-site use.",
+   "src": [
+    "lbnl_dc",
+    "techtarget_shadow_water26"
+   ],
+   "indep": [
+    "lbnl_dc"
+   ],
+   "moves": {
+    "w1": "against",
+    "w1a": "fits",
+    "w3a": "fits",
+    "w3a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "wq4",
+   "kind": "prediction",
+   "q": "Will the industry's water use follow its best new designs?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Some newer sites use closed-loop cooling or recycled water, by company accounts, but most existing data centers use evaporative cooling and rarely reuse water, and sealed systems often use more electricity.",
+   "change": "Industry-wide data showing water use per unit of computing falling fast.",
+   "src": [
+    "dck_reuse",
+    "ms_water"
+   ],
+   "moves": {
+    "w3a1": "partly",
+    "w3a1a": "fits"
+   },
+   "checked": "2026-12",
+   "quality": "company statements and trade-press reporting; no industry-wide data"
+  },
+  {
+   "id": "wq5",
+   "kind": "facts",
+   "q": "Are states adding water checks before data centers are approved?",
+   "level": "leans",
+   "says": "Leans yes, in some states",
+   "basis": "California's September 2026 package bars local approval of certain data-center builds until a water supply assessment is filed and requires water-use reporting. Texas paused permits for a water review, and New York ordered an environmental review covering water.",
+   "quality": "a law firm's summary of enacted laws and orders",
+   "change": "Repeal or courts blocking these rules.",
+   "src": [
+    "cov_ca_dc26"
+   ],
+   "indep": [
+    "cov_ca_dc26"
+   ],
+   "moves": {
+    "w2a1": "fits",
+    "w2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "wq6",
+   "kind": "values",
+   "q": "Is bad siting a reason to oppose AI, or to regulate data centers?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "w1a1": "fits",
+    "w1a1a": "fits"
+   }
+  },
+  {
+   "id": "wq7",
+   "kind": "values",
+   "q": "Is local pushback enough protection, or should rules come first?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "w2": "fits",
+    "w2a": "fits",
+    "w2a1": "fits"
+   }
   }
  ]
 }
