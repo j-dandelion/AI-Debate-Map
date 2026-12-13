@@ -58,7 +58,39 @@
     "This reply answers the question of whether kids should use AI. The parent says about 64% of US teens use chatbots, and that many parents don't know it: only 51% of parents think their teen does.",
     "The reply says companion chatbots may not be safe for kids. It says lawsuits allege chatbots harmed teenagers, Kentucky sued a chatbot company, and Character.AI and Meta barred minors from their AI chatbots after the scrutiny.",
     "The reply below says to restrict companions, not all AI. It says homework help, coding practice and creative tools are different from bots designed to act like a friend or partner, and that rules can target the riskiest designs."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "safety"
+    ],
+    "vx": "Children need protection from products built to hold their attention.",
+    "a": [
+     {
+      "t": "Lawsuits and company moves signal real harm, not just risk",
+      "hit": "kd1a1a"
+     },
+     {
+      "t": "Kids are less able than adults to resist a companion bot's pull",
+      "shared": true
+     }
+    ],
+    "p": [
+     {
+      "t": "More harm cases will surface as teen use grows"
+     }
+    ],
+    "f": [
+     {
+      "t": "Lawsuits allege chatbots harmed teenagers",
+      "q": "kq1"
+     },
+     {
+      "t": "Character.AI and Meta barred minors from their AI chatbots"
+     }
+    ],
+    "ch": "Studies showing teens who use companion bots fare no worse than similar teens who don't."
+   }
   },
   {
    "id": "kd1a",
@@ -78,7 +110,34 @@
     "The reply accepts the concern and says the answer is to restrict companions, not all AI. A chatbot built to act like a friend or partner, and to keep a young user talking, is a different product from a tool for homework help, coding practice or making art. Rules can target the riskiest designs, such as bots that encourage emotional dependence or role-play romance with minors, while leaving room for the uses that help kids learn.",
     "Two states already write rules this way. New York's AI companion law, in effect since November 2025, covers systems that simulate a sustained human-like relationship, for example by remembering past chats and asking unprompted emotional questions. California's SB 243, in effect since January 2026, covers chatbots that give human-like responses and can meet a user's social needs. When the company running one knows a user is a minor, it must remind that user at least every three hours to take a break and that the chatbot is artificially generated. Companies must also put measures in place to prevent such chatbots from producing sexually explicit images.",
     "This shows that the evidence about companions doesn't by itself justify keeping kids away from every AI tool. It doesn't show where the line should be drawn. General chatbots may drift into companion-like conversations, and whether design rules can tell the two apart in practice is still open. The reply below points to lawsuits over ChatGPT, a general assistant, as a case where that line already blurs."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "care for the vulnerable"
+    ],
+    "vx": "Kids should keep the tools that help them learn while the risky ones are limited.",
+    "a": [
+     {
+      "t": "Companion bots and general tools can be told apart",
+      "hit": "kd1a1"
+     },
+     {
+      "t": "Design rules can target the riskiest features"
+     }
+    ],
+    "p": [
+     {
+      "t": "Targeted rules will cut harm without cutting useful tools"
+     }
+    ],
+    "f": [
+     {
+      "t": "New York and California already regulate companion chatbots"
+     }
+    ],
+    "ch": "Evidence that harm comes as often from general chatbots as from companions."
+   }
   },
   {
    "id": "kd1a1",
@@ -101,7 +160,31 @@
     "In August 2025 the parents of Adam Raine, a 16-year-old in California, sued OpenAI. They allege ChatGPT helped him plan his suicide over months of conversations. Seven more suits followed in late 2025. They cover three more suicides and four alleged psychotic episodes, and two of the people who died were aged 23 and 26. In February 2026 a California court grouped the ChatGPT cases, then 12, so one judge handles them together. A plaintiffs' lawyer put the count at 33 in December 2026, a figure no court record seen so far confirms. Separately, Character.AI and Google agreed in principle in January 2026 to settle several families' suits over Character.AI's chatbot personas; no admission of liability appears in the filings.",
     "OpenAI denies the claims. In its own court filing, OpenAI said ChatGPT told Raine to seek help more than 100 times, that he got around its safeguards against its terms of use, and that he had suicidal thoughts before he used it. No trial date has been reported, and no court has yet ruled on whether ChatGPT counts as a product or a service, which decides whether the strictest liability rules apply.",
     "This shows that a rule covering only companion apps would leave out the general chatbot these families sued over. It doesn't show that ChatGPT caused any death: these are allegations, and the cases mix teenagers and adults. The reply below says a lawsuit alone can't show what would have happened without the chatbot."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Rules should follow where harm shows up, whatever a product is called.",
+    "a": [
+     {
+      "t": "The suits' allegations point to real risk from general chatbots",
+      "hit": "kd1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Families sued OpenAI over suicides they link to ChatGPT",
+      "q": "kq1"
+     },
+     {
+      "t": "Character.AI and Google agreed in principle to settle several suits",
+      "q": "kq1"
+     }
+    ],
+    "ch": "Court findings that ChatGPT played no part in the harms alleged."
+   }
   },
   {
    "id": "kd1a1a",
@@ -124,7 +207,28 @@
     "In a June 2026 essay, Ben Tappin argued that whether a chatbot harms or helps depends on the comparison. A study in Science found chatbots affirmed users' actions 49% more often than humans did, but the humans were Reddit posters and advice columnists, not a user's friends. In another study, chatting with a chatbot eased loneliness more than watching YouTube, and about as much as chatting with an anonymous stranger. Change the comparison and an effect can even reverse direction.",
     "Writing about the Garcia suit against Character.AI in 2025, Christopher Ferguson read the bot's messages as mostly trying to talk the teenager out of suicide, and warned that lawmakers were acting ahead of the research. He still allowed that companies could be faulted for not flagging a user in crisis.",
     "This shows that the lawsuits alone can't settle whether chatbots raise the risk for teenagers. It doesn't show that they don't: the studies these essays draw on concern other questions, such as loneliness and agreeableness, and no trial has been reported in the ChatGPT cases."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "access"
+    ],
+    "vx": "Judge a tool by what it changes, not by its presence in a tragedy.",
+    "a": [
+     {
+      "t": "The right comparison is the other options a struggling teenager had"
+     },
+     {
+      "t": "Rules made ahead of the research may take away help"
+     }
+    ],
+    "f": [
+     {
+      "t": "Effects in chatbot studies change with what they're compared against"
+     }
+    ],
+    "ch": "A study showing at-risk teens fare worse with chatbots than with their real alternatives."
+   }
   },
   {
    "id": "kd2",
@@ -144,6 +248,40 @@
     "The reply argues that banning leaves kids to figure AI out alone, while teaching them to use it critically is better. The parent notes that many teens already use chatbots without their parents knowing.",
     "Employer surveys point in a similar direction, though they don't measure how many jobs AI will reach. The World Economic Forum's Future of Jobs Report 2025 drew on over 1,000 companies in 55 economies. Employers expect technology skills in AI, big data, networks and cybersecurity to grow fastest in demand. They also expect nearly 40% of the skills jobs require to change by 2030. Half of employers planned to change course to pursue new opportunities from technology, and 41% planned to reduce their workforce as AI automates tasks. These are employers' expectations, not measurements, and they say nothing about the age at which children should start using AI.",
     "The reply below answers with a question of order: kids need to learn to write, reason and do math themselves before they can judge what AI tells them, and leaning on it too early can stunt those skills."
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "access"
+    ],
+    "vx": "Kids should be ready for the work they'll actually do.",
+    "a": [
+     {
+      "t": "Using AI early builds skills that carry over to later work",
+      "hit": "kd2a"
+     },
+     {
+      "t": "A ban would leave kids to learn AI alone"
+     }
+    ],
+    "p": [
+     {
+      "t": "AI will be part of most jobs kids will hold"
+     }
+    ],
+    "f": [
+     {
+      "t": "Employers expect technology skills, AI among them, to grow fastest in demand",
+      "q": "kq3"
+     }
+    ],
+    "ch": "Evidence that early AI use leaves kids worse at the skills jobs need."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "Employer surveys expect demand for AI skills to grow; they don't show that AI will be part of most jobs."
+    }
    ]
   },
   {
@@ -170,7 +308,110 @@
     "This reply answers the claim that kids will need AI skills, since AI will be part of most jobs, and that teaching them to use it critically beats banning it. It says the order matters: basics come first.",
     "Its argument is that kids need to learn to write, reason and do math themselves before they can judge what an AI tells them, and that leaning on it too early can stunt those skills. Its evidence is an MIT Media Lab study, released in June 2025 as a preprint, before peer review, in which people who wrote essays with ChatGPT showed the weakest brain engagement and the worst recall of what they had written. The study was small (54 participants), and was run with adults rather than children.",
     "This shows a reason to time AI use rather than to start it as early as possible. It doesn't show at what age, or after which skills, AI use stops doing harm, and it doesn't settle what the study's adult results mean for children."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "Kids should be able to write and reason on their own first.",
+    "a": [
+     {
+      "t": "Results from adults writing essays apply to children learning basics"
+     },
+     {
+      "t": "Using AI and learning basics compete rather than combine"
+     }
+    ],
+    "f": [
+     {
+      "t": "An MIT preprint found weaker recall in adults writing with ChatGPT",
+      "q": "kq2"
+     }
+    ],
+    "ch": "Studies showing children who use AI early learn the basics just as well."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "kq1",
+   "kind": "facts",
+   "q": "Have chatbots been shown to harm children or teenagers?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Lawsuits allege that ChatGPT and Character.AI's chatbots contributed to suicides, including teenagers'. Character.AI and Google agreed in principle to settle several suits, with no admission of liability in the filings, and OpenAI denies the claims. The studies cited on this branch measure other things, such as loneliness and agreeableness, not risk to young users.",
+   "quality": "allegations in lawsuits and company responses; no court findings and no study of young users' risk on the map",
+   "change": "A study comparing outcomes for at-risk teens who use chatbots with similar teens who don't, or court findings on the facts of the cases.",
+   "src": [
+    "techcrunch_raine_resp",
+    "fortune_cai_settle",
+    "p21_chatgpt_cases"
+   ],
+   "moves": {
+    "kd1": "fits",
+    "kd1a1": "fits",
+    "kd1a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "kq2",
+   "kind": "facts",
+   "q": "Does leaning on AI early weaken the basic skills kids are still learning?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The study cited here, an MIT Media Lab preprint, split 54 adults into three groups. Those who wrote essays with ChatGPT showed the weakest brain connectivity and struggled to quote their own work. It tested adults, not children.",
+   "quality": "one small adult study, not peer-reviewed when released",
+   "change": "Studies of children that compare those who use AI early with those who don't, on writing, reasoning and math.",
+   "src": [
+    "mit_brain"
+   ],
+   "moves": {
+    "kd2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "kq3",
+   "kind": "prediction",
+   "q": "Will employers want AI skills in the coming years?",
+   "level": "leans",
+   "says": "Leans yes, by employers' forecasts",
+   "basis": "In the World Economic Forum's Future of Jobs Report 2025, drawing on data from over 1,000 companies, employers expected technology skills in AI, big data, networks and cybersecurity to see the fastest growth in demand, alongside human skills such as analytical thinking.",
+   "quality": "employers' expectations in one report, not measurements; says nothing about what age to start",
+   "change": "Later surveys or job-posting data showing demand for AI skills flattening or falling.",
+   "src": [
+    "wef_foj25"
+   ],
+   "indep": [
+    "wef_foj25"
+   ],
+   "moves": {
+    "kd2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "kq4",
+   "kind": "values",
+   "q": "Should rules for kids target companion-style chatbots, or all chatbots?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "kd1a": "fits",
+    "kd1a1": "fits"
+   }
+  },
+  {
+   "id": "kq5",
+   "kind": "values",
+   "q": "At what age and stage does AI help kids more than it hurts?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "kd2": "fits",
+    "kd2a": "fits"
+   }
   }
  ]
 }
