@@ -48,7 +48,31 @@
     "The best-known case came from a 2023 TIME investigation. Workers employed by Sama in Kenya labeled violent and sexual text so OpenAI could build a filter for ChatGPT, for a take-home wage of about $1.32 to $2 an hour depending on seniority and performance; Sama said they could earn $1.46 to $3.74 after taxes and labeled 70 passages a shift, not 250, and OpenAI said the filtering was a necessary step. Four workers said the work left them mentally scarred, and Sama ended the OpenAI work early, in February 2022.",
     "The issue hasn't gone away. Kenyan data workers formed the Data Labelers Association in early 2025; by June 2026 about 1,100 workers had signed up, and it was pressing for a code of conduct covering fair pay, breaks and psychological support. Kenya has no legal framework specific to annotation work. In a separate case, Kenya's employment court ruled in April 2026 in favor of 187 former Facebook moderators in their labor case against Meta and Sama, ordering a Meta executive to face cross-examination; Meta says it wasn't directly responsible for hiring or firing them and that Sama handled employment.",
     "The opening shows harsh conditions in parts of AI's supply chain. It doesn't show how typical they are, which the replies below take up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "human dignity",
+     "accountability"
+    ],
+    "vx": "Companies answer for how their supply chains treat workers.",
+    "a": [
+     {
+      "t": "The documented cases reflect a wider pattern"
+     },
+     {
+      "t": "AI firms can fix conditions they outsource",
+      "hit": "l2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Kenyan workers' take-home pay was about $1.32 to $2 an hour, per TIME",
+      "q": "lq1"
+     }
+    ],
+    "ch": "Broad surveys showing harsh conditions are rare in AI data work."
+   }
   },
   {
    "id": "l1",
@@ -67,6 +91,31 @@
     "This reply answers the claim that labeling and content moderation are outsourced to places like Kenya. The parent says labeling and content moderation are outsourced to places like Kenya, and that a Time investigation found workers screening disturbing material for an OpenAI contractor for under $2 an hour.",
     "The reply says those wages are good locally. It says many young people seek out these jobs because unemployment is high, and that the pay can beat local alternatives.",
     "The reply below says the issue is trauma and protection, rather than pay rates. Workers describe lasting psychological harm, weak mental-health support, sudden layoffs and retaliation for organizing, and it says Kenya has no law regulating data-labeling work and workers have formed unions such as the Data Labelers Association."
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "access"
+    ],
+    "vx": "A job that beats the alternatives is worth having.",
+    "a": [
+     {
+      "t": "Pay is the main thing that matters to workers",
+      "hit": "l1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Many young people seek these jobs because unemployment is high"
+     }
+    ],
+    "ch": "Wage data showing the jobs pay no better than local alternatives."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "No source on the map compares the pay with local alternatives."
+    }
    ]
   },
   {
@@ -94,7 +143,29 @@
     "The workers' own accounts center on that. In TIME's 2023 investigation, four Sama workers who labeled violent and sexual text for OpenAI said the work left them mentally scarred; Sama said it offered individual and group therapy with licensed therapists. 404 Media reported that Michael Geoffrey Asia, now a leader of Kenya's Data Labelers Association, spent eight straight hours a day annotating pornography for an AI company. In April 2026, Sama said more than 1,000 of its workers in Kenya would be laid off after Meta ended its contract, AP reported, and that month a Kenyan court ruled in favor of 187 former Facebook moderators who say they were exposed to traumatic material and unfairly dismissed; Meta says it wasn't directly responsible for hiring or firing them.",
     "Annotation work falls outside any specific Kenyan regulation, and the association is pushing for a code of conduct that includes psychological support for workers exposed to harmful content, as well as equitable pay.",
     "The reply shows the cited complaints center on protection, though workers also want fairer pay. It doesn't show that better protection is out of reach within current pay, or how common the worst conditions are."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "care for the vulnerable"
+    ],
+    "vx": "No pay level makes unprotected trauma acceptable.",
+    "a": [
+     {
+      "t": "Better protection is affordable within the work"
+     }
+    ],
+    "f": [
+     {
+      "t": "Sama said more than 1,000 Kenyan workers would be laid off",
+      "q": "lq1"
+     },
+     {
+      "t": "Kenya has no law specific to data-labeling work"
+     }
+    ],
+    "ch": "Evidence that workers rank pay far above protection."
+   }
   },
   {
    "id": "l2",
@@ -114,7 +185,25 @@
     "The reply says every supply chain has this problem. Low pay is widespread. The International Labour Organization's Employment and Social Trends 2026 report says nearly 300 million workers live in extreme poverty, earning less than $3 a day. It also says 2.1 billion workers were expected to hold informal jobs by 2026, with limited access to social protection, rights at work and job security. On this view, data labeling and moderation are one more case of a familiar pattern, and the fix is the familiar one: pay floors, contract rules and labor standards, rather than anything peculiar to AI.",
     "The reply below agrees and draws a different conclusion: if the problem is everywhere, the consistent position is to demand standards in every supply chain, AI's included.",
     "This shows that low pay for hard work is not unique to AI. It doesn't show that AI's supply chain is no worse than others, or that the problem is less pressing because it is common; the ILO figures are global and say nothing about AI data work in particular."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Fix labor standards everywhere rather than single out one industry.",
+    "a": [
+     {
+      "t": "AI data work is no worse than other low-paid work"
+     }
+    ],
+    "f": [
+     {
+      "t": "Nearly 300 million workers earn under $3 a day, per the ILO"
+     }
+    ],
+    "ch": "Evidence that AI data work is worse than comparable jobs."
+   }
   },
   {
    "id": "l2a",
@@ -134,7 +223,114 @@
     "This reply answers the point that low pay for hard work runs through many global supply chains, so the fix is pay floors and contract rules rather than anything specific to AI.",
     "It agrees, and draws a different conclusion. If the problem is everywhere, the consistent position is to demand standards in every supply chain, AI's included. It adds that paying the workers who train AI systems fairly would cost the companies that build them little. 404 Media has reported on those workers organizing.",
     "This shows that the consistency argument doesn't excuse AI companies. It doesn't show what fair pay would cost them, which the reply asserts without figures. Nor does it show that AI supply chains are worse than others; its case rests on consistency, not on AI being special."
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "A common wrong is still a wrong.",
+    "a": [
+     {
+      "t": "Fair pay would cost AI companies little"
+     }
+    ],
+    "f": [
+     {
+      "t": "Kenyan data workers have organized to press for standards"
+     }
+    ],
+    "ch": "Figures showing fair pay would be costly for AI companies."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "It states that fair pay would cost AI companies little; no figure on the map supports it."
+    }
    ]
+  }
+ ],
+ "qs": [
+  {
+   "id": "lq1",
+   "kind": "facts",
+   "q": "Have some AI data workers faced harmful conditions?",
+   "level": "leans",
+   "says": "Leans yes, in documented cases",
+   "basis": "TIME's 2023 investigation found Kenyan workers labeling violent and sexual text for an OpenAI contractor for about $1.32 to $2 an hour; four said the work left them mentally scarred. In April 2026 Sama said more than 1,000 Kenyan workers would be laid off after Meta ended its contract, and a Kenyan court ruled in favor of 187 former Facebook moderators in their labor case against Meta and Sama, ordering a Meta executive to face cross-examination. Sama disputes parts of these accounts: it says take-home pay was $1.46 to $3.74 after taxes. Meta says it didn't hire or fire the moderators.",
+   "quality": "investigative reporting, court records and worker accounts; cases, not rates",
+   "change": "Evidence that the documented accounts were false.",
+   "src": [
+    "time_sama",
+    "ap_sama_layoffs",
+    "allafrica_meta26",
+    "bhrrc_sama"
+   ],
+   "indep": [
+    "time_sama",
+    "ap_sama_layoffs"
+   ],
+   "moves": {
+    "l0": "fits",
+    "l1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "lq2",
+   "kind": "facts",
+   "q": "How common are harsh conditions in AI data work?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The evidence is a set of cases and one workers' association in Kenya, with about 1,100 workers signed up by June 2026. No source on the map surveys conditions across AI data work as a whole.",
+   "change": "Broad surveys of pay, hours and mental-health support across AI data-work firms and countries.",
+   "src": [
+    "wageindicator_dla26",
+    "fairwork"
+   ],
+   "moves": {
+    "l0": "partly",
+    "l1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "lq3",
+   "kind": "facts",
+   "q": "Does AI data work pay better than workers' local alternatives?",
+   "level": "unknown",
+   "says": "Unknown; no wage comparison on the map",
+   "basis": "The reply on the map says many young people seek these jobs because unemployment is high, but no source on the map compares the pay with local alternatives.",
+   "change": "Wage data comparing AI data work with similar local jobs.",
+   "src": [
+    "kenya"
+   ],
+   "moves": {
+    "l1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "lq4",
+   "kind": "values",
+   "q": "Does pay above local alternatives excuse risky work without protections?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "l1": "fits",
+    "l1a": "fits"
+   }
+  },
+  {
+   "id": "lq5",
+   "kind": "values",
+   "q": "Is a problem shared by many industries a reason to tolerate it in AI?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "l2": "fits",
+    "l2a": "fits"
+   }
   }
  ]
 }
