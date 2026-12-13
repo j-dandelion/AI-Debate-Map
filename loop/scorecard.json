@@ -469,5 +469,43 @@
    "checkWarnings": 0,
    "checkOk": true
   }
+ },
+ {
+  "date": "2026-12-13",
+  "label": "Dec 13 approach v2 run 3 (twelve debates, rechecks)",
+  "agent": "Claude (Anthropic)",
+  "minutes": 60,
+  "units": 14,
+  "reviewerFixes": 120,
+  "rejected": 36,
+  "stopped": null,
+  "metrics": {
+   "debates": 63,
+   "moves": 651,
+   "endPoints": 237,
+   "sources": 745,
+   "openAgainst": 27,
+   "openFor": 20,
+   "openQuestion": 16,
+   "bodies": 651,
+   "firstTwoBodies": 235,
+   "firstTwo": 235,
+   "strongC": 59,
+   "movesC": 320,
+   "strongD": 30,
+   "movesD": 315,
+   "lastWordC": 118,
+   "lastWordD": 119,
+   "stale": 0,
+   "unsourcedStrong": 0,
+   "thinBodies": 0,
+   "linkPairs": 126,
+   "linkPairsTwoWay": 126,
+   "firstPerson": 1,
+   "perspectivesSignedOff": 0,
+   "perspectives": 31,
+   "checkWarnings": 0,
+   "checkOk": true
+  }
  }
 ]

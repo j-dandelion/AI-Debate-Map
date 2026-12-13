@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 13, 2026, third v2 run)
+
+25 debates now have verdicts and anatomies (this run added energy, water, jobs, productivity, safer, tutor, smallbiz, slowing, hype, power, capture, dctown). Rating rechecks done for p1a, sv2, d2a, e6a; accessibility texts fixed. The owner's rule: strong moves under unknown verdicts are rechecked case by case.
+
+1. **Continue v2 on the remaining 38 debates,** factual ones first: copy, art, aiart, wealth, race, bubble, slop, agents, auto, benefits, inevit, abundance, career, agi, open, south, wall. Values-heavy ones (conscious, ethical, tool, faith, noethics, successor, okay, meta) need mostly values questions. Question ids must be unique across the map (kids already uses kq*; power uses pwq*).
+2. **Recheck strong moves against the new verdicts,** case by case: safer sf1a (strong; its mileage comes from Waymo), slowing and hype strong moves, fakes d2a1 (strong on logic; a reviewer asked whether it gets the same standard as d2a), jobs j2a1. Also: the Challenger figures in jobs (j0's 54,836 for all of 2025 vs j4's "about 55,000 in the first 11 months"); power k1's "up to about $700 billion" vs k0's $760 billion; the two JPMorgan periods in power (70% of 2025 gains vs 75% from Nov 2022 to Sep 2025); jobs j1a and j1a2a's "still" no federal AI law (a March 2026 source).
+3. **Fill unknowns with independent studies:** smallbiz sbq1 (solo founders beyond Carta: Census business formation data), sbq5 (who supplies business AI: find the primary source of the 88% figure), productivity prq5 (independent code-review and defect data), hype hyq5 (independent accounts of the AI-orchestrated espionage case), slowing slq4 (a facts question on catastrophe estimates, sourced), plus the earlier list (bias bq6, privacy pq4, labor lq3, surveil svq3). Baslandze et al. (734 US executives, J. Finance Insights, Oct 2026) is a ready second source for productivity prq3.
+
 ### Start here (Dec 13, 2026, second v2 run)
 
 Ten more debates have verdicts and anatomies (connect, health, skills, trust, fakes, bias, privacy, surveil, labor, military; see docs/loop-log.md). The gen scripts in `gen/v2_*.py` are the template; small debates take about 4 minutes with review.
