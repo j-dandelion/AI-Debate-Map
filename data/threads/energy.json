@@ -40,7 +40,31 @@
      "to": "w0",
      "note": "Water use has its own debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "care for the vulnerable"
+    ],
+    "vx": "AI's growth shouldn't come at the climate's and communities' expense.",
+    "a": [
+     {
+      "t": "The build-out adds harm that wouldn't happen otherwise",
+      "hit": "e2"
+     },
+     {
+      "t": "Clean-power deals won't keep pace",
+      "hit": "e4"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data-center electricity use rose 17% in 2025",
+      "q": "eq1"
+     }
+    ],
+    "ch": "Evidence that AI's growth is met with clean power and offset elsewhere."
+   }
   },
   {
    "id": "e1",
@@ -61,6 +85,36 @@
     "This reply answers the claim that AI is bad for the environment. The parent says AI's footprint goes beyond electricity to include rising company emissions, new gas plants, local air pollution and electronic waste, and that data-center electricity use is set to more than double by 2030, with AI the main driver.",
     "The reply says that per use, it's tiny. It says Google measured a typical Gemini text prompt at 0.24 watt-hours of electricity, less than nine seconds of TV, that Google says it cut that 33-fold in a year, and that chatting is a rounding error next to driving or heating your home.",
     "Two replies below respond to it. One says a typical text prompt isn't the whole picture, and says per-prompt figures leave out training and the huge total number of prompts. The other says your personal footprint is the wrong frame, and says the problem is decisions about the industry's build-out, such as new gas plants and strain on the grid."
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Individuals shouldn't feel guilty for small, ordinary uses.",
+    "a": [
+     {
+      "t": "A typical text prompt represents most use",
+      "hit": "e1a"
+     },
+     {
+      "t": "Personal use is the right frame",
+      "hit": "e1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google measured a typical Gemini text prompt at 0.24 Wh",
+      "q": "eq3"
+     }
+    ],
+    "ch": "Independent measurements showing typical use costs far more."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The 0.24 Wh figure and the 33-fold cut are Google's own measurements of its own product."
+    }
    ]
   },
   {
@@ -82,7 +136,27 @@
     "This reply answers the claim that per use, AI is tiny. The parent says Google measured a typical Gemini text prompt at 0.24 watt-hours of electricity, less than nine seconds of TV, that Google says it cut that 33-fold in a year, and that chatting is a rounding error next to driving or heating your home.",
     "The reply says a typical text prompt isn't the whole picture. It says reasoning models, image and video generation and agents running for hours use far more, and that per-prompt figures leave out training and the huge total number of prompts. The International Energy Agency's April 2026 update supports the first point, placing video, reasoning and agent tasks at hundreds to thousands of times a plain text query's energy.",
     "The reply below says the total is still small worldwide. It says data centers will use about 3% of the world's electricity in 2030, that energy per AI task has been falling fast, and that the IEA separately estimates well-documented AI uses could save over 13 exajoules of energy by 2035 if barriers to adoption are overcome."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "truth"
+    ],
+    "vx": "Count the whole footprint, not the friendliest slice.",
+    "a": [
+     {
+      "t": "Heavier tasks are a growing share of use",
+      "hit": "e1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Video, reasoning and agent tasks use hundreds to thousands of times more",
+      "q": "eq3"
+     }
+    ],
+    "ch": "Data showing heavy tasks stay a small share of use."
+   }
   },
   {
    "id": "e1a1",
@@ -101,7 +175,26 @@
     "This reply answers the claim that a typical text prompt isn't the whole picture. The parent says reasoning models, image and video generation and agents running for hours use far more, and that per-prompt figures leave out training and the huge total number of prompts.",
     "The reply says the total is still small worldwide. In its April 2026 update, the International Energy Agency projects data-center electricity use roughly doubling from 485 terawatt-hours in 2025 to 950 in 2030, about 3% of global demand, and says energy per AI task has fallen at least tenfold a year recently. It puts data-center emissions at about 2% of the global electricity sector's by 2035, and estimates that well-documented AI uses could save over 13 exajoules of energy by 2035, about 3% of global final energy consumption, if barriers to adoption are overcome.",
     "The reply below says 'could save' is carrying a lot, because growth is already happening and some of it is being met with onsite gas."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge a footprint by its size and what it can save.",
+    "a": [
+     {
+      "t": "Projected savings will materialize",
+      "hit": "e1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data centers come to about 3% of world electricity in 2030",
+      "q": "eq2"
+     }
+    ],
+    "ch": "Updated projections showing a much larger share or no savings."
+   }
   },
   {
    "id": "e1a1a",
@@ -121,14 +214,33 @@
     "This reply answers the claim that AI's total energy use stays small worldwide and could be outweighed by the savings AI makes possible.",
     "The reply says the savings are conditional while the growth is real. The IEA's April 2026 update counts its savings estimate only if barriers to adoption are overcome. Meanwhile, it reports data-center electricity use rose 17% in 2025, with AI-focused centers up 50%, and expects AI-focused use to triple by 2030. About 15 to 27 gigawatts of onsite gas may power data centers by 2030, mostly in the US, though most still prefer a grid connection, and gas turbine orders rose 70% in 2025.",
     "The reply doesn't dispute that the global share stays small. It argues that a fast-growing addition, some of it powered by onsite gas, is a real cost now, whatever later savings arrive."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "accountability"
+    ],
+    "vx": "Count costs that are happening now before promised savings.",
+    "a": [
+     {
+      "t": "Growth in onsite gas will lock in emissions"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI-focused data-center power use grew 50% in 2025",
+      "q": "eq1"
+     }
+    ],
+    "ch": "Evidence that savings arrive as fast as the growth."
+   }
   },
   {
    "id": "e1b",
    "w": "c",
    "t": "Your personal footprint is the wrong frame",
    "s": 3,
-   "x": "Nobody serious says one prompt is the problem. The problem is decisions about the industry's build-out: new gas plants, strain on the grid, and costs that can land on household power bills.",
+   "x": "The concern is mostly the industry's build-out, not one prompt. The problem is decisions about the industry's build-out: new gas plants, strain on the grid, and costs that can land on household power bills.",
    "src": [
     "ferc",
     "wri"
@@ -146,9 +258,28 @@
    ],
    "body": [
     "This reply answers the claim that per use, it's tiny. The parent says Google measured a typical Gemini text prompt at 0.24 watt-hours of electricity, less than nine seconds of TV, that Google says it cut that 33-fold in a year, and that chatting is a rounding error next to driving or heating your home.",
-    "The reply says your personal footprint is the wrong frame. It says nobody serious says one prompt is the problem, and that the problem is decisions about the industry's build-out: new gas plants, strain on the grid, and costs that can land on household power bills.",
+    "The reply says your personal footprint is the wrong frame. It says the concern is mostly not one prompt but decisions about the industry's build-out: new gas plants, strain on the grid, and costs that can land on household power bills.",
     "The reply below says to fix energy policy and not refuse AI. It says data centers should pay their own grid costs and buy clean power, and that regulators have started: in June 2026 the US Federal Energy Regulatory Commission ordered grid operators to justify or reform their rates for data centers and other very large users."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "fairness"
+    ],
+    "vx": "Judge the industry's choices, not one person's habits.",
+    "a": [
+     {
+      "t": "Build-out costs land on the public",
+      "hit": "e1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "FERC ordered grid operators to justify data-center rates in 2026"
+     }
+    ],
+    "ch": "Evidence that data centers pay their full grid and climate costs."
+   }
   },
   {
    "id": "e1b1",
@@ -175,7 +306,30 @@
     "This reply answers the point that the real environmental problem is the industry's build-out, not anyone's personal use: new gas plants, strain on the grid and costs that can land on household power bills. It accepts that the build-out is the problem and says the fix is energy policy, not refusing AI.",
     "Its proposal is to make data centers pay their own grid costs and buy clean power. It points to a sign that regulators have started: in June 2026 the Federal Energy Regulatory Commission ordered grid operators to justify or reform how they charge data centers and other very large users.",
     "This shows that the costs the critics describe can be addressed through rules. It doesn't show the rules will be strong enough or arrive in time. An order to justify or reform rates is a first step, and the order alone doesn't settle the build-out."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "accountability"
+    ],
+    "vx": "Fix the rules and keep the technology.",
+    "a": [
+     {
+      "t": "Regulators will act strongly and in time"
+     }
+    ],
+    "f": [
+     {
+      "t": "FERC ordered grid operators to justify or reform data-center rates"
+     }
+    ],
+    "ch": "Rules adopted that still leave costs on households and the climate.",
+    "p": [
+     {
+      "t": "Data centers will be made to pay their own grid costs"
+     }
+    ]
+   }
   },
   {
    "id": "e2",
@@ -200,14 +354,34 @@
     "This reply answers the claim that AI is bad for the environment. The parent points to rising company emissions, new gas plants, local air pollution and electronic waste, and to data-center electricity use set to roughly double by 2030.",
     "The reply says AI could help cut emissions elsewhere, offsetting some of its own footprint. It names grid management, the search for new materials and better weather forecasts. The International Energy Agency's April 2026 review gives the idea some numbers. By 2035, well-documented uses could save more than 13 exajoules of energy, about 3% of global final energy use, if barriers to wider uptake are overcome. It also describes AI helping grid operators spot equipment failures and get more out of existing lines. For scale, the same review projects data-center emissions doubling to about 350 million tonnes by 2035, about 2% of global electricity-sector emissions.",
     "This shows that the offset is plausible on paper. It doesn't show that it is happening. The IEA's savings are conditional, and it names a lack of digital skills as the single largest barrier to AI adoption in the energy sector. It also gives no direct comparison between the emissions AI adds and the ones it could avoid."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "the environment"
+    ],
+    "vx": "A tool that can cut emissions elsewhere deserves credit for it.",
+    "a": [
+     {
+      "t": "AI will be used widely for climate work",
+      "hit": "e2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI uses could save over 13 exajoules by 2035, conditionally",
+      "q": "eq7"
+     }
+    ],
+    "ch": "Measured savings far below the IEA's estimate."
+   }
   },
   {
    "id": "e2a",
    "w": "c",
    "t": "That's a promise with no balance sheet behind it",
    "s": 2,
-   "x": "The emissions are certain and happening now. The climate benefits are hoped for and depend on who uses AI for what. Most computing power today goes to chat, code and media instead of climate work.",
+   "x": "The emissions are certain and happening now. The climate benefits are hoped for and depend on who uses AI for what. The reply adds, without a source, that most computing power today goes to chat, code and media instead of climate work.",
    "src": [
     "iea_kq26"
    ],
@@ -220,6 +394,31 @@
     "This reply answers the claim that AI could help cut emissions elsewhere, through grid management, the search for new materials and better weather forecasts, offsetting some of its own footprint.",
     "The reply says that is a promise with no balance sheet behind it. The emissions are already rising; the benefits are hoped for and depend on who uses AI for what. The International Energy Agency's April 2026 review projects data-center emissions doubling to about 350 million tonnes by 2035, still about 2% of global electricity-sector emissions. Its estimate of AI's energy savings, more than 13 exajoules by 2035, holds only if barriers to wider uptake are overcome. It sets no direct comparison between the two. The reply adds, in its own words and without a figure, that most computing power today goes to chat, code and media rather than climate work.",
     "This shows that the offset argument rests on conditional estimates, while the IEA expects data-center emissions to double. It doesn't show the offset won't come, and its claim about where computing goes is unsourced."
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "truth"
+    ],
+    "vx": "Promised benefits don't offset present costs.",
+    "a": [
+     {
+      "t": "Most computing goes to uses other than climate work"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data-center emissions are projected to double by 2035",
+      "q": "eq7"
+     }
+    ],
+    "ch": "Measured savings already exceeding AI's emissions."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "Its claim about where most computing goes has no source, which the move says."
+    }
    ]
   },
   {
@@ -240,7 +439,27 @@
     "The reply says AI is one of many energy uses. Streaming, gaming, crypto, air conditioning and holiday lights all use energy too, so singling out AI needs a reason.",
     "For electricity, global figures give the comparison some support. The International Energy Agency's 2025 Energy and AI report put data centers at about 1.5% of the world's electricity use in 2024, and expected them to account for about a tenth of global demand growth to 2030, less than industrial motors, home and office air conditioning, or electric vehicles. The same report shows where the comparison weakens: in the United States, it expects data centers to account for nearly half of electricity demand growth to 2030, and in advanced economies more than a fifth. So the case for singling out AI is stronger in some countries than worldwide.",
     "The reply below gives a reason: new demand gets extra scrutiny because there's still time to choose how it's built, and the IEA expects data-center use to grow more than four times faster than electricity use in every other sector."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Treat AI's energy use like other uses.",
+    "a": [
+     {
+      "t": "AI's growth is comparable to other new demand",
+      "hit": "e3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data centers were about 1.5% of world electricity in 2024",
+      "q": "eq2"
+     }
+    ],
+    "ch": "Evidence that AI's growth far outpaces other uses where it's built."
+   }
   },
   {
    "id": "e3a",
@@ -260,7 +479,26 @@
     "This reply answers the question of why AI's energy use should be singled out when streaming, gaming, crypto, air conditioning and holiday lights use energy too.",
     "It gives two reasons. The first is timing: new demand deserves extra scrutiny because there is still time to choose how it is built and powered. The second is speed. The International Energy Agency expects data-center use to grow more than four times faster than electricity use in every other sector.",
     "This shows a reason to pay attention to AI's energy use now, while choices about it are still open. It doesn't show that AI's energy use is worse than older uses, and the IEA figure is a forecast."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "accountability"
+    ],
+    "vx": "New demand deserves scrutiny while choices are open.",
+    "a": [
+     {
+      "t": "Scrutiny now can change how it's built"
+     }
+    ],
+    "f": [
+     {
+      "t": "Data-center use is expected to grow over four times faster than other sectors",
+      "q": "eq1"
+     }
+    ],
+    "ch": "Evidence that scrutiny doesn't change siting or power choices."
+   }
   },
   {
    "id": "e4",
@@ -282,6 +520,31 @@
     "This reply answers the claim that AI is bad for the environment. The parent points to rising company emissions, new gas plants, local air pollution and electronic waste, and says data-center electricity use is set to more than double by 2030.",
     "The reply says the Clean Energy Buyers Association reports that tech companies bought record amounts of clean energy in 2024 and 2025. It adds that Google says its Mesa, Arizona data center is powered by 86% clean electricity, a company-reported figure for a single site, and that solar, wind, geothermal, hydro and nuclear deals are being signed to power the build-out.",
     "The reply below says their emissions are still rising. Google reported an 18% rise in 2025 on its own count, which it calls 'ambition-based', and Microsoft reported a 25% rise in its 2025 fiscal year. All of these are company-reported figures."
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "the environment"
+    ],
+    "vx": "Credit companies that pay for clean power.",
+    "a": [
+     {
+      "t": "Clean-power purchases cut emissions",
+      "hit": "e4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Tech companies bought record clean energy in 2024 and 2025"
+     }
+    ],
+    "ch": "Total emissions at the largest companies keep rising."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Its figures come from Google and a buyers' association, which the move says."
+    }
    ]
   },
   {
@@ -305,7 +568,27 @@
     "This reply answers the claim that big tech is buying record amounts of clean power. It doesn't dispute the purchases. It says the companies' own emissions counts are still going up.",
     "Google reported that its greenhouse gas emissions, on its own 'ambition-based' count, rose 18% in 2025, its largest annual increase. Microsoft reported a 25% rise in its 2025 fiscal year, and says part of that came from pausing its use of some renewable-energy certificates. Google's average share of carbon-free electricity, matched hour by hour, slipped from 66% to 65%, and its sustainability chief wrote that its AI build-out is outpacing the grid's shift to clean power. All of these are the companies' own figures.",
     "This shows that clean-power deals haven't stopped emissions from rising at Google and Microsoft. It doesn't show where the rise comes from: the next reply argues that Google's electricity-related emissions fell, and that most of the increase came from building data centers and making hardware."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "accountability"
+    ],
+    "vx": "Judge companies by emissions, not purchases.",
+    "a": [
+     {
+      "t": "Total emissions are the right measure",
+      "hit": "e4a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google's emissions rose 18% in 2025, by its own count",
+      "q": "eq4"
+     }
+    ],
+    "ch": "Several years of falling total emissions."
+   }
   },
   {
    "id": "e4a1",
@@ -328,6 +611,32 @@
     "This reply answers the claim that tech companies' emissions are still rising despite their clean-power deals. It doesn't deny the rise. It says the breakdown matters: the part tied to electricity is falling, and most of the growth comes from building.",
     "Its evidence is Google's 2026 environmental report, which covers 2025. Google says its electricity-related emissions fell 3% from 2024, even as its electricity use rose 37%. Its supply-chain emissions, from making hardware and building data centers, rose about 25%, and that is where most of the increase came from. Its direct emissions, mostly from backup generators, rose 20%. These are Google's own figures.",
     "This shows the electricity-related figure fell while use grew, though not why: Google's share of carbon-free electricity, matched hour by hour, slipped from 66% to 65%. It doesn't show total emissions will fall, since building and hardware are growing fast. It also covers one company, and Microsoft's figures, cited in the claim above, rose too."
+   ],
+   "q": "eq5",
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "The breakdown shows what's working and what isn't.",
+    "a": [
+     {
+      "t": "Electricity emissions falling means clean power is working"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google says its electricity-related emissions fell 3% as use rose 37%",
+      "q": "eq4"
+     }
+    ],
+    "ch": "Independent checks showing the electricity-related cut came from accounting, not cleaner power."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The breakdown is Google's own report on itself, which the move says."
+    }
    ]
   },
   {
@@ -351,7 +660,26 @@
     "Studies of where the harm comes from are partly consistent with that picture. An MIT study published in November 2026 traced data centers' 2023 electricity use through the grid and the atmosphere, and found the damage followed the regional mix of power plants and the wind, not how close people lived to the buildings. That study doesn't measure backup generators or on-site power, so it speaks only to the grid half of the argument. The American Lung Association names the same two sources, grid power and banks of diesel generators, and calls for clean power and storage in place of diesel backup.",
     "Generators are tested regularly and sometimes run when the grid is strained. A report to Virginia's governor found that the state's data-center generators emitted about 7% of their permitted pollution in 2023. But researchers at the Federation of American Scientists note that clean backup systems as reliable as diesel are still limited in practice.",
     "The move claims the pollution is a power-and-fuel problem that targeted rules can fix. It doesn't show that those rules are in place or how fast the grid will get cleaner; the reply below argues the harm from today's grid is already measurable."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment",
+     "progress"
+    ],
+    "vx": "Aim rules at the source of the pollution.",
+    "a": [
+     {
+      "t": "Cleaner power and generator rules will come in time",
+      "hit": "e5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Virginia's data-center generators emitted about 7% of permitted pollution in 2023"
+     }
+    ],
+    "ch": "Evidence that harm persists after power gets cleaner."
+   }
   },
   {
    "id": "e5a",
@@ -374,7 +702,27 @@
     "The MIT study estimated that extra air pollution from US data centers' electricity in 2023 caused about 650 premature deaths, 513 from fine particles and 137 from smog, or about 5.3% of all deaths linked to US electricity generation. The highest rates per person were in Iowa, Nevada, South Dakota and Kansas. Virginia and Texas, where much of the demand sits, had rates about half those of most Midwestern states.",
     "Projections point higher. A preprint by researchers at Caltech and UC Riverside projects that the public health cost of US data centers could pass $20 billion a year by 2028 (an earlier version of the paper said 2030), and that the burden per household is far heavier in some disadvantaged communities.",
     "The move claims the health costs are real now, uneven and unpriced. It doesn't separate AI from other computing: the MIT figure covers all data-center electricity in 2023."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "fairness"
+    ],
+    "vx": "People harmed now shouldn't wait for future fixes.",
+    "a": [
+     {
+      "t": "The models' estimates are roughly right",
+      "hit": "e5a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "An MIT study estimated about 650 premature deaths from 2023 use",
+      "q": "eq6"
+     }
+    ],
+    "ch": "Other models finding much smaller health costs."
+   }
   },
   {
    "id": "e5a1",
@@ -396,7 +744,26 @@
     "This reply answers the claim that data centers' health costs are real, unevenly spread and mostly unpriced. It says the figures are estimates, and that the fixes their own authors propose are rules, not giving up AI.",
     "The figures cited, from an MIT study and from a Caltech and UC Riverside preprint, come from models. Their results depend on assumptions about how fast data centers grow and how clean the grid becomes. The preprint's authors themselves recommend reporting standards for air pollution from data centers and payments to the hardest-hit communities.",
     "This shows that the harm, as estimated, can be addressed through policy. It doesn't show the estimates are too high, or that the policies will be adopted. Meanwhile, some low-income communities near power plants and backup generators bear a disproportionate share of the estimated harm."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Pay for the harm and keep the technology.",
+    "a": [
+     {
+      "t": "Policies the authors propose will be adopted"
+     }
+    ],
+    "f": [
+     {
+      "t": "The preprint's authors propose reporting rules and payments to communities",
+      "q": "eq6"
+     }
+    ],
+    "ch": "Evidence the estimates are too high, or that fixes fail."
+   }
   },
   {
    "id": "e6",
@@ -420,7 +787,26 @@
     "The reply says AI's electronic waste is small next to the total. One modeling study, covering only large language models, estimates generative AI could add 1.2 to 5 million tonnes of e-waste in total from 2020 to 2030, while the world produced about 62 million tonnes of e-waste in 2022 alone.",
     "A 2026 study gives a narrower figure for AI servers alone. The data scientist Alex de Vries-Gao of VU Amsterdam, using chip-production capacity and assumed server lifespans, modeled AI-server e-waste at 131,000 to 224,800 tonnes a year in 2030, under earlier scenarios; trade press reported it as cutting projections by about 90%. The range is a model, not a count. A September 2026 report by the Basel Action Network argues the figure is far higher, because it counts all AI-driven equipment, not only servers.",
     "The reply below says it could grow hundreds of times over in seven years. That earlier modeling study estimates generative-AI e-waste could rise from about 2,600 tonnes in 2023 to between 400,000 and 2.5 million tonnes a year in 2030, if no waste-reduction steps are taken, and the authors present their numbers as modeled estimates of the potential scale rather than measurements."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Keep AI's waste in proportion to the whole.",
+    "a": [
+     {
+      "t": "Current growth estimates are reasonable",
+      "hit": "e6a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2026 model puts AI-server e-waste near 131,000-225,000 tonnes in 2030",
+      "q": "eq8"
+     }
+    ],
+    "ch": "Measured counts far above these models."
+   }
   },
   {
    "id": "e6a",
@@ -443,7 +829,26 @@
     "The reply says it could grow hundreds of times over in seven years. It says the same study estimates generative-AI e-waste could rise from about 2,600 tonnes in 2023 to between 400,000 and 2.5 million tonnes a year in 2030, if no waste-reduction steps are taken, that fast chip advances make older hardware obsolete quickly, and that the authors present their numbers as modeled estimates of the potential scale rather than measurements.",
     "The Basel Action Network, an environmental advocacy group, reached a higher figure in a September 2026 report, saying earlier work covered only servers and accelerators, about 13% of a data center's electromechanical infrastructure. Counting everything else, it estimates 8.6 to 13.1 million tonnes of AI-driven equipment retired a year by 2030, roughly 40 to 60 times de Vries-Gao's 2026 estimate. An expert quoted by Network World said the report's 2050 figures hinge most on long-run growth and equipment refresh.",
     "The reply below says reuse and recycling could cut a large share of it. That earlier study's authors say keeping data-center equipment in use longer, reusing parts and recycling could cut e-waste by 16% to 86%, depending on how many of these steps are adopted."
-   ]
+   ],
+   "an": {
+    "v": [
+     "the environment"
+    ],
+    "vx": "Fast growth matters even from a small base.",
+    "a": [
+     {
+      "t": "No waste-reduction steps are taken",
+      "hit": "e6a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "One model projects up to 2.5 million tonnes a year in 2030",
+      "q": "eq8"
+     }
+    ],
+    "ch": "Evidence that reuse and recycling are cutting AI hardware waste."
+   }
   },
   {
    "id": "e6a1",
@@ -464,7 +869,249 @@
     "This reply answers the projection that generative AI's electronic waste could grow hundreds of times over by 2030. It doesn't dispute the projection. It points out that the projection assumes nothing is done to reduce the waste.",
     "The same study's authors, as summarized in a 2024 science news release, estimate that keeping data-center equipment in use longer, reusing parts and recycling could cut e-waste by 16% to 86%. The range depends on how many of these steps are adopted.",
     "This shows that the total depends on how many of these steps are taken. It doesn't show those steps will be taken. The estimate comes from a model, not from measured waste."
-   ]
+   ],
+   "q": "eq8",
+   "an": {
+    "v": [
+     "progress",
+     "the environment"
+    ],
+    "vx": "Existing tools can handle the problem if used.",
+    "a": [
+     {
+      "t": "Companies will adopt reuse and recycling"
+     }
+    ],
+    "f": [
+     {
+      "t": "Reuse and recycling could cut e-waste 16% to 86%, a model says",
+      "q": "eq8"
+     }
+    ],
+    "ch": "Evidence that adoption of these steps stays low.",
+    "p": [
+     {
+      "t": "Reuse and recycling will cut a large share of AI e-waste"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "eq1",
+   "kind": "facts",
+   "q": "Is data-center electricity use growing fast?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "The IEA's April 2026 update reports data-center electricity use rose 17% in 2025, with AI-focused centers up 50%, and projects it roughly doubling from 485 TWh in 2025 to about 950 TWh in 2030. It also expects data-center use to grow more than four times faster than electricity use in every other sector.",
+   "quality": "the IEA's measured 2025 growth plus its projections",
+   "change": "IEA or grid data showing growth stalling.",
+   "src": [
+    "iea_kq26"
+   ],
+   "indep": [
+    "iea_kq26"
+   ],
+   "moves": {
+    "e0": "fits",
+    "e1a1a": "fits",
+    "e3a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq2",
+   "kind": "prediction",
+   "q": "Will data centers stay a small share of the world's electricity through 2030?",
+   "level": "leans",
+   "says": "Leans yes worldwide, not in the US",
+   "basis": "The IEA projects data centers at about 3% of global electricity demand in 2030. But it expects them to account for nearly half of US demand growth to 2030, and more than a fifth in advanced economies.",
+   "quality": "IEA projections, which depend on growth and efficiency assumptions",
+   "change": "Later IEA updates projecting a much larger global share.",
+   "src": [
+    "iea_kq26",
+    "iea"
+   ],
+   "indep": [
+    "iea_kq26"
+   ],
+   "moves": {
+    "e1a1": "fits",
+    "e3": "fits",
+    "e3a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq3",
+   "kind": "facts",
+   "q": "Do reasoning, image, video and agent tasks use far more energy than a text prompt?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "The IEA's April 2026 update puts video, reasoning and agent tasks at hundreds to thousands of times a plain text query's energy. Google measured a typical Gemini text prompt at 0.24 Wh, by its own account.",
+   "quality": "IEA estimates and one company's own measurement; few independent per-task measurements",
+   "change": "Independent measurements finding small gaps between task types.",
+   "src": [
+    "iea_kq26",
+    "google"
+   ],
+   "indep": [
+    "iea_kq26"
+   ],
+   "moves": {
+    "e1": "partly",
+    "e1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq4",
+   "kind": "facts",
+   "q": "Are big tech's clean-power purchases cutting its emissions?",
+   "level": "leans",
+   "says": "Leans no, so far",
+   "basis": "By the companies' own counts, Google's emissions rose 18% in 2025 and Microsoft's 25% in its 2025 fiscal year, despite record clean-energy buying. Google says its electricity-related emissions fell 3% while use rose 37%, and that most of the rise came from building and hardware.",
+   "quality": "company-reported figures, repeated by the press and S&P Global",
+   "change": "Several years of falling total emissions at the largest AI companies.",
+   "src": [
+    "axios_google",
+    "axios_ms",
+    "google_env26",
+    "sp_netzero"
+   ],
+   "indep": [
+    "sp_netzero"
+   ],
+   "moves": {
+    "e4": "partly",
+    "e4a": "fits",
+    "e4a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq5",
+   "kind": "prediction",
+   "q": "Are AI companies on track to cut AI's climate impact?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Google says its electricity-related emissions fell while its use grew, but its building and hardware emissions rose about 25%, and Microsoft reports its total rose too. One or two years of company reports can't show a trend.",
+   "change": "Several years of falling total emissions, independently checked.",
+   "src": [
+    "google_env26",
+    "axios_ms"
+   ],
+   "moves": {
+    "e4a1": "fits",
+    "e4a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq6",
+   "kind": "facts",
+   "q": "Does pollution from powering data centers measurably harm health?",
+   "level": "leans",
+   "says": "Leans yes, in modeled estimates",
+   "basis": "An MIT study estimated extra air pollution from US data centers' 2023 electricity caused about 650 premature deaths, many far from the sites. A Caltech and UC Riverside preprint projects public health costs above $20 billion a year by 2028 in a high-growth scenario.",
+   "quality": "models whose results depend on assumptions; one is a preprint",
+   "change": "Other models finding much smaller health effects.",
+   "src": [
+    "mit_aq",
+    "caltech_aq",
+    "unpaid_toll"
+   ],
+   "indep": [
+    "mit_aq"
+   ],
+   "moves": {
+    "e5": "partly",
+    "e5a": "fits",
+    "e5a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq7",
+   "kind": "prediction",
+   "q": "Will AI's energy savings elsewhere outweigh its own footprint?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The IEA estimates well-documented AI uses could save over 13 exajoules by 2035 if barriers to adoption are overcome, and projects data-center emissions doubling to about 350 million tonnes. It gives no direct comparison of the two.",
+   "change": "Measured savings from AI in energy-heavy sectors, compared with its own emissions.",
+   "src": [
+    "iea_kq26"
+   ],
+   "moves": {
+    "e2": "partly",
+    "e2a": "fits",
+    "e1a1": "partly",
+    "e1a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq8",
+   "kind": "facts",
+   "q": "How much electronic waste will AI add by 2030?",
+   "level": "contested",
+   "says": "Contested; estimates differ about a hundredfold",
+   "basis": "A 2026 VU Amsterdam model, under earlier scenarios, puts AI-server e-waste at 131,000 to 224,800 tonnes a year in 2030. A 2024 Nature Computational Science model puts generative-AI e-waste at 0.4 to 2.5 million tonnes a year in 2030 if no waste-reduction steps are taken; its authors say reuse and recycling could cut that by 16% to 86%. The Basel Action Network, an advocacy group counting all AI-driven equipment, estimates 8.6 to 13.1 million tonnes. All are models.",
+   "quality": "models with different scopes; no measured totals",
+   "change": "Measured counts of retired AI hardware.",
+   "src": [
+    "vu_ewaste26",
+    "ewaste_nat",
+    "nw_ban26"
+   ],
+   "indep": [
+    "vu_ewaste26",
+    "ewaste_nat"
+   ],
+   "moves": {
+    "e6": "partly",
+    "e6a": "fits",
+    "e6a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "eq9",
+   "kind": "values",
+   "q": "Should AI's energy use be judged by its share, its growth or what it buys?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "e1a1": "fits",
+    "e1a1a": "fits",
+    "e3": "fits",
+    "e3a": "fits"
+   }
+  },
+  {
+   "id": "eq10",
+   "kind": "values",
+   "q": "Is a harm that regulation can fix a reason to oppose the technology?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "e1b": "fits",
+    "e1b1": "fits",
+    "e5": "fits",
+    "e5a1": "fits"
+   }
+  },
+  {
+   "id": "eq11",
+   "kind": "values",
+   "q": "How should certain costs now be weighed against uncertain benefits later?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "e2": "fits",
+    "e2a": "fits"
+   }
   }
  ]
 }
