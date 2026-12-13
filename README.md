@@ -74,6 +74,15 @@ CI runs both on every push. Errors fail the build (including a strong move witho
 - `why`: required when `s` is 3, one sentence on why it meets the rubric (evidence, scope, survives the best reply).
 - `xr`: optional links to moves in other debates where this argument continues.
 
+### Evidence verdicts, anatomy and flags (approach v2)
+
+See `docs/approach-v2.md` for the why. All three are optional; `check.js` validates them when present.
+
+- **`qs` on a debate:** the questions it turns on. Each has `id`, `kind` (`facts`, `prediction` or `values`), `q` (the question), `level` (`settled`, shown as "Strong consensus"; `leans`; `contested`; `unknown`; or `values` for values questions only), `says` (the short answer, like "Leans yes"), and for evidence questions `basis`, `change` (what would change the verdict), `src`, `checked`. `indep` lists the sources in `src` that don't come from a party to the question; a `leans` or `settled` verdict needs at least one. `moves` maps move ids to `fits`, `partly`, `against` or `answered` (an objection the evidence has answered; the page shrinks it in place). A strong move can't be `against` a `leans` or `settled` verdict.
+- **`q` on an end point:** a `facts` or `prediction` end point can point to its question; it then follows the verdict and is left out of the last-word balance warning.
+- **`an` on a move (anatomy):** `v` values (from the fixed list in the plan), `vx` one line on them, `a` assumptions (`t`, optional `hit`: the reply below that challenges it, or `shared: true`), `p` predictions (`t`, optional `by` year), `f` facts it rests on (`t`, optional `q`), `ch` what would change a fair holder's mind. Items are 15 words or fewer.
+- **`flags` on a move:** `[{ "f": "narrow", "why": "..." }]`, from `misleading`, `overstated`, `self-graded`, `outdated`, `narrow`.
+
 Reader feedback lives in the artifact's database: `feedback/<user>` (readable only by the owner and editors) and `disputes/<user>` (readable by all, so the page can count them).
 
 ## Improvement loop

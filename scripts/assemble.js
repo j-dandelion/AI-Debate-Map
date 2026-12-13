@@ -10,7 +10,7 @@ module.exports = function load(root = path.join(__dirname, "..")) {
   const THREADS = [], NODES = [];
   for (const id of ids) {
     const t = all[id];
-    THREADS.push({ id: t.id, area: t.area, open: t.open, name: t.name, sides: t.sides, lenses: t.lenses || [], balance: t.balance || "", root: t.nodes[0].id });
+    THREADS.push({ id: t.id, area: t.area, open: t.open, name: t.name, sides: t.sides, lenses: t.lenses || [], balance: t.balance || "", qs: t.qs || [], root: t.nodes[0].id });
     t.nodes.forEach(n => NODES.push(n));
   }
   // Thread lenses come from the perspective inventory (single source of truth)
