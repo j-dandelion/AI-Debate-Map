@@ -41,7 +41,35 @@
     "This opening argues that AI rules written now would protect the biggest companies. Large firms can pay to comply; startups often can't, and established companies can shape the rules to keep competitors out.",
     "Its first point is cost. A June 2026 brief from Bruegel, a European economic think tank, cites a 2021 estimate that compliance under the EU's AI Act would cost a developer about €14,600 to €29,300 for an average AI system costing €170,000 to build, roughly 9% to 17% of that cost. It adds that total compliance costs across the economy may be low. Because the requirements don't shrink for small developers, the brief says, the Act risks favoring large firms. Its second point is influence. Federal lobbying filings compiled by POGO show Anthropic's spending rising from $1.04 million in 2024 to $8.11 million so far in 2026, Nvidia's from $0.64 million to $6.04 million, and OpenAI's from $2.45 million to $4.77 million. Those totals cover every issue the companies lobby on, and their stances on regulation differ.",
     "This suggests that compliance costs weigh most on small firms, and shows that AI companies' federal lobbying has grown fast, though those totals include issues other than AI. It doesn't show that any rule has actually been written to shut out competitors, which the replies below dispute."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Rules shouldn't protect incumbents from new competitors.",
+    "a": [
+     {
+      "t": "Without new rules, competition stays open",
+      "hit": "cp1"
+     },
+     {
+      "t": "Today's harms can wait for better-designed rules",
+      "hit": "cp2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Compliance may cost 9% to 17% of an average system's build cost (2021 estimate)",
+      "q": "cpq1"
+     },
+     {
+      "t": "Anthropic, Nvidia and OpenAI lobbying rose several-fold, 2024 to 2026, all issues",
+      "q": "cpq2"
+     }
+    ],
+    "ch": "Evidence that AI rules have lowered barriers for small firms."
+   }
   },
   {
    "id": "cp1",
@@ -66,7 +94,27 @@
     "This reply answers the claim that regulating AI now would lock in the big companies. The parent says big firms can afford to comply with rules while startups can't, and that researchers and think tanks across the political spectrum warn that AI rules can be shaped to shut out competitors.",
     "The reply says no rules locks them in too. It says the biggest companies already dominate and, without rules, set the terms alone, and that the kind of capture experts worry about most is regulation that ends up weak or absent.",
     "The reply below says to write rules that scale with size: rules can apply only to the biggest models and companies, leaving small developers free."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Dominant firms shouldn't set the terms alone.",
+    "a": [
+     {
+      "t": "Rules can be written so big firms can't shape them",
+      "hit": "cp1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "One study documents capture patterns in AI policy coverage",
+      "q": "cpq3"
+     }
+    ],
+    "ch": "Evidence that unregulated AI markets stay competitive."
+   }
   },
   {
    "id": "cp1a",
@@ -84,7 +132,26 @@
     "This reply answers the point that having no rules also locks in the biggest AI companies, since they then set the terms alone, and that the capture experts worry about most is regulation that ends up weak or absent.",
     "The reply says the fix is to write rules that scale with size. Obligations such as safety testing, reporting and audits can apply only to the largest models or the largest companies, using thresholds such as the computing power used to train a model or a company's revenue. Small developers, researchers and open-source projects would then stay free of costs they can't easily bear, while the firms with the most power and the most capable systems carry the most duties. On this view, that answers both worries at once: rules exist, and they don't become a barrier that protects incumbents.",
     "This shows that regulation doesn't have to favor the biggest players by design. It doesn't show that tiered rules will work as intended. Thresholds can be gamed or fall out of date as technology changes, and large companies may still have more say in how the tiers are set."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "Duties should match power.",
+    "a": [
+     {
+      "t": "Size thresholds can't be easily gamed"
+     }
+    ],
+    "f": [],
+    "ch": "Tiered rules failing or being gamed in practice.",
+    "p": [
+     {
+      "t": "Tiered rules can protect small developers"
+     }
+    ]
+   }
   },
   {
    "id": "cp2",
@@ -111,7 +178,27 @@
     "This reply answers the claim that regulating now would lock in big companies. The parent says big firms can afford to comply with rules and startups cannot, and that researchers and think tanks across the political spectrum warn that AI rules can be shaped to shut out competition.",
     "The reply says that deepfake abuse, discrimination in hiring and unsafe chatbots for kids are already hurting people, and that waiting for perfect rules means accepting those harms.",
     "The reply below says existing laws already cover a lot: laws against fraud and discrimination, and product-safety laws, already apply to AI, and it argues for enforcing them before writing new ones."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "safety"
+    ],
+    "vx": "People being hurt now shouldn't wait.",
+    "a": [
+     {
+      "t": "Existing laws don't cover these harms",
+      "hit": "cp2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Congress passed a new law for sexual deepfakes",
+      "q": "cpq4"
+     }
+    ],
+    "ch": "Older laws proving enough for hiring bias and harms to children."
+   }
   },
   {
    "id": "cp2a",
@@ -133,7 +220,123 @@
     "This reply answers the claim that some harms need rules regardless. The parent names deepfake abuse, discrimination in hiring and unsafe chatbots for kids as harms already happening, and says waiting for perfect rules means accepting them.",
     "The reply says existing law already covers a lot. In its view, laws against fraud and discrimination, and product-safety laws, apply to AI as they do to anything else, so the first step is to enforce them. US consumer-protection enforcement offers an example. In September 2024 the Federal Trade Commission announced five actions against deceptive AI claims and schemes. Its chair at the time, Lina Khan, said the actions made clear there is \"no AI exemption from the laws on the books.\" In 2025 the FTC started more than a dozen cases over exaggerated AI claims, according to the law firm Holland & Knight, which said enforcement had not softened since.",
     "This shows that old laws can reach some AI harms, especially deception. It doesn't show they cover the parent's examples: the cases cited are about misleading claims, not hiring discrimination or chatbots' effects on children, and Congress passed a new law, the Take It Down Act, for sexual deepfakes."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Existing law should apply to new technology.",
+    "a": [
+     {
+      "t": "Enforcers have the resources to apply old laws to AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "The FTC started over a dozen AI-claim cases in 2025, per Holland & Knight",
+      "q": "cpq4"
+     }
+    ],
+    "ch": "Old laws failing against AI hiring bias or harms to children."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "cpq1",
+   "kind": "facts",
+   "q": "Do the EU AI Act's compliance costs weigh more on small developers?",
+   "level": "leans",
+   "says": "Leans yes, on one estimate",
+   "basis": "A June 2026 Bruegel brief cites, secondhand, a 2021 estimate that compliance would cost about 14,600 to 29,300 euros for an average AI system costing 170,000 euros to build, roughly 9% to 17%, and says the requirements don't shrink for small developers. It adds that total costs across the economy may be low.",
+   "quality": "one think-tank brief relying on a 2021 estimate",
+   "change": "Measured compliance costs that scale with firm size.",
+   "src": [
+    "bruegel_aiact26"
+   ],
+   "indep": [
+    "bruegel_aiact26"
+   ],
+   "moves": {
+    "cp0": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cpq2",
+   "kind": "facts",
+   "q": "Is AI companies' federal lobbying growing fast?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Federal lobbying disclosures the companies filed, compiled by POGO, show Anthropic's spending rising from $1.04 million in 2024 to $8.11 million so far in 2026, Nvidia's from $0.64 million to $6.04 million, and OpenAI's from $2.45 million to $4.77 million. The totals cover every issue the companies lobby on, and their stances on regulation differ.",
+   "quality": "company-filed disclosures for three companies, all issues",
+   "change": "AI-specific lobbying data showing flat spending.",
+   "src": [
+    "pogo_ai_lobby26"
+   ],
+   "indep": [
+    "pogo_ai_lobby26"
+   ],
+   "moves": {
+    "cp0": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cpq3",
+   "kind": "facts",
+   "q": "Has an AI rule been written to shut out competitors?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "A 2026 FAccT study by Birhane and colleagues documents capture patterns in AI policy news coverage, and lobbying has grown. No source on the map shows a specific rule written to shut out competitors.",
+   "change": "A documented case of an AI rule drafted to block new entrants.",
+   "src": [
+    "capture_birhane",
+    "pogo_ai_lobby26"
+   ],
+   "moves": {
+    "cp0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cpq4",
+   "kind": "facts",
+   "q": "Can existing laws reach deceptive AI claims?",
+   "level": "leans",
+   "says": "Leans yes; other harms not shown",
+   "basis": "In September 2024 the FTC announced five actions against deceptive AI claims and schemes, and in 2025 it started more than a dozen cases over exaggerated AI claims, according to Holland & Knight. These cases concern misleading claims, not hiring discrimination or chatbots' effects on children, and Congress passed a new law for sexual deepfakes.",
+   "quality": "enforcement records for one kind of harm",
+   "change": "Enforcement under older laws against AI hiring bias or harms to children.",
+   "src": [
+    "ftc_aicomply24",
+    "hk_aicomply26",
+    "ftc_tida26"
+   ],
+   "indep": [
+    "ftc_aicomply24",
+    "hk_aicomply26"
+   ],
+   "moves": {
+    "cp2a": "partly",
+    "cp2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "cpq5",
+   "kind": "values",
+   "q": "Which is worse: rules that favor incumbents, or weak or absent rules?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "cp0": "fits",
+    "cp1": "fits",
+    "cp1a": "fits",
+    "cp2": "fits",
+    "cp2a": "fits"
+   }
   }
  ]
 }
