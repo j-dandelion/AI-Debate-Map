@@ -66,7 +66,31 @@
     "This reply answers the question of whether AI is a financial bubble and what happens if it pops. The parent says Big Tech's 2026 capital spending runs to hundreds of billions of dollars, mostly for AI, that in early November 2026 a sharp sell-off pulled the Nasdaq into correction territory, and that some AI chip and power stocks were down 20% to 60% from their 2026 peaks.",
     "The reply says spending is far ahead of revenue. By one estimate AI would need about $1.4 trillion a year in customer revenue to justify the build-out, MIT researchers found 95% of company AI pilots had no measurable effect on profits, and it says circular deals, where chipmakers invest in the customers who buy their chips, add fragility.",
     "The reply below says the big spenders can fund the gap from profits. It says the firms spending the most are among the most profitable in history and pay largely from their own cash flow, and that Nvidia alone reported more than $120 billion in net income for fiscal 2026."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Investment should be justified by real returns.",
+    "a": [
+     {
+      "t": "Revenue gaps lead to a bust, not just slower profits",
+      "hit": "bb1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "One estimate: about $1.4 trillion a year in revenue needed",
+      "q": "bbq1"
+     },
+     {
+      "t": "95% of company AI pilots showed no measurable profit effect",
+      "q": "bbq1"
+     }
+    ],
+    "ch": "AI revenue rising to cover the build-out."
+   }
   },
   {
    "id": "bb1a",
@@ -85,7 +109,26 @@
     "This reply answers the claim that spending is far ahead of revenue. The parent says that by one estimate AI would need about $1.4 trillion a year in customer revenue to justify the build-out, that MIT researchers found 95% of company AI pilots had no measurable effect on profits, and that circular deals, where chipmakers invest in the customers who buy their chips, add fragility.",
     "The reply says the big spenders can fund the gap from profits. Even if customer revenue trails the build-out, it says the firms spending the most are among the most profitable in history and pay largely from their own cash flow, and that Nvidia, which sells much of the hardware, alone reported more than $120 billion in net income for fiscal 2026.",
     "The reply below says profitable companies can still overbuild. It says railways and fiber-optic networks were real and useful, that investors still lost fortunes when too much was built, and that a real technology can sit inside a financial bubble."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Deep-pocketed firms can afford long bets.",
+    "a": [
+     {
+      "t": "Profitable spenders won't overbuild",
+      "hit": "bb1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Nvidia's own results: over $120 billion fiscal 2026 net income",
+      "q": "bbq2"
+     }
+    ],
+    "ch": "The biggest spenders turning to heavy borrowing or cutting back."
+   }
   },
   {
    "id": "bb1a1",
@@ -103,7 +146,26 @@
     "This reply answers the point that the companies spending most on AI are among the most profitable in history and can pay for the build-out from their own cash flow, even if customer revenue trails behind.",
     "The reply says profitable companies can still overbuild. Being able to afford spending is different from that spending paying off. Railways in the 19th century and fiber-optic networks around 2000 were real, useful technologies, and the networks built in those booms were used for decades. Investors still lost fortunes, because far more was built, far sooner, than demand could pay for. On this view, a real technology can sit inside a financial bubble. Cash-rich spenders may survive a bust, but the suppliers, lenders and smaller firms around them may not.",
     "This shows that strong profits at the biggest firms don't rule out a bubble. It doesn't show that AI spending is a bubble now. That depends on whether the payoff arrives fast enough to justify what is being built, which is still an open question. A common middle view is a boom with a bubble inside it: the technology is real, and some valuations and debt-funded bets may not be."
-   ]
+   ],
+   "q": "bbq3",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Real technologies can still bring financial busts.",
+    "a": [
+     {
+      "t": "Past railway and fiber booms are a fair guide to AI"
+     }
+    ],
+    "f": [],
+    "ch": "AI capacity filling with paying demand as it is built.",
+    "p": [
+     {
+      "t": "Far more may be built than demand can pay for soon"
+     }
+    ]
+   }
   },
   {
    "id": "bb2",
@@ -122,7 +184,25 @@
     "This reply answers the question of whether AI is a financial bubble and what happens if it pops. The parent says Big Tech's 2026 capital spending runs to hundreds of billions of dollars, that in early November 2026 a sharp sell-off pulled the Nasdaq into correction territory, and that some AI chip and power stocks were down 20% to 60% from their 2026 peaks.",
     "The reply says demand keeps outrunning supply. It says cloud providers say they're limited by power and chips rather than by customers, and that AI revenue is growing fast.",
     "The reply below says demand is concentrated and partly circular. It says a small number of AI labs account for much of the demand, often paid for with money from the same suppliers, and that if a few of them stumble, that demand can disappear quickly."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Follow the demand signals.",
+    "a": [
+     {
+      "t": "Customer demand is broad and independent",
+      "hit": "bb2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Cloud providers say power and chips, not customers, limit them"
+     }
+    ],
+    "ch": "Cloud providers reporting idle capacity."
+   }
   },
   {
    "id": "bb2a",
@@ -148,7 +228,27 @@
     "This reply answers the claim that demand for AI keeps outrunning supply, since cloud providers say they are limited by power and chips rather than by customers. It says the demand is real but concentrated, and partly circular.",
     "Its first point is concentration: a small number of AI labs account for much of the demand. Its second is where the money comes from. Those labs often pay with funding from the same suppliers they buy from, as a piece on Nvidia's financing deals on the IEEE Communications Society's tech blog describes. When a supplier invests in a customer that then spends the money on the supplier's products, sales can look stronger than outside demand alone would make them.",
     "This shows a way demand could fall quickly if a few large buyers stumble. It doesn't show that they will, or how much of today's demand depends on such deals."
-   ]
+   ],
+   "q": "bbq4",
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Check where demand's money comes from.",
+    "a": [
+     {
+      "t": "Supplier-funded demand is fragile"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that most demand comes from customers paying their own way.",
+    "p": [
+     {
+      "t": "Demand could fall quickly if a few labs stumble"
+     }
+    ]
+   }
   },
   {
    "checked": "2026-11",
@@ -173,7 +273,35 @@
     "This reply answers the question of whether AI is a financial bubble and what happens if it pops. The parent says Big Tech's 2026 capital spending runs to hundreds of billions of dollars, that in early November 2026 a sharp sell-off pulled the Nasdaq into correction territory, and that some AI chip and power stocks were down 20% to 60% from their 2026 peaks.",
     "The reply says that if it pops, people who never bet on AI pay too. It says the biggest cloud companies were set to spend about $800 billion in 2026, that one estimate puts tech investment at around a third of US economic growth this year, that tech stocks are a huge share of the index funds in retirement accounts, and that utilities are building power for data centers that may never come.",
     "Three replies below respond to it. One says busts leave useful infrastructure behind, one says it's mostly paid for with profits instead of debt, and one says ratepayers are getting protections."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "fairness"
+    ],
+    "vx": "People who didn't bet shouldn't pay for others' bets.",
+    "a": [
+     {
+      "t": "A bust would leave little of lasting use",
+      "hit": "bb3a"
+     },
+     {
+      "t": "A bust would spread through finance",
+      "hit": "bb3b"
+     },
+     {
+      "t": "Ratepayers bear the cost of unused power",
+      "hit": "bb3c"
+     }
+    ],
+    "f": [
+     {
+      "t": "One estimate: tech investment about a third of 2026 US growth",
+      "q": "bbq10"
+     }
+    ],
+    "ch": "Evidence that a correction would stay contained to investors."
+   }
   },
   {
    "checked": "2026-11",
@@ -193,7 +321,25 @@
     "This reply answers the claim that if it pops, people who never bet on AI pay too. The parent says the biggest cloud companies were set to spend about $800 billion in 2026, that one estimate puts tech investment at around a third of US economic growth this year, that tech stocks are a huge share of the index funds in retirement accounts, and that utilities are building power for data centers that may never come.",
     "The reply says busts leave useful infrastructure behind. After the dot-com crash, most of the fiber laid by bankrupt telecoms sat unused, and then it carried the streaming and cloud era. It says overbuilt AI capacity would get cheaper for everyone in the same way.",
     "The reply below says chips age in years and fiber in decades. Fiber in the ground lasts decades, while Nvidia releases a new chip generation every year or so, and the biggest cloud companies spread chip costs over about six years, a gap it says critics like investor Michael Burry argue flatters their profits."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Overbuilt infrastructure still serves people later.",
+    "a": [
+     {
+      "t": "AI hardware lasts like fiber does",
+      "hit": "bb3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Dot-com fiber later carried the streaming and cloud era"
+     }
+    ],
+    "ch": "Overbuilt AI hardware going to waste after a bust."
+   }
   },
   {
    "checked": "2026-11",
@@ -212,7 +358,27 @@
     "This reply answers the claim that busts leave useful infrastructure behind. The parent says that after the dot-com crash most of the fiber laid by bankrupt telecoms sat unused and then carried the streaming and cloud era, and that overbuilt AI capacity would get cheaper for everyone in the same way.",
     "The reply says chips age in years and fiber in decades. It says fiber in the ground lasts decades, while Nvidia releases a new chip generation every year or so and the biggest cloud companies spread chip costs over about six years, a gap that critics like investor Michael Burry say flatters their profits.",
     "The reply below says older chips keep earning. It says chips don't stop working when a newer model comes out and instead move to cheaper tasks, and that Nvidia says A100s it shipped six years ago are still running at full use."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Accounting should match how fast assets wear out.",
+    "a": [
+     {
+      "t": "Chips lose their value within a few years",
+      "hit": "bb3a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hyperscalers spread chip costs over about six years",
+      "q": "bbq5"
+     }
+    ],
+    "ch": "Older chips keeping strong rental prices through a downturn."
+   }
   },
   {
    "checked": "2026-12",
@@ -235,7 +401,36 @@
     "It says older chips don't stop earning when newer ones arrive; they shift toward inference, running models rather than training them. Six-year-old A100 units still run near full capacity, Nvidia reports.",
     "Rental prices in 2026 point the same way. On Silicon Data's index of H100 rentals from smaller cloud providers, the hourly price rose from $2.00 in December 2025 to $2.88 in October 2026, and its tracking shows A100 rental prices up about 20% since the start of 2026. A chip launched in 2020 commanding higher rents six years later doesn't fit a fast write-off.",
     "The move claims that today's chips keep their earning power longer than critics assume. It doesn't show that this would survive a bust, and the bubble debate concerns what happens if demand falls."
-   ]
+   ],
+   "q": "bbq5",
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "That six-year-old A100s run at full use is Nvidia's own claim about its chips."
+    }
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Measure an asset's life by what it still earns.",
+    "a": [
+     {
+      "t": "Today's demand for old chips would last into a bust"
+     }
+    ],
+    "f": [
+     {
+      "t": "H100 rent at smaller clouds: $2.00 to $2.88 an hour, Dec 2025 to Oct 2026",
+      "q": "bbq5"
+     },
+     {
+      "t": "A100 rental prices up about 20% in 2026",
+      "q": "bbq5"
+     }
+    ],
+    "ch": "Older chips' rents falling sharply."
+   }
   },
   {
    "checked": "2026-11",
@@ -254,7 +449,26 @@
     "This reply answers the claim that if it pops, people who never bet on AI pay too. The parent says tech stocks are a huge share of the index funds in retirement accounts and that utilities are building power for data centers that may never come.",
     "The reply says it's mostly paid for with profits instead of debt. Unlike 2008, it says a pop wouldn't cascade through lenders. It says the 2008 crash spread through borrowed money, while the biggest AI spenders are among the most profitable companies in history and pay mostly from their own cash flow.",
     "The reply below says the borrowing is growing fast. Bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and more is going through off-balance-sheet deals (borrowing arranged so it stays off the companies' own books) with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Self-funded investment limits wider damage.",
+    "a": [
+     {
+      "t": "The spending is mostly paid from profits",
+      "hit": "bb3b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The biggest spenders pay mostly from cash flow",
+      "q": "bbq2"
+     }
+    ],
+    "ch": "Debt becoming the main way AI capacity is funded."
+   }
   },
   {
    "checked": "2026-11",
@@ -275,7 +489,27 @@
     "This reply answers the claim that it's mostly paid for with profits instead of debt. The parent says that unlike 2008, a pop wouldn't cascade through lenders, and that the biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
     "The reply says the borrowing is growing fast. It says bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and that more is going through off-balance-sheet deals (borrowing arranged so it stays off the companies' own books) with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'.",
     "The reply below says these are some of the safest borrowers there are. It says the big spenders mostly carry A to AA credit ratings (high ratings that mean lenders see little risk of default), so the bond part of this borrowing is mostly rated low-risk, unlike the shaky lending that brought down banks in 2008, and that off-balance-sheet private-credit deals are not covered by those ratings."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "care for the vulnerable"
+    ],
+    "vx": "Watch hidden debt before it spreads.",
+    "a": [
+     {
+      "t": "Rising AI debt carries real risk to lenders",
+      "hit": "bb3b1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Hyperscaler bonds rose from about $20 billion to $109 billion",
+      "q": "bbq6"
+     }
+    ],
+    "ch": "Borrowing leveling off or staying on strong balance sheets."
+   }
   },
   {
    "checked": "2026-11",
@@ -295,7 +529,31 @@
     "This reply answers the worry that AI borrowing is growing fast, with bond sales by the largest cloud and AI companies jumping from about $20 billion in 2024 to $109 billion in 2025.",
     "It says the borrowers are among the safest there are. According to IESE Insight, the big spenders mostly carry A to AA credit ratings, so the bonds they sell are mostly investment-grade, meaning rated as relatively safe. That differs from the shaky lending that brought down banks in 2008. The reply also names the limit itself: the off-balance-sheet deals with private credit funds are not covered by those ratings.",
     "This shows that most of the bond borrowing rests on strong balance sheets. It doesn't show that the rest is safe; the debt share is rising, and the part outside the ratings is where the skeptical concern lies."
-   ]
+   ],
+   "q": "bbq7",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge debt risk by the borrower's strength.",
+    "a": [
+     {
+      "t": "Investment-grade ratings capture most of the risk"
+     }
+    ],
+    "f": [
+     {
+      "t": "The big spenders mostly carry A to AA ratings",
+      "q": "bbq6"
+     }
+    ],
+    "ch": "Losses spreading through private-credit funds.",
+    "p": [
+     {
+      "t": "A bust wouldn't cascade through banks as in 2008"
+     }
+    ]
+   }
   },
   {
    "checked": "2026-11",
@@ -329,7 +587,27 @@
     "This reply answers the claim that if it pops, people who never bet on AI pay too. The parent says utilities are building power for data centers that may never come, among other exposures for people who never invested in AI.",
     "The reply says ratepayers are getting protections. New 'large load' tariffs make data centers pay for a minimum share of the power they reserve even if they use less, and after Ohio approved one, its biggest utility's projected data-center demand fell from about 30 gigawatts to 13, which the reply says weeded out speculative projects.",
     "The reply below says the protections are patchy. Many of the safeguards are pledges and state-by-state rules, and as of mid-2026 policy analysts were warning that the industry's ratepayer pledge still needed enforcement through utility commissions and legislatures."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "care for the vulnerable"
+    ],
+    "vx": "Those who reserve power should pay for it.",
+    "a": [
+     {
+      "t": "Tariffs like Ohio's will spread and hold",
+      "hit": "bb3c1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Ohio's projected data-center demand fell from about 30 to 13 gigawatts",
+      "q": "bbq8"
+     }
+    ],
+    "ch": "Tariffs failing to shift costs to data centers."
+   }
   },
   {
    "checked": "2026-11",
@@ -349,7 +627,236 @@
     "This reply answers the point that electricity customers are getting protections from data-center costs, such as Ohio's large-load tariff, which makes data centers pay for a minimum share of the power they reserve.",
     "It says those protections are uneven. Many of them are pledges by the industry, and others are rules that differ from state to state. A 2026 Brookings analysis argued that the industry's pledge to protect electricity customers still needs enforcement through utility commissions and state legislatures. On this view, a customer's protection depends on where they live and how strictly their state acts.",
     "This shows that the safeguards are not yet consistent or binding everywhere. It doesn't show that customers in states without them are already paying more, or how quickly other states will follow Ohio."
-   ]
+   ],
+   "q": "bbq9",
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Protections should bind, not rely on pledges.",
+    "a": [
+     {
+      "t": "Pledges without enforcement won't protect customers"
+     }
+    ],
+    "f": [],
+    "ch": "Most states adopting enforceable rules.",
+    "p": [
+     {
+      "t": "Protection will depend on where people live"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "bbq1",
+   "kind": "facts",
+   "q": "Is AI spending running far ahead of AI revenue?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "One estimate says AI would need about $1.4 trillion a year in customer revenue to justify the build-out, against capital spending in the hundreds of billions a year. A separate MIT study found 95% of company AI pilots had no measurable effect on profits, which bears on returns more than on the revenue total. The map has no measured AI revenue total to set against spending.",
+   "quality": "estimates and one report on pilots; revenue figures mostly from the companies",
+   "change": "AI revenue reaching a level that covers the build-out.",
+   "src": [
+    "bubble_aimojo",
+    "mit95",
+    "bubble_tnw"
+   ],
+   "indep": [
+    "mit95",
+    "bubble_aimojo"
+   ],
+   "moves": {
+    "bb1": "fits",
+    "bb1a": "partly",
+    "bb2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq2",
+   "kind": "facts",
+   "q": "Can the biggest spenders pay for AI from their own profits?",
+   "level": "leans",
+   "says": "Leans yes, though borrowing is rising",
+   "basis": "The biggest spenders are among the most profitable firms in history and pay largely from cash flow; Nvidia, a chip supplier rather than a data-center builder, reported more than $120 billion in net income for fiscal 2026 in its own results. Bond issuance by the biggest cloud companies still rose from about $20 billion in 2024 to $109 billion in 2025.",
+   "quality": "company results and market reports",
+   "change": "The biggest spenders funding most new capacity with debt.",
+   "src": [
+    "bubble_tnw",
+    "iese_debt"
+   ],
+   "indep": [
+    "bubble_tnw",
+    "iese_debt"
+   ],
+   "moves": {
+    "bb1a": "fits",
+    "bb3b": "fits",
+    "bb3b1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq3",
+   "kind": "prediction",
+   "q": "Will the AI build-out overshoot demand, as railways and fiber did?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Railways and fiber-optic networks were real technologies whose booms built far more than demand could pay for at first. Whether AI's payoff arrives fast enough to justify what is being built is still open.",
+   "change": "Data-center use and AI revenue keeping pace with capacity, or capacity sitting idle.",
+   "src": [
+    "ise_dark",
+    "fiber_after",
+    "bubble_aimojo"
+   ],
+   "moves": {
+    "bb1a1": "fits",
+    "bb3a": "partly",
+    "bb1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq4",
+   "kind": "prediction",
+   "q": "Would AI demand fall fast if a few big labs stumbled?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "A small number of AI labs account for much of the demand, often paid for with money from the suppliers they buy from. No source on the map measures how much of today's demand depends on such deals.",
+   "change": "Data on how much chip and cloud demand comes from supplier-funded labs.",
+   "src": [
+    "bubble_circ"
+   ],
+   "moves": {
+    "bb2a": "fits",
+    "bb2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq5",
+   "kind": "facts",
+   "q": "Do older AI chips keep earning for years?",
+   "level": "leans",
+   "says": "Leans yes, for now",
+   "basis": "On Silicon Data's index, H100 rental prices from smaller cloud providers rose from $2.00 an hour in December 2025 to $2.88 in October 2026, and A100 rental prices rose about 20% in 2026. Nvidia says six-year-old A100s still run at full use. Hyperscalers spread chip costs over about six years in their accounts. This is during a boom, not a bust.",
+   "quality": "one rental index and Nvidia's own claim, in a period of high demand",
+   "change": "Rental prices for older chips collapsing.",
+   "src": [
+    "fwm_h100_26",
+    "aim_a100_26",
+    "a100_util",
+    "gpu_depr"
+   ],
+   "indep": [
+    "fwm_h100_26"
+   ],
+   "moves": {
+    "bb3a1a": "fits",
+    "bb3a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq6",
+   "kind": "facts",
+   "q": "Is borrowing for AI infrastructure growing fast?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and more is going through off-balance-sheet deals with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'. The big spenders mostly carry A to AA credit ratings.",
+   "quality": "market data and a central-bank review",
+   "change": "AI borrowing leveling off.",
+   "src": [
+    "iese_debt",
+    "bis_debt"
+   ],
+   "indep": [
+    "iese_debt",
+    "bis_debt"
+   ],
+   "moves": {
+    "bb3b1": "fits",
+    "bb3b": "partly",
+    "bb3b1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq7",
+   "kind": "prediction",
+   "q": "Would an AI bust spread through lenders, as 2008 did?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The big spenders mostly carry A to AA credit ratings, but off-balance-sheet private-credit deals aren't covered by those ratings, and how much risk sits there isn't measured on the map.",
+   "change": "Data on private-credit exposure to AI projects.",
+   "src": [
+    "iese_debt",
+    "bis_debt"
+   ],
+   "moves": {
+    "bb3b1a": "fits",
+    "bb3b": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq8",
+   "kind": "facts",
+   "q": "Do large-load power tariffs weed out speculative data-center demand?",
+   "level": "unknown",
+   "says": "Unknown; one state, one before-and-after figure",
+   "basis": "After Ohio approved a tariff making data centers pay for a minimum share of reserved power, its biggest utility's projected data-center demand fell from about 30 gigawatts to 13. That is one before-and-after figure from one state; it doesn't show the tariff alone caused the fall.",
+   "change": "Other states' tariffs failing to change projected demand.",
+   "src": [
+    "salata_aep",
+    "luc_puco"
+   ],
+   "moves": {
+    "bb3c": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq9",
+   "kind": "prediction",
+   "q": "Will ratepayer protections become binding across states?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Many safeguards are pledges or state-by-state rules, and a 2026 Brookings analysis said the industry's pledge still needs enforcement through utility commissions and legislatures.",
+   "change": "Most states adopting enforceable large-load rules.",
+   "src": [
+    "brookings_pledge"
+   ],
+   "moves": {
+    "bb3c1": "fits",
+    "bb3c": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "bbq10",
+   "kind": "facts",
+   "q": "Is tech investment a large share of US economic growth?",
+   "level": "leans",
+   "says": "Leans yes, by one estimate",
+   "basis": "One estimate, from ING, puts tech investment at around a third of US economic growth in 2026. It covers tech investment, not AI alone.",
+   "quality": "one bank's estimate",
+   "change": "Other estimates putting AI investment's share of growth far lower.",
+   "src": [
+    "ing_ai_gdp",
+    "cbs_dc"
+   ],
+   "indep": [
+    "ing_ai_gdp"
+   ],
+   "moves": {
+    "bb3": "fits"
+   },
+   "checked": "2026-12"
   }
  ]
 }
