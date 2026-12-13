@@ -37,7 +37,31 @@
     "This opening argues that AI products collect personal data and keep it. What people type into chatbots can end up as training data, kept for years, or used for other purposes such as advertising.",
     "The policies of three large companies show how this works. Anthropic changed its consumer terms in 2025. Free, Pro and Max users had to choose whether their chats could be used for training. Data from those who agreed is kept for five years, and from the rest for 30 days. Business and API services were excluded. Google's Gemini privacy page, updated in December 2026, says a subset of chats is read by human reviewers, including its service providers, whatever the user's settings. Reviewed chats are kept for up to three years even if the user deletes their history, and history is deleted automatically after 18 months by default. With history off, chats are kept for about two months. In October 2025, Meta said that conversations with its AI assistant would soon be used to target ads on Facebook and Instagram, with no way to opt out. The change doesn't apply in the EU, the UK or South Korea. It said it would leave out sensitive topics such as health and religion.",
     "This shows that three large companies keep and reuse chat data, and that their limits differ. It doesn't show that any of them broke its own policy or that data has been misused, and the Anthropic and Meta sources date from 2025. The replies argue that opt-outs exist and that this isn't new compared with social media and search."
-   ]
+   ],
+   "an": {
+    "v": [
+     "privacy",
+     "autonomy"
+    ],
+    "vx": "What people say in private shouldn't become a company's asset.",
+    "a": [
+     {
+      "t": "Settings don't give users real control",
+      "hit": "p1"
+     },
+     {
+      "t": "Chat data is more sensitive than older data",
+      "hit": "p2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Meta said AI chats would target ads, with no opt-out",
+      "q": "pq1"
+     }
+    ],
+    "ch": "Policies that stop keeping and reusing consumer chats."
+   }
   },
   {
    "id": "p1",
@@ -56,6 +80,35 @@
     "This reply answers the claim that AI collects your private data. The parent says chats, documents and scraped personal information become training data and can be kept for years.",
     "The reply says you can opt out, and business data is excluded. It says a setting lets you turn training off, and that business and developer data isn't used for training.",
     "The reply below says defaults steer what most people do. It says that when sharing is on by default, most people end up sharing, and that court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI."
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "progress"
+    ],
+    "vx": "People can choose for themselves how their data is used.",
+    "a": [
+     {
+      "t": "Users know about the setting and use it",
+      "hit": "p1a"
+     },
+     {
+      "t": "Other companies offer similar settings"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic's 2025 terms let consumers turn training off",
+      "q": "pq1"
+     }
+    ],
+    "ch": "Data showing few users change the default."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "It rests on one company's terms; other companies' policies differ, as the opening shows."
+    }
    ]
   },
   {
@@ -85,6 +138,31 @@
     "This reply answers the point that people can opt out of having their chats used for training, and that business and developer data is excluded anyway, as Anthropic's 2025 terms update set out.",
     "It makes two points. The first is about defaults: when sharing is switched on unless someone turns it off, people tend to leave it on, so an opt-out setting leaves many users' data in training. TechCrunch's coverage of the 2025 change framed it as a choice users now had to make: opt out or share. The second is that a setting can't override a court. In the New York Times lawsuit against OpenAI, a court order required the company to keep ChatGPT logs it would otherwise have deleted.",
     "This shows that an opt-out gives users less control than it appears to. It doesn't show that any company misused the data it kept, and whether an opt-out counts as real consent is the open question."
+   ],
+   "an": {
+    "v": [
+     "privacy",
+     "autonomy"
+    ],
+    "vx": "Consent should be asked for, not assumed.",
+    "a": [
+     {
+      "t": "AI users behave like people facing other defaults"
+     }
+    ],
+    "f": [
+     {
+      "t": "A court ordered OpenAI to keep logs it would have deleted",
+      "q": "pq3"
+     }
+    ],
+    "ch": "Data showing most AI users actively choose their setting."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "Its evidence on defaults comes from organ donation, not AI settings."
+    }
    ]
   },
   {
@@ -105,6 +183,30 @@
     "The reply's point is that data collection by AI follows what social media and search companies have long done. The parent describes chats, documents and scraped personal information becoming training data and being kept for years.",
     "There is evidence for the precedent. In September 2024, the US Federal Trade Commission released a staff report on nine social media and video streaming companies, including Meta, YouTube, TikTok's owner ByteDance, Amazon and X. The commission voted 5-0 to issue it. It found they collected data about both users and non-users, including from data brokers, could keep it indefinitely, and fed personal information into automated systems. People had little or no way to opt out of how those systems used their data. That supports the claim that large-scale collection predates chatbots, at least for social media; the report doesn't cover search. It cuts both ways, though: the FTC treated those practices as a problem, so the precedent shows AI isn't unique, not that the practice is harmless.",
     "The reply below says AI is different in a different way: people tell chatbots more. It lists health worries, relationship problems and work secrets, and says chats are more personal than searches, and that AI agents can now read your email and files."
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "AI should be judged by the same standard as other tech.",
+    "a": [
+     {
+      "t": "Chat data is like search and social data",
+      "hit": "p2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "An FTC report found people had little or no way to opt out"
+     }
+    ],
+    "ch": "Evidence that chat data is used in new or more harmful ways."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "Its precedent covers social media only; the FTC report doesn't cover search or AI chats."
+    }
    ]
   },
   {
@@ -133,6 +235,35 @@
     "That data is starting to be used like other personal data. Meta said in October 2025 that it would update its privacy policy by December 16 so that conversations with its AI products could be used to target ads across its platforms, everywhere except South Korea, the UK and the EU, where privacy laws prevent it; it says more than a billion people chat with Meta AI each month, often at length. Under the change, a conversation about hiking could lead to promotions for outdoor gear.",
     "Chats can also end up in court. In The New York Times' copyright suit against OpenAI, a court ordered OpenAI to hand over 20 million de-identified ChatGPT conversations from December 2022 to November 2024, down from the 1.4 billion the Times first sought. OpenAI asked the court to reject the demand and later said it complied; the Times said a protective order kept users' privacy safe.",
     "The reply shows chat data is more personal and is already being put to commercial and legal use. It doesn't show every company handles it the same way; policies differ, as the opt-out reply above notes."
+   ],
+   "an": {
+    "v": [
+     "privacy",
+     "care for the vulnerable"
+    ],
+    "vx": "The more personal the data, the more care it needs.",
+    "a": [
+     {
+      "t": "People confide more in chatbots than in search"
+     },
+     {
+      "t": "Private options won't reach most users",
+      "hit": "p2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A court ordered 20 million ChatGPT conversations handed over",
+      "q": "pq3"
+     }
+    ],
+    "ch": "Studies showing chats are no more sensitive than searches."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "No source on the map compares how personal chats and searches are."
+    }
    ]
   },
   {
@@ -155,7 +286,141 @@
     "This reply answers the point that people tell chatbots more than they tell search engines, including health worries, relationship problems and work secrets, and that AI agents can now read email and files. It speaks to chats rather than agents.",
     "The reply says private options exist. Some models are small enough to run on a person's own device: Apple says apps built on its small on-device model keep prompts on the device and work offline. Some services also offer settings, by the companies' own account. Anthropic's August 2025 terms let consumer users turn off training on new chats, though data already in training that has started stays included. Anthropic says its consumer update doesn't cover its business plans or API. OpenAI says data from its business plans and API isn't used for training by default. On this view, someone who wants the benefits of AI doesn't have to hand over their secrets to get them. The choice is about which tool and which settings, not whether to use AI at all.",
     "This shows that privacy and AI use are not all-or-nothing. It doesn't show that most people are protected. These options help people who know to look for them, while defaults decide what most users get, and a setting that stops training may not stop a company from keeping or reviewing chats. That is why many who accept this reply still push for stricter rules."
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "privacy"
+    ],
+    "vx": "People who care about privacy should have ways to protect it.",
+    "a": [
+     {
+      "t": "People will find and use the private options"
+     }
+    ],
+    "f": [
+     {
+      "t": "Apple says apps on its on-device model keep prompts on the device"
+     }
+    ],
+    "ch": "Evidence that private options stay niche or still keep data."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "Its evidence is each company's own account of its settings, which the move says, with no independent check."
+    }
    ]
+  }
+ ],
+ "qs": [
+  {
+   "id": "pq1",
+   "kind": "facts",
+   "q": "Do major AI chat services' policies let them keep and reuse people's chats?",
+   "level": "settled",
+   "says": "Yes, by the companies' own policies",
+   "basis": "Anthropic keeps chats from consumers who allow training for five years, and from the rest for 30 days. Google says a subset of Gemini chats is read by human reviewers and kept up to three years. Meta said in October 2025 it would use AI chats to target ads outside the EU, UK and South Korea, with no opt-out; this verdict doesn't confirm that change took effect. Limits and settings differ by company.",
+   "quality": "the companies' own published policies, reported by independent press",
+   "change": "Policy changes ending retention and reuse of consumer chats.",
+   "src": [
+    "anth_terms",
+    "gemini_privacy_hub",
+    "tc_meta_ads",
+    "tc_terms"
+   ],
+   "indep": [
+    "tc_meta_ads",
+    "tc_terms"
+   ],
+   "moves": {
+    "p0": "fits",
+    "p1": "partly",
+    "p2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pq2",
+   "kind": "facts",
+   "q": "Do most people leave privacy settings on their defaults?",
+   "level": "unknown",
+   "says": "Unknown for AI settings",
+   "basis": "A classic 2003 study in Science found consent rates for organ donation far higher where donation was the default than where people had to opt in. That suggests defaults matter, but no source on the map measures how many AI users change their training settings.",
+   "quality": "strong evidence on defaults in general; none on AI settings specifically",
+   "change": "Data showing most AI users change their training settings.",
+   "src": [
+    "defaults_jg"
+   ],
+   "moves": {
+    "p1": "partly",
+    "p1a": "fits",
+    "p2a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pq3",
+   "kind": "facts",
+   "q": "Can courts make AI companies keep or hand over chats?",
+   "level": "settled",
+   "says": "Yes, it has happened",
+   "basis": "In The New York Times' copyright suit, a court ordered OpenAI to keep ChatGPT logs it would otherwise have deleted, and later to hand over 20 million de-identified conversations, down from the 1.4 billion the Times first sought. OpenAI said it complied.",
+   "quality": "court records and press reports of one major case",
+   "change": "An appeals ruling barring such orders.",
+   "src": [
+    "logs",
+    "techrepublic_nyt_logs",
+    "tomsguide_20m"
+   ],
+   "indep": [
+    "logs",
+    "techrepublic_nyt_logs"
+   ],
+   "moves": {
+    "p1a": "fits",
+    "p2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pq4",
+   "kind": "facts",
+   "q": "Do people tell chatbots more personal things than they tell search engines?",
+   "level": "unknown",
+   "says": "Unknown; no source on the map compares them",
+   "basis": "Meta says more than a billion people chat with Meta AI monthly, often at length, but no source on the map measures how personal chats are compared with searches.",
+   "change": "Studies comparing the sensitivity of chat and search data from the same users.",
+   "src": [
+    "tc_meta_ads"
+   ],
+   "moves": {
+    "p2": "partly",
+    "p2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pq5",
+   "kind": "values",
+   "q": "Should an opt-out count as consent?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "p1": "fits",
+    "p1a": "fits"
+   }
+  },
+  {
+   "id": "pq6",
+   "kind": "values",
+   "q": "Should privacy depend on users choosing the right settings?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "p2a1": "fits",
+    "p0": "fits"
+   }
   }
  ]
 }
