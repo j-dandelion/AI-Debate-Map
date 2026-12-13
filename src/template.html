@@ -400,6 +400,52 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
 @media(min-width:761px){.sheet.peek,.sheet.full{bottom:12px}}
 @media(min-width:761px){.stage::after{content:"";position:absolute;top:0;right:0;bottom:0;width:14px;background:var(--base);z-index:7;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
+/* approach v2: evidence verdicts, question bands, anatomy */
+.lv{display:inline-block;font-size:12.5px;font-weight:700;border-radius:99px;padding:1px 9px;white-space:nowrap;line-height:1.5}
+.lv.settled{background:var(--gold);color:var(--base)}.lv.leans{background:var(--iris);color:var(--base)}
+.lv.contested{border:1.5px dashed var(--iris);color:var(--iris)}.lv.unknown{border:1.5px solid var(--muted);color:var(--soft)}
+.lv.values{background:var(--overlay);color:var(--soft);border:1px solid var(--hl-high)}
+.vstrip{background:color-mix(in srgb,var(--surface) 94%,transparent);border:1px solid var(--line);border-radius:12px;font-size:13.5px;max-width:680px}
+.vstrip>summary{padding:7px 12px;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--soft);font-weight:600}
+.vstrip>summary .vsn{display:inline-flex;gap:4px;align-items:center;font-weight:400}
+.vstrip[open]>summary .vsn{display:none}
+.vrows{max-height:min(42vh,340px);overflow:auto}
+.vrow{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 8px;padding:7px 12px;border-top:1px solid var(--line);align-items:start}
+.vrow .qn,.qn{font-size:12px;color:var(--subtle);border:1px solid var(--hl-high);border-radius:6px;text-align:center;padding:0 2px}
+.vrow b{display:block;font-weight:600;color:var(--text)}
+.vrow p{margin:2px 0 0;color:var(--soft)}
+.vrow details{grid-column:2/4;font-size:13px;color:var(--soft)}
+.vrow details summary{cursor:pointer;color:var(--iris)}
+.vrow details p{margin:4px 0}
+.vrow .srcs{margin:4px 0;padding-left:18px}
+.qt{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:0 4px;line-height:1.5}
+.qt.settled{background:var(--gold);color:var(--base)}.qt.leans{background:var(--iris);color:var(--base)}
+.qt.contested{border:1px dashed var(--iris);color:var(--iris)}.qt.unknown{border:1px solid var(--muted);color:var(--soft)}.qt.values{background:var(--overlay);color:var(--soft)}
+.nd.ans{height:52px;margin-top:17px;border-style:dashed;background:color-mix(in srgb,var(--cfill) 55%,var(--base))}
+.nd.d.ans{background:color-mix(in srgb,var(--dfill) 55%,var(--base))}
+.nd.ans .tt{-webkit-line-clamp:1;font-weight:500;color:var(--soft)}
+.qband{fill:color-mix(in srgb,var(--surface) 75%,transparent);stroke:var(--hl-med)}
+@media(hover:none){.ast.hit{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;margin-top:4px}.vrow details summary{min-height:36px;display:flex;align-items:center}}
+.bandl{position:absolute;display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--soft);pointer-events:none;white-space:nowrap}
+.grade{border:1px solid var(--gold);border-radius:10px;padding:8px 12px;margin:8px 0 10px;font-size:14px;background:color-mix(in srgb,var(--gold) 6%,transparent)}
+.grade p{margin:0}.grade p+p{margin-top:4px}
+.flagt{display:inline-block;font-size:12px;border-radius:99px;padding:0 8px;border:1px solid var(--gold);color:var(--gold);margin-right:6px}
+.vmine{border:1px solid var(--line);border-radius:10px;margin:8px 0 10px;font-size:14px}
+.vmine h4,.anat h4{margin:0;padding:7px 12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);font-weight:700}
+.vmine .vrow{grid-template-columns:28px minmax(0,1fr) auto}
+.vfit{grid-column:2/4;font-size:13px;color:var(--gold)}
+details.anat{border:1px solid color-mix(in srgb,var(--iris) 60%,transparent);border-radius:10px;margin:8px 0 10px;font-size:14px}
+details.anat>summary{padding:7px 12px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--iris);font-weight:700;cursor:pointer}
+.apart{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 10px;padding:8px 12px;border-top:1px solid var(--line)}
+.apart>b{font-size:13.5px}
+.apart ul{margin:0;padding:0;list-style:none}
+.apart li+li{margin-top:5px}
+.apart p{margin:0}
+.vtag{display:inline-block;border-radius:99px;background:var(--overlay);border:1px solid var(--hl-high);padding:0 9px;margin:0 4px 4px 0;font-size:13px}
+.ast{display:inline-block;font-size:12px;border-radius:6px;padding:0 6px;margin-left:4px}
+.ast.hit{border:1px solid var(--love);color:var(--love);background:none;cursor:pointer;font:inherit;font-size:12px}
+.ast.open{border:1px dashed var(--hl-high);color:var(--soft)}.ast.shared{border:1px solid var(--hl-high);color:var(--soft)}
+@media(max-width:520px){.apart{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -434,6 +480,7 @@ html.lock,html.lock body{overflow:hidden;overscroll-behavior:none}
  <div class="tree pan" id="tree"><div class="sizer" id="sizer"></div><div class="canvas" id="canvas"></div></div>
  <div class="maphead" id="maphead">
   <div class="mtitle"><h2 id="tname"></h2><div class="chips" id="chips"></div><span class="prog" id="prog"></span></div>
+  <details class="vstrip" id="vstrip" hidden></details>
   <div class="mtools"><button class="mini" id="zout" aria-label="Zoom out">−</button><button class="mini" id="zin" aria-label="Zoom in">+</button><button class="mini" id="zfit" title="Zoom to show the whole debate">Fit</button><button class="mini" id="view" aria-pressed="false">Outline</button></div>
  </div>
  <div class="outline" id="outline" hidden></div>
@@ -535,6 +582,36 @@ const AREANAME=Object.fromEntries(AREAS.map(a=>[a.id,a.name]));
 const OPEN={against:"Starts against AI",for:"Starts for AI",question:"Starts with a question"};
 const WORD=["","Weak","Solid","Strong"];
 const KIND={values:["Values","A values disagreement: more evidence alone won't settle it."],facts:["Facts","A factual question: better evidence could settle it."],prediction:["Prediction","A bet about the future: time will tell."]};
+const FITT={fits:"fits the evidence",partly:"partly fits the evidence",against:"runs against the evidence",answered:"answered by the evidence"};
+const FITM={fits:"✓",partly:"~",against:"✗",answered:""};
+const qsOf=id=>THR[id].qs||[];
+const qNum=(id,q)=>"Q"+(qsOf(id).indexOf(q)+1);
+const qsFor=id=>qsOf(id).filter(q=>q.moves&&q.moves[id]);
+const lvPill=q=>`<span class="lv ${q.level}">${esc(q.level==="values"?"Values question":q.says)}</span>`;
+const isAns=id=>qsFor(id).some(q=>q.moves[id]==="answered"&&(q.level==="leans"||q.level==="settled"));
+function vRow(id,q,extra){return `<div class="vrow"><span class="qn">${qNum(id,q)}</span><div><b>${esc(q.q)}</b>${q.basis?`<p>${esc(q.basis)}</p>`:q.level==="values"?`<p>Not settled by evidence. Both sides are shown in full.</p>`:""}</div>${lvPill(q)}${extra||""}${q.level!=="values"?`<details><summary>What would change this, and sources</summary>${q.change?`<p><b style="display:inline">What would change it:</b> ${esc(q.change)}</p>`:""}${q.quality?`<p>Quality of the evidence: ${esc(q.quality)}</p>`:""}${srcList(q.src)}${q.checked?`<p>Checked ${esc(monthName(q.checked))}.</p>`:""}</details>`:""}</div>`}
+function stripRows(id){return qsOf(id).map(q=>vRow(id,q)).join("")}
+function v2Card(n){
+ const id=n.id;let h="";
+ if(n.flags&&n.flags.length)h+=`<div class="grade">${n.flags.map(f=>`<p><span class="flagt">${esc(f.f)}</span>${esc(f.why)}</p>`).join("")}</div>`;
+ const qs=qsFor(id);
+ if(isPhone()&&id===THR[id].root&&qsOf(id).length)h+=`<div class="vmine"><h4>Where the evidence points</h4>${stripRows(id)}</div>`;
+ else if(qs.length)h+=`<div class="vmine"><h4>Where the evidence points</h4>${qs.map(q=>vRow(id,q,`<span class="vfit">This move ${FITT[q.moves[id]]||""}${FITM[q.moves[id]]?" "+FITM[q.moves[id]]:""}</span>`)).join("")}</div>`;
+ const a=n.an;
+ if(a){
+  const part=(lab,body)=>body?`<div class="apart"><b>${lab}</b><div>${body}</div></div>`:"";
+  const li=xs=>xs&&xs.length?`<ul role="list">${xs.join("")}</ul>`:"";
+  h+=`<details class="anat" open><summary>Anatomy: what this move rests on</summary>`
+   +part("Values",a.v&&a.v.length?`${a.v.map(v=>`<span class="vtag">${esc(v)}</span>`).join("")}${a.vx?`<p>${esc(a.vx)}</p>`:""}`:"")
+   +part("Assumptions",li((a.a||[]).map(x=>`<li>${esc(x.t)}${x.hit&&BY[x.hit]?`<button class="ast hit" data-id="${x.hit}">challenged by: ${esc(BY[x.hit].t)}</button>`:x.shared?`<span class="ast shared">shared by both sides</span>`:`<span class="ast open">unchallenged on the map</span>`}</li>`)))
+   +part("Predictions",li((a.p||[]).map(x=>`<li>${esc(x.t)}${x.by?`<span class="ast shared">by ${esc(x.by)}</span>`:""}</li>`)))
+   +part("Facts it rests on",li((a.f||[]).map(x=>{const q=x.q&&qsOf(id).find(y=>y.id===x.q);return `<li>${esc(x.t)}${q?` <span class="qt ${q.level}">${qNum(id,q)} ${esc(q.level==="values"?"values":q.says)}</span>`:""}</li>`})))
+   +part("What would change it",a.ch?`<p>${esc(a.ch)}</p>`:"")
+   +`</details>`;
+ }
+ return h;
+}
+function takeNote(n){const q=n.q&&qsOf(n.id).find(x=>x.id===n.q);return q?`A contributor's take. The evidence verdict on this question (${esc(qNum(n.id,q))}) is: ${esc(q.says)}.`:"A contributor's take. A judgment call rather than a fact."}
 const side=n=>n.w==="q"?"Question":THR[n.id].sides[n.w==="c"?0:1];
 const nm=t=>t.name.replace(/^"|"$/g,"");
 const pips=(s,w)=>w==="q"?"":`<span class="pips ${w}" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=s?"f":""}"></i>`).join("")}</span>`;
@@ -577,7 +654,7 @@ $("#area").addEventListener("change",e=>{area=e.target.value;renderNav()});
 
 /* ---------- map ---------- */
 const W=224,H=86,GX=56,GY=18,LH=30;
-function layout(root){const pos={};let leaf=0,maxD=0;const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;if(!n.n.length){y=leaf*(H+GY);leaf++}else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}pos[id]={x:d*(W+GX),y:y+LH};return y};place(root,0);return {pos,maxD,w:(maxD+1)*(W+GX)-GX,h:leaf*(H+GY)-GY+LH}}
+function layout(root){const pos={},hq=qsOf(root).length>0,gy=hq?44:GY,lh=hq?LH+30:LH;let leaf=0,maxD=0;const place=(id,d)=>{maxD=Math.max(maxD,d);const n=BY[id];let y;if(!n.n.length){y=leaf*(H+gy);leaf++}else{const ys=n.n.map(c=>place(c,d+1));y=(ys[0]+ys[ys.length-1])/2}pos[id]={x:d*(W+GX),y:y+lh};return y};place(root,0);return {pos,maxD,w:(maxD+1)*(W+GX)-GX+(hq?12:0),h:leaf*(H+gy)-gy+lh+(hq?10:0)}}
 const mineSide=()=>{const p=PBYID[lens];return p?(p.side==="skeptical"?"c":p.side==="favorable"?"d":""):""};
 function usable(){
  const tr=$("#tree"),sh=$("#sheet"),mh=$("#maphead");
@@ -587,6 +664,9 @@ function usable(){
  if(isPhone())bottom=sh.offsetHeight+14;else right=sh.offsetWidth+40;
  return {left,top,right,bottom,w:Math.max(160,tr.clientWidth-left-right),h:Math.max(140,tr.clientHeight-top-bottom)};
 }
+let stripFor=null;
+function renderStrip(t){const v=$("#vstrip"),qs=qsOf(t.root);v.hidden=!qs.length||isPhone();if(stripFor===t)return;stripFor=t;if(!qs.length){v.innerHTML="";return}v.innerHTML=`<summary>Where the evidence points <span class="vsn">${qs.map(q=>`<span class="qn">${qNum(t.root,q)}</span>${lvPill(q)}`).join("")}</span></summary><div class="vrows">${stripRows(t.root)}</div>`;v.open=store.get("vstrip")==="1"}
+$("#vstrip").addEventListener("toggle",()=>{store.set("vstrip",$("#vstrip").open?"1":"0");drawTree()});
 let lastThread=null;
 function drawTree(){
  const t=THR[cur],L=layout(t.root),on=new Set(pathTo(cur)),ms=mineSide(),curD=pathTo(cur).length-1;
@@ -595,16 +675,18 @@ function drawTree(){
  $("#chips").innerHTML=`<span><i class="sw c"></i>${esc(t.sides[0])}</span><span><i class="sw d"></i>${esc(t.sides[1])}</span>${t.open==="question"?`<span><i class="sw q"></i>Question</span>`:""}`;
  const r=readOf(t),n=TNODES[t.id].length;
  $("#prog").innerHTML=`<i><b style="width:${Math.round(r/n*100)}%"></b></i>${r} of ${n} read`;
+ renderStrip(t);
  const u=usable();
  const fz=Math.min(u.w/L.w,u.h/L.h);if(zmode==="auto")zoom=Math.max(.8,Math.min(1.3,fz));else if(zmode==="fit")zoom=Math.max(.4,Math.min(1.3,fz));
  const cw=L.w*zoom,ch=L.h*zoom,ox=u.left+Math.max(0,(u.w-cw)/2),oy=u.top+Math.max(0,(u.h-ch)/2);
  let dl="";for(let d=0;d<=L.maxD;d++)dl+=`<span class="dl${d===curD?" on":""}" style="left:${d*(W+GX)}px">${d===0?"Opening":"Reply "+d}</span>`;
- let lines="";
+ let lines="",bands="",bandl="";
+ if(qsOf(t.root).length){const prim={};TNODES[t.id].forEach(id=>{if(id===t.root)return;const q=qsOf(t.root).find(q=>q.moves&&q.moves[id]);if(q)(prim[q.id]=prim[q.id]||[]).push(id)});qsOf(t.root).forEach(q=>{const ids=prim[q.id];if(!ids)return;const xs=ids.map(i=>L.pos[i].x),ys=ids.map(i=>L.pos[i].y),x0=Math.min(...xs)-8,y0=Math.min(...ys)-30,x1=Math.max(...xs)+W+8,y1=Math.max(...ys)+H+8;if(TNODES[t.id].some(o=>!ids.includes(o)&&L.pos[o].x+W>x0&&L.pos[o].x<x1&&L.pos[o].y+H>y0&&L.pos[o].y<y1))return;bands+=`<rect class="qband" x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" rx="12"/>`;bandl+=`<span class="bandl" style="left:${x0+10}px;top:${y0+5}px" aria-hidden="true">${qNum(t.root,q)} ${lvPill(q)}</span>`})}
  TNODES[t.id].forEach(id=>BY[id].n.forEach(c=>{const a=L.pos[id],b=L.pos[c];const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2,mx=(x1+x2)/2;const lit=on.has(id)&&on.has(c);lines+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${lit?"#e0def4":"rgba(144,140,170,.45)"}" stroke-width="${lit?2.6:1.5}"/>`}));
- const boxes=TNODES[t.id].map(id=>{const k=BY[id],p=L.pos[id];const cls=["nd",k.w,k.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",id===osel&&isPhone()&&outline?"sel":"",ms&&k.w===ms?"mine":""].join(" ");
-  return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}"${id===cur?' aria-current="true"':""}><span class="tt">${esc(k.t)}</span><span class="mt"><span>${esc(side(k))}<span class="sr">${k.w==="q"?"":", "+WORD[k.s].toLowerCase()}${visited.has(id)&&id!==cur?", read":""}</span></span><span class="flags">${k.xr?`<span class="xrtag">link</span>`:""}${visited.has(id)&&id!==cur?`<i class="dot" title="Read"></i>`:""}${pips(k.s,k.w)}</span></span></button>`}).join("");
+ const boxes=TNODES[t.id].map(id=>{const k=BY[id],p=L.pos[id];const cls=["nd",k.w,k.n.length?"":"end",on.has(id)?"on":"",id===cur?"cur":"",id===osel&&isPhone()&&outline?"sel":"",ms&&k.w===ms?"mine":"",isAns(id)?"ans":""].join(" ");const kq=qsFor(id).slice(0,2);
+  return `<button class="${cls}" style="left:${p.x}px;top:${p.y}px" data-id="${id}"${id===cur?' aria-current="true"':""}><span class="tt">${esc(k.t)}</span><span class="mt"><span>${esc(side(k))}<span class="sr">${k.w==="q"?"":", "+WORD[k.s].toLowerCase()}${visited.has(id)&&id!==cur?", read":""}${kq.map(q=>`, ${qNum(id,q)} ${q.level==="values"?"values question":q.says}${FITT[q.moves[id]]?", "+FITT[q.moves[id]]:""}`).join("")}</span></span><span class="flags">${kq.map(q=>`<span class="qt ${q.level}" aria-hidden="true">${qNum(id,q)}${FITM[q.moves[id]]?" "+FITM[q.moves[id]]:""}</span>`).join("")}${k.xr?`<span class="xrtag">link</span>`:""}${visited.has(id)&&id!==cur?`<i class="dot" title="Read"></i>`:""}${pips(k.s,k.w)}</span></span></button>`}).join("");
  const cv=$("#canvas");cv.style.cssText=`left:${ox}px;top:${oy}px;width:${L.w}px;height:${L.h}px;transform:scale(${zoom})`;
- cv.innerHTML=`<svg width="${L.w}" height="${L.h}" viewBox="0 0 ${L.w} ${L.h}">${lines}</svg>${dl}${boxes}`;
+ cv.innerHTML=`<svg width="${L.w}" height="${L.h}" viewBox="0 0 ${L.w} ${L.h}">${bands}${lines}</svg>${dl}${bandl}${boxes}`;
  const tr=$("#tree");$("#sizer").style.cssText=`width:${ox+cw+u.right}px;height:${oy+ch+u.bottom}px`;
  const p=L.pos[cur],nx=ox+p.x*zoom,ny=oy+p.y*zoom,nw=W*zoom,nh=H*zoom;
  let SL=tr.scrollLeft,ST=tr.scrollTop;
@@ -667,11 +749,12 @@ function renderReader(){
  const id=cur,n=BY[id],t=THR[id],p=PAR[id],path=pathTo(id),ms=mineSide(),cn=contested(n),maxD=Math.max(...TNODES[t.id].map(x=>pathTo(x).length));
  $("#rhead").innerHTML=`<div class="rrow">${p?`<button class="rbtn back" data-id="${p}">${ICO_BACK}<span><span class="sr">Back to: </span>${esc(BY[p].t)}</span></button>`:`<button class="rbtn back" data-closer="1">${ICO_BACK}<span>All debates</span></button>`}<button class="rbtn list" data-outline="1">${ICO_LIST}<span>Whole debate</span></button><button class="rbtn x" data-closer="1" aria-label="Close and return to the page">${ICO_X}</button></div><div class="rprog" aria-hidden="true"><i id="rprogbar"></i></div>`;
  let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}<span>${path.length===1?"Opening":"Reply "+(path.length-1)}</span>${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p class="lead">${esc(n.x)}</p>`;
+ h+=v2Card(n);
  if(n.body&&n.body.length)h+=`<div class="pbody">${n.body.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`;
  else h+=`<p class="pshort">The full text for this move isn't written yet.</p>`;
  if(!n.n.length){
   const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call rather than a fact.</small></div>${t.balance?`<p class="note">${esc(t.balance)}</p>`:""}</div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>${takeNote(n)}</small></div>${t.balance?`<p class="note">${esc(t.balance)}</p>`:""}</div>`;
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==t?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details>`;
  }
@@ -723,6 +806,7 @@ function renderSheet(){if(isPhone()){renderReader();return}
  const earlier=path.slice(0,-1),shown=earlier.length>4?earlier.slice(-3):earlier;
  $("#trail").innerHTML=(earlier.length>shown.length?`<button data-id="${earlier[0]}"><span class="tw q">…</span><span>${earlier.length-shown.length} earlier moves, back to the opening</span></button>`:"")+shown.map(x=>{const k=BY[x];return `<button data-id="${x}" title="Go back to this move"><span class="tw ${k.w}">${esc(side(k))}</span><span>${esc(k.t)}</span></button>`}).join("");
  let h=`<div class="card"><div class="who"><b class="${n.w}">${esc(side(n))}</b>${pips(n.s,n.w)}${n.w!=="q"?`<span>${WORD[n.s]}</span>`:""}${ms&&n.w===ms?`<span class="badge">Your side</span>`:""}${cn>=2?`<span class="badge" title="Readers who would rate this differently">Contested by ${cn} readers</span>`:""}</div><h3>${esc(n.t)}</h3>${n.by?`<p class="by">Usually argued by ${esc(n.by.charAt(0).toLowerCase()+n.by.slice(1))}</p>`:""}<p class="lead">${esc(n.x)}</p>`;
+ h+=v2Card(n);
  if(n.body&&n.body.length)h+=`<details class="depth"${isPhone()?"":" open"}><summary>In depth</summary>${n.body.map(p=>`<p>${esc(p)}</p>`).join("")}</details>`;
  if(months(n.checked)>6)h+=`<p class="stale">Evidence last checked ${esc(monthName(n.checked))}. It may be out of date.</p>`;
  if(n.why)h+=`<details class="why"><summary>Why this is rated strong</summary><p>${esc(n.why)} <button class="linkbtn" data-rubric="1">How ratings work</button></p></details>`;
@@ -733,7 +817,7 @@ function renderSheet(){if(isPhone()){renderReader();return}
   h+=`<div class="next"><h4>${n.w==="q"?"How people usually answer. Pick one:":"What usually comes next. Pick a reply:"}</h4>${n.n.map(c=>{const k=BY[c];const verb=n.w==="q"?"answers":k.w===n.w?"adds":"replies";return `<button class="choice ${k.w}" data-id="${c}"><small>${esc(side(k))} ${verb}${visited.has(c)?" · read":""}</small><span>${esc(k.t)}</span>${pips(k.s,k.w)}</button>`}).join("")}</div>`;
  }else{
   const kd=KIND[n.kind]||KIND.values,nx=nextUp(id);
-  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>A contributor's take. A judgment call rather than a fact.</small></div>`;
+  h+=`<div class="endbox"><h4>Where it bottoms out</h4><span class="kind">${kd[0]}</span><small>${kd[1]}</small><p class="crux">${esc(n.cx)}</p><div class="take"><p>${esc(n.tk)}</p><small>${takeNote(n)}</small></div>`;
   if(THR[id].balance)h+=`<p class="note">${esc(THR[id].balance)}</p>`;
   if(nx.length)h+=`<h4>Where to next</h4><div class="nextup">${nx.map(s=>`<button data-id="${s.id}" data-out="${THR[s.id]!==THR[id]?1:""}"><small>${esc(s.lab)}</small>${esc(s.t)}</button>`).join("")}</div>`;
   h+=`<details class="recap"${isPhone()?"":" open"}><summary>Your path to here</summary><ol>${path.map(x=>{const k=BY[x];return `<li><b class="${k.w}">${esc(side(k))}</b> ${esc(k.t)}</li>`}).join("")}</ol><button class="mini" data-act="recap">Copy path as text</button></details></div>`;

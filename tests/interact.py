@@ -70,4 +70,31 @@ with sync_playwright() as p:
     assert ph4.evaluate("document.getElementById('tree').parentNode.id")=="stage", "tree not returned to stage"
     ph4.click("#rhead [data-outline]");ph4.wait_for_timeout(500)
     assert ph4.locator("#canvas .nd").count()>5, "map reopens"
+    # Approach v2: evidence verdict strip, question bands and tags, anatomy, answered moves (runs once any debate has qs).
+    v=page(1440,900);tid=v.evaluate("(THREADS.find(t=>(t.qs||[]).length)||{}).root||''")
+    if tid:
+        nq=v.evaluate(f"THREADS.find(t=>t.root==='{tid}').qs.length")
+        v.goto(U+"#"+tid);v.wait_for_timeout(800);v.evaluate("document.getElementById('stage').scrollIntoView()");v.wait_for_timeout(300)
+        assert v.locator("#vstrip").is_visible() and not v.evaluate("document.getElementById('vstrip').open"), "verdict strip shown, closed by default"
+        assert v.locator("#vstrip summary .lv").count()==nq, "strip summary shows every verdict"
+        v.click("#vstrip summary");v.wait_for_timeout(300)
+        assert v.locator("#vstrip .vrow").count()==nq, "strip rows"
+        assert v.locator("#canvas .bandl").count()>=1 and v.locator("#canvas .nd .qt").count()>=1, "question bands and tags in the tree"
+        v.click("#vstrip summary");v.wait_for_timeout(200)
+        ans=v.evaluate(f"THREADS.find(t=>t.root==='{tid}').qs.flatMap(q=>Object.entries(q.moves||{{}}).filter(e=>e[1]==='answered'&&['leans','settled'].includes(q.level)).map(e=>e[0]))")
+        if ans: assert v.locator(f'#canvas .nd.ans[data-id="{ans[0]}"]').count()==1, "answered move shrinks"
+        an=v.evaluate("(()=>{const ids=[...document.querySelectorAll('#canvas .nd')].map(b=>b.dataset.id);return (NODES.find(n=>n.an&&ids.includes(n.id))||{}).id||''})()")
+        assert an, "a debate with verdicts has at least one anatomy"
+        if an:
+            v.goto(U+"#"+an);v.wait_for_timeout(700)
+            assert v.locator("#sbody details.anat").count()==1 and v.locator("#sbody .apart").count()>=2, "anatomy section on the card"
+            hit=v.locator("#sbody .ast.hit")
+            if hit.count(): want=hit.first.get_attribute("data-id");hit.first.click();v.wait_for_timeout(500);assert v.evaluate("location.hash")=="#"+want, "challenged-by link goes to the reply"
+        vp=page(390,844,"#"+tid);vp.evaluate("window.scrollTo(0,document.getElementById('stage').getBoundingClientRect().top+scrollY-52)");vp.wait_for_timeout(300)
+        assert vp.locator("#sbody .vmine .vrow").count()==nq and vp.locator("#vstrip").is_hidden(), "phone shows verdicts in the reader at the opening"
+        assert vp.evaluate("document.documentElement.scrollWidth")<=390, "phone sideways scroll with verdicts"
+        v.set_viewport_size({"width":390,"height":844});v.goto(U+"#"+tid);v.wait_for_timeout(500);v.set_viewport_size({"width":1440,"height":900});v.wait_for_timeout(500)
+        assert v.locator("#vstrip").is_visible(), "strip comes back after a phone-to-desktop resize"
+        print("v2 checks passed on",tid)
+    else: print("v2 checks skipped: no debate has qs yet")
     print("errors",errs);b.close()
