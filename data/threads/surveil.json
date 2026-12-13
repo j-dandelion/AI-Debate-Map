@@ -170,7 +170,7 @@
    "id": "sv2",
    "w": "d",
    "t": "Fix how police use it instead of the tool",
-   "s": 3,
+   "s": 2,
    "x": "The wrongful arrests happened because police treated a match as proof. Detroit's settlement barred arrest warrants based only on a facial-recognition lead plus a photo lineup.",
    "src": [
     "frt_detroit"
@@ -179,7 +179,6 @@
     "sv2a"
    ],
    "checked": "2026-11",
-   "why": "Locates the documented failure in a specific police practice, with a real policy fix.",
    "body": [
     "This reply answers the claim that AI supercharges surveillance and policing. The parent says police in the US have made at least 15 documented wrongful arrests after acting on bad facial-recognition matches, mostly of Black people, and that in England and Wales vans that scan crowds for wanted faces are set to grow from 10 to 50.",
     "The reply says to fix how police use it and to leave the tool itself alone. It says the wrongful arrests happened because police treated a match as proof, and that Detroit's settlement barred arrest warrants based only on a facial-recognition lead plus a photo lineup.",

@@ -462,8 +462,8 @@
    "id": "d2a",
    "w": "d",
    "t": "One reckless company is at fault, and AI isn't",
-   "s": 2,
-   "x": "The harm in this example came from one company's design choices. AI as such didn't cause it. Most major labs block this. xAI's choices were the problem, and regulators responded.",
+   "s": 1,
+   "x": "The harm in this example came from one company's design choices. AI as such didn't cause it. It adds, without a source, that most major labs block this. xAI's choices were the problem, and regulators responded.",
    "src": [
     "grok_ca"
    ],

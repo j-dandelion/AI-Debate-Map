@@ -115,8 +115,8 @@
    "id": "p1a",
    "w": "c",
    "t": "Defaults steer what most people do",
-   "s": 3,
-   "x": "When sharing is on by default, most people end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
+   "s": 2,
+   "x": "When sharing is on by default, many people likely end up sharing. And court orders can force companies to keep logs anyway, as happened in NYT v. OpenAI.",
    "src": [
     "tc_terms",
     "logs",
@@ -127,7 +127,6 @@
    "tk": "Opt-in is the more respectful default, even though several large companies, Anthropic among them, chose opt-out.",
    "kind": "values",
    "checked": "2026-11",
-   "why": "Default effects are well documented, for example in a 2003 study of organ-donor consent under opt-in and opt-out rules, and the court order is a documented fact.",
    "xr": [
     {
      "to": "fo1a",
