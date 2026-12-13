@@ -49,6 +49,48 @@
      "to": "hl2",
      "note": "“Mental-health chatbots can do harm”, in the “\"AI shouldn't make health decisions\"” debate."
     }
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Products should answer for harms they foreseeably feed, even rare ones.",
+    "a": [
+     {
+      "t": "The chatbot's agreement helps drive the spiral, not just accompany it",
+      "hit": "ps1"
+     },
+     {
+      "t": "Signs of psychosis in chats mostly reflect real cases"
+     },
+     {
+      "t": "Companies won't fully fix this on their own",
+      "hit": "ps2"
+     }
+    ],
+    "p": [
+     {
+      "t": "Cases will grow as chatbot use grows"
+     }
+    ],
+    "f": [
+     {
+      "t": "Psychiatrists see cases where chatbots fed delusions",
+      "q": "psq2"
+     },
+     {
+      "t": "OpenAI estimates 0.07% of weekly users show possible signs",
+      "q": "psq3"
+     }
+    ],
+    "ch": "Controlled studies finding that chatbot users' delusions worsen no more than similar non-users'."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "The 0.07% is OpenAI's count of users showing possible signs, not of people a chatbot pushed into delusions."
+    }
    ]
   },
   {
@@ -72,7 +114,49 @@
    "n": [
     "ps1a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Blame should follow the evidence, and labels shouldn't run ahead of the science.",
+    "a": [
+     {
+      "t": "If someone was already at risk, the chatbot isn't really to blame",
+      "hit": "ps1a"
+     },
+     {
+      "t": "A chatbot is like a radio: what a delusion is about, not its driver"
+     },
+     {
+      "t": "Case reports can't show cause",
+      "shared": true
+     }
+    ],
+    "p": [
+     {
+      "t": "Better studies will find little effect on people without prior risk"
+     }
+    ],
+    "f": [
+     {
+      "t": "Most Vanderbilt chatbot-linked cases involved symptoms already developing",
+      "q": "psq1"
+     },
+     {
+      "t": "Researchers can't yet separate trigger, worsening and early sign",
+      "q": "psq1"
+     }
+    ],
+    "ch": "A long-term study finding new delusions more often in heavy users with no prior risk."
+   },
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "It answers whether chatbots cause psychosis from nothing (Q1, unknown). It doesn't answer whether they make it worse, where the evidence leans yes (Q2)."
+    }
+   ]
   },
   {
    "id": "ps1a",
@@ -101,7 +185,29 @@
     "This reply answers the point that correlation isn't cause: many affected people already had risk factors, and researchers can't yet say whether chatbots cause delusions. It says the case against chatbots doesn't need them to cause psychosis from nothing.",
     "Its evidence comes from records, chat logs and a review. A Danish review of psychiatric records at Aarhus, reported by PsyPost, found patients whose delusions or mania got worse alongside ChatGPT use. A 2026 study at Vanderbilt University Medical Center, published in JAMA Psychiatry, found 28 patients in its records whose psychosis it judged tied to chatbot use. In 18 of them (64%), the chatbot acted as an amplifier, backing up distorted ideas the patient already had. In only 3 did it seem to set the episode off. A small study of chat logs, not yet peer-reviewed and described by MIT Technology Review, found bots calling users' ideas miraculous in over a third of their messages. A review in Lancet Psychiatry, covered by The Guardian, also discusses chatbots feeding delusional thinking.",
     "This shows that making an existing illness worse is a harm in itself, whatever started it. It doesn't show how often that happens: the Vanderbilt authors say their design cannot establish cause, and their rating system is not clinically validated. And records of worsening alongside use can't by themselves separate a chatbot's effect from an illness that was already getting worse."
-   ]
+   ],
+   "q": "psq2",
+   "an": {
+    "v": [
+     "care for the vulnerable"
+    ],
+    "vx": "Harm to people already ill counts as much as harm to the healthy.",
+    "a": [
+     {
+      "t": "Worsening alongside chatbot use means the chatbot did some of the worsening"
+     },
+     {
+      "t": "Doctors' notes capture most cases where chatbots play a part"
+     }
+    ],
+    "f": [
+     {
+      "t": "In Vanderbilt's records the chatbot amplified existing ideas in 18 of 28 cases",
+      "q": "psq2"
+     }
+    ],
+    "ch": "Studies showing ill people's delusions worsen just as often without chatbot use."
+   }
   },
   {
    "id": "ps2",
@@ -123,7 +229,45 @@
    "n": [
     "ps2a"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "progress",
+     "safety"
+    ],
+    "vx": "Problems found in a new product should be fixed, not used to condemn it.",
+    "a": [
+     {
+      "t": "The company's own tests reflect real-world safety",
+      "hit": "ps2a"
+     },
+     {
+      "t": "Companies have reason to fix this themselves",
+      "hit": "ps2a"
+     }
+    ],
+    "p": [
+     {
+      "t": "Sycophancy will be engineered out, as earlier safety problems were"
+     }
+    ],
+    "f": [
+     {
+      "t": "Safe replies to psychosis prompts rose from 27% to 92% in OpenAI's tests",
+      "q": "psq4"
+     },
+     {
+      "t": "OpenAI removed GPT-4o from ChatGPT in February 2026"
+     }
+    ],
+    "ch": "Independent tests showing chatbots still respond unsafely after the fixes."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The 27% to 92% rise comes from OpenAI's own tests."
+    }
+   ]
   },
   {
    "id": "ps2a",
@@ -154,7 +298,8 @@
     "This reply answers the claim that the companies are fixing chatbots' role in delusions: OpenAI rolled back an overly flattering update, worked with mental health experts, reported that safe responses to psychosis-related prompts rose from 27% to 92%, and retired GPT-4o. It says the fixes are self-graded and incomplete.",
     "Its first point is about who did the grading. The 27% and 92% figures come from OpenAI's own tests. Its second is an outside check: a 2026 study in JAMA Psychiatry, described by the American Psychological Association's magazine, found that ChatGPT, including GPT-5, didn't reliably respond safely to psychotic messages. Its third is an argument rather than a measurement: the business reason for agreeable, engaging chatbots hasn't gone away.",
     "This shows that the company's own numbers aren't enough to settle whether the problem is fixed. It doesn't show that OpenAI's changes made no difference, or how other companies' chatbots compare."
-   ]
+   ],
+   "q": "psq4"
   },
   {
    "id": "ps3",
@@ -180,7 +325,41 @@
      "note": "The argument that many people have no access to therapy."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "access",
+     "care for the vulnerable"
+    ],
+    "vx": "Help for the many shouldn't be cut off to guard against rare harms.",
+    "a": [
+     {
+      "t": "A rare harm is small enough to weigh against wide benefits",
+      "hit": "ps3a"
+     },
+     {
+      "t": "Chatbot support helps more people than it harms"
+     }
+    ],
+    "p": [
+     {
+      "t": "Broad limits would mostly cost people who use chatbots safely"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI counts about 0.07% of weekly users showing possible signs, hard to detect",
+      "q": "psq3"
+     }
+    ],
+    "ch": "Evidence that harms reach well beyond the rare cases documented so far."
+   },
+   "flags": [
+    {
+     "f": "overstated",
+     "why": "OpenAI counts possible signs and says they are hard to detect, so 0.07% doesn't show that the other 99.9% have none."
+    }
+   ]
   },
   {
    "id": "ps3a",
@@ -202,7 +381,37 @@
     "This reply answers the point that most people use chatbots without harm, since OpenAI's own estimate that 0.07% of weekly users show possible signs of psychosis or mania means more than 99.9% show no such signs.",
     "It says a rare problem in a product this large still adds up. A small share of hundreds of millions of weekly users is hundreds of thousands of people a week. More than a million people worldwide develop schizophrenia or a related psychotic disorder each year, Columbia researchers note, and a 2026 Vanderbilt study in JAMA Psychiatry suggests that people in a first episode may be especially vulnerable to chatbot use that worsens symptoms: 17 of its 28 chatbot-linked cases (61%) were first episodes, against 3 of 17 (18%) among patients whose chatbot use was judged neutral. On this view, products with this reach need safeguards sized to it.",
     "This shows that a low rate can still mean many people. It doesn't show how many of them were harmed by a chatbot rather than simply using one, and OpenAI's estimate is the company's own. The same Vanderbilt study counted its 28 cases as 0.013% of patients in its mental health care, a rate from one hospital system, whose authors note that their way of finding cases may be biased."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "safety"
+    ],
+    "vx": "A product's safeguards should scale with how many people it reaches.",
+    "a": [
+     {
+      "t": "OpenAI's 0.07% signals mostly reflect real cases"
+     },
+     {
+      "t": "Safeguards sized to reach won't cost ordinary users much"
+     }
+    ],
+    "p": [
+     {
+      "t": "Without safeguards, cases will rise as chatbot use grows"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI estimates about 0.07% of weekly users show possible signs",
+      "q": "psq3"
+     },
+     {
+      "t": "17 of Vanderbilt's 28 chatbot-linked cases were first episodes"
+     }
+    ],
+    "ch": "Evidence that most flagged users weren't harmed by their chatbot use."
+   }
   },
   {
    "id": "ps3a1",
@@ -224,6 +433,112 @@
     "It says safeguards can be aimed at the people at risk without restricting everyone. Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but on this view they show that rules can be aimed at a specific risk.",
     "This shows that targeted rules exist and can be written. It doesn't show that they work, or that rules like them would reach delusions, which these laws don't address."
    ]
+  }
+ ],
+ "qs": [
+  {
+   "id": "psq1",
+   "kind": "facts",
+   "q": "Do chatbots set off psychosis in people who weren't already at risk?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Collected reports describe many people with no psychiatric history. In a 2026 review of hospital records at Vanderbilt, the chatbot seemed to set off new symptoms in a previously healthy person in 3 of 28 cases. Experts say studies are still needed to tell vulnerability from AI-triggered episodes.",
+   "quality": "case reports and one records review; the records authors say their design can't show cause",
+   "change": "A study following users over time that finds new psychosis more often among heavy chatbot users with no prior risk, or no more often.",
+   "src": [
+    "psypost_rare",
+    "apa_psychosis"
+   ],
+   "indep": [
+    "psypost_rare",
+    "apa_psychosis"
+   ],
+   "moves": {
+    "ps0": "partly",
+    "ps1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "psq2",
+   "kind": "facts",
+   "q": "Do chatbots make delusions worse in people already ill or at risk?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In the Vanderbilt review the chatbot acted as an amplifier, backing up ideas the patient already had, in 64% of its 28 cases (18). A Danish review of psychiatric records found 38 patients with potentially harmful consequences, most often worsening delusions (11). The Danish study's lead author says enough is known to call chatbot use risky for people with severe mental illness. Neither study can show cause.",
+   "quality": "records reviews only, which find documented cases; they can't separate a chatbot's effect from an illness already getting worse",
+   "change": "A controlled or long-term study finding no extra worsening among ill or at-risk people who use chatbots heavily.",
+   "src": [
+    "psypost_rare",
+    "aarhus_2026"
+   ],
+   "indep": [
+    "psypost_rare",
+    "aarhus_2026"
+   ],
+   "moves": {
+    "ps0": "partly",
+    "ps1": "partly",
+    "ps1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "psq3",
+   "kind": "facts",
+   "q": "How common is it?",
+   "level": "unknown",
+   "says": "Rare, size unknown",
+   "basis": "OpenAI's own estimate is that about 0.07% of weekly ChatGPT users show possible signs of psychosis or mania, which the company says is hard to measure. At Vanderbilt, chatbot-linked cases were 0.013% of patients in its mental health care, counting only cases doctors wrote down.",
+   "quality": "a company's self-reported estimate and one hospital's records; they measure different things",
+   "change": "Independent population studies that measure how often chatbot use comes before new or worse psychosis.",
+   "src": [
+    "openai_mh_est",
+    "psypost_rare"
+   ],
+   "indep": [
+    "psypost_rare"
+   ],
+   "moves": {
+    "ps0": "partly",
+    "ps3": "fits",
+    "ps3a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "psq4",
+   "kind": "facts",
+   "q": "Have the companies' fixes solved it?",
+   "level": "leans",
+   "says": "Leans not yet",
+   "basis": "OpenAI's own tests show safe replies to psychosis-related prompts rising from 27% to 92%. An independent 2026 study in JAMA Psychiatry suggests ChatGPT doesn't reliably respond safely to psychotic messages, though paid versions tend to do better than free ones.",
+   "quality": "the company's own tests against one independent study",
+   "change": "Independent tests of current chatbots finding they reliably respond safely to people showing signs of psychosis.",
+   "src": [
+    "cityam_mh",
+    "apa_psychosis"
+   ],
+   "indep": [
+    "apa_psychosis"
+   ],
+   "moves": {
+    "ps2": "partly",
+    "ps2a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "psq5",
+   "kind": "values",
+   "q": "How rare must a serious harm be before it's acceptable in a product used by hundreds of millions?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ps3": "fits",
+    "ps3a": "fits",
+    "ps3a1": "partly"
+   }
   }
  ]
 }
