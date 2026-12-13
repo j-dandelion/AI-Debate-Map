@@ -333,3 +333,4 @@ Copy this for each run. Earlier entries predate it.
 - **Scorecard:** saved. Evidence verdicts 5 in 1 debate; anatomies 6 of 651; end points following a verdict 2. Other metrics unchanged.
 - **Lessons:** the last-word split on factual end points (25 skeptical / 29 favorable) was close to even across 54 of them, which looked like balancing; those end points now leave the balance warning once tied to a leans or settled verdict. Reviewers check fairness of anatomies by side; give both sides' replies anatomies in the same unit. `tests/interact.py` now asserts the v2 features once any debate has `qs`.
 - **Needs the owner:** a look at the psychosis debate on the live page before the other harms debates get the same treatment (leads, Dec 13).
+- **Owner follow-up (7:57 AM):** psychosis "reads right", so the other harms debates can follow. Fixed pills overflowing on narrow screens (cc19373, artifact version 215).
