@@ -36,7 +36,39 @@
     "A study in Management Science followed a large global freelancing platform: within eight months of ChatGPT's introduction, posts for automation-prone writing and coding jobs fell 21% relative to jobs needing manual skills, and after image generators arrived, posts for image-making jobs fell 17%. In a January 2024 survey by the UK's Society of Authors, 26% of illustrators and 36% of translators said generative AI had already cost them work; by Literary Hub's report, 37% and 43% said their income had fallen. In a 2026 survey of 1,379 performers by the National Association of Voice Actors, an advocacy group, 21% said synthetic voices had cost them work in the past year, up from 14% a year earlier.",
     "Each has limits. The platform study counts job posts, not earnings, and found the posts left in exposed fields tended to be harder and better paid, with more freelancers competing for each. The Society of Authors survey drew 787 responses from about 12,500 members and others, and both it and the voice actors' association lobby government on AI.",
     "The move claims losses are already happening in several fields, not that all creative work is disappearing. The replies argue that new media shift work rather than remove it, that the tools open creativity to more people, and that no one is owed a career."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "creativity"
+    ],
+    "vx": "People who make art should be able to earn a living from it.",
+    "a": [
+     {
+      "t": "This shift won't create offsetting creative work",
+      "hit": "a1"
+     },
+     {
+      "t": "New amateur creators don't make up for lost paid work",
+      "hit": "a2"
+     },
+     {
+      "t": "Losing a livelihood to technology is a wrong worth answering",
+      "hit": "a3"
+     }
+    ],
+    "f": [
+     {
+      "t": "Image-making job posts fell 17% after image generators arrived",
+      "q": "atq1"
+     },
+     {
+      "t": "21% of surveyed voice actors lost work to synthetic voices",
+      "q": "atq1"
+     }
+    ],
+    "ch": "Earnings data showing creative incomes holding up."
+   }
   },
   {
    "id": "a1",
@@ -54,7 +86,31 @@
     "This reply answers the claim that illustrators, writers, translators and voice actors are losing paid work to cheap generated content. The parent says illustrators, writers, translators and voice actors are losing paid work to cheap generated content.",
     "The reply says photography didn't kill painting. It says each new medium, from photography to recorded music to digital art, displaced some work but also created new forms and more creative work overall.",
     "One reply below says the speed and the price are different; another says photography did kill miniature painting. The first says photography took decades to spread and still needed a skilled operator, while generative tools turn out passable work in seconds for almost nothing, and they were trained on the work of the same artists they now compete with."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "creativity"
+    ],
+    "vx": "New media expand creative work over time.",
+    "a": [
+     {
+      "t": "AI follows the pattern of past media",
+      "hit": "a1a"
+     },
+     {
+      "t": "Displaced workers find their place in the new forms",
+      "hit": "a1b"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that total creative work shrinks as AI spreads.",
+    "p": [
+     {
+      "t": "New creative forms and work may appear"
+     }
+    ]
+   }
   },
   {
    "id": "a1a",
@@ -75,7 +131,27 @@
     "This reply answers the claim that photography didn't kill painting. The parent says each new medium, from photography to recorded music to digital art, displaced some work but also created new forms and more creative work overall.",
     "The reply says the speed and the price are different. Photography took decades to spread and still needed a skilled operator, while generative tools turn out passable work in seconds for almost nothing, and they were trained on the work of the same artists they now compete with.",
     "The reply below says high-end work is doing fine. On Upwork, earnings for high-value writing contracts rose after generative AI arrived, and it says it's the cheap, repetitive work that dropped."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Speed and scale of change matter to the people living through it.",
+    "a": [
+     {
+      "t": "Losses fall across paid creative work, not only cheap jobs",
+      "hit": "a1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Image-making job posts fell 17% after image generators",
+      "q": "atq1"
+     }
+    ],
+    "ch": "Evidence that demand for paid creative work grows with AI."
+   }
   },
   {
    "id": "a1a1",
@@ -94,7 +170,26 @@
     "This reply answers the point that photography took decades to spread and still needed a skilled operator, while generative tools turn out passable work in seconds for almost nothing, trained on the work of the artists they now compete with.",
     "The reply says high-end work is doing fine. It says earnings for high-value writing contracts on Upwork rose after generative AI arrived, and that it's the cheap, repetitive work that dropped.",
     "The reply below says cheap work is how artists get started. It says the small gigs are the apprenticeship, and that if they disappear, fewer people ever reach the high end."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge a field by its best-paid work.",
+    "a": [
+     {
+      "t": "The high end can grow without a pipeline of cheap work",
+      "hit": "a1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Upwork reports high-value writing earnings rose",
+      "q": "atq2"
+     }
+    ],
+    "ch": "Independent data showing high-end earnings falling."
+   }
   },
   {
    "id": "a1a1a",
@@ -120,7 +215,31 @@
     "This reply answers the point that high-end work is doing fine. Upwork's own research found that earnings for high-value writing contracts on its platform rose after generative AI arrived, while cheap, repetitive work fell.",
     "It says the cheap work is how people get started. Small gigs are where beginners practice, so if those gigs disappear, fewer people ever reach the high end. Its evidence comes from outside art: Stanford researchers found employment of 22- to 25-year-olds in highly AI-exposed jobs about 19% below where it would be had it kept pace with less-exposed peers, mainly through less hiring of young workers.",
     "This shows a pattern in entry-level work that could also apply to artists. It doesn't show that it does: the study isn't about creative work, and no source here tracks how many new artists are entering the field."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "fairness"
+    ],
+    "vx": "Beginners need a way in.",
+    "a": [
+     {
+      "t": "Small gigs are how most artists learn"
+     }
+    ],
+    "f": [
+     {
+      "t": "Young workers in exposed jobs: about 19% below less-exposed peers' pace",
+      "q": "atq5"
+     }
+    ],
+    "ch": "Data showing new artists still entering at past rates.",
+    "p": [
+     {
+      "t": "Fewer people may reach the high end"
+     }
+    ]
+   }
   },
   {
    "id": "a1b",
@@ -139,7 +258,27 @@
    ],
    "n": [
     "a1b1"
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "A medium surviving isn't the same as its workers surviving.",
+    "a": [
+     {
+      "t": "The workers closest to the new tool bear the loss",
+      "hit": "a1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Many miniaturists gave up after the daguerreotype arrived",
+      "q": "atq3"
+     }
+    ],
+    "ch": "Evidence that today's illustrators adapt as most miniaturists did."
+   }
   },
   {
    "id": "a1b1",
@@ -162,7 +301,30 @@
    "cx": "Whether \"more creative work overall\" makes up for the specific trades a new tool displaces.",
    "tk": "History shows both a lost form and a wider public with new jobs attached. Which counts more depends on whether one weighs the craft or the people and their customers.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Wider access to portraits was a real gain.",
+    "a": [
+     {
+      "t": "Today's artists can move into AI-related work as painters did"
+     }
+    ],
+    "f": [
+     {
+      "t": "About three million daguerreotypes made in the US in 1853",
+      "q": "atq3"
+     },
+     {
+      "t": "By the 1860s most miniaturists had moved to other work",
+      "q": "atq3"
+     }
+    ],
+    "ch": "Evidence that displaced artists today find no new trade."
+   }
   },
   {
    "id": "a2",
@@ -185,7 +347,22 @@
     "This reply answers the claim that illustrators, writers, translators and voice actors are losing paid work to cheap generated content.",
     "The reply says AI opens creativity up to everyone. It says some of the lost paid work is offset by new creators, and that people who can't draw, or can't afford an illustrator, can now make things.",
     "The reply below says getting an output isn't the same as creating. It says many artists say the value is in the making, and that opening up a skill by training on the unpaid work of skilled people moves value from them to everyone else."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "creativity"
+    ],
+    "vx": "More people should be able to make things.",
+    "a": [
+     {
+      "t": "Getting an output counts as creating",
+      "hit": "a2a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that few new creators emerge or keep making things."
+   }
   },
   {
    "id": "a2a",
@@ -207,7 +384,26 @@
     "Studies of audiences suggest the making matters to viewers too. In experiments by researchers at the University of British Columbia, published in 2023, people preferred artworks they were told a human had made, even when the tags were handed out by chance, and the effect grew among people who regard creativity as something only humans have. A 2024 study in Scientific Reports tested for a similar bias against works believed to be AI-made, and linked personal traits such as openness to experience to how people judged them.",
     "Those studies measure how people value art, not whether using AI is creative. Someone who directs a tool toward an idea of their own may still see that as making something.",
     "The reply suggests the value of art isn't only in the finished result. It doesn't show that people who use AI aren't creating, or settle the question of pay for the artists whose work trained it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "fairness"
+    ],
+    "vx": "The value of art lies partly in the making.",
+    "a": [
+     {
+      "t": "Audiences' preference reflects what art is worth"
+     }
+    ],
+    "f": [
+     {
+      "t": "People preferred art they were told a human made",
+      "q": "atq4"
+     }
+    ],
+    "ch": "Random-label experiments showing no preference for human-made work."
+   }
   },
   {
    "id": "a3",
@@ -224,7 +420,22 @@
     "This reply answers the claim that AI is gutting creative livelihoods by pointing to a general feature of markets. Jobs have always come and gone as technology and demand change, and the reply says nobody guaranteed typesetters or elevator operators their jobs either. On this view, losing paid work to a cheaper method is a familiar kind of change.",
     "The reply does not say the illustrators, writers, translators and voice actors named in the parent are not losing work. It says only that nobody was guaranteed these jobs, as with typesetters and elevator operators.",
     "The reply below asks whether people would still accept 'nobody's owed a job' if it applied to programmers, analysts and most office work, and so to their own job."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Markets decide which work is paid.",
+    "a": [
+     {
+      "t": "No job carries a right to continue",
+      "hit": "a3a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that losing work to a cheaper method causes lasting harm markets don't correct."
+   }
   },
   {
    "id": "a3a",
@@ -248,8 +459,162 @@
     "This reply takes the parent's principle, that nobody is owed a career, and extends it. If AI keeps improving, the work at risk is not limited to creative jobs: the reply names programmers, analysts and eventually most office work.",
     "The point is a test of consistency. The reply suggests checking whether you would still accept the principle when it applies to your own job.",
     "The reply does not say the principle is false. It says the principle is worth checking against your own job."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Apply principles consistently, including to your own job.",
+    "a": [
+     {
+      "t": "Many people would reject the principle if it hit them"
+     }
+    ],
+    "f": [],
+    "ch": "People accepting the principle when it reaches their own work.",
+    "p": [
+     {
+      "t": "AI may reach programmers, analysts and most office work"
+     }
+    ]
+   }
   }
  ],
- "balance": "The critic keeps the last word in this thread because the evidence on lost income is strong. The case for AI-assisted art continues in its own thread."
+ "balance": "The critic keeps the last word in this thread because the evidence on lost income is strong. The case for AI-assisted art continues in its own thread.",
+ "qs": [
+  {
+   "id": "atq1",
+   "kind": "facts",
+   "q": "Are creative workers losing paid work to generative AI?",
+   "level": "leans",
+   "says": "Leans yes, in some fields",
+   "basis": "A Management Science study of a large freelancing platform found posts for automation-prone writing and coding jobs fell 21% within eight months of ChatGPT, relative to manual-skill jobs, and image-making posts fell 17% after image generators arrived. It counts posts, not earnings, and found the posts left in exposed fields tended to be harder and better paid. In surveys by the UK's Society of Authors, 26% of illustrators and 36% of translators said AI had already cost them work, and by Literary Hub's report 37% and 43% said their income had fallen; in a 2026 survey by the National Association of Voice Actors, 21% said synthetic voices had cost them work in the past year.",
+   "quality": "one platform study plus surveys by creators' own organizations",
+   "change": "Earnings data showing creative workers' income holding up.",
+   "src": [
+    "mgmtsci",
+    "freelance",
+    "soa_survey24",
+    "nava_survey26"
+   ],
+   "indep": [
+    "mgmtsci",
+    "freelance"
+   ],
+   "moves": {
+    "a0": "fits",
+    "a1": "partly",
+    "a2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "atq2",
+   "kind": "facts",
+   "q": "Is high-end creative work holding up as cheap work shrinks?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Upwork's own research found earnings for high-value writing contracts rose after generative AI arrived. The platform study found the posts left in exposed fields tended to be harder and better paid. No independent earnings data on high-end creative work is on the map.",
+   "change": "Independent earnings data on high-end creative work since 2022.",
+   "src": [
+    "upwork",
+    "mgmtsci"
+   ],
+   "moves": {
+    "a1a1": "fits",
+    "a1a1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "atq3",
+   "kind": "facts",
+   "q": "When photography arrived, did miniature painters lose that trade?",
+   "level": "leans",
+   "says": "Leans yes; most later worked in other fields",
+   "basis": "The Metropolitan Museum says many portrait miniaturists gave up after the daguerreotype arrived in 1839, and miniature painting became a lost art. Its catalogue says that by the 1860s most had moved to other genres, other work, or photography studios. A Cornell University Library exhibition says hand-coloring photographs was a livelihood for thousands. The Gilder Lehrman Institute puts US daguerreotype output at about three million in 1853.",
+   "quality": "museum and library histories",
+   "change": "Historical records showing miniaturists largely kept their trade.",
+   "src": [
+    "met_miniatures",
+    "met_miniatures_cat",
+    "cornell_handcolor",
+    "gilder_photo19"
+   ],
+   "indep": [
+    "met_miniatures",
+    "met_miniatures_cat",
+    "cornell_handcolor"
+   ],
+   "moves": {
+    "a1b": "fits",
+    "a1b1": "fits",
+    "a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "atq4",
+   "kind": "facts",
+   "q": "Do people value art more when told a human made it?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In University of British Columbia experiments published in 2023, people preferred artworks they were told a human had made, even when the labels were assigned at random. A 2024 Scientific Reports study tested for a similar bias against works believed to be AI-made and linked it to personal traits.",
+   "quality": "one set of experiments, with a related 2024 study",
+   "change": "Experiments finding no preference once labels are randomized.",
+   "src": [
+    "ubc_art",
+    "grassini_bias"
+   ],
+   "indep": [
+    "ubc_art"
+   ],
+   "moves": {
+    "a2a": "fits",
+    "a2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "atq5",
+   "kind": "prediction",
+   "q": "Will fewer people enter creative careers as small gigs shrink?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Stanford researchers found employment of 22- to 25-year-olds in highly AI-exposed jobs about 19% below where it would have been had it kept pace with less-exposed peers, mainly through less hiring, but the study isn't about creative work, and no source on the map tracks how many new artists enter the field.",
+   "change": "Data on new entrants to creative fields since 2022.",
+   "src": [
+    "canaries"
+   ],
+   "moves": {
+    "a1a1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "atq6",
+   "kind": "values",
+   "q": "Is anyone owed a career when technology changes the market?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "a3": "fits",
+    "a3a": "fits",
+    "a0": "partly"
+   }
+  },
+  {
+   "id": "atq7",
+   "kind": "values",
+   "q": "Does opening up making things outweigh what it takes from skilled artists?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "a2": "fits",
+    "a2a": "fits",
+    "a1a": "partly"
+   }
+  }
+ ]
 }
