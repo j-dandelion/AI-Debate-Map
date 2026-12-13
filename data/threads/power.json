@@ -45,7 +45,35 @@
     "Spending in 2026 shows the scale. After their mid-year earnings, Microsoft, Alphabet, Amazon and Meta were expected to spend about $760 billion on capital investment in 2026, up from $413 billion in 2025, Statista reported, linking part of the rise to higher chip prices. Earlier in the year, Axios counted the eight largest companies, all tech firms with AI ambitions, at nearly half the value of the S&P 500 stock index, and cited JPMorgan's estimate that AI stocks produced about 70% of the index's gains in 2025.",
     "Markets have shifted somewhat since. A Jefferies report, as relayed by Tribune India, put the four biggest cloud companies and Nvidia at 24.7% of the S&P 500's value in 2026, down from a record 27.4% in November 2025.",
     "The opening shows money and market value piling up in a few firms. It doesn't show that this turns into power over people's lives, which the replies below argue about."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Power shouldn't pool in a few unaccountable firms.",
+    "a": [
+     {
+      "t": "Money and market value turn into power over people",
+      "hit": "k1"
+     },
+     {
+      "t": "This concentration won't be corrected as past ones were",
+      "hit": "k2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Four firms expected about $760 billion of 2026 capital spending",
+      "q": "pwq1"
+     },
+     {
+      "t": "Eight largest firms were nearly half the S&P 500",
+      "q": "pwq1"
+     }
+    ],
+    "ch": "AI value and capacity spreading across many firms."
+   }
   },
   {
    "id": "k1",
@@ -75,7 +103,31 @@
     "This reply answers the claim that AI concentrates power in a few companies. The parent says the biggest cloud companies could spend up to about $700 billion on AI in 2026.",
     "The reply says competition is fierce and open models exist. The best open-weight models, which anyone can download, are close behind the frontier. Epoch AI found that since January 2026 the strongest of them have trailed the top closed models by an average of four months on its capabilities index. The price of reaching a given benchmark score has also dropped roughly 5 to 10 times a year for frontier models, according to a study by Gundlach and colleagues first posted in November 2025. On this view, no single company can set the terms for long.",
     "This shows that customers have alternatives and that a given level of capability keeps getting cheaper. It doesn't show that power is spread out: the same study finds that the price of running frontier models is rising, by 3 to 18 times a year, and the reply below argues that competition among a few giants is still concentration."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Competition and cheap access keep power in check.",
+    "a": [
+     {
+      "t": "Open models and falling prices limit what giants can do",
+      "hit": "k1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Open models trail the top closed ones by about four months",
+      "q": "pwq2"
+     },
+     {
+      "t": "A given benchmark score gets 5 to 10 times cheaper a year",
+      "q": "pwq3"
+     }
+    ],
+    "ch": "The open-model gap widening or prices for capability rising."
+   }
   },
   {
    "id": "k1a",
@@ -102,7 +154,34 @@
     "This reply answers the claim that competition is fierce, with several labs, downloadable open models and falling prices. It says competition among a few giants is still concentration.",
     "Its first point is cost: it says building the most advanced models takes computing power that only a handful of companies and governments can afford. Its second is politics. The industry and its allies have pushed to block state AI laws, and a December 2025 executive order set up a Justice Department task force to challenge those laws, as described by the law firm Ropes & Gray and by Loyola University.",
     "This shows that only a few players can build the most advanced models, and that some of them are working to limit how states can regulate them. It doesn't show that the giants coordinate rather than compete, or that open models can't keep up. The next reply argues that a federal standard isn't capture by itself."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "A few rivals at the top is still concentration.",
+    "a": [
+     {
+      "t": "Frontier costs keep the field to a few players"
+     },
+     {
+      "t": "Lobbying against state laws is a form of capture",
+      "hit": "k1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2025 executive order created a task force against state AI laws",
+      "q": "pwq4"
+     },
+     {
+      "t": "Running frontier models gets 3 to 18 times pricier a year",
+      "q": "pwq3"
+     }
+    ],
+    "ch": "Many new players building frontier models."
+   }
   },
   {
    "id": "k1a1",
@@ -122,7 +201,26 @@
     "This reply answers part of the claim that competition among a few giants is still concentration: the point that the industry has pushed to block state AI laws. It doesn't address the point about computing power. It says a single national standard is reasonable in itself, and that the democratic process is pushing back.",
     "It points to a Senate vote of 99 to 1 against a blanket ban on state AI rules, as described by the Center for American Progress. On this view, a federal standard is not capture by itself.",
     "This shows that a blanket ban on state rules lost a Senate vote, 99 to 1. It doesn't show that capture isn't happening by other routes, such as the executive order and Justice Department task force described in the claim above, or that a national standard would be as strong as the state laws it replaces."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "progress"
+    ],
+    "vx": "One clear national rule can be fair to everyone.",
+    "a": [
+     {
+      "t": "A national standard would be as strong as state laws"
+     }
+    ],
+    "f": [
+     {
+      "t": "The Senate voted 99 to 1 against a blanket ban on state rules",
+      "q": "pwq4"
+     }
+    ],
+    "ch": "A federal standard that weakens protections states had."
+   }
   },
   {
    "id": "k2",
@@ -141,7 +239,27 @@
     "This reply answers the claim that AI concentrates power in a few companies, by pointing to history.",
     "The reply says every big technology wave had dominant firms: railroads, oil, telephones, search. Antitrust law eventually caught up with each of them. Search is the recent case. A federal judge ruled that Google had illegally monopolized search, and in September 2025 set remedies, including limits on Google's contracts for search and AI apps. On this view, concentration early in a technology wave is normal, and the law has tools to correct it.",
     "This shows that antitrust law can still reach the largest tech firms. It doesn't show that the correction is strong or fast. Bloomberg Law described the September 2025 remedies as only modest limits; Google avoided a forced sale of its Chrome browser, and the Justice Department and a group of states appealed in February 2026."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "accountability"
+    ],
+    "vx": "Trust the law to correct dominant firms over time.",
+    "a": [
+     {
+      "t": "Antitrust tools work as well on AI firms",
+      "hit": "k2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A judge found Google illegally monopolized search",
+      "q": "pwq5"
+     }
+    ],
+    "ch": "Antitrust cases against AI's leaders failing."
+   }
   },
   {
    "id": "k2a",
@@ -162,7 +280,178 @@
     "This reply answers the claim that every big technology wave had dominant firms, from railroads to search, and that antitrust law eventually caught up with each of them. It says AI may be different, because the same companies could weaken the checks that are supposed to catch up with them.",
     "If a few companies control the most capable systems and much of the information people see, the usual political checks get weaker. The financial stakes add to this. A JPMorgan analysis, described by EconoFact, estimated that AI-related stocks made up about 75% of the S&P 500's returns from November 2022, when ChatGPT launched, to September 2025. When so much of the market's gains rides on AI-related stocks, the reply argues, reining those companies in becomes costlier.",
     "This shows a reason the old pattern might not repeat on schedule. It doesn't show that antitrust has failed or will. The estimate covers stock returns, not the companies' influence over information, which the reply argues rather than measures."
-   ]
+   ],
+   "q": "pwq6",
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Concentrated power can protect itself from checks.",
+    "a": [
+     {
+      "t": "Control of information weakens political checks"
+     },
+     {
+      "t": "Reining these firms in becomes costlier as their stock gains grow"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI stocks made about 75% of S&P 500 returns, Nov 2022 to Sept 2025",
+      "q": "pwq6"
+     }
+    ],
+    "ch": "Antitrust or regulators reining in AI's leading firms.",
+    "p": [
+     {
+      "t": "The usual correction may not come on schedule"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "pwq1",
+   "kind": "facts",
+   "q": "Are AI spending and market value concentrated in a few firms?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "After mid-2026 earnings, Microsoft, Alphabet, Amazon and Meta were expected to spend about $760 billion on capital investment in 2026, up from $413 billion in 2025, a rise Statista links partly to higher chip prices. Axios counted the eight largest companies at nearly half the S&P 500's value earlier in 2026. A Jefferies report put the four biggest cloud companies and Nvidia at 24.7% in 2026, down from a record 27.4% in November 2025.",
+   "quality": "market data from analysts and press; shares shift with prices",
+   "change": "AI spending and market value spreading across many more firms.",
+   "src": [
+    "statista_capex_q2",
+    "conc",
+    "jefferies_share"
+   ],
+   "indep": [
+    "statista_capex_q2",
+    "conc"
+   ],
+   "moves": {
+    "k0": "fits",
+    "k1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq2",
+   "kind": "facts",
+   "q": "Are downloadable open models close behind the best closed ones?",
+   "level": "leans",
+   "says": "Leans yes, about four months behind",
+   "basis": "Epoch AI found that since January 2026 the strongest open-weight models have trailed the top closed models by an average of four months on its capabilities index.",
+   "quality": "one research group's index",
+   "change": "The gap between open and closed models widening sharply.",
+   "src": [
+    "epoch_open"
+   ],
+   "indep": [
+    "epoch_open"
+   ],
+   "moves": {
+    "k1": "fits",
+    "k1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq3",
+   "kind": "facts",
+   "q": "Is the price of a given level of AI capability falling?",
+   "level": "leans",
+   "says": "Leans yes; running frontier models is getting pricier",
+   "basis": "Gundlach and colleagues found the price of reaching a given benchmark score dropped roughly 5 to 10 times a year for frontier models. The same study finds the price of running frontier models rising by 3 to 18 times a year.",
+   "quality": "one study of benchmark prices",
+   "change": "The price of a given level of capability rising.",
+   "src": [
+    "gundlach"
+   ],
+   "indep": [
+    "gundlach"
+   ],
+   "moves": {
+    "k1": "partly",
+    "k1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq4",
+   "kind": "facts",
+   "q": "Is the federal government moving to block state AI laws?",
+   "level": "leans",
+   "says": "Leans yes, with pushback",
+   "basis": "A December 2025 executive order set up a Justice Department task force to challenge state AI laws, as described by Ropes & Gray and Loyola University. The Senate also voted 99 to 1 against a blanket ban on state AI rules.",
+   "quality": "documented legal actions; outcomes still pending",
+   "change": "Courts or Congress ending the federal challenge to state laws.",
+   "src": [
+    "ropes",
+    "luc",
+    "cap"
+   ],
+   "indep": [
+    "ropes",
+    "luc",
+    "cap"
+   ],
+   "moves": {
+    "k1a": "partly",
+    "k1a1": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq5",
+   "kind": "facts",
+   "q": "Can antitrust law still reach the largest tech firms?",
+   "level": "leans",
+   "says": "Leans yes, so far modestly",
+   "basis": "A federal judge ruled that Google illegally monopolized search and in September 2025 set remedies, including limits on its contracts for search and AI apps. Bloomberg Law described them as modest; Google avoided a forced sale of Chrome, and the Justice Department and states appealed in February 2026.",
+   "quality": "one major case, under appeal",
+   "change": "Courts overturning the Google ruling or remedies.",
+   "src": [
+    "bgov_google_appeal26"
+   ],
+   "indep": [
+    "bgov_google_appeal26"
+   ],
+   "moves": {
+    "k2": "fits",
+    "k2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq6",
+   "kind": "prediction",
+   "q": "Will today's leading AI firms escape the correction past giants faced?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "A JPMorgan analysis, described by EconoFact, estimated AI-related stocks made up about 75% of S&P 500 returns from November 2022 to September 2025, which, the reply argues, raises the cost of reining them in. But antitrust has reached Google, and the outcome of current cases is pending.",
+   "change": "Major antitrust or regulatory action against AI's leading firms succeeding, or failing.",
+   "src": [
+    "econofact_ai_sp",
+    "bgov_google_appeal26"
+   ],
+   "moves": {
+    "k2a": "fits",
+    "k2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "pwq7",
+   "kind": "values",
+   "q": "Is one national AI standard a fair replacement for state rules?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "k1a1": "fits",
+    "k1a": "partly"
+   }
   }
  ]
 }
