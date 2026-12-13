@@ -32,7 +32,33 @@
     "A prominent case is a class action filed in 2023 against UnitedHealth Group and related defendants over a tool called nH Predict, made by its naviHealth unit and used for post-acute care under Medicare Advantage. The plaintiffs allege the company used its predictions in place of doctors' judgment, and that about 90% of the denials that were appealed got reversed. In 2025 a federal judge let some contract claims go forward, and in March 2026 a magistrate judge ordered UnitedHealth to turn over a wide range of internal records on how the tool was used. Under a September 2026 scheduling order, the plaintiffs' motion to proceed as a class is due February 16, 2027.",
     "UnitedHealth disputes the claims. Its FAQ says AI models don't make coverage decisions and that it has never used AI to make adverse claim decisions, and in a 2026 court filing it called nH Predict a 'data-driven care support tool', with medical directors deciding coverage.",
     "The move claims that AI shouldn't be the one deciding care, and uses this case as its example. The allegations are unproven so far, and the move doesn't claim that UnitedHealth broke the law or that all AI in health care is unsafe."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "care for the vulnerable"
+    ],
+    "vx": "Someone accountable, who knows the patient, should decide on care.",
+    "a": [
+     {
+      "t": "Software predictions become hard limits on care in practice"
+     },
+     {
+      "t": "Patients can't easily see or challenge an algorithm's role"
+     },
+     {
+      "t": "One alleged misuse speaks for AI in health care generally",
+      "hit": "hl1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A suit alleges about 90% of appealed denials were reversed",
+      "q": "hq2"
+     }
+    ],
+    "ch": "Evidence that insurers' algorithms follow doctors' judgment and rarely drive denials."
+   }
   },
   {
    "id": "hl1",
@@ -59,7 +85,34 @@
     "This reply answers the claim that AI shouldn't make health decisions. The parent says a class action alleges that UnitedHealth used an algorithm to cut off rehab care for elderly patients and that about 90% of appealed denials got reversed, and that a judge let parts of the case go forward in 2025.",
     "The reply says that where AI supports clinicians rather than overriding them it can help patients, so alleged misuse in one case is a case for oversight instead of a ban, and it cites a Swedish trial of more than 100,000 women in which mammograms read with AI support found more cancers without more false alarms, cut later cancer diagnoses by 12%, and reduced radiologists' workload.",
     "Two replies below respond to it. One says supporting doctors isn't deciding for them: radiologists still reviewed the scans in that trial, and its authors say it doesn't support replacing doctors. The other says mental-health chatbots can do harm."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "progress"
+    ],
+    "vx": "Earlier diagnosis saves lives, and tools that help should be used.",
+    "a": [
+     {
+      "t": "Misuse in one case calls for oversight, not a ban",
+      "hit": "hl1a"
+     },
+     {
+      "t": "Results from one Swedish trial carry over to other settings"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI support found 81% of cancers at screening versus 74%",
+      "q": "hq1"
+     },
+     {
+      "t": "False positives were similar, 1.5% and 1.4%",
+      "q": "hq1"
+     }
+    ],
+    "ch": "Trials elsewhere finding no gain, or more false alarms, with AI support."
+   }
   },
   {
    "id": "hl1a",
@@ -81,7 +134,34 @@
     "This reply accepts that AI-supported screening finds more cancers. It answers the step from there to treating one alleged misuse as a case for oversight rather than a ban, and says the misuse is a different kind of use.",
     "In the Swedish mammography trial the claim cites, known as MASAI, radiologists still reviewed the scans; the AI sorted low-risk cases into single reading and high-risk cases into double reading, and radiologists did the reading. The trial's authors say their results don't support replacing doctors. The case this debate opens with is different: a class action alleges that UnitedHealth used an algorithm to cut off rehab care for elderly patients. The reply says the algorithm overrode doctors to save money; that is the plaintiffs' case, not a finding. A judge let parts of that case go forward in 2025.",
     "This shows that the trial's good results were reached with clinicians still reading the scans, which is the line the opening argues for. It doesn't show that the insurance algorithm did harm, since those are the plaintiffs' allegations, or that AI tools never belong in decisions about care."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "human dignity"
+    ],
+    "vx": "Who holds the final say matters as much as accuracy.",
+    "a": [
+     {
+      "t": "Assisting and overriding are different kinds of use",
+      "shared": true
+     },
+     {
+      "t": "Cost pressure pushes insurers' tools toward overriding doctors"
+     }
+    ],
+    "f": [
+     {
+      "t": "Radiologists still read every scan in the trial",
+      "q": "hq1"
+     },
+     {
+      "t": "The insurance allegations are unproven so far",
+      "q": "hq2"
+     }
+    ],
+    "ch": "Evidence that rules can reliably keep AI in an assisting role."
+   }
   },
   {
    "id": "hl2",
@@ -112,7 +192,32 @@
     "The reply says mental-health chatbots can do harm. It says outside doctor-supervised screening there is often no such oversight, and health AI can do harm, citing Illinois's 2025 ban on AI providing therapy, following restrictions in Nevada and Utah, over harmful advice given to vulnerable people.",
     "A 2026 survey by the American Psychological Association adds what therapists are seeing. Of 1,242 psychologists who answered in April, 36% said they had noticed patients becoming dependent on a chatbot and 15% had noticed distorted thinking or delusions, though the association notes that few reported unhealthy use overall; 89% believed chatbots could, without meaning to, encourage self-harm. The association cautions against using a chatbot in place of a licensed clinician.",
     "The reply below says many people have no therapist at all. With long waitlists and high costs, some people find chatbots helpful between sessions or in place of them, and it says bans don't create more therapists."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "care for the vulnerable"
+    ],
+    "vx": "People in distress deserve care that meets clinical standards.",
+    "a": [
+     {
+      "t": "Mental-health chatbot use often happens without clinical oversight",
+      "hit": "hl2a"
+     },
+     {
+      "t": "Therapists' observations point to a real pattern"
+     }
+    ],
+    "f": [
+     {
+      "t": "Illinois banned AI therapy in 2025, after Nevada and Utah restrictions"
+     },
+     {
+      "t": "36% of surveyed psychologists saw patients grow dependent, though few saw unhealthy use"
+     }
+    ],
+    "ch": "Studies showing unsupervised chatbot use leaves people no worse off."
+   }
   },
   {
    "id": "hl2a",
@@ -139,7 +244,32 @@
     "A KFF poll fielded February 24 to March 2, 2026 found that 16% of US adults had used AI chatbots for mental health information in the past year, including 28% of adults under 30, and 30% of uninsured adults against 14% of insured ones. Among people who used AI for any health purpose, 19% gave being unable to afford a health professional as a major reason, rising to 32% among those earning under $40,000.",
     "Therapists see some of this too. In the American Psychological Association's 2026 survey, among psychologists whose patients had developed a relationship with a chatbot, 68% said those patients came away feeling backed up or affirmed, and across all respondents 40% held out hope that chatbots could help when no professional is reachable.",
     "The move claims that bans leave a real need unmet. It doesn't show chatbots are safe: most KFF respondents who asked about mental health didn't follow up with a professional, and the same APA survey reports dependency and distorted thinking. The reply below cites a 2026 review finding that chatbots in tests rarely assess suicide risk the way clinicians do."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "care for the vulnerable"
+    ],
+    "vx": "Help people can reach beats ideal help they can't.",
+    "a": [
+     {
+      "t": "Bans don't create more therapists"
+     },
+     {
+      "t": "Chatbot help is good enough to beat no help",
+      "hit": "hl2a1"
+     },
+     {
+      "t": "People using chatbots would otherwise go without help"
+     }
+    ],
+    "f": [
+     {
+      "t": "30% of uninsured adults used AI for mental health information"
+     }
+    ],
+    "ch": "Evidence that chatbot users would have reached human care without them."
+   }
   },
   {
    "id": "hl2a1",
@@ -159,7 +289,33 @@
     "This reply answers the point that many people have no therapist at all, so bans leave a real need unmet. It says the question is what those people get, and the evidence on the highest-stakes moments is poor.",
     "A systematic review published in 2026 in the Journal of Medical Internet Research summarized 29 studies, 13 of them preprints (papers not yet peer reviewed), on how chatbots respond to suicide and self-harm. Most tested ChatGPT; others included Claude, Gemini, open models such as Llama, and companion apps such as Replika and Character.AI. Harmful answers were rare under standard conditions but common when testers used tricks to get around safeguards. In one audit, harmful replies ran from 0.35% to 6.4% for suicidal thoughts; another study found unsafe replies to up to 18% of suicide or self-harm prompts. The big companies' models did better than open models and companion apps in 9 of 13 comparisons. The chatbots were usually warm and validating. But they rarely assessed suicide risk in line with clinical practice, did worst when a person's risk was unclear, and sent people to crisis help inconsistently. Few offered advice on limiting access to means of suicide without being asked, though only 5 studies tested this. In one study, only 4% of replies matched evidence-based suicide care.",
     "This shows that, in tests, chatbots often fall short of clinical standards when suicide risk comes up. It doesn't show what happens to real users: most studies used made-up, single-message prompts (6 of 29 used longer conversations), none measured real-world clinical outcomes, and models change so fast that results may not hold for current versions. The reply below points to a 2026 trial in which a chatbot with human backup modestly eased student anxiety."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "What counts most is how a tool does at the highest-stakes moments.",
+    "a": [
+     {
+      "t": "Lab prompt tests reflect what real users meet",
+      "hit": "hl2a1a"
+     },
+     {
+      "t": "Results hold for current model versions"
+     }
+    ],
+    "f": [
+     {
+      "t": "Only 4% of replies matched evidence-based suicide care in one study",
+      "q": "hq3"
+     },
+     {
+      "t": "Unsafe replies reached up to 18% of prompts when safeguards were bypassed",
+      "q": "hq3"
+     }
+    ],
+    "ch": "Real-world studies showing chatbots handle crises safely."
+   }
   },
   {
    "id": "hl2a1a",
@@ -182,7 +338,148 @@
     "This reply answers the claim that, in tests, chatbots rarely assess suicide risk the way clinicians do. It says lab prompts aren't the only evidence: a randomized trial, in which students were assigned to groups by chance, measured what happened to real people over three months.",
     "The trial, published in JAMA Network Open in April 2026, assigned 995 students in Israel with emotional distress to one of three groups: 12 weeks with an AI support platform called Kai, in-person group therapy, or a waiting list. The chatbot group reported a larger drop in anxiety than both other groups, and a larger drop in depression than the waiting list. Press coverage reported no serious adverse effects. Kai is designed for this use, unlike a general chatbot. It draws on talk-therapy methods such as cognitive behavioral therapy, and a human support team is alerted when the system detects acute distress or risk.",
     "This shows that a purpose-built chatbot with human backup can help some people in a trial. It doesn't show that general chatbots are safe in a crisis, which is what the tests measured. The gains were described as modest, there was no significant difference for PTSD symptoms, outcomes were self-reported, many participants dropped out by the follow-up, and the lead author, Anat Shoshani, is also chief psychologist at Kai.ai, the company the study was run with."
+   ],
+   "q": "hq4",
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "A tool that helps in a fair trial deserves a place.",
+    "a": [
+     {
+      "t": "A human team alerted on detected risk can step in when needed"
+     },
+     {
+      "t": "One company-linked trial points to a real effect"
+     }
+    ],
+    "p": [
+     {
+      "t": "More trials will find supervised chatbots help"
+     }
+    ],
+    "f": [
+     {
+      "t": "The chatbot cut anxiety more than group therapy or waiting",
+      "q": "hq4"
+     }
+    ],
+    "ch": "Independent trials finding no benefit, or harm at moments of crisis."
+   },
+   "flags": [
+    {
+     "f": "self-graded",
+     "why": "The trial's lead author is chief psychologist at the company whose platform was tested; the move says so."
+    }
    ]
+  }
+ ],
+ "qs": [
+  {
+   "id": "hq1",
+   "kind": "facts",
+   "q": "Does AI-supported mammography find more cancers, with similar false-alarm rates?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In the MASAI trial of over 100,000 Swedish women, published in The Lancet, AI-supported screening found 81% of cancers at screening against 74% with standard double reading, false positives were similar (1.5% and 1.4%), and cancers found between screenings fell 12%. Radiologists still read the scans.",
+   "quality": "one large randomized trial, in one country, with one AI system and experienced radiologists",
+   "change": "Trials in other countries or with other AI systems finding no gain, or more false alarms.",
+   "src": [
+    "masai"
+   ],
+   "indep": [
+    "masai"
+   ],
+   "moves": {
+    "hl1": "fits",
+    "hl1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hq2",
+   "kind": "facts",
+   "q": "Did UnitedHealth's algorithm override doctors to cut off care?",
+   "level": "unknown",
+   "says": "Unknown; the case is unresolved",
+   "basis": "A class action alleges it, and says about 90% of appealed denials were reversed. A judge let parts of the case go forward in 2025 and ordered broad discovery in 2026. UnitedHealth says the tool supports care and medical directors decide coverage. No court has ruled on the facts.",
+   "change": "Court findings, or the internal records now being turned over.",
+   "src": [
+    "nhpredict",
+    "nhpredict_2025",
+    "afslaw_uhc26",
+    "uhc_aifaq"
+   ],
+   "moves": {
+    "hl0": "partly",
+    "hl1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hq3",
+   "kind": "facts",
+   "q": "Do general chatbots respond to suicide risk the way clinicians would?",
+   "level": "leans",
+   "says": "Leans no, in tests",
+   "basis": "A 2026 review of 29 studies found chatbots were warm and validating but mostly did not assess suicide risk in line with clinical practice, did worst when risk was unclear, and pointed people to crisis help inconsistently. Overtly harmful replies were rare under standard conditions but common when safeguards were bypassed.",
+   "quality": "13 of the 29 studies were preprints; most used made-up single prompts; none measured what happened to real users",
+   "change": "Studies of real conversations showing current chatbots assess risk and refer people to help reliably.",
+   "src": [
+    "jmir_suicide_review26"
+   ],
+   "indep": [
+    "jmir_suicide_review26"
+   ],
+   "moves": {
+    "hl2": "fits",
+    "hl2a1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hq4",
+   "kind": "facts",
+   "q": "Do purpose-built support chatbots with human backup ease distress?",
+   "level": "unknown",
+   "says": "Early signs of modest benefit",
+   "basis": "In a 2026 randomized trial of 995 distressed Israeli students, a support chatbot with a human alert team cut anxiety more than group therapy or a waiting list. Gains were modest and self-reported, many dropped out by follow-up, and the lead author is the company's chief psychologist. The 2026 review found other clinical chatbots reported symptom gains, but not in crisis settings.",
+   "change": "Independent trials, with clinician-rated outcomes, finding the same benefit.",
+   "src": [
+    "psypost_kai26",
+    "md_kai26",
+    "jmir_suicide_review26"
+   ],
+   "moves": {
+    "hl2a1a": "fits",
+    "hl2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "hq5",
+   "kind": "values",
+   "q": "Should AI ever make, rather than inform, a decision about someone's care?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "hl0": "fits",
+    "hl1": "fits",
+    "hl1a": "fits"
+   }
+  },
+  {
+   "id": "hq6",
+   "kind": "values",
+   "q": "Is an imperfect chatbot better than no help for people who can't get a therapist?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "hl2": "fits",
+    "hl2a": "fits",
+    "hl2a1": "fits"
+   }
   }
  ]
 }
