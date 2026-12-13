@@ -41,7 +41,7 @@ for (const n of NODES) {
   const LEVELS = ["settled", "leans", "contested", "unknown", "values"], FITS = ["fits", "partly", "against", "answered"];
   const FLAGS = ["misleading", "overstated", "self-graded", "outdated", "narrow"];
   const VALUES = ["safety", "fairness", "livelihood", "autonomy", "privacy", "truth", "accountability", "care for the vulnerable", "human dignity", "creativity", "progress", "access", "the environment"];
-  const qById = {}, short = (t, where) => { if (typeof t !== "string" || !t.trim()) err.push(`${where}: empty text`); else if (t.split(/\s+/).length > 15) err.push(`${where}: over 15 words`); };
+  const qById = Object.create(null), short = (t, where) => { if (typeof t !== "string" || !t.trim()) err.push(`${where}: empty text`); else if (t.split(/\s+/).length > 15) err.push(`${where}: over 15 words`); };
   for (const t of THREADS) for (const q of t.qs) {
     const w = `thread ${t.id} question ${q.id}`;
     if (!q.id || qById[q.id]) err.push(`${w}: missing or duplicate id`); qById[q.id] = { q, t: t.id };
@@ -68,7 +68,8 @@ for (const n of NODES) {
     if (n.q !== undefined) {
       if (n.n.length) err.push(`'q' is only for end points: ${n.id}`);
       else if (!qById[n.q] || qById[n.q].t !== home[n.id]) err.push(`end point ${n.id} points to unknown question ${n.q}`);
-      else if (n.kind === "values") err.push(`end point ${n.id} is a values crux; it can't point to an evidence verdict`);
+      else if (!["facts", "prediction"].includes(n.kind)) err.push(`end point ${n.id} points to question ${n.q}; only facts or prediction end points can`);
+      else if (qById[n.q].q.kind === "values") err.push(`end point ${n.id} points to values question ${n.q}; only evidence questions can be followed`);
     }
     for (const f of n.flags || []) { if (!FLAGS.includes(f.f)) err.push(`unknown flag '${f.f}' on ${n.id}`); if (!f.why) err.push(`flag '${f.f}' on ${n.id} needs a 'why'`); }
     const a = n.an; if (!a) continue;
@@ -90,7 +91,8 @@ const pad = (s, k) => String(s).padEnd(k);
 console.log(pad("thread", 14) + pad("open", 9) + pad("moves", 7) + pad("strong c/d", 12) + "last word c/d");
 for (const t of THREADS) {
   const ids = Object.keys(home).filter(i => home[i] === t.id).map(i => by[i]);
-  const ends = ids.filter(n => !n.n.length && !n.q); // end points tied to an evidence verdict (q) follow the evidence, not the balance rule
+  const followsEvidence = n => { const q = THREADS.find(x => x.id === t.id).qs.find(x => x.id === n.q); return q && ["settled", "leans"].includes(q.level); };
+  const ends = ids.filter(n => !n.n.length && !followsEvidence(n)); // end points tied to a leans or settled verdict follow the evidence, not the balance rule
   const lc = ends.filter(n => n.w === "c").length, ld = ends.filter(n => n.w === "d").length;
   const sc = ids.filter(n => n.w === "c" && n.s === 3).length, sd = ids.filter(n => n.w === "d" && n.s === 3).length;
   console.log(pad(t.id, 14) + pad(t.open, 9) + pad(ids.length, 7) + pad(`${sc}/${sd}`, 12) + `${lc}/${ld}`);
@@ -113,7 +115,7 @@ console.log(`openings: against ${ops[0]}, for ${ops[1]}, question ${ops[2]}`);
 console.log(`strong: c ${NODES.filter(n => n.w === "c" && n.s === 3).length}/${NODES.filter(n => n.w === "c").length}, d ${NODES.filter(n => n.w === "d" && n.s === 3).length}/${NODES.filter(n => n.w === "d").length}`);
 console.log(`last word: c ${ends.filter(n => n.w === "c").length}, d ${ends.filter(n => n.w === "d").length}`);
 { const qs = THREADS.flatMap(t => t.qs), lv = l => qs.filter(q => q.level === l).length;
-  console.log(`evidence verdicts: ${qs.length} questions in ${THREADS.filter(t => t.qs.length).length} debates (strong consensus ${lv("settled")}, leans ${lv("leans")}, contested ${lv("contested")}, unknown ${lv("unknown")}, values ${lv("values")}); anatomies ${NODES.filter(n => n.an).length}/${NODES.length}`); }
+  console.log(`evidence verdicts: ${qs.length} questions in ${THREADS.filter(t => t.qs.length).length} debates (strong consensus ${lv("settled")}, leans ${lv("leans")}, contested ${lv("contested")}, unknown ${lv("unknown")}, values ${lv("values")}); anatomies ${NODES.filter(n => n.an).length}/${NODES.length}; end points following a verdict ${NODES.filter(n => n.q).length}`); }
 const deep = NODES.filter(n => n.body), words = n => (n.body || []).join(" ").split(/\s+/).length;
 const firstTwo = NODES.filter(n => !par[n.id] || !par[par[n.id]]);
 console.log(`depth: ${deep.length}/${NODES.length} moves have an in-depth body (${Math.round(deep.length / NODES.length * 100)}%); openings and first replies: ${firstTwo.filter(n => n.body).length}/${firstTwo.length}`);
