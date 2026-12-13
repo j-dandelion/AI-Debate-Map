@@ -1,6 +1,6 @@
 # Approach v2: weigh the evidence, show the anatomy
 
-A working plan, Dec 13, 2026. Nothing here is live yet. It changes no data and no page code; the migration below does that, one reviewed unit at a time. Mockups are in `docs/mockups/approach-v2/`: `1-verdicts.png` (psychosis debate split into questions), `2-anatomy.png` (one move's anatomy), `3-lopsided.png` (a lopsided question laid out by evidence weight). Mockup wording comes from current moves and hasn't been reviewed.
+A working plan, Dec 13, 2026. The owner approved the approach on Dec 13 ("Looks great. Let's continue with this."); section 8's recommendations are being used as defaults until the owner says otherwise. It changes no data and no page code; the migration below does that, one reviewed unit at a time. Mockups are in `docs/mockups/approach-v2/`: `1-verdicts.png` (psychosis debate split into questions), `2-anatomy.png` (one move's anatomy), `3-lopsided.png` (a lopsided question in a by-question view) and `3b-lopsided-tree.png` (the same, inside the tree; the chosen main view). Mockup wording comes from current moves and hasn't been reviewed.
 
 Two asks from the owner drive it:
 
@@ -66,13 +66,16 @@ A new optional `qs` list on each debate, one entry per question the debate turns
    "basis": "In a 2026 Vanderbilt case review, the chatbot amplified existing ideas in 18 of 28 chatbot-linked cases. Records reviews in Denmark point the same way. No controlled studies yet.",
    "quality": "case reviews; authors say the design can't show cause",
    "change": "A controlled or cohort study finding no extra worsening among at-risk users who use chatbots heavily.",
-   "moves": ["ps1", "ps1a"], "src": ["jama_vumc_psychosis", "aarhus_2026"], "checked": "2026-12" }
+   "moves": { "ps0": "fits", "ps1": "partly", "ps1a": "fits" },
+   "src": ["jama_vumc_psychosis", "aarhus_2026"], "indep": ["jama_vumc_psychosis", "aarhus_2026"],
+   "checked": "2026-12" }
 ]
 ```
 
-- `moves` lists the moves that make claims about this question, so the page can show the verdict beside them.
+- `moves` maps each move that makes a claim about this question to how it sits with the verdict: `fits`, `partly`, `against`, or `answered` (an objection the evidence has since answered; the page shrinks it to a small card in place). The page tags each move with this.
+- `indep` lists the sources in `src` that don't come from a party to the question (a company reporting on its own product, an advocacy group on its own cause).
 - An end point with `kind: "facts"` or `"prediction"` gets `q: "<question id>"`. Its `tk` then moves into the verdict's `basis`, and the "judgment call" label goes away for it. Values end points keep `tk` as it is.
-- `check.js`: every `qs` entry needs `basis`, `change`, `src`, `checked`; every `leans` or `settled` verdict needs at least one source that isn't self-reported by a party to the question; a verdict older than 6 months gets the stale note.
+- `check.js`: every `qs` entry needs `basis`, `change`, `src`, `checked`; every `leans` or `settled` verdict needs at least one `indep` source; a strong move marked `against` a `leans` or `settled` verdict is an error (the "fit" test); a verdict older than 6 months gets the stale note.
 
 ### Grading the argument
 
@@ -93,7 +96,8 @@ The rubric is a fixed rule in `LOOP.md`, so the "fit" test needs the owner's sig
 On the page:
 
 - **Verdict strip** at the top of each debate: one row per question, with its label, a one-line answer and a link to the moves. Values questions show "Values question: no verdict" in neutral grey.
-- **Question lanes.** A second view of the tree (beside "Outline"), grouping moves by the question they turn on, each lane headed by its verdict. On a `settled` or `leans` question, moves the evidence backs stay full size; answered moves on the other side shrink to one line labelled **Counterpoint**, a click from their full text. Each lane ends with its **best remaining counterpoint** and what would change the verdict. Nothing is deleted.
+- **Shaded tree (main view, mockup 3b).** The branching map stays. Each branch is shaded by the question it turns on and labelled with that question's verdict. An `answered` objection shrinks to a small card where it sits, and the move that answers it gets the room. The best remaining counterpoint sits beside it. Values branches look as they do today.
+- **Question lanes (optional later view, mockup 3).** A second view of the tree (beside "Outline"), grouping moves by the question they turn on, each lane headed by its verdict. On a `settled` or `leans` question, moves the evidence backs stay full size; answered moves on the other side shrink to one line labelled **Counterpoint**, a click from their full text. Each lane ends with its **best remaining counterpoint** and what would change the verdict. Nothing is deleted.
 - **Tags in the tree.** In the normal tree view, each move carries small tags for its questions, coloured by verdict and marked ✓ fits, ~ partly fits, ✗ runs against.
 - **"Answered by evidence"** tag on a move whose main claim an independent study has since answered (for example "The company is grading itself", answered by the insurer-funded IIHS study).
 - On `contested`, `unknown` and values questions the tree looks as it does today.
@@ -169,6 +173,6 @@ After step 3, pause for the owner to look at the live result before the pattern 
 ## 8. Decisions for the owner
 
 1. **Add the "fit" test to the rubric?** The rubric is a fixed rule, so this needs a yes. Recommended: yes.
-2. **Verdict labels.** "Settled / Leans / Contested / Unknown / Values question", or the coordinator's draft wording "Strong consensus" in place of "Settled". Recommended: "Settled" is shorter, but "Strong consensus" is more modest; either works.
+2. **Verdict labels.** Default chosen: the data key stays `settled`, and the page shows it as "Strong consensus", which claims less than "Settled". Easy to change later.
 3. **How far to shrink counterpoints.** One line each with the best one expanded (recommended), or keep full cards and add only the verdict strip.
 4. **The values list** in section 5: add or drop any?

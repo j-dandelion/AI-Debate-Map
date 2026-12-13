@@ -17,6 +17,7 @@ One entry per run, newest at the bottom. Use the entry template below (see `LOOP
 - Take lines (`tk`) and other map text are written in plain third person; the owner approved the rewrite of the first-person takes (Dec 1, 2026). New text stays out of the first person, except in quotes.
 - A separate AI agent may do the blind re-rating of strengths (Dec 1, 2026).
 - No weekly schedule yet; `loop/schedule.md` stays off (Dec 1, 2026).
+- Approach v2 approved (Dec 13, 2026): stop forcing symmetry on factual questions. Debates get per-question evidence verdicts (`qs`), values questions stay balanced, answered objections shrink in place in the tree, and moves get an anatomy (values, assumptions, predictions, facts, what would change it). Plan: `docs/approach-v2.md`. Its section 8 recommendations are defaults until the owner says otherwise, including the rubric's fourth test, "fit".
 
 ## Entry template (from Dec 1, 2026)
 
