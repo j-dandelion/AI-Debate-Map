@@ -40,7 +40,31 @@
     "This opening argues that AI can give people with disabilities quick help with everyday tasks, and blind and low-vision people are one clear case. Apps that describe a photo on demand let them read mail, check labels and describe their surroundings without waiting for a human volunteer.",
     "Two studies presented at the CHI 2026 conference looked at this in daily life. In a Maryland study, 11 blind participants used Be My AI, the AI feature of the Be My Eyes app, for 10 days. The AI gave near-instant answers, compared with waiting for volunteer help, and users rated 83% of their 418 interactions successful. In a two-week Cornell diary study, 20 blind and low-vision people used an app built on GPT-4o to read labels, identify products and describe scenes, mostly at home. They rated it somewhat satisfying (4.13 of 5) and trustworthy (3.76 of 5), and its photo descriptions were highly accurate, with 92% containing no invented details.",
     "The replies argue that the AI still makes mistakes and that cheap AI help could become an excuse to cut human support. In the Cornell study, 22% of answers were incorrect, and 22% of follow-up responses contained invented details; in one case the AI said there was no visible blue mold on cheese that had mold. Both studies were small, and all the Cornell participants were expert users. This shows that people who rely on these tools find them useful for everyday tasks. It doesn't show they are reliable enough to trust alone."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "autonomy"
+    ],
+    "vx": "Disabled people should be able to do everyday tasks on their own terms.",
+    "a": [
+     {
+      "t": "Answers are accurate enough to be useful",
+      "hit": "ac1"
+     },
+     {
+      "t": "AI help adds to human support rather than replacing it",
+      "hit": "ac2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Users rated 83% of 418 Be My AI interactions successful",
+      "q": "aq1"
+     }
+    ],
+    "ch": "Larger studies showing little gain over existing help."
+   }
   },
   {
    "id": "ac1",
@@ -59,7 +83,27 @@
     "This reply answers the claim that AI is an accessibility breakthrough. The parent says blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
     "The reply says it still gets things wrong. Users report that the AI sometimes invents details, misjudges people's age or gender, and buries the answer in long descriptions.",
     "The reply below says users know and adapt. It says studies find blind users double-check and decide when to call a human instead, and that imperfect independence still beats waiting."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "truth"
+    ],
+    "vx": "Tools people rely on for what they can't see must be accurate.",
+    "a": [
+     {
+      "t": "Users can't easily catch the errors",
+      "hit": "ac1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "22% of follow-up responses contained invented details in one study",
+      "q": "aq2"
+     }
+    ],
+    "ch": "Tests showing errors are rare on tasks that matter."
+   }
   },
   {
    "id": "ac1a",
@@ -82,7 +126,26 @@
     "Recent studies show users actively managing the tools. In a University of Maryland study presented at CHI 2026, 11 blind participants used Be My AI in the lab and then in daily life for 10 days; most of their interactions succeeded, and they tried ways to shorten wordy answers and focus the AI on the detail that mattered, partly to build trust in what it said. A 2024 University of Michigan study of 26 blind people looked at how they verify AI errors that can be hard to check without sight.",
     "The errors are real, though. In a Cornell diary study, also at CHI 2026, the AI gave wrong answers to 22.2% of follow-up questions and declined to answer 10.8%.",
     "The reply shows users adapt, and that most of their interactions succeeded. It doesn't show adapting catches every error, since some mistakes are hard to detect without sight."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "Disabled people can judge for themselves when a tool is good enough.",
+    "a": [
+     {
+      "t": "Users catch the errors that matter"
+     }
+    ],
+    "f": [
+     {
+      "t": "Users tried ways to shorten wordy answers and focus the AI",
+      "q": "aq1"
+     }
+    ],
+    "ch": "Evidence that users miss errors that cause real harm."
+   }
   },
   {
    "id": "ac2",
@@ -107,7 +170,27 @@
     "This reply answers the claim that AI is an accessibility breakthrough. The parent says blind and low-vision people use apps like Be My AI to read mail, check labels and describe their surroundings on demand, without waiting for a human volunteer.",
     "The reply says on-demand AI can become the excuse to withdraw human help: the same instant, cheap help can be used to justify cutting the support it replaces, from support workers to interpreters and caregivers. Some deaf and hard-of-hearing people voice this worry about sign language technology. In a survey of 42 people from around the world, run from June 2024 to May 2025 and including nine hearing respondents, some participants worried these tools will replace interpreters. One warned that hearing people might then do even less to meet their language needs. Others in the same survey discussed their potential where no interpreter is available.",
     "This shows that some of the people the tools are meant to serve share the worry. It doesn't show that cuts have followed, and the survey is small, with 42 people, so it may not represent the wider community. The reply below says the fight belongs with budget decisions rather than the tools."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "human dignity"
+    ],
+    "vx": "Cheaper help shouldn't mean less human support.",
+    "a": [
+     {
+      "t": "Budget holders will use AI to justify cuts",
+      "hit": "ac2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Some deaf survey respondents worried tools would replace interpreters",
+      "q": "aq3"
+     }
+    ],
+    "ch": "Evidence that human support holds steady as AI tools spread."
+   }
   },
   {
    "id": "ac2a",
@@ -125,7 +208,113 @@
     "This reply answers the worry that cheap, on-demand AI help will be used as a reason to cut human support workers, interpreters and caregivers.",
     "It places the danger in budget decisions, not in the tool. A service that reads mail or describes a room doesn't cut anyone's support by itself; someone decides to fund less human help. On this view, the answer is to fight those cuts directly while keeping the technology, so that disabled people can choose either kind of help, or both.",
     "This is an argument about where to aim, and the reply gives no source of its own. It shows that opposing the tool and opposing the cuts are different fights. It doesn't show that keeping both options is politically achievable once a cheaper one exists, which is what the parent fears."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "Disabled people should have both options.",
+    "a": [
+     {
+      "t": "Cuts can be fought separately from the tools"
+     }
+    ],
+    "f": [
+     {
+      "t": "No source on the map documents cuts so far",
+      "q": "aq3"
+     }
+    ],
+    "ch": "Cases where support was cut once AI help arrived."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "aq1",
+   "kind": "facts",
+   "q": "Do AI visual assistants help blind people with everyday tasks?",
+   "level": "leans",
+   "says": "Leans yes, in small studies",
+   "basis": "In a 10-day Maryland study, 11 blind people rated 83% of 418 interactions with Be My AI successful and got near-instant answers. In a two-week Cornell diary study, 20 blind and low-vision people rated a GPT-4o app somewhat satisfying (4.13 of 5).",
+   "quality": "two small studies presented at CHI 2026; the Cornell participants were expert users",
+   "change": "Larger studies finding blind users gain little over existing tools or volunteers.",
+   "src": [
+    "chi26_sayitmyway",
+    "cornell_diary26"
+   ],
+   "indep": [
+    "chi26_sayitmyway",
+    "cornell_diary26"
+   ],
+   "moves": {
+    "ac0": "partly",
+    "ac1": "partly",
+    "ac1a": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "aq2",
+   "kind": "facts",
+   "q": "Are AI visual assistants reliable enough to trust without checking?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "In the Cornell study, 92% of photo descriptions had no invented details, but 22.2% of follow-up questions got wrong answers and 22% of follow-up responses contained invented details; in one case the app missed visible mold on cheese.",
+   "quality": "one small diary study with expert users",
+   "change": "Larger tests showing error rates low enough for unchecked use on tasks that matter.",
+   "src": [
+    "cornell_diary26"
+   ],
+   "indep": [
+    "cornell_diary26"
+   ],
+   "moves": {
+    "ac0": "partly",
+    "ac1": "fits",
+    "ac1a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "aq3",
+   "kind": "facts",
+   "q": "Has cheap AI help led to cuts in human support for disabled people?",
+   "level": "unknown",
+   "says": "Unknown; worry, but no evidence of cuts yet",
+   "basis": "In a survey of 42 people about sign language technology, some worried it would replace interpreters, while others saw uses where no interpreter is available. No source on the map documents cuts.",
+   "change": "Budget or staffing data showing human support cut after AI tools arrived.",
+   "src": [
+    "atwell_slt25"
+   ],
+   "moves": {
+    "ac2": "partly",
+    "ac2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "aq4",
+   "kind": "values",
+   "q": "Who should decide whether an imperfect tool is good enough?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ac1": "fits",
+    "ac1a": "fits"
+   }
+  },
+  {
+   "id": "aq5",
+   "kind": "values",
+   "q": "Should cheaper AI help ever justify less human support for disabled people?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "ac2": "fits",
+    "ac2a": "fits"
+   }
   }
  ]
 }
