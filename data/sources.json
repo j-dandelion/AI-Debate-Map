@@ -2966,5 +2966,17 @@
  "wef_foj25": {
   "title": "World Economic Forum: Future of Jobs Report 2025, press release (Jan 2025)",
   "url": "https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/"
+ },
+ "nber_firmdata26": {
+  "title": "NBER: Yotzov, Barrero, Bloom et al., Firm Data on AI (working paper 34836, Feb 2026, revised Oct 2026)",
+  "url": "https://www.nber.org/papers/w34836"
+ },
+ "statcan_aiprod26": {
+  "title": "Statistics Canada: Artificial intelligence adoption and productivity in Canadian firms (Apr 2026)",
+  "url": "https://www150.statcan.gc.ca/n1/en/pub/36-28-0001/2026004/article/00002-eng.htm"
+ },
+ "bis_aiprod26": {
+  "title": "BIS Working Paper 1325: Aldasoro et al., AI adoption, productivity and employment, evidence from European firms (Jan 2026)",
+  "url": "https://www.bis.org/publications/working-paper-1325-ai-adoption-productivity-and-employment-evidence-european-firms.pdf"
  }
 }

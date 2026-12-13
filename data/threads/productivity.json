@@ -35,7 +35,34 @@
     "The main evidence is a study by Erik Brynjolfsson, Danielle Li and Lindsey Raymond, published in the Quarterly Journal of Economics in 2025. A company gave 5,179 customer-support agents an AI assistant in stages, so the researchers could compare agents who had it with those who did not. Agents resolved about 14% more issues per hour on average, and about 34% more among novice and low-skilled staff, with little change for the most experienced. The study also found better customer sentiment and higher staff retention.",
     "A randomized experiment points the same way. Shakked Noy and Whitney Zhang of MIT gave 453 college-educated professionals two short writing tasks, and half of them got ChatGPT for the second. Writing took about 40% less time, and experienced professionals who were not told which people had used ChatGPT scored the work 18% higher. Weaker writers gained the most. The tasks were short and needed no company knowledge or fact-checking, which the authors say could shrink the gains at work.",
     "The move claims that AI makes workers much more productive. Its evidence covers support work and short writing tasks, not every kind of work, and it doesn't show the gains adding up across a whole company. The replies take up the spread of gains and the company-level results."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Tools that make work faster and better are worth having.",
+    "a": [
+     {
+      "t": "Gains in support and writing carry over to other work",
+      "hit": "pd1"
+     },
+     {
+      "t": "Individual gains add up across a company",
+      "hit": "pd2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Support agents resolved about 14% more issues per hour",
+      "q": "prq1"
+     },
+     {
+      "t": "Writing time fell about 40% in a randomized trial",
+      "q": "prq1"
+     }
+    ],
+    "ch": "Large trials in other work finding little or no gain."
+   }
   },
   {
    "id": "pd1",
@@ -62,7 +89,29 @@
     "This reply answers the claim that AI makes workers much more productive. The parent cites a study of more than 5,000 customer-support agents, in which AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
     "The reply says the gains vary a lot. It says experienced workers saw little benefit in that study, and that in METR's early-2025 trial, experienced open-source developers took 19% longer with AI tools while believing they had been sped up. In a February 2026 update, METR said developers are probably faster with late-2025 tools, but called its new experiment an unreliable signal: a growing share of developers wouldn't join if it meant working without AI, and METR thinks that pulls the measured effect toward less speedup.",
     "The reply below says to use it where it helps. It considers the case where AI helps beginners and routine work most, and says that would still be a big deal; it says that is where most people start and where training is expensive."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge a tool by who it actually helps.",
+    "a": [
+     {
+      "t": "Results for experienced coders say something about other experts"
+     }
+    ],
+    "f": [
+     {
+      "t": "Experienced developers took 19% longer with AI in early 2025",
+      "q": "prq2"
+     },
+     {
+      "t": "The most experienced support agents saw little change",
+      "q": "prq2"
+     }
+    ],
+    "ch": "Studies showing experienced workers gain as much as beginners."
+   }
   },
   {
    "id": "pd1a",
@@ -78,7 +127,27 @@
    "body": [
     "This reply answers the claim that the gains from AI vary a lot. The parent says experienced workers saw little benefit in that study, and that in METR's trial experienced developers were slowed down while believing they had been sped up.",
     "The reply considers the case where AI helps beginners and routine work most, and says that would still be a big deal; it says that is where most people start and where training is expensive. Its title puts the point as using AI where it helps. The parent's evidence concerns experienced workers, while the reply's case concerns beginners and routine tasks."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Helping people early in their careers is worth a lot.",
+    "a": [
+     {
+      "t": "Beginners' gains aren't offset by costs elsewhere",
+      "hit": "pd1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Novice agents gained about 34%",
+      "q": "prq2"
+     }
+    ],
+    "ch": "Evidence that beginners' gains don't last or hide new costs."
+   }
   },
   {
    "id": "pd2",
@@ -107,7 +176,26 @@
     "This reply answers the claim that AI makes workers much more productive. The parent cites a study of more than 5,000 customer-support agents, in which AI help raised productivity by 14% on average and 34% for the newest workers, and customers were happier.",
     "The reply says results at companies lag far behind. It says MIT researchers found 95% of corporate AI pilots had no measurable effect on profits, often because the tools didn't fit how the work actually gets done.",
     "The reply below says new technology often takes time to pay off. It says electricity and computers took years to show up in productivity statistics, because companies had to reorganize around them first."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge AI by measured business results.",
+    "a": [
+     {
+      "t": "Early pilot results predict later ones",
+      "hit": "pd2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Executives report AI raised productivity growth 0.2% a year over three years",
+      "q": "prq3"
+     }
+    ],
+    "ch": "Firm data showing large gains from AI adoption."
+   }
   },
   {
    "id": "pd2a",
@@ -133,7 +221,31 @@
     "This reply answers the finding that most corporate AI pilots had no measurable effect on profits. The parent says MIT researchers found 95% of pilots showed no such effect, often because the tools didn't fit how the work actually gets done.",
     "The reply says new technology often takes time to pay off. It points to electricity and computers, which, it says, took years to show up in productivity statistics because companies had to reorganize around them first. Economists Erik Brynjolfsson, Daniel Rock and Chad Syverson give a reason: general purpose technologies such as AI need significant complementary investments that are often intangible and poorly measured. Their model says official statistics can understate growth early on and overstate it later, once the benefits of those investments arrive. They call the pattern the productivity J-curve. On this view, the parent's finding that tools don't fit the work could be part of such an early dip.",
     "This shows that slow early results are consistent with large later gains. It doesn't show that AI will follow that path: the J-curve explains a delay if one is coming, but it can't tell a delay from gains that stay small, which is the open question."
-   ]
+   ],
+   "q": "prq4",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Give a new technology time before judging it.",
+    "a": [
+     {
+      "t": "The pilot shortfall is an early dip, not a lasting ceiling"
+     }
+    ],
+    "f": [
+     {
+      "t": "Executives expect a larger boost, about 0.6% a year",
+      "q": "prq4"
+     }
+    ],
+    "ch": "Gains staying small after firms reorganize around AI.",
+    "p": [
+     {
+      "t": "Slow early results are consistent with later gains"
+     }
+    ]
+   }
   },
   {
    "id": "pd1a1",
@@ -156,7 +268,155 @@
     "Faros's 2026 follow-up, covering about 22,000 developers in more than 4,000 teams, points the same way, as HackerNoon summarizes it: tasks completed per developer rose about 34%, epics about 66% and the merge rate about 16%, while the typical pull request's review wait grew about 441% at the median, merges that skipped review entirely grew about 31%, and incidents per pull request rose about 243%.",
     "Faros sells developer analytics and tools for managing AI coding spend, so it has a stake in the results. The 2025 study tracks correlations rather than causes, and the 2026 figures come from a press summary.",
     "The move claims that, so far, more code from individual developers hasn't shown up as faster company delivery, and that review time grew alongside it. It doesn't show that review causes the gap, or that the bottleneck is permanent."
-   ]
+   ],
+   "q": "prq5",
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Count the whole process, not just output per person.",
+    "a": [
+     {
+      "t": "Vendor tool data reflects typical teams"
+     }
+    ],
+    "f": [
+     {
+      "t": "Heavy AI users merged 98% more pull requests; review time rose 91%",
+      "q": "prq5"
+     }
+    ],
+    "ch": "Independent studies finding review and defects keep pace with output."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "id": "prq1",
+   "kind": "facts",
+   "q": "Does AI help raise individual workers' output on measured tasks?",
+   "level": "leans",
+   "says": "Leans yes, for some tasks",
+   "basis": "A staged rollout to 5,179 support agents raised issues resolved per hour by about 14%, and a randomized trial cut writing time by about 40%. But in METR's early-2025 trial, experienced developers took 19% longer with AI; METR's 2026 update says they are probably faster with newer tools but calls its own measurement unreliable.",
+   "quality": "one large field study and one randomized trial on short tasks; mixed results for experienced coders",
+   "change": "Large trials across many kinds of work finding no gain.",
+   "src": [
+    "genai_work",
+    "noy_zhang",
+    "metr",
+    "metr_uplift26"
+   ],
+   "indep": [
+    "genai_work",
+    "noy_zhang"
+   ],
+   "moves": {
+    "pd0": "partly",
+    "pd1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "prq2",
+   "kind": "facts",
+   "q": "Do less experienced workers gain the most?",
+   "level": "leans",
+   "says": "Leans yes, in the studies so far",
+   "basis": "In the support study, novice and low-skilled agents gained about 34%, with little change for the most experienced. In the writing trial, weaker writers gained most. METR's experienced developers were slowed in early 2025, though it had no novice group to compare.",
+   "quality": "a few studies of particular jobs",
+   "change": "Studies in other jobs where experts gain more than beginners.",
+   "src": [
+    "genai_work",
+    "noy_zhang",
+    "metr"
+   ],
+   "indep": [
+    "genai_work",
+    "noy_zhang"
+   ],
+   "moves": {
+    "pd1": "fits",
+    "pd1a": "fits",
+    "pd0": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "prq3",
+   "kind": "facts",
+   "q": "Have AI's gains shown up as large company-wide productivity so far?",
+   "level": "leans",
+   "says": "Leans no: small so far",
+   "basis": "In a 2026 NBER survey of nearly 9,000 executives in seven countries, executives reported that AI raised annual labor productivity growth by 0.2% over three years, and expected 0.6% a year next. Statistics Canada found adopters 16.8% more productive, 10.2% after accounting for prior productivity, and a gap that wasn't significant once other investments were included; it found no significant link to short-term productivity growth. A BIS study of over 12,000 European and US firms found a 4% higher productivity level from adoption, mostly in medium and large firms.",
+   "quality": "executive self-reports and firm data from 2025 to 2026; 78% of surveyed firms use AI, but the gains are recent",
+   "change": "Firm data showing large, broad productivity gains from AI adoption.",
+   "src": [
+    "nber_firmdata26",
+    "statcan_aiprod26",
+    "bis_aiprod26",
+    "mit95",
+    "faros_paradox"
+   ],
+   "indep": [
+    "statcan_aiprod26",
+    "bis_aiprod26"
+   ],
+   "moves": {
+    "pd0": "partly",
+    "pd2": "fits",
+    "pd1a1": "fits",
+    "pd2a": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "prq4",
+   "kind": "prediction",
+   "q": "Will bigger company-level gains arrive once firms reorganize?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The J-curve model says statistics can understate growth early, while firms invest in reorganizing, and overstate it later. Executives in the 2026 NBER survey expect a larger boost, the BIS finds larger gains with complementary investments, and Statistics Canada says gains often take time to materialize. Expectations aren't results, and a delay can't yet be told apart from gains that stay small.",
+   "change": "Measured productivity rising at firms that have reorganized around AI.",
+   "src": [
+    "jcurve",
+    "nber_firmdata26",
+    "statcan_aiprod26",
+    "bis_aiprod26"
+   ],
+   "moves": {
+    "pd2a": "fits",
+    "pd2": "partly"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "prq5",
+   "kind": "facts",
+   "q": "Does more AI-written code slow review and raise defects?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Faros AI's 2025 report, and a 2026 follow-up known from a press summary, find longer reviews and more bugs or incidents alongside more merged code. Faros sells developer analytics, its data shows correlations rather than causes, and the 2026 figures come from a press summary. No independent study on the map tests it.",
+   "change": "Independent studies of review times and defects as AI coding spreads.",
+   "src": [
+    "faros_paradox",
+    "faros_2026_hn"
+   ],
+   "moves": {
+    "pd1a1": "fits"
+   },
+   "checked": "2026-12"
+  },
+  {
+   "id": "prq6",
+   "kind": "values",
+   "q": "Is a tool worth adopting widely if it mainly helps beginners and routine work?",
+   "level": "values",
+   "says": "Values question",
+   "moves": {
+    "pd1a": "fits",
+    "pd1": "partly"
+   }
   }
  ]
 }
