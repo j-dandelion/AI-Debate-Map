@@ -472,12 +472,12 @@
  },
  {
   "date": "2026-12-13",
-  "label": "Dec 13 approach v2 run 3 (twelve debates, rechecks)",
+  "label": "Dec 13 approach v2 run 3 (thirteen debates, rechecks)",
   "agent": "Claude (Anthropic)",
   "minutes": 60,
-  "units": 14,
-  "reviewerFixes": 120,
-  "rejected": 36,
+  "units": 15,
+  "reviewerFixes": 128,
+  "rejected": 40,
   "stopped": null,
   "metrics": {
    "debates": 63,
