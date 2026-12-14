@@ -349,18 +349,21 @@
    "id": "stq2",
    "kind": "facts",
    "q": "Is the AI usage gap between richer and poorer countries widening?",
-   "level": "unknown",
-   "says": "Unknown; one company's data says yes",
-   "basis": "Microsoft measured AI use at 28.8% of working-age people in the Global North and 16.2% in the South by mid-2026, and says the gap keeps widening. That rests on Microsoft's own telemetry, with no independent survey on the map.",
-   "change": "Independent surveys of AI use by country.",
+   "level": "contested",
+   "says": "Contested; most measures show it widening, but ChatGPT use is growing faster in poorer countries",
+   "basis": "Microsoft measured AI use at 22.9% of working-age people in the Global North and 13.1% in the Global South in the first half of 2025, and 28.8% against 16.2% by mid-2026, so the gap grew from about 10 to about 13 points. Anthropic reported in 2026 that the top 20 countries' share of per-person Claude use rose from 45% to 48%. OpenAI reported that by May 2025 ChatGPT adoption was growing more than four times as fast in the lowest-income countries as in the highest. The World Bank's 2026 World Development Report says AI is reaching poorer countries faster than past technologies did, but the gap in how much it is used remains large: nearly 25% of internet users in high-income countries used ChatGPT by April 2025, against 0.7% in low-income countries. Microsoft's and Anthropic's figures show the gap widening; OpenAI's growth rates point the other way. All of these figures come from company data or web traffic.",
+   "change": "Independent surveys of AI use by country, repeated over time.",
    "src": [
     "ms_q2_2026",
-    "ms_h2_2025"
+    "ms_h2_2025",
+    "wb_wdr26",
+    "wb_frontier_bg26"
    ],
    "moves": {
     "gs1a": "fits",
     "gs1": "partly"
-   }
+   },
+   "quality": "company usage data and web traffic, summarised by the World Bank; no independent survey"
   },
   {
    "checked": "2026-12",
