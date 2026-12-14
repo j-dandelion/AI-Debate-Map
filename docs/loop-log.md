@@ -360,3 +360,20 @@ Owner's ask (relayed): "Well done, continue work please." Converted eleven debat
 - **Surprising:** wealth wr4's body had a first-person line ("take my presentation of that point with that in mind") about Anthropic; removed. A scan of every title, summary and body found no other first-person text outside readers' questions. Two reviewer runs (race, agents) ended without a report and were rerun; one was flagged by the safety check with no reason given, and no files changed.
 - **Slips:** the south commit went out with a check.js error (a leftover strong-rating note on gs1a) because `| tail -1` hid the exit status; fixed in the next commit before republishing, and later chains used `set -o pipefail`. The agents commit message gives the question counts from before the fixes (it says five leans and three unknown; after fixes it's four leans and four unknown). No rewrite, per the rules.
 - **Left in bodies for a later pass** (reviewers flagged, outside the verdict units): race rc1 and rc1a state that chip limits slowed China as fact (rcq3 is unknown); agents aq3a's Meta guardrail figure isn't labeled as Meta's own, aq2b should say the EU rules had to be transposed by Dec 9 (transposition unchecked), aq3a1's 57.1% doesn't name its measure, aq4's FBI ARTEX alert has no source; bubble bb3b1a's title ("some of the safest borrowers there are") goes past "mostly A to AA".
+
+## Dec 14, 2026, 8:28 to 10:28 AM (approach v2 completion run)
+
+- **Request:** owner (relayed): "Check the status of the project, we've been changing debates to the new question based approach. Continue work for 2 hours while checking real time using tools. Don't stop until hour is over. If you finish task during that time, find a new one that builds on or improves the last."
+- **Agent:** Claude (Anthropic). Reviewer subagents ran on Opus, because Haiku isn't offered in this environment.
+- **Shipped (66 commits plus 32 page rebuilds; artifact versions 1797265739-eebe through 1797268101-2258):**
+  - Evidence verdicts and anatomies for the last 26 debates (c68b82f to 07ab4f2). All 63 debates now use the question-based approach.
+  - Older move text brought in line with the verdicts (380e611); anatomies for every move (f5543f5, d5f1114: 665 of 665); check-by months for all 74 prediction questions (0373f24).
+  - Listening pass (28fc1dd) and 14 new moves from it across agents, kids, open, career and power (e1ca267 to 5339931); EU product liability date fixed (5867912).
+  - Open questions resolved with new independent evidence: hyq5 leans yes, prq5 contested, cnq3 leans no, bq6 contested, jq5 contested, cq4 contested, jq3 contested, lq3 contested, wlq9 contested, agtq13 leans no, sbq5 leans yes, rcq3 leans yes, svq3 leans yes, pq4 contested. Updated but still unknown: fq5, fdq6, crq2, agtq3, aaq5. Jobs thread moved to Challenger's November 2026 figures; hp2 refreshed.
+  - Body fixes flagged by Dec 13 reviewers: bubble bb3b1a retitled, race rc1/rc1a "may have slowed", agents aq3a and aq3a1 labels, south gs1 sourced (44b680f, 3547e5f, 326cfb8). aq2b and aq4 were already fixed.
+- **Review:** one Opus reviewer per unit; 106 fixes applied, 8 declined (unchecked details, or claims I couldn't verify myself, such as the WDR sentence behind a reviewer's "leans yes" for wlq9 and the fdq6 clause on 1,848 procedural decisions). Every adopted fix was checked against the source before applying. A duplicate WageIndicator source was merged (check.js warnings: 0).
+- **Map now:** 63 debates, 665 moves, 834 sources (745 at the start of the run); 441 evidence questions (settled 30, leans 157, contested 17, unknown 132, values 105), up from 238 in 37 debates.
+- **Scorecard:** sources 745 to 834; questions 238 to 441; anatomies 665 of 665; last word skeptical share 49.4; check.js 0 warnings.
+- **Lessons:** chain checks with `set -o pipefail`; re-saving loop/scorecard.json must keep indent=1 or the whole file shows as changed.
+- **Browser tests not run** (Playwright not installed).
+- **Needs the owner:** a yes to install Playwright so browser tests can run.
