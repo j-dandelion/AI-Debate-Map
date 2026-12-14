@@ -3126,5 +3126,17 @@
  "bruegel_compute26": {
   "title": "Bruegel: How can Europe address its pressing AI compute infrastructure shortfall? (Dec 2026)",
   "url": "http://www.bruegel.org/policy-brief/how-can-europe-address-its-pressing-ai-compute-infrastructure-shortfall"
+ },
+ "xu_verify26": {
+  "title": "Yue Xu (Durham University): AI Verification Costs and the Delegation of Work (SSRN, Oct 2026)",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7610598"
+ },
+ "gdpval25": {
+  "title": "OpenAI: GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks (arXiv, 2025)",
+  "url": "https://arxiv.org/html/2510.04374v1"
+ },
+ "accttoday_review26": {
+  "title": "Accounting Today: 97% of firms that use AI have people check at least some outputs (Nov 2026)",
+  "url": "https://www.accountingtoday.com/news/97-of-firms-that-use-ai-have-people-check-at-least-some-outputs"
  }
 }

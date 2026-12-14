@@ -253,17 +253,15 @@
    "s": 2,
    "x": "If AI does the routine half of five people's work, a company may only need three of them. Thinking task by task can hide job cuts.",
    "src": [],
-   "n": [],
-   "cx": "Whether companies will use AI to take on more work or to shrink teams.",
-   "tk": "Both will happen. It depends on the company and how much demand there is for its work, which is why your industry matters more than your job title.",
-   "kind": "prediction",
+   "n": [
+    "cr2a1"
+   ],
    "checked": "2026-11",
    "body": [
     "This reply answers the point that most jobs are bundles of tasks, that AI usually takes over only some of them, and that employment is flat or rising where AI works alongside people.",
     "The reply says losing the easy tasks can still cost jobs. If AI does the routine half of five people's work, a company may decide it only needs three of them to cover the rest. Looking task by task can make it seem that every job survives, while the number of people doing that job falls.",
     "This shows that 'AI only does some tasks' doesn't rule out job cuts. It doesn't show cuts will follow. If cheaper work raises demand for what a company sells, it may keep or even add staff. Which happens depends on the company and its market, which is why a person's industry may matter more than their job title."
    ],
-   "q": "crq5",
    "an": {
     "v": [
      "livelihood"
@@ -472,6 +470,102 @@
     ],
     "ch": "Replications finding large entry-level hiring losses from AI applications."
    }
+  },
+  {
+   "id": "cr2a1",
+   "w": "d",
+   "s": 2,
+   "t": "AI struggles to carry a job's context or its blame",
+   "x": "Much of a job is knowing unwritten context and answering for the result. A Durham University researcher estimates that once the cost of checking AI's work is counted, less than half of the work done with AI can be handed to it. In OpenAI's own test, expert review, plus redoing failed tasks, cut GPT-5's cost edge from 474 times (model cost alone) to about 1.2 times.",
+   "by": "Many workers online and some economists",
+   "src": [
+    "xu_verify26",
+    "gdpval25"
+   ],
+   "n": [
+    "cr2a1a"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the worry that losing the easy tasks will cost jobs. It argues that even tasks AI can do often can't be handed to it, because a person still has to supply the context and check the result, and that checking is costly.",
+    "In an October 2026 paper, Yue Xu of Durham University codes how cheaply each task can be checked and how costly mistakes are. Applied to US occupations, the measure finds that less than half of the work done with AI can be delegated, and suggests that the cost of checking AI's work, not what AI can do, limits how much it takes over.",
+    "OpenAI's GDPval study shows the same effect. On expert tasks averaging about seven hours, GPT-5 alone was about 90 times faster and 474 times cheaper than an expert, counting only the model's own time and cost. Once an expert reviews the output and redoes the task when it falls short, the edge drops to about 1.12 times faster and 1.18 times cheaper. The study also found the model did worse when tasks left out context it had to work out.",
+    "This shows checking and context limit what AI can take over today. It doesn't show those limits will last as models and checking tools improve."
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "accountability"
+    ],
+    "vx": "Someone has to answer for the work, and that's a job.",
+    "a": [
+     {
+      "t": "Checking AI's work will stay costly",
+      "hit": "cr2a1a"
+     },
+     {
+      "t": "Jobs depend on context that isn't written down"
+     }
+    ],
+    "f": [
+     {
+      "t": "Xu: less than half of AI-done work can be delegated",
+      "q": "crq8"
+     },
+     {
+      "t": "GDPval: expert review cuts GPT-5's cost edge to about 1.2 times",
+      "q": "crq8"
+     }
+    ],
+    "ch": "Cheap automated checks that experts trust."
+   }
+  },
+  {
+   "id": "cr2a1a",
+   "w": "c",
+   "s": 2,
+   "t": "Once checking gets cheaper, fewer people are needed",
+   "x": "The same Durham paper finds that occupations with more work AI can be handed are projected to grow less. In accounting, some voices expect mostly machines checking machines, with occasional human input. In GDPval, letting the expert have the model retry, reviewing each try, raised GPT-5's cost edge to 1.63 times.",
+   "by": "Some economists and industry voices",
+   "src": [
+    "xu_verify26",
+    "accttoday_review26",
+    "gdpval25"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that context and checking keep jobs safe. It accepts that checking is a limit today, but argues it's a cost that can fall, and when AI plus a checker costs less than a person doing the work, fewer people are needed.",
+    "Xu's paper finds that occupations with more delegable work are projected to grow less, though it finds realized labor-market outcomes don't yet show an effect of AI. In accounting, a November 2026 article on a Wolters Kluwer report found 97% of firms using AI have people review at least some outputs, while two speakers on an audit-software webcast expect oversight to become mostly machines checking machines, with occasional human input for final verification, and people moving to designing the checks.",
+    "OpenAI's GDPval study also finds that when the expert may have the model retry, reviewing each try, before doing the task themselves, GPT-5's edge rises to about 1.39 times faster and 1.63 times cheaper, up from 1.12 and 1.18 with a single try. Across OpenAI's models in the same table, that cost edge with retries rose from 0.53 times for GPT-4o, a loss, to 1.63 times for GPT-5.",
+    "This shows the limit from checking can shrink. It doesn't show how fast, or whether lower costs bring cuts rather than more work, since cheaper work can raise demand."
+   ],
+   "cx": "Whether the cost of checking AI's work will fall fast enough to shrink jobs, or stay a lasting limit.",
+   "tk": "Today, checking costs cut AI's edge sharply, and studies don't yet show job losses from it. The edge has grown with newer models, so the question is how fast, and whether firms cut staff or take on more work.",
+   "kind": "prediction",
+   "q": "crq5",
+   "an": {
+    "v": [
+     "livelihood",
+     "truth"
+    ],
+    "vx": "Plan for the cost curve, not today's snapshot.",
+    "a": [
+     {
+      "t": "Checking AI's work will keep getting cheaper"
+     }
+    ],
+    "f": [
+     {
+      "t": "Xu: occupations with more delegable work projected to grow less"
+     },
+     {
+      "t": "GDPval: retries raised GPT-5's cost edge to 1.63 times",
+      "q": "crq8"
+     }
+    ],
+    "ch": "Checking costs staying high as models improve."
+   }
   }
  ],
  "qs": [
@@ -575,7 +669,9 @@
    ],
    "moves": {
     "cr2a": "fits",
-    "cr2": "partly"
+    "cr2": "partly",
+    "cr2a1a": "fits",
+    "cr2a1": "partly"
    }
   },
   {
@@ -621,6 +717,28 @@
    "moves": {
     "cr1b1": "partly",
     "cr1b1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq8",
+   "kind": "facts",
+   "q": "Does the cost of checking AI's work limit how much of a job it can take over?",
+   "level": "leans",
+   "says": "Leans yes, today",
+   "basis": "Xu estimates less than half of the work done with AI can be delegated once checking costs are counted. In GDPval, expert review and redoing failed tasks cut GPT-5's cost edge from 474 times (model cost alone) to 1.18 times, or 1.63 times with reviewed retries.",
+   "quality": "one working paper that builds checking cost into its measure, and one AI company's own study",
+   "change": "Cheaper automated checks that keep error rates low on expert work.",
+   "src": [
+    "xu_verify26",
+    "gdpval25"
+   ],
+   "indep": [
+    "xu_verify26"
+   ],
+   "moves": {
+    "cr2a1": "fits",
+    "cr2a1a": "partly"
    }
   }
  ]
