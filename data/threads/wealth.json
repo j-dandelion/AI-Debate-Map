@@ -31,7 +31,38 @@
     "wr5",
     "wr6"
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "Turns on who owns AI's gains, not only how large they are.",
+    "a": [
+     {
+      "t": "AI will create large gains to be shared out",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Workers' share of US income fell to a record low 52.8% in 2026",
+      "q": "wlq1"
+     },
+     {
+      "t": "The labor share has been falling for decades, since before AI",
+      "q": "wlq1"
+     },
+     {
+      "t": "Stock ownership was concentrated long before ChatGPT",
+      "q": "wlq2"
+     },
+     {
+      "t": "Epoch AI estimates prices for a given AI performance fall about 13 times a year",
+      "q": "wlq6"
+     }
+    ]
+   }
   },
   {
    "id": "wr1",

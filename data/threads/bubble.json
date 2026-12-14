@@ -38,7 +38,32 @@
     "On the first, the map sets the gap between spending and customer revenue against the reply that the biggest spenders pay mostly from their own profits (though profitable firms can still overbuild), and the claim that demand outruns supply against the worry that much of it comes from a few labs often paid for with their suppliers' money.",
     "On the second, the map weighs harm to people who never bet on AI, through retirement funds, slower growth and power bills, against three replies, each with a critic's answer: a bust would leave useful hardware behind, though chips age in years and fiber in decades; it wouldn't spread through lenders the way 2008 did, though the borrowing is growing fast; and new utility tariffs make data centers carry more of their own costs, though the protections are patchy.",
     "A bubble in prices doesn't settle whether the technology is useful. The dot-com crash wiped out many companies while the internet kept growing. The map's productivity and slowing debates cover whether AI helps workers and whether its progress is slowing; this one covers the money."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "progress"
+    ],
+    "vx": "Weighs AI's possible payoff against losses for people who never bet on it.",
+    "a": [
+     {
+      "t": "A price bubble and a useful technology can exist together",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Big Tech's 2026 capital spending runs to hundreds of billions, mostly for AI",
+      "q": "bbq1"
+     },
+     {
+      "t": "Some AI chip and power stocks fell 20% to 60% from 2026 peaks"
+     },
+     {
+      "t": "The dot-com crash wiped out companies while the internet kept growing"
+     }
+    ]
+   }
   },
   {
    "id": "bb1",

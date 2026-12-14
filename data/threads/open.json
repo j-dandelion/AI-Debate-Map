@@ -37,7 +37,25 @@
     "This question asks whether the most capable AI models should be released with open weights, the learned settings anyone can download, run and modify. It came to a head in mid-2026.",
     "On July 24, 2026, more than 270 companies and organizations, including Microsoft, Google, Amazon, Meta, OpenAI and NVIDIA, published an open letter arguing that open weights are essential to American AI leadership and that depending on a few closed vendors is itself a risk. Anthropic did not sign. Three days later its CEO, Dario Amodei, wrote that Anthropic doesn't favor banning open-weight models, but that the weights of the most capable models can't be withdrawn once released, a risk he tied mainly to misuse by authoritarian governments, especially China's, and also to cyberattacks and bioweapons.",
     "A Cloud Security Alliance research note called it an evidence-poor dispute between two credible positions, over which failure is more dangerous. The replies below take up stripped safeguards and concentrated power."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "access"
+    ],
+    "vx": "Weighs misuse that can't be undone against openness and spreading power.",
+    "f": [
+     {
+      "t": "Over 270 companies and groups signed a letter calling open weights essential"
+     },
+     {
+      "t": "Anthropic's CEO says released weights of top models can't be withdrawn"
+     },
+     {
+      "t": "A Cloud Security Alliance note called it an evidence-poor dispute"
+     }
+    ]
+   }
   },
   {
    "id": "op1",

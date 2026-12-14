@@ -405,7 +405,32 @@
     "This reply answers the claim that models trained on text alone still build world structure. It says Othello is a tiny, closed world with fixed rules, so what a model learns there may say little about how it handles open-ended language and the real world.",
     "The authors of the space-and-time study say such representations do not constitute a dynamic causal world model in their own right, though they are basic ingredients of one. The Othello tests used models trained on game data instead of general-purpose chatbots, and predicting legal moves is a narrow task compared with open-ended questions. Supporters of the parent reply that the same kind of structure appearing in games and in general language models is the point, and that it is only a start."
    ],
-   "q": "auq7"
+   "q": "auq7",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Claims about understanding should rest on tests that match the real task.",
+    "a": [
+     {
+      "t": "A world model has to capture causes, not just positions and dates"
+     },
+     {
+      "t": "What models learn in a closed game says little about open language"
+     }
+    ],
+    "f": [
+     {
+      "t": "The Othello models were trained on game data, a narrow task",
+      "q": "auq7"
+     },
+     {
+      "t": "The space-and-time authors say their findings aren't a causal world model",
+      "q": "auq7"
+     }
+    ],
+    "ch": "Similar internal structure found for causes in the open world, in general-purpose models."
+   }
   },
   {
    "id": "au3",
@@ -544,7 +569,38 @@
     "This reply answers the claim that training still rewards plausible answers over true ones. It says the same paper treats this as a fixable design problem instead of a built-in limit. Whether the fix works is a question about future systems and is still unsettled.",
     "OpenAI's paper says hallucinations are not inevitable. It recommends scoring that penalizes confident errors more than expressed uncertainty, and training models to abstain when unsure. It says GPT-5 hallucinates significantly less, especially when reasoning, while calling hallucinations a fundamental challenge that remains. In the paper's comparison, the model that abstained more was slightly less accurate (22% against 24%) but made far fewer errors, a trade-off that accuracy-only scoring hides. All of this is the company's own account. Skeptics reply that a proposed fix is not a delivered one."
    ],
-   "q": "auq4"
+   "q": "auq4",
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "A fixable design flaw shouldn't be treated as a built-in limit.",
+    "a": [
+     {
+      "t": "Labs will adopt scoring that penalizes confident errors"
+     },
+     {
+      "t": "Fewer confident errors are worth slightly lower accuracy"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI says GPT-5 hallucinates significantly less, though the problem remains",
+      "q": "auq4"
+     },
+     {
+      "t": "In OpenAI's comparison, abstaining more cut errors at a small accuracy cost",
+      "q": "auq4"
+     }
+    ],
+    "ch": "Independent tests showing models still guess confidently after scoring changes.",
+    "p": [
+     {
+      "t": "Rewarding abstention will cut confident errors"
+     }
+    ]
+   }
   },
   {
    "id": "au4",

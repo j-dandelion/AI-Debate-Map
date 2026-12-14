@@ -33,7 +33,34 @@
     "This opening asks whether people should say when they've used AI for something they write or make. Disclosure seems plainly honest, but saying so has a cost.",
     "A 2025 paper by Oliver Schilke and Martin Reimann reported 13 experiments in which people who disclosed AI use were trusted less than people who didn't. The drop held however the disclosure was worded and whether it was voluntary or required, but people trusted the user even less when someone else exposed the AI use. The cost also shows up in attitudes: in an Oxford University Press survey of more than 2,600 researchers, 44% worried that disclosing AI use would hurt how others saw their work, and 74% were unclear what they were supposed to disclose.",
     "This shows that disclosure carries a real social cost, and that hiding AI use risks a bigger one if it comes out. It doesn't settle what should be disclosed, which is where the replies below divide."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness"
+    ],
+    "vx": "Weighs honesty about AI use against the trust penalty for saying so.",
+    "a": [
+     {
+      "t": "People reading the work may want to know AI helped",
+      "hit": "ds2"
+     }
+    ],
+    "f": [
+     {
+      "t": "In 13 experiments, people who disclosed AI use were trusted less",
+      "q": "dsq1"
+     },
+     {
+      "t": "Trust fell further when someone else exposed the AI use",
+      "q": "dsq1"
+     },
+     {
+      "t": "74% of surveyed researchers were unclear what they should disclose",
+      "q": "dsq4"
+     }
+    ]
+   }
   },
   {
    "id": "ds1",

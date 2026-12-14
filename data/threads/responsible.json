@@ -46,7 +46,28 @@
     "This opening asks who is responsible when AI causes harm: the person who used it, the company that built it, the company that deployed it, or nobody.",
     "Places are answering differently. The EU's revised Product Liability Directive covers software, including AI systems, so their makers can be held liable for defects. It applies to products placed on the market after December 8, 2026. In England, a July 2026 statement by the UK Jurisdiction Taskforce, an initiative backed by the Ministry of Justice, concluded that English common law is flexible enough to handle AI harms, and that the UK's product-liability law generally doesn't apply to AI supplied only as software or as a service. In China, opinions issued by the Supreme People's Court on September 7, 2026, which are guidance rather than legislation, keep fault-based liability as the default.",
     "This shows there is no agreed answer yet, even among major legal systems. The replies below argue for the builders and sellers on one side and the users on the other."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "access"
+    ],
+    "vx": "Weighs holding makers to account against users answering for their tools.",
+    "f": [
+     {
+      "t": "EU liability rules cover AI software placed on the market after December 8, 2026",
+      "q": "rsq1"
+     },
+     {
+      "t": "A UK taskforce says common law can handle AI harms",
+      "q": "rsq1"
+     },
+     {
+      "t": "China's top court keeps fault-based liability as the default, in guidance",
+      "q": "rsq1"
+     }
+    ]
+   }
   },
   {
    "id": "rs1",

@@ -30,7 +30,33 @@
     "This question moves the debate from whether to use AI to what would make a particular product acceptable. Some objections on the map concern how products are built and run, so they can be read as conditions a product could meet or fail. Others concern AI as such, and no product change would answer them.",
     "The conditions fall into two groups. One is about where the training data came from: whether creators consented, whether they were paid, and whether pirated copies were used. The other is about how a product behaves and who answers for it: labeling what is machine-made, what happens to users' data, outside safety testing, protecting children, and liability when foreseeable harm happens.",
     "The replies test the checklist from two directions. One asks whether strict conditions would hand the field to the few companies that can afford them. The other says much of the list is becoming a baseline rather than an extra demand on one product, pointing to state chatbot laws and EU labeling rules. For people who object to AI on grounds no product change could meet, the map's debate on never using AI is the place to look."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Treats acceptability as conditions a product can meet or fail.",
+    "a": [
+     {
+      "t": "Many objections concern how products are built, not AI as such"
+     }
+    ],
+    "f": [
+     {
+      "t": "Licensing deals with reported prices are with large firms, such as News Corp and Reddit",
+      "q": "etq1"
+     },
+     {
+      "t": "Some US states require chatbots to disclose they aren't human",
+      "q": "etq3"
+     },
+     {
+      "t": "The EU's AI Act requires some AI-generated content to be labeled",
+      "q": "etq3"
+     }
+    ]
+   }
   },
   {
    "id": "et1",

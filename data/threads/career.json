@@ -33,7 +33,36 @@
     "This opening asks a practical question: will AI take my job, and is it still worth learning skills such as coding? It matters most to students and people early in their careers.",
     "AI is already part of many jobs. A survey tracked by Stanford's Digital Economy Lab found that 45% of employed US adults used generative AI for their work in May 2026, up from 35% a year earlier. The same lab's payroll data show employment of 22- to 25-year-olds in the most AI-exposed jobs falling nearly 4% from a year earlier, though the lab says the pattern alone doesn't show AI caused it. A November 2026 analysis by Vanguard looks at a narrower group, college graduates aged 22 to 26, and finds their employment in highly exposed jobs only modestly below its benchmark trend, and points to a slow-hiring job market instead.",
     "This shows that AI is widely used at work and that young workers are having a harder time getting started. Researchers disagree on how much of that is caused by AI, which is what the replies below take up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood"
+    ],
+    "vx": "Turns on whether skills learned now still pay off for people starting out.",
+    "a": [
+     {
+      "t": "AI could replace whole jobs, not just tasks within them",
+      "hit": "cr2"
+     }
+    ],
+    "f": [
+     {
+      "t": "45% of employed US adults used generative AI for work in May 2026"
+     },
+     {
+      "t": "Young workers' employment in the most AI-exposed jobs fell nearly 4% in a year",
+      "q": "crq1"
+     },
+     {
+      "t": "Stanford's lab says that pattern alone doesn't show AI caused it",
+      "q": "crq2"
+     },
+     {
+      "t": "Vanguard finds young graduates in exposed jobs only modestly below trend",
+      "q": "crq2"
+     }
+    ]
+   }
   },
   {
    "id": "cr1",

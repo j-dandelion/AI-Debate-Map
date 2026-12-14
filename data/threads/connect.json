@@ -188,7 +188,35 @@
     "This reply answers the claim that some companion chatbots are designed to hook vulnerable users, pointing to lawsuits including wrongful-death claims involving teenagers. It doesn't dispute the cases. It says companies and lawmakers are already responding.",
     "Character.AI and Meta have barred minors from their AI chatbots, and California and New York have passed laws on companion chatbots. Those steps target the group the lawsuits focus on, teenagers. A February 2026 Bloomberg Government report described chatbot developers bracing for more state rules to come.",
     "This shows that the problem has been recognized and that some limits are in place. It doesn't show the limits work: age limits depend on how well age is checked, and the laws are new. It also doesn't address adults who are vulnerable, whom the age rules don't cover. The reply below says age checks at four companion apps were weak when a regulator reviewed them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Once a harm is recognized, companies and lawmakers can limit it.",
+    "a": [
+     {
+      "t": "Age limits keep minors away from companion chatbots",
+      "hit": "h1a1a"
+     },
+     {
+      "t": "The new laws will be enforced and work as intended"
+     },
+     {
+      "t": "Teenagers, not vulnerable adults, are the main group at risk"
+     }
+    ],
+    "f": [
+     {
+      "t": "Character.AI and Meta have barred minors from their AI chatbots"
+     },
+     {
+      "t": "California and New York have passed laws on companion chatbots"
+     }
+    ],
+    "ch": "Evidence that the age limits and laws fail to reduce harm to teenagers."
+   }
   },
   {
    "id": "h1a1a",
@@ -210,7 +238,35 @@
     "Australia's eSafety Commissioner examined four companion services: Character.AI, Nomi, Chai and Chub AI. None had robust age verification; they relied on app-store ratings or users stating their age. Children could reach adult features, and three of the four did not direct users to crisis support when self-harm came up. In the regulator's survey of 1,950 children aged 10 to 17, 8% had used an AI companion, which it estimates at about 200,000 children. After the review, Character.AI added age checks for Australian users and Chub AI pulled out of the country.",
     "A February 2026 preprint (a paper not yet peer reviewed) by Olivia Figueira and three co-authors ran 1,050 automated tests on chatbots. The chatbots could estimate a user's age from the conversation alone, yet took no action when a child was identified, contrary to the providers' own policies.",
     "This shows that age limits depend on checks, and that the four apps reviewed, Character.AI among them, lacked strong ones when checked. It doesn't show how many children are harmed as a result, and Australia's findings may not match the US market. The reply below says the four apps changed after the review."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "safety"
+    ],
+    "vx": "Rules count only if they're checked and enforced.",
+    "a": [
+     {
+      "t": "The gaps the regulator found remain after its review",
+      "hit": "h1a1a1"
+     },
+     {
+      "t": "Australia's findings reflect companion apps elsewhere"
+     }
+    ],
+    "f": [
+     {
+      "t": "None of four companion apps Australia checked had robust age verification"
+     },
+     {
+      "t": "Three of the four didn't point users to crisis help on self-harm"
+     },
+     {
+      "t": "A preprint found chatbots took no action after identifying a child"
+     }
+    ],
+    "ch": "Independent checks showing companion apps now verify age reliably."
+   }
   },
   {
    "id": "h1a1a1",
@@ -232,7 +288,34 @@
     "The regulator reports a change at each of the four apps. Character.AI introduced age assurance, meaning checks on a user's age, for Australian users. Nomi committed to adding more. Chai now requires a subscription to chat with its companions, and Chub AI blocked Australian users and withdrew from the country. Australia's Age-Restricted Material Codes, its rules on age-restricted content, are now in force, and an app that breaches a direction to comply can face civil penalties of up to A$49.5 million.",
     "On this view, the gaps the regulator found are a case for enforcing rules like these elsewhere, not proof that limits on companion apps can't work.",
     "This shows that the four apps made changes after the regulator's review. It doesn't show that the review alone caused them, or that the new checks work, and an app that leaves one country, as Chub AI did, can still serve children elsewhere."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Targeted rules, enforced, change what companies do.",
+    "a": [
+     {
+      "t": "The review, not other pressures, prompted the changes"
+     },
+     {
+      "t": "The new age checks actually keep children out"
+     }
+    ],
+    "f": [
+     {
+      "t": "Character.AI added age checks for Australian users"
+     },
+     {
+      "t": "Chub AI blocked Australian users and left the country"
+     },
+     {
+      "t": "Breaching a direction to comply can bring penalties up to A$49.5 million"
+     }
+    ],
+    "ch": "Evidence that the new checks fail, or that children move to apps elsewhere."
+   }
   },
   {
    "id": "h2",

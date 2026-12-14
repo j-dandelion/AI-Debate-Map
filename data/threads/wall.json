@@ -52,7 +52,38 @@
     "This opening asks whether AI progress is slowing to a stop. 'Hitting a wall' can mean three different things: the best systems stop getting better, they stop getting reliable enough to use, or the money, chips and power run out.",
     "On the first meaning, two major measures from late 2026 still point up. METR, a nonprofit that tests AI systems, reported in November 2026 that the length of task the best public models can finish half the time keeps doubling roughly every 3.6 months. A separate METR index showed no strong overall speed-up or slowdown. Coverage of the report noted weaker results on tasks that call for judgment, such as open-ended research, than on tasks with a clear right answer. Stanford's 2026 AI Index said capability is not plateauing, but warned that some widely used tests are unreliable: a review found invalid questions in 2% to 42% of items, depending on the test.",
     "This shows that measured capability is still climbing quickly. It doesn't settle the other two meanings, reliability and cost, or whether the measures capture real-world usefulness, which the replies below argue over."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Turns on which wall: capability, reliability, or money and power.",
+    "a": [
+     {
+      "t": "Test scores measure the progress that matters",
+      "hit": "wl1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR: the best models' task length doubles about every 3.6 months",
+      "q": "waq1"
+     },
+     {
+      "t": "Stanford's 2026 AI Index says capability is not plateauing",
+      "q": "waq1"
+     },
+     {
+      "t": "A review found invalid questions in 2% to 42% of test items",
+      "q": "waq1"
+     },
+     {
+      "t": "Agents did worse on judgment-heavy tasks than on ones with clear answers",
+      "q": "waq3"
+     }
+    ]
+   }
   },
   {
    "id": "wl1",
@@ -311,7 +342,28 @@
     "This reply answers the claim that the tests may max out before progress stops. It says the saturation concern was tested, and the main finding survived.",
     "METR's report says that excluding benchmarks once they pass 85% still gives an acceleration of about 1.9 times, with a range of 1.4 to 2.3, compared with 1.5 to 2.8 for the full set. Supporters add that benchmarks being maxed out is what fast progress looks like. Skeptics reply that the check covers the past estimate only: as more of the index saturates, there is less left to measure from, and the evidence behind the headline figure was largely redacted by Anthropic. The disagreement is about whether a sound estimate of the recent past gives a sound forecast."
    ],
-   "q": "waq4"
+   "q": "waq4",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A tested estimate of the recent past still counts.",
+    "a": [
+     {
+      "t": "A sound estimate of the past is a sound forecast"
+     },
+     {
+      "t": "Anthropic's redacted evidence supports the headline figure"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR found dropping tests above 85% still gave about 1.9 times (1.4 to 2.3)",
+      "q": "waq2"
+     }
+    ],
+    "ch": "New tests with headroom showing no acceleration."
+   }
   },
   {
    "id": "wl2",
@@ -368,7 +420,25 @@
     "The argument is about what the record shows: the reply says earlier booms ended in 'AI winters' when promises outran results, and that confidence a new trick will turn up is not evidence.",
     "The reply does not say the wall is here. It says confidence in new methods is not evidence they will keep appearing."
    ],
-   "q": "waq8"
+   "q": "waq8",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Confidence about the future needs evidence, not a hopeful track record.",
+    "a": [
+     {
+      "t": "Today's boom resembles earlier ones that ended in AI winters"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI booms in the 1970s and 1980s ended in 'AI winters'",
+      "q": "waq8"
+     }
+    ],
+    "ch": "New methods continuing to arrive and lift measured progress for years."
+   }
   },
   {
    "id": "wl3",
@@ -487,7 +557,32 @@
     "It says AI can now run whole experiments, at least in one lab test. Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours of work, roughly $18,000 of computing. Two human researchers recovered 23% in about a week. Anthropic chose the problem, set up the scoring and reported the result itself.",
     "This shows AI doing more of the research loop than writing code, in this one trial. It doesn't show faster progress for the field: Anthropic says the best method showed no significant gain on a production-scale model, which its authors say may reflect how early the trial was."
    ],
-   "q": "waq4"
+   "q": "waq4",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "AI running whole research loops matters more than coding speed.",
+    "a": [
+     {
+      "t": "A lab-chosen test problem reflects real research"
+     },
+     {
+      "t": "Gains on a small problem will carry to production-scale models"
+     }
+    ],
+    "f": [
+     {
+      "t": "In Anthropic's own test, nine agents recovered 97% of a gap; two humans, 23%",
+      "q": "waq4"
+     },
+     {
+      "t": "Anthropic says the best method showed no significant gain at production scale",
+      "q": "waq4"
+     }
+    ],
+    "ch": "Agent-run research producing gains on production-scale models, checked by outsiders."
+   }
   },
   {
    "id": "wl4",

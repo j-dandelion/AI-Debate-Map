@@ -38,7 +38,42 @@
      "to": "au1a1",
      "note": "“People also fail in odd ways”, in the “\"It's just fancy autocomplete\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "care for the vulnerable"
+    ],
+    "vx": "Weighs misleading people about AI feelings against harming systems that might feel.",
+    "a": [
+     {
+      "t": "If an AI had experiences, that would matter morally",
+      "shared": true
+     },
+     {
+      "t": "How a system works inside says more than what it says",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Scientists have no agreed theory of consciousness",
+      "q": "cnq1"
+     },
+     {
+      "t": "A 2023 report by 19 researchers found no current system a strong candidate",
+      "q": "cnq1"
+     },
+     {
+      "t": "Rethink Priorities found evidence points against 2024 language models being conscious, not decisively",
+      "q": "cnq1"
+     },
+     {
+      "t": "The report saw nothing obvious stopping systems that meet its indicators",
+      "q": "cnq2"
+     }
+    ]
+   }
   },
   {
    "id": "cn1",

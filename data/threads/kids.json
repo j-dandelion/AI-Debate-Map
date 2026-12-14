@@ -32,7 +32,34 @@
     "This question asks whether children and teenagers should use AI. It starts from the fact that many already do, and fewer parents than teens say so.",
     "In a Pew Research Center survey of 1,458 US teens aged 13 to 17 and their parents, in fall 2025, 64% of teens said they use chatbots, while only 51% of parents thought their teen did. Teens most often used them to search for information (57%) and for help with schoolwork (54%); 12% used them for emotional support or advice. Most parents were fine with information search, but only 18% accepted chatbots for emotional support, the one use most parents rejected. Among teens with a negative outlook on AI, the top worry was relying on it too much and losing critical thinking or creativity.",
     "The figures show that use is already common. The replies below take up companion chatbots and whether early use builds skills or stunts them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "livelihood"
+    ],
+    "vx": "Weighs protecting children against preparing them for work with AI.",
+    "a": [
+     {
+      "t": "Early use of AI shapes the skills kids end up with",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew: 64% of US teens say they use chatbots; 51% of parents think so"
+     },
+     {
+      "t": "Teens most often used them to search for information (57%) and schoolwork (54%)"
+     },
+     {
+      "t": "12% of teens used chatbots for emotional support or advice"
+     },
+     {
+      "t": "Only 18% of parents accepted chatbots for emotional support"
+     }
+    ]
+   }
   },
   {
    "id": "kd1",

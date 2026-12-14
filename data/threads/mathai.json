@@ -45,7 +45,38 @@
     "Mathematics is the cleanest test. A proof is either correct or it isn't, and the famous problems have long records of human failure, so a solved open problem is hard to fake. That is why the past year's results drew attention. In May 2026 an OpenAI model found arrangements of points that disprove Paul Erdős's 1946 unit distance conjecture. A DeepMind team reported solving open Erdős problems with computer-checked proofs. In September, OpenAI announced a 166-page proof addressing a version of the Navier-Stokes problem. On November 20, a mathematician at Anthropic, which makes Claude, wrote that he and Claude had found a proof of the Riemann hypothesis, released as code in Lean, a language a computer can check.",
     "The same results come with caveats. Some 'solutions' turned out to be old literature, some proofs are hard for people to read, and the companies making the announcements are the ones whose products are being tested.",
     "Beyond math, systems like AlphaEvolve search for better algorithms and have been used inside Google, and an AI-written paper received passing reviewer scores at a 2025 workshop that accepted about 70% of submissions. Math is easy to check; most science isn't, which is why the debate keeps coming back to verification."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Weighs real discovery against claims from the companies being tested.",
+    "a": [
+     {
+      "t": "Checkable math is a fair test of AI research ability",
+      "hit": "mr4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "An OpenAI model disproved Erdős's 1946 unit distance conjecture",
+      "q": "mrq1"
+     },
+     {
+      "t": "Some AI 'solutions' turned out to be old results",
+      "q": "mrq2"
+     },
+     {
+      "t": "An Anthropic mathematician announced a Lean proof of the Riemann hypothesis on November 20",
+      "q": "mrq4"
+     },
+     {
+      "t": "An AI-written paper passed a workshop accepting about 70% of submissions",
+      "q": "mrq8"
+     }
+    ]
+   }
   },
   {
    "id": "mr1",

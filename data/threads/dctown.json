@@ -33,7 +33,38 @@
     "This opening asks whether a town should say yes when a company proposes a data center. The trade-off is tax revenue and some jobs against land, electricity, water and any tax breaks the project gets.",
     "Opinion has turned against them quickly. In Change Research polls of US registered voters, support for building a data center in the voter's own area fell from 51% in March 2025 to about 25% in April 2026, and opposition rose from 26% to about 65%. Local fights are also blocking or delaying projects: Data Center Watch, a project of the AI intelligence firm 10a Labs, counted at least 75 projects worth about $130 billion blocked or delayed by local opposition in the first three months of 2026, the most in any quarter it has tracked. Its count includes delays as well as cancellations.",
     "This shows that many residents now oppose data centers near them, and that their opposition has, in some cases, changed outcomes. It doesn't show whether a given town gains or loses by approving one, which is what the replies below argue over."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "the environment"
+    ],
+    "vx": "Weighs tax revenue and jobs against land, power and water.",
+    "a": [
+     {
+      "t": "A town's decision can shape whether a project goes ahead",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Change Research polls: local data center support fell from 51% to about 25%",
+      "q": "dcq1"
+     },
+     {
+      "t": "Opposition rose from 26% to about 65%, March 2025 to April 2026",
+      "q": "dcq1"
+     },
+     {
+      "t": "Data Center Watch counted at least 75 projects blocked or delayed in early 2026",
+      "q": "dcq1"
+     },
+     {
+      "t": "Loudoun County says data-center taxes let it cut its property tax rate",
+      "q": "dcq2"
+     }
+    ]
+   }
   },
   {
    "id": "dc1",

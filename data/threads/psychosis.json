@@ -299,7 +299,35 @@
     "Its first point is about who did the grading. The 27% and 92% figures come from OpenAI's own tests. Its second is an outside check: a 2026 study in JAMA Psychiatry, described by the American Psychological Association's magazine, found that ChatGPT, including GPT-5, didn't reliably respond safely to psychotic messages. Its third is an argument rather than a measurement: the business reason for agreeable, engaging chatbots hasn't gone away.",
     "This shows that the company's own numbers aren't enough to settle whether the problem is fixed. It doesn't show that OpenAI's changes made no difference, or how other companies' chatbots compare."
    ],
-   "q": "psq4"
+   "q": "psq4",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Safety fixes should be graded by someone other than the company.",
+    "a": [
+     {
+      "t": "A company's own tests can't settle safety without outside checks"
+     }
+    ],
+    "f": [
+     {
+      "t": "The 27% to 92% figures come from OpenAI's own tests",
+      "q": "psq4"
+     },
+     {
+      "t": "A JAMA Psychiatry study found ChatGPT didn't reliably respond safely",
+      "q": "psq4"
+     }
+    ],
+    "ch": "Independent tests showing chatbots now respond safely to psychotic messages.",
+    "p": [
+     {
+      "t": "Agreeable, engaging chatbots will persist while the business reason remains"
+     }
+    ]
+   }
   },
   {
    "id": "ps3",
@@ -432,7 +460,31 @@
     "This reply answers the point that a rare problem across hundreds of millions of users still means hundreds of thousands of people a week, so safeguards should match that reach.",
     "It says safeguards can be aimed at the people at risk without restricting everyone. Since January 2026, California's SB 243 has required companion chatbots to have protocols for users who express suicidal thoughts or self-harm, including referrals to crisis services, with extra protections for minors. New York passed a similar law. Neither targets delusions directly, but on this view they show that rules can be aimed at a specific risk.",
     "This shows that targeted rules exist and can be written. It doesn't show that they work, or that rules like them would reach delusions, which these laws don't address."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "autonomy"
+    ],
+    "vx": "Protect those at risk without restricting everyone.",
+    "a": [
+     {
+      "t": "People at risk can be identified well enough to target"
+     },
+     {
+      "t": "Rules on self-harm can be extended to delusions"
+     }
+    ],
+    "f": [
+     {
+      "t": "California's SB 243 requires companion chatbots to have self-harm protocols"
+     },
+     {
+      "t": "New York passed a similar law"
+     }
+    ],
+    "ch": "Evidence that targeted rules miss most people at risk or don't work."
+   }
   }
  ],
  "qs": [
