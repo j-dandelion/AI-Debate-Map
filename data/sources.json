@@ -3170,5 +3170,25 @@
  "liu_aidebt26": {
   "title": "Liu et al.: Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild (arXiv, 2026)",
   "url": "https://arxiv.org/abs/2603.28592"
+ },
+ "aims_2026": {
+  "title": "Sentience Institute: People More Worried about AI and Care Less about AI Welfare Since 2021 (AIMS survey, 5 waves 2021 to 2026; Dec 7, 2026)",
+  "url": "https://www.sentienceinstitute.org/press/aims-2026-press-release"
+ },
+ "aims_chi25": {
+  "title": "Anthis, Pauketat et al.: Perceptions of Sentient AI and Other Digital Minds: Evidence from the AIMS Survey (CHI 2025)",
+  "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713329"
+ },
+ "yougov_consc25": {
+  "title": "YouGov daily question: Will some AI systems eventually develop consciousness? (Apr 30, 2025; 3,516 US adults)",
+  "url": "https://yougov.com/en-us/daily-results/20250430-dcf71-1"
+ },
+ "yougov_ai_apr26": {
+  "title": "YouGov survey: AI (Mar 31 to Apr 2, 2026; 1,099 US adult citizens), question 24",
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/AI_poll_results_20260402.pdf"
+ },
+ "yougov_think_jul26": {
+  "title": "YouGov survey: AI Thinking (Jul 16 to 20, 2026; 1,110 US adult citizens), question 3",
+  "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/AI_Thinking_poll_results.pdf"
  }
 }

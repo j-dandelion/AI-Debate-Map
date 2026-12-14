@@ -163,7 +163,7 @@
    "w": "d",
    "t": "Treating AI as conscious has its own risks",
    "s": 2,
-   "x": "Research finds the public increasingly willing to credit AI with feelings, even as the science leans the other way. That can deepen emotional dependence on AI and be exploited by companies.",
+   "x": "Research finds the public increasingly willing to credit AI with sentience, even as the science leans the other way. That can deepen emotional dependence on AI and be exploited by companies.",
    "src": [
     "consc_state"
    ],
@@ -179,7 +179,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the question of whether AI could be conscious and whether it would matter. The parent says that if an AI could have experiences, how we build and use it would become a moral question about the AI itself, not just about us.",
-    "The reply says treating AI as conscious has its own risks. It says research finds the public increasingly willing to credit AI with feelings, even as the science leans the other way, and that this can deepen emotional dependence on AI and be exploited by companies.",
+    "The reply says treating AI as conscious has its own risks. It says research finds the public increasingly willing to credit AI with sentience, even as the science leans the other way, and that this can deepen emotional dependence on AI and be exploited by companies.",
     "The reply below says dismissing it has risks too: if some future systems can suffer, it says building them carelessly at enormous scale would be a moral disaster we'd struggle to notice."
    ],
    "an": {
@@ -199,7 +199,7 @@
     ],
     "f": [
      {
-      "t": "A 2026 paper says more people credit AI with feelings",
+      "t": "A 2026 paper says more people credit AI with sentience",
       "q": "cnq3"
      }
     ],
@@ -309,17 +309,28 @@
    "id": "cnq3",
    "kind": "facts",
    "q": "Are more people crediting AI with feelings?",
-   "level": "unknown",
-   "says": "Unknown on the map's sources; one paper says yes",
-   "basis": "A 2026 paper on AI and consciousness says research finds the public increasingly willing to credit AI with feelings, even as the science leans the other way. The map gives no figures from that research.",
-   "quality": "one paper's summary of other research, not yet checked against its sources",
-   "change": "Repeated surveys of the public tracking belief in AI feelings over time.",
+   "level": "leans",
+   "says": "Leans no, in US surveys",
+   "basis": "A 2026 paper on AI and consciousness says the public shows a growing readiness to credit AI with sentience, citing one-time surveys rather than repeated ones. Repeated US surveys don't show a lasting rise. The Sentience Institute, a nonprofit that studies the moral standing of AI, has asked the same questions of fresh national samples five times since 2021. Its CHI 2025 paper found a small rise from 2021 to 2023: average ratings on a 0 to 100 scale went from 34.3 to 36.8 for experiencing emotions and from 33.7 to 36.5 for having feelings. Its 2026 release, which gives no figures for these items, says they have since fallen back to 2021 levels, and that the share who think some current AIs are sentient held at about 17 to 18%. Three YouGov polls asking the same question found 7% to 11% saying some AI systems already have consciousness between April 2025 and July 2026; the polls differ in sample and the changes are within the margin of error. All of this covers only the United States, and it tests the claim of a rising trend, not the risks the move warns about.",
+   "quality": "two repeated US survey series; one release gives no figures for its feelings questions",
+   "change": "Later survey waves showing a sustained rise, or similar surveys outside the United States.",
    "src": [
-    "consc_state"
+    "consc_state",
+    "aims_2026",
+    "aims_chi25",
+    "yougov_consc25",
+    "yougov_ai_apr26",
+    "yougov_think_jul26"
    ],
    "moves": {
-    "cn2": "partly"
-   }
+    "cn2": "against"
+   },
+   "indep": [
+    "aims_2026",
+    "yougov_consc25",
+    "yougov_ai_apr26",
+    "yougov_think_jul26"
+   ]
   },
   {
    "checked": "2026-12",
