@@ -513,7 +513,7 @@
    "body": [
     "This reply answers the claim that it's mostly paid for with profits instead of debt. The parent says that unlike 2008, a pop wouldn't cascade through lenders, and that the biggest AI spenders are among the most profitable companies in history, paying mostly from their own cash flow.",
     "The reply says the borrowing is growing fast. It says bond issuance by the biggest cloud companies jumped from about $20 billion in 2024 to $109 billion in 2025, and that more is going through off-balance-sheet deals (borrowing arranged so it stays off the companies' own books) with private credit funds, which the Bank for International Settlements has called 'shadow borrowing'.",
-    "The reply below says these are some of the safest borrowers there are. It says the big spenders mostly carry A to AA credit ratings (high ratings that mean lenders see little risk of default), so the bond part of this borrowing is mostly rated low-risk, unlike the shaky lending that brought down banks in 2008, and that off-balance-sheet private-credit deals are not covered by those ratings."
+    "The reply below says most of this borrowing is rated investment-grade. It says the big spenders mostly carry A to AA credit ratings (high ratings that mean lenders see little risk of default), so the bond part of this borrowing is mostly rated low-risk, unlike the shaky lending that brought down banks in 2008, and that off-balance-sheet private-credit deals are not covered by those ratings."
    ],
    "an": {
     "v": [
@@ -541,7 +541,7 @@
    "id": "bb3b1a",
    "w": "d",
    "s": 2,
-   "t": "These are some of the safest borrowers there are",
+   "t": "Most of this borrowing is investment-grade",
    "x": "The big spenders mostly carry A to AA credit ratings, so the bond part of this borrowing is mostly investment-grade, unlike the kind of shaky lending that brought down banks in 2008. Off-balance-sheet private-credit deals are not covered by those ratings.",
    "src": [
     "iese_debt"
@@ -552,7 +552,7 @@
    "tk": "Most of this is still funded by profits and strong borrowers, which is a real difference from 2008. But the debt share is rising fast and partly sits off balance sheets, which is how manageable busts become messy ones.",
    "body": [
     "This reply answers the worry that AI borrowing is growing fast, with bond sales by the largest cloud and AI companies jumping from about $20 billion in 2024 to $109 billion in 2025.",
-    "It says the borrowers are among the safest there are. According to IESE Insight, the big spenders mostly carry A to AA credit ratings, so the bonds they sell are mostly investment-grade, meaning rated as relatively safe. That differs from the shaky lending that brought down banks in 2008. The reply also names the limit itself: the off-balance-sheet deals with private credit funds are not covered by those ratings.",
+    "It says most of the bond borrowing is rated investment-grade. According to IESE Insight, the big spenders mostly carry A to AA credit ratings, so the bonds they sell are mostly investment-grade, meaning rated as relatively safe. That differs from the shaky lending that brought down banks in 2008. The reply also names the limit itself: the off-balance-sheet deals with private credit funds are not covered by those ratings.",
     "This shows that most of the bond borrowing rests on strong balance sheets. It doesn't show that the rest is safe; the debt share is rising, and the part outside the ratings is where the skeptical concern lies."
    ],
    "q": "bbq7",

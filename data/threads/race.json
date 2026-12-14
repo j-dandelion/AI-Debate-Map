@@ -122,7 +122,7 @@
    "body": [
     "This reply answers the claim that democracies must build AI before authoritarian rivals do. The parent says that if democracies slow down, China sets the terms, and that Chinese models are only months behind US ones.",
     "The reply says racing pressure pushes safety aside. It says the case for building first rests on a rival being close behind, and that the same pressure justifies cutting corners on testing, and it adds that arms-race thinking has led to dangerous outcomes before.",
-    "The reply below says you can compete and stay careful. It says competing doesn't require cutting safety, because US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs, and it cites experts at the Council on Foreign Relations who judged in 2026 that the US lead is holding."
+    "The reply below says you can compete and stay careful. It says competing doesn't require cutting safety, because US limits on exporting advanced chips may have slowed China's ability to scale while US labs kept their safety programs, and it cites experts at the Council on Foreign Relations who judged in 2026 that the US lead is holding."
    ],
    "an": {
     "v": [
@@ -149,7 +149,7 @@
    "w": "d",
    "t": "You can compete and stay careful",
    "s": 2,
-   "x": "Competing doesn't require cutting safety: US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs. Experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
+   "x": "Competing doesn't require cutting safety: US limits on exporting advanced chips may have slowed China's ability to scale while US labs kept their safety programs. Experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
    "src": [
     "cfr_ds4"
    ],
@@ -160,7 +160,7 @@
    "checked": "2026-11",
    "body": [
     "This reply answers the claim that racing pressure pushes safety aside. The parent says the case for building first rests on a rival being close behind, that the same pressure justifies cutting corners on testing, and that arms-race thinking has led to dangerous outcomes before.",
-    "The reply says you can compete and stay careful. It says competing doesn't require cutting safety, that US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs, and that experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
+    "The reply says you can compete and stay careful. It says competing doesn't require cutting safety, that US limits on exporting advanced chips may have slowed China's ability to scale while US labs kept their safety programs, and that experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
     "One reply below says the chip limits may be backfiring; another says pause pledges were loosened, with the race as a stated reason. The first says some analysts argue the export limits pushed China to build its own chips, and that DeepSeek's 2026 model was tuned to run on chips from the Chinese company Huawei."
    ],
    "an": {
@@ -203,7 +203,7 @@
    "kind": "prediction",
    "checked": "2026-11",
    "body": [
-    "This reply answers the point that the US can compete and stay careful, since limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs.",
+    "This reply answers the point that the US can compete and stay careful, since limits on exporting advanced chips may have slowed China's ability to scale while US labs kept their safety programs.",
     "It says the chip limits may be backfiring. Some analysts, as a June 2026 National Review piece described, argue that the export limits pushed China to build its own chips. As one sign, DeepSeek's 2026 model was tuned to run on chips from the Chinese company Huawei. On this view, a policy meant to hold China back may be speeding up the independence it was meant to prevent.",
     "This shows that the export limits have costs that the first claim leaves out. It doesn't show that they have failed overall, or that competing and staying careful can't go together; that takes deliberate effort either way."
    ],
