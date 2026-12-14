@@ -3078,5 +3078,25 @@
  "trahan_claim26": {
   "title": "Rep. Lori Trahan: Trahan, Balint, Blumenthal, Schiff introduce the CLAIM Act (Dec 9, 2026)",
   "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3878"
+ },
+ "ramani_zhang26": {
+  "title": "Ramani and Zhang (MIT): Adversarial Hiring, working paper (Dec 7, 2026)",
+  "url": "https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view"
+ },
+ "maccus_hiring26": {
+  "title": "MACCUS: Two studies find AI is squeezing junior hiring from both sides of the desk (Dec 10, 2026)",
+  "url": "https://maccus.fr/en/ai-entry-level-hiring/"
+ },
+ "cui_signal26": {
+  "title": "Cui, Dias and Ye: Signaling in the Age of AI: Evidence from Cover Letters (Cowles Foundation, Nov 2026)",
+  "url": "https://cowles.yale.edu/sites/default/files/2026-11/d2577.pdf"
+ },
+ "tilburg_cover26": {
+  "title": "Tilburg University: AI improves cover letters, but worsens matching in the labor market (Feb 2026)",
+  "url": "https://www.tilburguniversity.edu/current/press-releases/ai-improves-cover-letters-worsens-matching-labor-market"
+ },
+ "ashlagi_eval26": {
+  "title": "Ashlagi, Johari, Kleinberg and Murthy: The Evaluation Bottleneck in Hiring (arXiv, Sep 2026)",
+  "url": "https://arxiv.org/html/2609.30058"
  }
 }

@@ -179,11 +179,9 @@
     "It draws on the researchers behind the main finding. In a February 2026 note, Stanford's Erik Brynjolfsson, Bharat Chandar and Ruyu Chen wrote that AI is not the sole cause. When they compared workers inside the same firms over time, the relative decline became significant only in 2024, not right after ChatGPT's release, so they judge earlier declines partly due to other factors. An April 2026 US Census Bureau working paper found that up to a quarter of the relative fall in early-career employment through mid-2025 may trace to interest-rate shocks through 2023, saw some trends shifting around the start of the pandemic, and found the hiring rate had largely recovered by early 2025, partly because the base of young workers had shrunk.",
     "This shows the decline is not all AI's doing. It does not show AI plays no part. Both sources say rates do not explain why AI-exposed jobs fell more than others: the Stanford note finds those jobs are less sensitive to rates than average, and the Census paper finds an immediate drop in young hires in the most exposed industries after ChatGPT's release."
    ],
-   "cx": "How much of the entry-level slump is AI, and whether it grows or fades as rates and hiring settle.",
-   "tk": "The other causes are real and the authors themselves stress them. The same studies still find a gap that rates do not explain, so the reply narrows the claim more than it overturns it.",
-   "kind": "facts",
-   "n": [],
-   "q": "crq2",
+   "n": [
+    "cr1b1"
+   ],
    "an": {
     "v": [
      "truth"
@@ -373,6 +371,107 @@
      }
     ]
    }
+  },
+  {
+   "id": "cr1b1",
+   "w": "c",
+   "s": 2,
+   "t": "AI also cuts beginners' hiring by making applications say less",
+   "x": "MIT economists find AI-written text makes LinkedIn profiles less useful for predicting pay. Where beginners are hard to judge on paper, firms turned to referrals, credentials and harder interviews, and hired fewer. They estimate this explains about a fifth of the entry-level slowdown relative to experienced hiring since 2023.",
+   "by": "Labor economists studying hiring",
+   "src": [
+    "ramani_zhang26",
+    "maccus_hiring26",
+    "cui_signal26",
+    "tilburg_cover26"
+   ],
+   "n": [
+    "cr1b1a"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that the entry-level slump has other causes. It accepts that AI doing junior work is not the whole story, and argues AI hurts beginners by a second route: when everyone can send a polished, tailored application, applications stop telling employers who is good.",
+    "In a December 2026 working paper, MIT economists Arjun Ramani and Whitney Zhang tracked edits to US LinkedIn profiles. An open-source detector classed nearly 40% of new profile text as AI-written, and AI-written edits made profiles 17.5% less useful for predicting a worker's next wage. In Glassdoor data on nearly 10,000 firms, the share of hires from online applications fell from 72% in 2023 to 59% so far in 2026. For entry-level jobs where candidates are hard to read on paper, firms hired more through recruiters and referrals, favored more education and experience, toughened interviews and hired fewer. The authors estimate this explains about a fifth of the slowdown in entry-level hiring relative to experienced hiring since 2023.",
+    "Other studies find the same loss of signal. On Freelancer.com, after an AI cover-letter tool launched, the link between a tailored cover letter and a callback fell by 52%, and employers leaned more on work histories. In a Tilburg University experiment, recruiters were no better than chance at spotting AI-written letters, and AI lifted weaker letters to average.",
+    "This shows a real mechanism. It doesn't show how large it is across the economy: the authors call their slowdown estimate tentative."
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "Beginners without contacts need a fair way to show what they can do.",
+    "a": [
+     {
+      "t": "Polished AI applications hide which beginners are good",
+      "hit": "cr1b1a"
+     },
+     {
+      "t": "Beginners rely more on online applications than on contacts",
+      "shared": true
+     }
+    ],
+    "f": [
+     {
+      "t": "Freelancer.com: tailoring-callback link fell 52% after an AI tool",
+      "q": "crq6"
+     },
+     {
+      "t": "MIT paper: about a fifth of the relative entry-level slowdown",
+      "q": "crq7"
+     }
+    ],
+    "ch": "Firms finding new signals that restore beginners' hiring."
+   }
+  },
+  {
+   "id": "cr1b1a",
+   "w": "d",
+   "s": 2,
+   "t": "The effect's size is uncertain, and firms are adapting",
+   "x": "The MIT authors call their slowdown estimate tentative. The Freelancer.com study found no short-term sign the weaker signal hurt overall matching or wages. Earlier hiring tests that added information expanded hiring, and the authors say AI used in hiring could add signal too.",
+   "by": "Labor economists and hiring researchers",
+   "src": [
+    "ramani_zhang26",
+    "maccus_hiring26",
+    "cui_signal26",
+    "ashlagi_eval26"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that AI-written applications are shutting beginners out. It accepts that applications now say less, but argues the harm is uncertain and that hiring can adjust.",
+    "Ramani and Zhang write that they are most confident AI changed interview processes and cut the share of hires from online applications, while their results on the broader hiring slowdown are more tentative. Their data come from Glassdoor, which leans toward white-collar workers. Their paper is a working paper, not yet peer reviewed.",
+    "The Freelancer.com study by Cui, Dias and Ye found employers shifted to other signals, such as work history, which the authors say may favor established workers over newcomers. It found no evidence of a short-term effect on overall matching rates or wages. Ramani and Zhang also find that when firms adopted coding tests and one-way video interviews between 2010 and 2022, tools that added information, they expanded hiring, and they suggest AI could be used the same way. A theoretical model by Ashlagi, Johari, Kleinberg and Murthy, a preliminary draft, finds a cheap middle stage of assessment can give capable beginners without experience a path to screening.",
+    "This shows the problem may be fixable and its size unsettled. It doesn't show that beginners are unharmed now, since the same studies find employers leaning on experience and contacts that beginners lack."
+   ],
+   "cx": "How much AI-written applications cut entry-level hiring, and whether better assessments can restore beginners' chances.",
+   "tk": "Several studies agree applications now carry less information and employers lean on experience and contacts. How much this cuts entry-level hiring rests on one new working paper, so the size is unknown.",
+   "kind": "facts",
+   "q": "crq7",
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Measure the harm before redesigning hiring around it.",
+    "a": [
+     {
+      "t": "Firms can find new signals that work for beginners"
+     }
+    ],
+    "f": [
+     {
+      "t": "Freelancer.com study: no short-term sign of effects on matching or wages",
+      "q": "crq6"
+     },
+     {
+      "t": "MIT authors call their slowdown estimate tentative",
+      "q": "crq7"
+     }
+    ],
+    "ch": "Replications finding large entry-level hiring losses from AI applications."
+   }
   }
  ],
  "qs": [
@@ -416,7 +515,8 @@
    ],
    "moves": {
     "cr1b": "fits",
-    "cr1": "partly"
+    "cr1": "partly",
+    "cr1b1": "partly"
    }
   },
   {
@@ -476,6 +576,51 @@
    "moves": {
     "cr2a": "fits",
     "cr2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq6",
+   "kind": "facts",
+   "q": "Do AI-written applications make it harder for employers to tell applicants apart?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "On Freelancer.com, the link between cover-letter tailoring and callbacks fell 52% after an AI writing tool launched. AI-written LinkedIn edits made profiles 17.5% less useful for predicting pay. In a Tilburg experiment, recruiters could not spot AI-written letters, and AI lifted weaker letters to average.",
+   "quality": "several new studies, mostly working papers",
+   "change": "Studies finding applications still predict job performance as well as before.",
+   "src": [
+    "cui_signal26",
+    "ramani_zhang26",
+    "tilburg_cover26"
+   ],
+   "indep": [
+    "cui_signal26",
+    "ramani_zhang26",
+    "tilburg_cover26"
+   ],
+   "moves": {
+    "cr1b1": "fits",
+    "cr1b1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq7",
+   "kind": "facts",
+   "q": "How much of the entry-level hiring slowdown comes from AI-written applications?",
+   "level": "unknown",
+   "says": "Unknown; one estimate says about a fifth of the relative slowdown",
+   "basis": "Ramani and Zhang estimate lost application information explains about a fifth of the slowdown in entry-level hiring relative to experienced hiring since 2023, and call that result tentative. A separate study of Freelancer.com, a freelance marketplace, found no short-term evidence of effects on overall matching or wages.",
+   "quality": "one working paper, not yet peer reviewed",
+   "change": "Replications using other hiring data.",
+   "src": [
+    "ramani_zhang26",
+    "cui_signal26"
+   ],
+   "indep": [],
+   "moves": {
+    "cr1b1": "partly",
+    "cr1b1a": "fits"
    }
   }
  ]
