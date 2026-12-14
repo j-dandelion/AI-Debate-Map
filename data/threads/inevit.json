@@ -892,6 +892,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-03",
    "id": "inq2",
    "kind": "prediction",
    "q": "Will AI use keep spreading beyond the places it started?",
@@ -962,6 +963,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "inq5",
    "kind": "prediction",
    "q": "Will the US and China agree to limit frontier AI?",
@@ -1015,6 +1017,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "inq7",
    "kind": "prediction",
    "q": "Can rules that adapt as evidence arrives work for AI?",

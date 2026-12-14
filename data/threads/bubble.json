@@ -743,7 +743,8 @@
     "bb3a": "partly",
     "bb1": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "by": "2027-06"
   },
   {
    "id": "bbq4",
@@ -760,7 +761,8 @@
     "bb2a": "fits",
     "bb2": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "by": "2027-06"
   },
   {
    "id": "bbq5",
@@ -826,7 +828,8 @@
     "bb3b1a": "fits",
     "bb3b": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "by": "2027-06"
   },
   {
    "id": "bbq8",
@@ -860,7 +863,8 @@
     "bb3c1": "fits",
     "bb3c": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "by": "2027-09"
   },
   {
    "id": "bbq10",

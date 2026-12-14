@@ -422,6 +422,7 @@
  "qs": [
   {
    "checked": "2026-12",
+   "by": "2028-03",
    "id": "abq1",
    "kind": "prediction",
    "q": "Will AI raise growth far beyond mainstream economic estimates within a decade?",
@@ -471,6 +472,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "abq3",
    "kind": "prediction",
    "q": "Will cheap, widely available AI spread economic power or concentrate it?",

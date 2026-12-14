@@ -837,6 +837,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "auq4",
    "kind": "prediction",
    "q": "Will changing how models are scored cut confident errors?",
@@ -876,6 +877,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "auq6",
    "kind": "prediction",
    "q": "Will reliability on long tasks catch up with the best-case results?",
@@ -895,6 +897,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "auq7",
    "kind": "prediction",
    "q": "Does the structure found in games and simple facts extend to the open world?",

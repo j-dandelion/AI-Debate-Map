@@ -742,6 +742,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "riq4",
    "kind": "prediction",
    "q": "Will automating checkable research tasks extend to choosing what to research?",
@@ -763,6 +764,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "riq5",
    "kind": "prediction",
    "q": "Can automated research keep speeding progress, or will experiment computing limit it?",
@@ -831,6 +833,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "riq8",
    "kind": "prediction",
    "q": "Can safety checking keep pace with automated capability research?",

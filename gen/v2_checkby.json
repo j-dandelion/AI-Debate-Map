@@ -1,0 +1,298 @@
+{
+ "abq1": {
+  "by": "2028-03",
+  "why": "Two more years of official productivity statistics"
+ },
+ "abq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "agq4": {
+  "by": "2028-12",
+  "why": "Lab leaders' one-to-three-year timelines start coming due"
+ },
+ "agtq6": {
+  "by": "2027-06",
+  "why": "Insurer AI exclusions and first agent rulings"
+ },
+ "atq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "auq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "auq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "auq7": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "bbq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "bbq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "bbq7": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "bbq9": {
+  "by": "2027-09",
+  "why": "2027 state legislative sessions mostly over"
+ },
+ "bnq3": {
+  "by": "2027-06",
+  "why": "Zasocitinib FDA priority-review decision expected"
+ },
+ "bnq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "bnq8": {
+  "by": "2028-12",
+  "why": "Needs several more years of productivity data"
+ },
+ "cnq2": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "cnq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "cq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "crq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "crq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "cyq4": {
+  "by": "2027-06",
+  "why": "Bartz payouts and pending cases may resolve"
+ },
+ "dsq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "eq2": {
+  "by": "2027-02",
+  "why": "IEA Electricity 2027 report due February"
+ },
+ "eq5": {
+  "by": "2027-08",
+  "why": "Google and Microsoft 2027 sustainability reports out"
+ },
+ "eq7": {
+  "by": "2028-06",
+  "why": "Measured sector savings need more years of data"
+ },
+ "etq2": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "fdq4": {
+  "by": "2027-11",
+  "why": "Gartner's next annual service-leader survey"
+ },
+ "fq7": {
+  "by": "2027-08",
+  "why": "EU AI Act content-marking duties about a year in"
+ },
+ "ftq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "hpq5": {
+  "by": "2027-09",
+  "why": "One year after the September 2026 pledges"
+ },
+ "inq2": {
+  "by": "2027-03",
+  "why": "Microsoft's next half-year AI diffusion report"
+ },
+ "inq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "inq7": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "jq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "jq7": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "kq3": {
+  "by": "2027-01",
+  "why": "WEF Future of Jobs Report 2027 due January"
+ },
+ "mcq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "mcq7": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "mq3": {
+  "by": "2027-12",
+  "why": "Next UN General Assembly vote on autonomous weapons"
+ },
+ "mrq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "mrq6": {
+  "by": "2027-06",
+  "why": "Readable-proof project six months on"
+ },
+ "mrq8": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "nvq6": {
+  "by": "2028-12",
+  "why": "Needs several years of displaced-worker data"
+ },
+ "opq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "prq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "pvq6": {
+  "by": "2027-07",
+  "why": "New fiscal-year public budgets adopted by July"
+ },
+ "pwq6": {
+  "by": "2027-06",
+  "why": "Google antitrust remedy appeals may be decided"
+ },
+ "rcq4": {
+  "by": "2027-06",
+  "why": "Court challenges and preemption bills may move"
+ },
+ "rcq8": {
+  "by": "2027-09",
+  "why": "One year after the September 2026 dialogue began"
+ },
+ "rcq9": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "riq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "riq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "riq8": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "rsq4": {
+  "by": "2028-12",
+  "why": "Two years of EU liability directive in force"
+ },
+ "scq2": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "smq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "smq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "sopq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "sq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "tlq3": {
+  "by": "2027-06",
+  "why": "California AG's xAI investigation may reach findings"
+ },
+ "tnq5": {
+  "by": "2027-06",
+  "why": "Getty and Munich appeal rulings may land"
+ },
+ "tq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "tuq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "waq3": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "waq4": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "waq6": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "waq7": {
+  "by": "2027-12",
+  "why": "Another year of Epoch training-cost data"
+ },
+ "waq8": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "wlq10": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "wlq5": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "wlq8": {
+  "by": "2027-12",
+  "why": "First session of the new Congress ends"
+ },
+ "wq4": {
+  "by": "2027-08",
+  "why": "Company 2027 sustainability reports out"
+ },
+ "xrq2": {
+  "by": "2027-06",
+  "why": "No dated trigger; default six-month recheck"
+ },
+ "xrq7": {
+  "by": "2028-01",
+  "why": "EU AI Act high-risk oversight duties start December 2027"
+ }
+}

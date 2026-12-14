@@ -592,7 +592,7 @@ const qsFor=id=>qsOf(id).filter(q=>q.moves&&q.moves[id]);
 const fitOf=(q,id)=>q.level==="values"?"":q.moves[id];
 const lvPill=q=>`<span class="lv ${q.level}">${esc(q.level==="values"?"Values question":q.says)}</span>`;
 const isAns=id=>qsFor(id).some(q=>q.moves[id]==="answered"&&(q.level==="leans"||q.level==="settled"));
-function vRow(id,q,extra){return `<div class="vrow"><span class="qn">${qNum(id,q)}</span><div><b>${esc(q.q)}</b>${q.basis?`<p>${esc(q.basis)}</p>`:q.level==="values"?`<p>Not settled by evidence. Both sides are shown in full.</p>`:""}</div>${lvPill(q)}${extra||""}${q.level!=="values"?`<details><summary>What would change this, and sources</summary>${q.change?`<p><b style="display:inline">What would change it:</b> ${esc(q.change)}</p>`:""}${q.quality?`<p>Quality of the evidence: ${esc(q.quality)}</p>`:""}${srcList(q.src)}${q.checked?`<p>Checked ${esc(monthName(q.checked))}.</p>`:""}</details>`:""}</div>`}
+function vRow(id,q,extra){return `<div class="vrow"><span class="qn">${qNum(id,q)}</span><div><b>${esc(q.q)}</b>${q.basis?`<p>${esc(q.basis)}</p>`:q.level==="values"?`<p>Not settled by evidence. Both sides are shown in full.</p>`:""}</div>${lvPill(q)}${extra||""}${q.level!=="values"?`<details><summary>What would change this, and sources</summary>${q.change?`<p><b style="display:inline">What would change it:</b> ${esc(q.change)}</p>`:""}${q.quality?`<p>Quality of the evidence: ${esc(q.quality)}</p>`:""}${srcList(q.src)}${q.checked?`<p>Checked ${esc(monthName(q.checked))}.</p>`:""}${q.by?`<p>Check again by ${esc(monthName(q.by))}.</p>`:""}</details>`:""}</div>`}
 function stripRows(id){return qsOf(id).map(q=>vRow(id,q)).join("")}
 function v2Card(n){
  const id=n.id;let h="";

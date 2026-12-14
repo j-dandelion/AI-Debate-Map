@@ -992,6 +992,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "wlq5",
    "kind": "prediction",
    "q": "Will narrower skill gaps raise pay for less skilled workers?",
@@ -1055,6 +1056,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-12",
    "id": "wlq8",
    "kind": "prediction",
    "q": "Will the US adopt a policy that shares AI's gains widely?",
@@ -1093,6 +1095,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "wlq10",
    "kind": "prediction",
    "q": "Will poorer countries catch up on AI use, as with mobile phones?",

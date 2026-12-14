@@ -53,6 +53,7 @@ for (const n of NODES) {
       for (const k of ["basis", "change"]) if (typeof q[k] !== "string" || !q[k].trim()) err.push(`${w}: needs '${k}'`);
       if (!Array.isArray(q.src) || !q.src.length) err.push(`${w}: needs sources`);
       if (!/^\d{4}-\d{2}$/.test(q.checked || "")) err.push(`${w}: needs checked (YYYY-MM)`);
+      if (q.kind === "prediction" && !/^\d{4}-\d{2}$/.test(q.by || "")) err.push(`${w}: a prediction needs a check-by month (by: YYYY-MM)`);
     }
     for (const s of q.src || []) if (!SRC[s]) err.push(`${w}: unknown source ${s}`);
     for (const s of q.indep || []) if (!(q.src || []).includes(s)) err.push(`${w}: indep source ${s} isn't in src`);

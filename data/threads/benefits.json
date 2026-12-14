@@ -911,6 +911,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "bnq3",
    "kind": "prediction",
    "q": "Will AI-discovered drugs work better in patients, not just pass early safety tests?",
@@ -977,6 +978,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "bnq6",
    "kind": "prediction",
    "q": "Will defenders gain more than attackers from AI security tools?",
@@ -1024,6 +1026,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2028-12",
    "id": "bnq8",
    "kind": "prediction",
    "q": "Will AI's economy-wide gains arrive later, as electricity's did?",

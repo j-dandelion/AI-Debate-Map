@@ -1122,6 +1122,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "rcq4",
    "kind": "prediction",
    "q": "Will federal action override state AI safety laws?",
@@ -1204,6 +1205,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-09",
    "id": "rcq8",
    "kind": "prediction",
    "q": "Will US-China AI talks limit what either side builds?",
@@ -1223,6 +1225,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "rcq9",
    "kind": "prediction",
    "q": "Will the most widely spread models set speech and data defaults abroad?",

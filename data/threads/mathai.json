@@ -946,6 +946,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "mrq3",
    "kind": "prediction",
    "q": "Does AI speed up checking about as much as claiming?",
@@ -1020,6 +1021,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "mrq6",
    "kind": "prediction",
    "q": "Will opaque AI proofs be turned into human understanding?",
@@ -1063,6 +1065,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "mrq8",
    "kind": "prediction",
    "q": "Will AI research results reach fields without automatic checking?",

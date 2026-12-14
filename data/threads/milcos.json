@@ -654,6 +654,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "mcq6",
    "kind": "prediction",
    "q": "Will limits written into a military AI contract hold in practice?",
@@ -674,6 +675,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "mcq7",
    "kind": "prediction",
    "q": "Will penalizing Anthropic deter other AI companies from setting military-use limits?",

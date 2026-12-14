@@ -798,6 +798,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "waq3",
    "kind": "prediction",
    "q": "Do benchmark gains turn into real-world value at the same pace?",
@@ -822,6 +823,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "waq4",
    "kind": "prediction",
    "q": "Is AI help with AI research speeding up progress?",
@@ -872,6 +874,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "waq6",
    "kind": "prediction",
    "q": "Will gains in checkable fields carry into fields without a clear right answer?",
@@ -891,6 +894,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-12",
    "id": "waq7",
    "kind": "prediction",
    "q": "Will money for bigger training runs run out before the physical limits?",
@@ -910,6 +914,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "waq8",
    "kind": "prediction",
    "q": "Will new methods keep arriving when old ones slow down?",

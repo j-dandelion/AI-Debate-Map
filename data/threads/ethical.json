@@ -293,6 +293,7 @@
   },
   {
    "checked": "2026-12",
+   "by": "2027-06",
    "id": "etq2",
    "kind": "prediction",
    "q": "Would requiring licenses for all training data shut out smaller and open developers?",
