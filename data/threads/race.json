@@ -1107,18 +1107,23 @@
    "id": "rcq3",
    "kind": "facts",
    "q": "Have US chip export limits slowed China's AI?",
-   "level": "unknown",
-   "says": "Unknown",
-   "basis": "Council on Foreign Relations experts judged in 2026 that the US lead is holding; other analysts argue the limits pushed China to build its own chips, and DeepSeek's 2026 model was tuned for Huawei chips. Both are expert judgments, not measurements of the limits' effect.",
-   "change": "Studies separating the limits' effect from other causes of China's progress.",
+   "level": "leans",
+   "says": "Leans yes for access to computing power; how much it held back China's models can't be measured directly",
+   "basis": "A congressional commission found in November 2026 that the limits disrupted China's access to advanced computing and slowed its own chip industry, even as Chinese firms kept making progress, and that they added urgency to China's self-reliance push rather than starting it. An Institute for AI Policy and Strategy researcher cited an estimate that Chinese companies owned about 5% of the world's AI computing power through official channels at the end of 2025, a figure that leaves out smuggled chips and rented cloud capacity, each separately estimated at about 3% or more of world computing power, and noted that Chinese AI leaders have said the bans hold them back. Leading Chinese models trailed leading US ones by about four to ten months of progress on one benchmark index in September 2026, and how good they would be without the limits can't be observed. Both sources favor the controls. Council on Foreign Relations experts also judged the US lead to be holding, while other analysts argue the limits pushed China to build its own chips.",
+   "change": "Measurements of Chinese labs' computing power and model progress that separate the limits' effect from other causes, or Chinese firms closing the chip gap.",
    "src": [
     "cfr_ds4",
-    "natrev_controls"
+    "natrev_controls",
+    "uscc_ch8_26",
+    "eaf_controls26"
    ],
    "moves": {
     "rc1a": "partly",
     "rc1a1": "partly"
-   }
+   },
+   "indep": [
+    "uscc_ch8_26"
+   ]
   },
   {
    "checked": "2026-12",

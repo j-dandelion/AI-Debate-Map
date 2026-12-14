@@ -3302,5 +3302,13 @@
  "ramp_aiindex_nov26": {
   "title": "Ramp AI Index, November 2026 (October data)",
   "url": "https://ramp.com/data/ai-index-nov-2026"
+ },
+ "uscc_ch8_26": {
+  "title": "U.S.-China Economic and Security Review Commission: 2026 Annual Report, Chapter 8, Silicon to Sovereignty (Nov 2026)",
+  "url": "https://www.uscc.gov/annual-report/2026/chapter-8-silicon-to-sovereignty-chinas-bid-to-control-the-ai-tech-stack"
+ },
+ "eaf_controls26": {
+  "title": "East Asia Forum: China's AI models aren't proof that US chip controls have failed (Sep 2026)",
+  "url": "https://eastasiaforum.org/2026/09/09/chinas-ai-models-arent-proof-that-us-chip-controls-have-failed"
  }
 }
