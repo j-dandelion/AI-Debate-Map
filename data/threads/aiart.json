@@ -562,8 +562,8 @@
    "kind": "facts",
    "q": "Do licensed AI models pay contributors meaningful amounts?",
    "level": "unknown",
-   "says": "Unknown; reported payments range from a few dollars to a few hundred a year",
-   "basis": "Adobe says it has paid eligible Stock contributors a yearly bonus four years running, at its discretion, with no published amounts and nothing promised for future years. In submissions published by the UK competition regulator in March 2026, two contributors reported Adobe bonuses of $286.70 and $225.47 for 2025, and one reported a single $5.35 payment from Shutterstock's AI contributor fund. Wirestock's chief executive told TechCrunch it has paid $15 million to contributors and has more than 700,000 creators signed up, without saying how the money is spread. Getty says it shares revenue each year but gives no percentage. No source shows what a typical contributor receives.",
+   "says": "Unknown; reported payments range from a one-off $5 to a few hundred dollars a year",
+   "basis": "Adobe says it has paid eligible Stock contributors a yearly bonus four years running, at its discretion, with no published amounts and nothing promised for future years. In submissions published by the UK competition regulator in March 2026, two contributors reported Adobe bonuses of $286.70 (September 2025) and $225.47, and one reported a single $5.35 payment from Shutterstock's AI contributor fund. Wirestock's chief executive told TechCrunch it has paid $15 million to contributors and has more than 700,000 creators signed up, without saying how the money is spread. Getty says it shares revenue each year but gives no percentage. No source shows what a typical contributor receives.",
    "change": "A survey or company data showing what typical contributors receive for training use.",
    "src": [
     "adobe_firefly_bonus",
