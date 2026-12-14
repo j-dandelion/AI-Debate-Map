@@ -53,7 +53,26 @@
     "This reply answers the question of whether to tell people when you've used AI. The parent says disclosure sounds obviously right, but research shows it comes at a cost.",
     "The reply says honesty means saying so. It says people care how a message was made, especially a personal one, and that studies find most people never suspect a personal message was written by AI, so staying quiet can mislead them.",
     "The reply below says disclosing gets you punished. It says that across 13 experiments with more than 5,000 participants, people trusted those who disclosed AI use less, even when the use was appropriate, and that this pushes people to hide it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "People deserve to know how a message was made.",
+    "a": [
+     {
+      "t": "Disclosure's benefit to readers outweighs its cost to the writer",
+      "hit": "ds1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Most people don't suspect a personal message was written by AI",
+      "q": "dsq2"
+     }
+    ],
+    "ch": "Evidence that readers don't care how personal messages are made."
+   }
   },
   {
    "id": "ds1a",
@@ -73,7 +92,27 @@
     "This reply answers the claim that honesty means saying so. The parent says people care how a message was made, especially a personal one, and that studies find most people never suspect a personal message was written by AI, so staying quiet can mislead them.",
     "The reply says disclosing gets you punished. Across 13 experiments with more than 5,000 participants, people trusted those who disclosed AI use less, even when the use was appropriate, and it says that pushes people to hide it.",
     "The reply below says a penalty doesn't make hiding it honest. It says that if people would trust you less knowing how you worked, that's often information they're entitled to, as with a personal apology or graded work."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "truth"
+    ],
+    "vx": "Honesty shouldn't be punished.",
+    "a": [
+     {
+      "t": "The trust penalty is unfair, not information readers are owed",
+      "hit": "ds1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "13 experiments with over 5,000 people found disclosers trusted less",
+      "q": "dsq1"
+     }
+    ],
+    "ch": "Studies finding the trust penalty fades or vanishes in real settings."
+   }
   },
   {
    "id": "ds1a1",
@@ -91,7 +130,26 @@
     "This reply answers the point that people who disclose AI use get trusted less, even when the use was appropriate, which pushes people to hide it.",
     "The reply says a penalty doesn't make hiding honest. If people would trust someone less after learning how a piece of work was made, that is often information they are entitled to. A personal apology, a graded essay or a piece of art sold as handmade all carry value partly because of the effort and judgment behind them. Hiding AI use in those cases avoids the penalty by withholding something the other person cares about. On this view, the fact that honesty has a cost doesn't change what honesty requires.",
     "This shows why disclosure still matters where trust depends on personal effort. It doesn't show that every use needs disclosing. In routine work, such as a scheduling email, readers may not care how it was written, and a rule demanding disclosure everywhere could make the penalty worse without telling anyone anything useful."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "human dignity"
+    ],
+    "vx": "Honesty's cost doesn't change what honesty requires.",
+    "a": [
+     {
+      "t": "Trust tied to personal effort is a fair expectation"
+     }
+    ],
+    "f": [
+     {
+      "t": "People trust those who disclose AI use less",
+      "q": "dsq1"
+     }
+    ],
+    "ch": "Evidence that people don't value the effort behind apologies, graded work or handmade art."
+   }
   },
   {
    "id": "ds2",
@@ -108,7 +166,33 @@
     "This reply says writing aids such as spellcheck have not usually been mentioned, so labeling everything AI touched would produce so many labels that they stop being useful. On this view, a label carries information only if it is used selectively. The worry is that a label on every AI-touched text would be noise, so that the label stops telling readers anything.",
     "The reply below says fixing typos is different from generating content, and cites EU rules that require some AI-generated content to be labeled. The spellcheck comparison relies on tools that fix or polish writing being an old and accepted practice, which the reply says was never disclosed.",
     "The replies differ on where a writing aid ends and generating content begins."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A label should carry information.",
+    "a": [
+     {
+      "t": "AI help is like spellcheck",
+      "hit": "ds2a"
+     },
+     {
+      "t": "Labels lose meaning once they are everywhere"
+     }
+    ],
+    "f": [
+     {
+      "t": "Writing aids such as spellcheck have not usually been mentioned"
+     }
+    ],
+    "ch": "Evidence that readers still use blanket AI labels to judge what they read.",
+    "p": [
+     {
+      "t": "Labels on everything AI touched would become noise"
+     }
+    ]
+   }
   },
   {
    "id": "ds2a",
@@ -128,7 +212,138 @@
     "This reply answers the point that nobody discloses spellcheck, so labeling everything AI touched would only add noise.",
     "It draws a line between fixing a message and writing it. A spellchecker corrects typos in words a person chose; a chatbot can produce the words themselves. It notes that lawmakers draw a similar line: the EU's AI Act requires some AI-generated content to be labeled. On this view, a label belongs where a reader would care who did the work, not on every tool that touched a document.",
     "This shows a workable distinction between help with form and help with substance. It doesn't say where the line falls in between, for example when AI rewrites a draft heavily."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "creativity"
+    ],
+    "vx": "Credit the work to whoever did it.",
+    "a": [
+     {
+      "t": "Readers care more about who wrote the substance than who polished it"
+     }
+    ],
+    "f": [
+     {
+      "t": "The EU AI Act requires some AI-generated content to be labeled",
+      "q": "dsq3"
+     }
+    ],
+    "ch": "A workable disclosure rule that ignores who produced the substance."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "dsq1",
+   "kind": "facts",
+   "q": "Does saying you used AI cost you trust?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "A 2025 paper by Oliver Schilke and Martin Reimann reported 13 experiments with more than 5,000 participants in which people who disclosed AI use were trusted less, even when the use was appropriate. The drop held however the disclosure was worded and whether it was voluntary or required, and trust fell further when someone else exposed the AI use. In an Oxford University Press survey of more than 2,600 researchers, 44% worried that disclosing AI use would hurt how others saw their work.",
+   "quality": "one research team's experiments, consistent across 13 studies, plus a publisher's survey of researchers' worries",
+   "change": "Studies by other teams, or in real-world settings, finding no trust penalty.",
+   "src": [
+    "schilke_disclosure",
+    "disclosure_az",
+    "oup_disclosure26"
+   ],
+   "indep": [
+    "schilke_disclosure",
+    "disclosure_az"
+   ],
+   "moves": {
+    "ds0": "fits",
+    "ds1a": "fits",
+    "ds1a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "dsq2",
+   "kind": "facts",
+   "q": "Do people suspect AI wrote a personal message when nobody tells them?",
+   "level": "leans",
+   "says": "Leans no",
+   "basis": "In two experiments with more than 1,300 US adults, reported by the University of Michigan, people not told who wrote an AI-written message, such as an apology, judged the sender as warmly as people told a human wrote it. Heavy AI users were no more suspicious than nonusers.",
+   "quality": "one research team's two experiments; they measured impressions, not whether people can spot AI when asked",
+   "change": "Studies by other teams finding that people often suspect AI in personal messages.",
+   "src": [
+    "disclosure_um"
+   ],
+   "indep": [
+    "disclosure_um"
+   ],
+   "moves": {
+    "ds1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "dsq3",
+   "kind": "facts",
+   "q": "Does EU law require some AI-generated content to be labeled?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some content",
+   "basis": "A law firm's May 2026 summary of the EU AI Act omnibus agreement is the map's source for the Act requiring some AI-generated content to be labeled. The summary says these duties apply from 2 August 2026, and they cover some content, not everything AI touched.",
+   "quality": "one law firm's summary of the law, not the law's text",
+   "change": "The law's text or official guidance showing no such labeling duty, or one applying to all AI-assisted content.",
+   "src": [
+    "euact"
+   ],
+   "indep": [
+    "euact"
+   ],
+   "moves": {
+    "ds2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "dsq4",
+   "kind": "prediction",
+   "q": "Would labeling everything AI touched make labels meaningless?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "No study on the map tests whether blanket labels stop telling readers anything. In an Oxford University Press survey of more than 2,600 researchers, 74% were unclear what they were supposed to disclose.",
+   "quality": "one publisher's survey on a related question; no direct test",
+   "change": "Studies of how readers use AI labels when they are common versus rare.",
+   "src": [
+    "oup_disclosure26"
+   ],
+   "moves": {
+    "ds2": "partly",
+    "ds2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "dsq5",
+   "kind": "values",
+   "q": "When are people owed disclosure of AI use?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says disclose where trust rests on personal effort, as with apologies, schoolwork or creative work sold as handmade; the other stresses that honest disclosure is penalized and that routine work doesn't need it.",
+   "moves": {
+    "ds1": "fits",
+    "ds1a": "partly",
+    "ds1a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "dsq6",
+   "kind": "values",
+   "q": "Where does help with writing end and authorship begin?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side treats AI like spellcheck, a writing aid that has long gone unmentioned; the other says producing the words is different from fixing them.",
+   "moves": {
+    "ds2": "fits",
+    "ds2a": "fits"
+   }
   }
  ]
 }
