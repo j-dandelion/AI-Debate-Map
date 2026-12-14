@@ -31,7 +31,30 @@
      "to": "c2",
      "note": "“Humans learn from other people's work too”, in the “\"AI was built on stolen work\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Learning from others' work should stay open to all.",
+    "a": [
+     {
+      "t": "Training picks up patterns rather than storing works",
+      "hit": "tn0b"
+     },
+     {
+      "t": "Scale doesn't change what kind of act learning is",
+      "hit": "tn1"
+     }
+    ],
+    "f": [
+     {
+      "t": "People learn from books and art without paying every author"
+     }
+    ],
+    "ch": "Evidence that models routinely store and repeat what they were trained on."
+   }
   },
   {
    "id": "tn1",
@@ -60,7 +83,34 @@
     "Harm to the market for the original is one of the four factors US fair-use law weighs. In Kadrey v. Meta (June 2025), Judge Vince Chhabria found Meta's training highly transformative and ruled for Meta, but only on the record the authors had built. He wrote that a market-dilution argument, in which AI output in the same genre crowds out human books, might have won, and he stressed that his ruling didn't make such training lawful.",
     "The first appeals court to rule on AI training, the Third Circuit, held in September 2026 that a startup called ROSS couldn't claim fair use for training a legal research tool on Westlaw's headnotes. Market harm counted against ROSS: its product competed with Westlaw, and the copying hurt a developing market for licensing training data. The court set generative AI apart and didn't decide that question.",
     "The move claims that scale and substitution make training different in ways the law can count. It doesn't show that any specific model has cut a particular author's sales; in the Meta case, the judge found the authors' evidence of market harm too weak."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Creators shouldn't be undercut by tools built from their work.",
+    "a": [
+     {
+      "t": "Model output competes with and substitutes for the originals"
+     },
+     {
+      "t": "Courts will count market harm against generative training",
+      "hit": "tn1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Chhabria wrote that a market-dilution argument might have won",
+      "q": "tnq6"
+     },
+     {
+      "t": "The Third Circuit counted market harm against ROSS",
+      "q": "tnq6"
+     }
+    ],
+    "ch": "Studies finding no loss of sales or licensing income for authors."
+   }
   },
   {
    "id": "tn1a",
@@ -82,7 +132,34 @@
     "The reply points to what courts have decided about generative AI. In June 2025, two federal judges in San Francisco ruled for AI companies in authors' lawsuits. In Bartz v. Anthropic, Judge William Alsup held that training on books Anthropic had bought was fair use (the US defense that allows some copying without permission), and he likened it to people learning from what they read. Two days later, in Kadrey v. Meta, Judge Vince Chhabria found Meta's training highly transformative and ruled for Meta.",
     "Transformative means the use serves a different purpose from the original: a novel is written to be read, while training extracts patterns to build a tool. Both judges weighed that factor in the companies' favor.",
     "The move claims that US judges who have ruled on generative training so far found the training itself transformative. It doesn't claim courts accept the human-learning comparison across the board: Chhabria didn't, and he said his ruling rested on the authors' weak evidence of market harm. One reply below takes up another limit, how the books were obtained; another points to a German court that treated lyrics memorized by ChatGPT as copies, in a ruling that is not final."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Go by what courts have actually ruled.",
+    "a": [
+     {
+      "t": "A transformative purpose outweighs harm to the originals' market"
+     },
+     {
+      "t": "How the copies were obtained doesn't affect the training ruling",
+      "hit": "tn1a1"
+     },
+     {
+      "t": "US rulings show how courts elsewhere will see it",
+      "hit": "tn1a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Two federal judges ruled training on books was fair use in June 2025",
+      "q": "tnq1"
+     }
+    ],
+    "ch": "An appeals court rejecting fair use for generative training."
+   }
   },
   {
    "id": "tn1a1",
@@ -113,7 +190,30 @@
     "The company agreed to settle rather than face trial. On July 20, 2026, a court approved a $1.5 billion settlement covering roughly half a million works, at about $3,000 per work. A settlement sets no binding precedent, and the training ruling came from a single district court (a trial-level federal court), so other courts can reach different conclusions. Anthropic, a party to the case, says the ruling that training on books is fair use remains the law.",
     "Other courts have drawn limits too. Judge Chhabria said his ruling for Meta didn't make such training lawful. In September 2026, the Third Circuit, an appeals court, upheld a ruling that a legal research startup, ROSS, couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. That case turned on competition and market harm, not on how the copies were obtained, and the court said ROSS's tool doesn't generate text and left generative AI open.",
     "The move claims the fair-use win depends on how the copies were obtained and isn't settled law. It doesn't show that training on books bought legally is unlawful."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "A legal win on training shouldn't cover how the copies were got.",
+    "a": [
+     {
+      "t": "Other courts will judge how copies were obtained separately, as Alsup did"
+     }
+    ],
+    "f": [
+     {
+      "t": "Downloading pirated books wasn't fair use in the Anthropic ruling",
+      "q": "tnq2"
+     },
+     {
+      "t": "A $1.5 billion settlement was approved in July 2026",
+      "q": "tnq2"
+     }
+    ],
+    "ch": "Appeals courts finding training fair use whatever the source of the copies."
+   }
   },
   {
    "id": "tn1a2",
@@ -134,7 +234,27 @@
    ],
    "n": [
     "tn1a2a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "creativity"
+    ],
+    "vx": "Creators' rights shouldn't depend on US law alone.",
+    "a": [
+     {
+      "t": "A model that can reproduce works holds copies of them",
+      "hit": "tn1a2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A Munich court held lyrics memorized in OpenAI's models were copies",
+      "q": "tnq5"
+     }
+    ],
+    "ch": "The Munich ruling overturned on appeal."
+   }
   },
   {
    "id": "tn1a2a",
@@ -155,7 +275,25 @@
    "cx": "Whether training on works is a lawful use of them, or becomes copying when a model can reproduce what it learned.",
    "tk": "One reading is that the two rulings fit together if the test is whether a model can reproduce a work. Appeals in both countries will decide whether that test holds.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge each model by what it actually retains.",
+    "a": [
+     {
+      "t": "What a model retains differs by kind of model and data"
+     }
+    ],
+    "f": [
+     {
+      "t": "England's High Court found Stable Diffusion kept no reproductions of Getty's works",
+      "q": "tnq5"
+     }
+    ],
+    "ch": "Appeals finding an image model is a copy without extractable images."
+   }
   },
   {
    "id": "tn0b",
@@ -175,7 +313,27 @@
    ],
    "n": [
     "tn0b1"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "creativity"
+    ],
+    "vx": "A stored copy is a copy, however it is stored.",
+    "a": [
+     {
+      "t": "Storing some works breaks the comparison, even if most aren't stored",
+      "hit": "tn0b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Gemini and Grok gave up 70 to 77% of a Harry Potter book",
+      "q": "tnq3"
+     }
+    ],
+    "ch": "Recall that proves limited to a few heavily repeated texts."
+   }
   },
   {
    "id": "tn0b1",
@@ -196,7 +354,36 @@
    ],
    "n": [
     "tn0b1a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge by typical cases, not the most famous one.",
+    "a": [
+     {
+      "t": "Recall follows how often a text is repeated"
+     },
+     {
+      "t": "Heavily repeated famous works are exceptions that matter less",
+      "hit": "tn0b1a"
+     },
+     {
+      "t": "The Dutch news results carry over to books and other models"
+     }
+    ],
+    "f": [
+     {
+      "t": "Randomly chosen Dutch news showed no recall beyond a baseline",
+      "q": "tnq4"
+     },
+     {
+      "t": "A UK court described an image model as not storing training data",
+      "q": "tnq5"
+     }
+    ],
+    "ch": "Wide word-for-word recall of ordinary, rarely repeated text."
+   }
   },
   {
    "id": "tn0b1a",
@@ -216,7 +403,212 @@
    "cx": "How much of its training text a model can replay word for word, and whether that makes it closer to a copier than to a reader.",
    "tk": "Both readings fit the study: most books tested were not stored, and some famous ones were stored nearly whole. The authors say the legal implications don't clearly favor either side.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "tnq3",
+   "an": {
+    "v": [
+     "fairness",
+     "truth"
+    ],
+    "vx": "The works most at stake deserve the most weight.",
+    "a": [
+     {
+      "t": "Famous books are repeated more often online"
+     }
+    ],
+    "f": [
+     {
+      "t": "By the authors' account, Llama 3.1 70B had memorized 1984 entirely",
+      "q": "tnq3"
+     },
+     {
+      "t": "Most books in the 17-model study were not memorized",
+      "q": "tnq4"
+     }
+    ],
+    "ch": "Tests showing famous books are recalled no more than others."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "tnq1",
+   "kind": "facts",
+   "q": "Have US courts found training AI on lawfully obtained books to be fair use?",
+   "level": "leans",
+   "says": "Leans yes, in two trial courts so far",
+   "basis": "In June 2025 two federal judges in San Francisco ruled for AI companies on the records before them. In Bartz v. Anthropic, Judge Alsup held that training on books Anthropic had bought was fair use; in Kadrey v. Meta, Judge Chhabria found Meta's training highly transformative, but stressed that his ruling rested on the authors' weak evidence of market harm and didn't make such training lawful. The first appeals court to rule on AI training, the Third Circuit, denied fair use to ROSS's legal research tool in September 2026 and left generative AI open.",
+   "quality": "two trial-court rulings on their own records, reported by law firms and the press; no appeals ruling on generative AI",
+   "change": "An appeals court ruling on generative training, either way.",
+   "src": [
+    "bartz",
+    "bartz_tc",
+    "kadrey_goodwin",
+    "ballard_ross"
+   ],
+   "indep": [
+    "bartz",
+    "bartz_tc",
+    "kadrey_goodwin",
+    "ballard_ross"
+   ],
+   "moves": {
+    "tn1a": "fits",
+    "tn1": "partly",
+    "tn1a1": "partly",
+    "tn1a2": "partly",
+    "tn0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq2",
+   "kind": "facts",
+   "q": "Was downloading pirated books to train AI fair use?",
+   "level": "contested",
+   "says": "Contested; two trial courts split",
+   "basis": "In the Anthropic case, Judge Alsup held that downloading millions of titles from pirate sites such as Library Genesis was not fair use. Anthropic settled before trial: on July 20, 2026, a court approved a $1.5 billion settlement covering roughly half a million works, at about $3,000 per work. In the Meta case, Judge Chhabria judged Meta's downloads from shadow libraries by their end purpose, training, and found they didn't tip that factor against Meta. A settlement sets no precedent, and no appeals court has ruled.",
+   "quality": "two trial-court rulings that took different approaches, and the settlement that followed one of them",
+   "change": "An appeals court ruling on pirated copies used for training.",
+   "src": [
+    "bartz",
+    "bartz_tc",
+    "kadrey_goodwin"
+   ],
+   "indep": [
+    "bartz",
+    "bartz_tc",
+    "kadrey_goodwin"
+   ],
+   "moves": {
+    "tn1a1": "partly",
+    "tn1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq3",
+   "kind": "facts",
+   "q": "Can AI models reproduce long stretches of some books word for word?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some famous books",
+   "basis": "In a January 2026 preprint, Stanford and Yale researchers got about 77% and 70% of the first Harry Potter book from Gemini 2.5 Pro and Grok 3 without a jailbreak; Claude 3.7 Sonnet needed one and then in some cases gave up nearly the whole book, and GPT-4.1 stopped at about 4%. A study of 17 open-weight models found that, by the authors' account, Llama 3.1 70B had entirely memorized some books, such as 1984.",
+   "quality": "independent studies, one a preprint; results vary widely by model and book",
+   "change": "Replications finding much lower extraction, or companies' fixes holding up under outside tests.",
+   "src": [
+    "extract_books26",
+    "reg_extract26",
+    "cooper_books_openweight"
+   ],
+   "indep": [
+    "extract_books26",
+    "reg_extract26",
+    "cooper_books_openweight"
+   ],
+   "moves": {
+    "tn0b": "fits",
+    "tn0b1a": "fits",
+    "tn0b1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq4",
+   "kind": "facts",
+   "q": "Is word-for-word recall rare for most training text?",
+   "level": "leans",
+   "says": "Leans yes, for the text tested",
+   "basis": "In the study of 17 open-weight models, most models stored little of most of the 50 books tested; the highest average extraction rate on random passages was just over 0.6%. A 2026 Utrecht study found GPT-4's continuations of randomly chosen Dutch news articles no different from a baseline, while short passages repeated across an outlet stood out. A January 2026 Nature Communications paper found near-duplicates add to memorization about as much as exact repeats. Whether famous books are recalled more because they are repeated more online hasn't been tested.",
+   "quality": "a few independent studies of particular models and texts",
+   "change": "Studies of commercial chatbots finding wide word-for-word recall of ordinary, rarely repeated text.",
+   "src": [
+    "cooper_books_openweight",
+    "lrec_dutchnews26",
+    "mosaic_memory26"
+   ],
+   "indep": [
+    "cooper_books_openweight",
+    "lrec_dutchnews26",
+    "mosaic_memory26"
+   ],
+   "moves": {
+    "tn0b1": "fits",
+    "tn0b1a": "fits",
+    "tn0b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq5",
+   "kind": "prediction",
+   "q": "Will courts treat a model that can reproduce works as a copy of them?",
+   "level": "unknown",
+   "says": "Unknown; two European rulings differ, neither final",
+   "basis": "On 11 November 2025 a Munich court held that song lyrics memorized in OpenAI's models were copies, that Europe's text-and-data-mining exception didn't cover that, and that OpenAI was responsible for outputs repeating them; the ruling is not final. A week earlier, England's High Court held that Stable Diffusion was not an infringing copy of Getty's photos because it kept no reproductions of them; permission to appeal was reportedly granted. One reading is that the rulings fit together if the test is whether a model can reproduce a work.",
+   "quality": "two first-instance rulings in different countries, mostly read through law-firm summaries",
+   "change": "Appeals rulings in Germany or the UK, or a US court ruling on memorization.",
+   "src": [
+    "tw_gema25",
+    "cms_gema25",
+    "gema_wipo",
+    "getty_uk_judgment",
+    "cms_getty_uk"
+   ],
+   "moves": {
+    "tn1a2": "partly",
+    "tn1a2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq6",
+   "kind": "facts",
+   "q": "Does AI trained on books harm the market for those books?",
+   "level": "unknown",
+   "says": "Unknown; not shown in court for generative AI",
+   "basis": "In Kadrey v. Meta, Judge Chhabria found the authors' evidence of market harm too weak, while writing that a market-dilution argument, in which AI output in the same genre crowds out human books, might have won. The Third Circuit counted market harm against ROSS, whose tool competed with Westlaw and hurt a developing market for licensing training data, but set generative AI apart. No source on the map measures authors' lost sales.",
+   "quality": "court findings on particular records; no direct measurement",
+   "change": "Studies measuring sales or licensing income for authors in genres where AI output competes.",
+   "src": [
+    "kadrey_goodwin",
+    "ballard_ross"
+   ],
+   "moves": {
+    "tn1": "partly",
+    "tn1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq7",
+   "kind": "values",
+   "q": "Does learning at a machine's scale and speed differ in kind from a person learning?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side sees the same act, picking up patterns, done faster; the other says absorbing millions of works and turning out competing work on demand changes what it is.",
+   "moves": {
+    "tn0": "fits",
+    "tn1": "fits",
+    "tn1a1": "fits",
+    "tn0b": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tnq8",
+   "kind": "values",
+   "q": "Should training be judged by how a model learns, or by what it can reproduce?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side looks at whether training extracts patterns for a new purpose; the other at whether the finished model holds and can repeat the works it learned from.",
+   "moves": {
+    "tn1a": "fits",
+    "tn1a2": "fits",
+    "tn1a2a": "fits",
+    "tn0b": "fits",
+    "tn0b1": "partly"
+   }
   }
  ]
 }
