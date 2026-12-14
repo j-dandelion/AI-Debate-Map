@@ -3342,5 +3342,13 @@
  "joule_inference26": {
   "title": "Joule: Energy use of AI inference, efficiency pathways, and test-time scaling (Microsoft Research, Aug 2026)",
   "url": "https://www.cell.com/joule/fulltext/S2542-4351(26)00114-5"
+ },
+ "ms_diffusion_q2_26": {
+  "title": "Microsoft AI Economy Institute: Global AI Diffusion, Q2 2026 (Sep 2026)",
+  "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+ },
+ "cnnic_genai26": {
+  "title": "CNNIC: Generative AI Application Development Report 2026 (Oct 2026, in Chinese)",
+  "url": "https://www.cnnic.net.cn/NMediaFile/2026/1008/MAIN1791445205224NIO3ZYE5MH.pdf"
  }
 }
