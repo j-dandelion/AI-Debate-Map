@@ -76,7 +76,40 @@
     "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
     "The reply says the companies that build and sell it. It says courts are starting to treat chatbots as products, that a federal judge let a wrongful-death suit against Character.AI go forward, saying the company hadn't explained why chatbot output counts as protected speech, and that senators have proposed applying product-liability law to AI.",
     "The reply below says too much liability freezes useful tools. It says that if makers are liable for every misuse, they'll lock their tools down for everyone, and that some argue chatbot output deserves free-speech protection, like books or video games."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "Those who make and sell a product answer for its defects.",
+    "a": [
+     {
+      "t": "Liability won't cost safe users useful tools",
+      "hit": "rs1a"
+     },
+     {
+      "t": "Chatbot output is a product, not protected speech",
+      "hit": "rs1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A judge let a wrongful-death suit against Character.AI go forward",
+      "q": "rsq2"
+     },
+     {
+      "t": "Senators have proposed applying product-liability law to AI",
+      "q": "rsq2"
+     }
+    ],
+    "ch": "Courts ruling chatbot output protected speech, or liability shown to strip away useful tools.",
+    "p": [
+     {
+      "t": "Courts will increasingly treat chatbots as products"
+     }
+    ]
+   }
   },
   {
    "id": "rs1a",
@@ -96,7 +129,34 @@
     "This reply answers the point that courts are starting to treat chatbots as products, after a federal judge let a wrongful-death suit against Character.AI go forward.",
     "It warns about the other side of liability. If makers are held responsible for every misuse, it argues, they will lock their tools down for everyone, including people who use them safely. It also notes, as Bloomberg Law reports, that some argue chatbot output deserves free-speech protection, like books or video games. That question is part of what courts are now being asked to decide.",
     "This shows that liability has costs as well as benefits. It doesn't show where the line should fall; a standard of reasonable care, as for other products, sits between unlimited liability and none, and the reply doesn't argue against that."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Keep useful tools open to people who use them safely.",
+    "a": [
+     {
+      "t": "Makers would respond to liability by restricting everyone"
+     },
+     {
+      "t": "Liability would cover every misuse, not only defects"
+     }
+    ],
+    "f": [
+     {
+      "t": "Some argue chatbot output deserves speech protection, like books",
+      "q": "rsq2"
+     }
+    ],
+    "ch": "Evidence that makers held to product liability keep their tools broadly open.",
+    "p": [
+     {
+      "t": "Broad liability will lead makers to lock tools down"
+     }
+    ]
+   }
   },
   {
    "id": "rs2",
@@ -115,7 +175,30 @@
     "This reply answers the question of who's responsible when AI causes harm. The parent lists the person who used it, the company that built it, the company that deployed it, or nobody.",
     "The reply says the people who use it. It says lawyers who file fake citations get sanctioned while the chatbot maker does not, and that professionals who use tools are responsible for their own work.",
     "The reply below says users often can't see inside the tool. It says that when a system's flaws are hidden, or its design nudges people toward certain behavior, putting all the blame on users lets the makers off the hook."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "People answer for the work they put their name to.",
+    "a": [
+     {
+      "t": "Users can see and check what the tool does",
+      "hit": "rs2a"
+     },
+     {
+      "t": "What holds for professionals holds for other users too",
+      "hit": "rs2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Lawyers are sanctioned for fake AI citations; chatbot makers aren't",
+      "q": "rsq3"
+     }
+    ],
+    "ch": "Cases where careful professionals had no way to catch the tool's flaw."
+   }
   },
   {
    "id": "rs2a",
@@ -133,7 +216,136 @@
     "This reply answers the point that the people who use AI are responsible for what it does, as when lawyers who file fake citations are sanctioned and the chatbot maker is not.",
     "The reply says users often can't see inside the tool. When a system's flaws are hidden, such as how often it invents facts, or its design nudges people to trust it, putting all the blame on users shifts responsibility away from the makers. A professional can check citations, but a teenager talking to a chatbot, or a customer relying on an automated decision, may have no way to know what went wrong. On this view, responsibility should follow knowledge and control, and makers may have more of both.",
     "This shows why blame shouldn't rest only on users. It doesn't show that users carry none. For trained professionals with a duty to check their work, much of the responsibility may still be theirs, while for children it may fall mostly on the company. How to split it in a given case is left open."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "care for the vulnerable"
+    ],
+    "vx": "Responsibility should follow knowledge and control.",
+    "a": [
+     {
+      "t": "Makers know more about their tools' flaws than users do"
+     },
+     {
+      "t": "Design can nudge people to trust the tool"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that users can readily see and check the tools' flaws."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "rsq1",
+   "kind": "facts",
+   "q": "Do major legal systems agree on who is liable for AI harms?",
+   "level": "settled",
+   "says": "Strong consensus: no; they take different approaches",
+   "basis": "The EU's revised Product Liability Directive covers software, including AI systems, so their makers can be held liable for defects; it applies to products placed on the market after December 8, 2026. In England, a July 2026 statement by the UK Jurisdiction Taskforce, an initiative backed by the Ministry of Justice, concluded that common law is flexible enough to handle AI harms and that the UK's product-liability law generally doesn't apply to AI supplied only as software or as a service, as A&O Shearman summarizes it. In China, opinions issued by the Supreme People's Court on September 7, 2026, guidance rather than legislation, keep fault-based liability as the default, as Greenberg Traurig reports.",
+   "quality": "the European Commission's account of its own law and law firms' summaries of the English and Chinese positions",
+   "change": "Major legal systems moving to a shared approach to who answers for AI harms.",
+   "src": [
+    "ec_pld",
+    "aos_ukjt26",
+    "gt_china_spc26"
+   ],
+   "indep": [
+    "aos_ukjt26",
+    "gt_china_spc26"
+   ],
+   "moves": {
+    "rs0": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rsq2",
+   "kind": "facts",
+   "q": "Do US courts treat chatbot output as a product rather than protected speech?",
+   "level": "unknown",
+   "says": "Unknown; one early ruling, still being decided",
+   "basis": "A federal judge let a wrongful-death suit against Character.AI go forward, rejecting the company's bid to dismiss it and saying the company hadn't explained why chatbot output counts as protected speech. The case then settled in January 2026, so that ruling won't be tested on appeal. Bloomberg Law reports that some argue chatbot output deserves free-speech protection, like books or video games, and that courts are now being asked to decide. Senators have proposed applying product-liability law to AI.",
+   "quality": "one ruling at an early stage of a case that later settled, and news reporting on open cases",
+   "change": "Appeals-court rulings on whether chatbot output is a product or protected speech.",
+   "src": [
+    "garcia_ruling",
+    "chatbot_speech",
+    "fortune_cai_settle"
+   ],
+   "moves": {
+    "rs1": "partly",
+    "rs1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rsq3",
+   "kind": "facts",
+   "q": "Are lawyers, rather than chatbot makers, held responsible for AI-invented citations?",
+   "level": "leans",
+   "says": "Leans yes, so far",
+   "basis": "Bloomberg Law reports that AI-faked cases have become a core issue for judges, and courts have sanctioned filers in hundreds of cases over citations an AI invented. The cases reported on the map sanction the people who filed; none holds a chatbot maker responsible.",
+   "quality": "news reporting on court sanctions",
+   "change": "A court holding a chatbot maker liable for citations its tool invented.",
+   "src": [
+    "halluc_bl"
+   ],
+   "indep": [
+    "halluc_bl"
+   ],
+   "moves": {
+    "rs2": "fits",
+    "rs2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rsq4",
+   "kind": "prediction",
+   "q": "Would liability for misuse make makers lock tools down for everyone?",
+   "level": "unknown",
+   "says": "Unknown; too early to tell",
+   "basis": "The EU's revised liability directive applies only to products placed on the market after December 8, 2026, so there is no record yet of how makers respond. No study on the map measures how liability rules change what AI tools allow.",
+   "quality": "a forecast with no direct evidence yet",
+   "change": "Evidence from the EU or US courts on how makers change their tools after liability rules take effect.",
+   "src": [
+    "ec_pld"
+   ],
+   "moves": {
+    "rs1": "partly",
+    "rs1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rsq5",
+   "kind": "values",
+   "q": "How should liability weigh accountability against keeping useful tools available?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that the companies that build and sell AI should answer for harm, as makers of other products do. The other warns that liability for every misuse would lock tools down for everyone, and some argue chatbot output deserves speech protection.",
+   "moves": {
+    "rs1": "fits",
+    "rs1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rsq6",
+   "kind": "values",
+   "q": "How should responsibility split between those who build AI and those who use it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that professionals who use tools answer for their own work. The other holds that when a system's flaws are hidden or its design nudges trust, blaming users alone lets makers off the hook, and that responsibility should follow knowledge and control.",
+   "moves": {
+    "rs0": "fits",
+    "rs1": "partly",
+    "rs2": "fits",
+    "rs2a": "fits"
+   }
   }
  ]
 }
