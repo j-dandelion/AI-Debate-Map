@@ -829,18 +829,20 @@
    "kind": "facts",
    "q": "How much of today's fraud involves AI?",
    "level": "unknown",
-   "says": "Unknown; at least 4% of reported US losses",
-   "basis": "In the FBI's 2025 report, complaints that mentioned AI made up $893 million of $20.9 billion in reported losses, about 4%. The FBI counts only cases where victims noticed and reported an AI role, so coverage calls it a minimum.",
+   "says": "Unknown; victims see AI in 4% of reported US losses and 12% of scams in one survey",
+   "basis": "In the FBI's 2025 report, complaints that mentioned AI made up $893 million of $20.9 billion in reported losses, about 4%. The FBI counts only cases where victims noticed and reported an AI role, so coverage calls it a minimum. A Gallup survey of 5,173 US adults for the Stop Scams Alliance, a coalition funded by banks and tech firms, found that 12% of scams people said cost them money in 2025 included AI or a deepfake, and that only 13% of victims reported to the FTC or federal law enforcement. Gallup notes that victims judged the AI role themselves and may miss it. Both figures still rest on victims noticing.",
    "change": "Studies that check for AI use in fraud cases rather than relying on victims to notice.",
    "src": [
     "pymnts_ic3_2025",
-    "secureworld_ic3_ai"
+    "secureworld_ic3_ai",
+    "gallup_scams26"
    ],
    "moves": {
     "d1a1": "partly",
     "d1a1a1": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "an official complaint count and one national survey, both relying on victims to notice AI"
   },
   {
    "id": "fq6",
