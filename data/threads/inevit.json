@@ -42,7 +42,44 @@
     "The strongest form of this argument is about incentives. It doesn't appeal to destiny. Generative AI reached about one in six people worldwide by the second half of 2025, by Microsoft's estimate, and the cost of reaching a given level of capability keeps falling. Models anyone can download trail the best closed ones by about four months, so what one lab builds is available to everyone else not long after.",
     "That makes unilateral restraint expensive and often pointless. A company that holds back loses customers to one that doesn't. A country that holds back can buy the same tools from abroad. A person who abstains still meets AI inside search, email, maps and the software they use at work. On this view the realistic fights are over rules, standards and who gets the gains, and time spent on whether AI should exist is time not spent on those.",
     "What the argument does and doesn't claim: it's about whether AI as a whole can be stopped. It says nothing about whether any particular use is good. The replies that follow ask whether 'inevitable' hides choices, whether it serves the people selling AI, and whether past technologies were really stopped."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "fairness"
+    ],
+    "vx": "Spend effort where it can change outcomes.",
+    "a": [
+     {
+      "t": "Coordinated restraint by many countries isn't a realistic option",
+      "hit": "in2"
+     },
+     {
+      "t": "Spreading is all that 'inevitable' needs to mean",
+      "hit": "in1"
+     },
+     {
+      "t": "The spread forecast is neutral, not a sales message",
+      "hit": "in3"
+     }
+    ],
+    "f": [
+     {
+      "t": "About one in six people used generative AI in late 2025, per Microsoft",
+      "q": "inq2"
+     },
+     {
+      "t": "Downloadable models trail the best closed ones by about four months",
+      "q": "inq1"
+     }
+    ],
+    "ch": "Evidence that a group of countries or firms halted AI's spread.",
+    "p": [
+     {
+      "t": "AI keeps spreading whatever any one party does"
+     }
+    ]
+   }
   },
   {
    "id": "in1",
@@ -61,7 +98,26 @@
     "The distinction matters because the two claims need different evidence. 'AI will keep spreading' is a forecast, and the replies in this debate mostly accept it as likely. 'Nothing about how it spreads can change' is a much stronger claim, and the history of other technologies doesn't support it: cars, drugs, financial products and chemicals all spread widely and were still shaped by liability rules, licensing, standards and bans.",
     "The levers named here are ordinary ones: who owns the systems, who is legally responsible when they cause harm, which uses are prohibited, how quickly they are deployed, and what they cost the people who rely on them. Each is decided by laws, contracts and purchasing decisions that people make, which is why the critic says the word 'inevitable' hides choices.",
     "A defender can fairly reply that most of these levers are slow, contested or captured by the companies they would constrain. That is a claim about how hard shaping AI is, which is a different claim from saying it can't be done. The next replies take up what working through those levers looks like."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "autonomy"
+    ],
+    "vx": "People should own decisions about how technology is used.",
+    "a": [
+     {
+      "t": "Laws, contracts and purchases can still steer a spreading technology",
+      "hit": "in1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Cars, drugs and chemicals spread widely yet were shaped by rules"
+     }
+    ],
+    "ch": "Evidence that liability, bans and contracts leave AI's uses unchanged."
+   }
   },
   {
    "id": "in1a",
@@ -78,7 +134,26 @@
     "This reply grants the forecast and asks what follows from it. If AI is going to be part of work, school and public services regardless, then the useful question for most people is what rules it operates under, and who gets a say in them.",
     "The argument is about comparative influence, and it is a judgment rather than something measured here: a person or group that understands how the tools are used in their field is better placed to argue for limits, audits or disclosure than one that has opted out. Abstaining can still be a legitimate choice, particularly where the person objects on principle, and this reply doesn't say otherwise.",
     "The strongest counter, taken up in the next replies, is that influence over rules usually needs organization and leverage, and that most individuals have little of either."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Influence goes to those who take part.",
+    "a": [
+     {
+      "t": "Individual know-how, more than organized pressure, wins influence over rules",
+      "hit": "in1a1"
+     },
+     {
+      "t": "The rules route is open on fair terms",
+      "hit": "in1a2"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that people who opt out have as much say over AI rules."
+   }
   },
   {
    "id": "in1a1",
@@ -104,7 +179,30 @@
     "This reply answers the claim that the effort belongs in rules rather than refusal. The parent says the practical choice is between working on how AI is governed and abstaining from it, and that someone who learns AI and pushes for limits plausibly has more say in how it's used at work, at school or in their field than someone who stays out.",
     "The reply says collective action, strikes included, is how some rules got made. Hollywood writers struck for 148 days in 2023, mainly over pay and payments for reuse of their work (residuals), with AI one of the issues. It says the contract that ended the strike treats AI-generated material as not a writer's work or source material, so it can't cut a writer's credit or pay, and that a studio can't require a writer to use AI software.",
     "The reply below says few workers have a union's leverage. Just 10.0% of US wage and salary workers belonged to a union in 2025, and 5.9% in the private sector, and it says a strike works when a group can stop production, which most people who refuse AI at work or school can't."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Workers should have a say in tools that affect them.",
+    "a": [
+     {
+      "t": "Other groups can take the writers' route",
+      "hit": "in1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "The writers' 2023 contract bars studios from requiring AI use",
+      "q": "inq6"
+     },
+     {
+      "t": "The strike lasted 148 days, with AI one of the issues"
+     }
+    ],
+    "ch": "Evidence that the AI terms came without the strike's bargaining power."
+   }
   },
   {
    "id": "in1a1a",
@@ -129,7 +227,29 @@
     "This reply answers the point that collective action has shaped AI rules, as when Hollywood writers struck for 148 days in 2023 and won contract terms on AI, including that studios can't require writers to use AI software.",
     "It says few workers have that kind of leverage. According to the US Bureau of Labor Statistics, just 10.0% of wage and salary workers belonged to a union in 2025, and 5.9% in the private sector. A strike works when a group can stop production, and a single worker who refuses AI at work or school usually can't.",
     "This shows that the writers' route isn't open to most workers today. It doesn't show that other forms of collective pressure, such as laws or consumer campaigns, can't work, or that union membership won't change."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness"
+    ],
+    "vx": "Judge a route by who can actually use it.",
+    "a": [
+     {
+      "t": "Unions are the main route to collective leverage",
+      "hit": "in1a1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "10.0% of US wage and salary workers were union members in 2025",
+      "q": "inq6"
+     },
+     {
+      "t": "5.9% of private-sector workers belonged to a union"
+     }
+    ],
+    "ch": "Union membership rising, or groups without unions winning AI terms."
+   }
   },
   {
    "id": "in2",
@@ -149,7 +269,31 @@
     "The critic's best example is the ozone layer. In 1987 governments signed the Montreal Protocol, which now regulates nearly 100 man-made chemicals. A UN-backed panel reported in 2023 that nearly 99% of the banned ozone-depleting substances had been phased out, and that the ozone layer was on track to recover to 1980 levels by about 2040 over most of the world, if current policies hold.",
     "The point is that 'it can't be stopped' is a prediction about politics, and physics doesn't come into it. A technology that is widely used can still be replaced when enough governments decide the costs are too high and agree to act together. If that happened once at global scale, an argument from sheer popularity doesn't settle the question for AI.",
     "What this move does and doesn't claim: it shows that wide use doesn't make something unstoppable. It doesn't show that AI is like those chemicals. The reply is that a published model is a file anyone can copy, and the counter-reply is that the largest systems depend on a few chokepoints."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Shared harms can justify shared limits.",
+    "a": [
+     {
+      "t": "Nothing about AI itself blocks the kind of control used for ozone",
+      "hit": "in2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Nearly 99% of banned ozone-depleting substances were phased out by 2023",
+      "q": "inq3"
+     },
+     {
+      "t": "The Montreal Protocol regulates nearly 100 man-made chemicals",
+      "q": "inq3"
+     }
+    ],
+    "ch": "Evidence that AI differs from those chemicals in ways that block control."
+   }
   },
   {
    "id": "in2a",
@@ -178,7 +322,26 @@
     "The ozone comparison works because the Montreal Protocol targeted a limited set of chemicals made by a limited set of producers, for which substitutes could be developed. Both of those are claims about the structure of that problem, offered here as reasoning rather than as a sourced figure.",
     "Model weights differ in a way that matters for enforcement. They are files: once published, copies can't be recalled, and downloadable models trail the best closed ones by about four months according to Epoch AI's analysis. A ban on future training runs could in principle be enforced differently from a ban on possessing a file, which is why the next reply points to computing hardware as a possible chokepoint.",
     "The point isn't that nothing can be restricted. It is that the ozone case doesn't transfer without argument, because the thing being controlled is different."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "How to enforce depends on what is controlled.",
+    "a": [
+     {
+      "t": "Controlling AI means controlling every copy of a model",
+      "hit": "in2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Downloadable models trail the best closed ones by about four months",
+      "q": "inq1"
+     }
+    ],
+    "ch": "A way to restrict AI that doesn't depend on recalling files."
+   }
   },
   {
    "id": "in2a1",
@@ -207,7 +370,30 @@
     "Microsoft reported in November 2025 that 86% of the world's data-center capacity sits in the US and China, without saying how it measured that, and data centers in general aren't the same as frontier AI. Figures from 2026 show a growing US share of new AI computing. Epoch AI, working from customs and production data, estimates the US accounted for 72% of the AI computing power added worldwide since 2022, counted in units of one Nvidia H100 chip, and 78% in the first half of 2026, against about 10% for China since 2022, as reported by OfficeChai. Among major chip designers, Nvidia holds over 60% of global AI computing capacity, according to Stanford's 2026 AI Index as cited by Al Jazeera.",
     "These are estimates; a separate Epoch dataset on who owns AI chips notes that its figures for China leave out smuggled chips. Concentration also cuts both ways: it gives a few governments leverage, but only if they choose to use it, and it doesn't reach models already released.",
     "The reply suggests the frontier is a much narrower target than AI as a whole. It doesn't show that anyone will regulate it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Aim rules where they can bite.",
+    "a": [
+     {
+      "t": "Control by a few governments is enough to make frontier rules work",
+      "hit": "in2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Epoch estimates the US added 72% of new AI computing since 2022",
+      "q": "inq4"
+     },
+     {
+      "t": "Microsoft says the US and China host 86% of data-center capacity",
+      "q": "inq4"
+     }
+    ],
+    "ch": "Frontier training spreading widely, or hidden chip stocks large enough to evade rules."
+   }
   },
   {
    "id": "in3",
@@ -227,7 +413,26 @@
     "This reply answers the claim that holding back won't stop AI from spreading. It doesn't dispute the forecast directly. It asks who gains when the forecast is repeated, and says that a claim which serves the people making it deserves closer checking.",
     "Its evidence is an October 2026 opinion piece by Pablo Sanguinetti on IE University's IE Insights. He argues that the idea of inevitable AI rests on three assumptions: that capabilities will improve exponentially, that better technology turns into adoption on its own, and that human choices don't shape it. The practical message that follows is \"use AI or be left behind.\" He argues that warnings from AI developers can strengthen the industry's position, presenting voluntary slowdowns as responsibility and making the companies seem indispensable to governing AI. He also says the inevitability framing pushes out fairness, privacy and environmental issues, and that developers' warnings leave out society's question of what kind of AI it wants. He says rejecting inevitability doesn't mean rejecting AI, only debating whether and how to deploy it.",
     "This shows a reason to scrutinize the framing. It doesn't show the forecast is wrong: a claim can serve its makers and still be true, which is the next reply's point. The source is one opinion piece, not a study of who uses the argument or with what effect."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "The public should decide what AI it wants.",
+    "a": [
+     {
+      "t": "Who benefits from a claim matters when judging it",
+      "hit": "in3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "An IE Insights opinion piece says the framing shuts the public out"
+     }
+    ],
+    "ch": "Evidence that the framing hasn't shaped AI policy or public debate."
+   }
   },
   {
    "id": "in3a",
@@ -244,7 +449,21 @@
    "body": [
     "Pointing out who profits from a prediction is a reason to check it. It gives no reason to reject it. Industry has an interest in saying AI will spread, and it is also true that tools many people find useful do spread. Both can hold at once.",
     "This is why the debate turns to evidence next. The question becomes how widely AI is actually used, how unevenly, and whether past technologies that were still spreading looked like this at the same stage. That keeps the argument on facts any side can check instead of on motives, which nobody can verify."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge claims on evidence, not motives.",
+    "a": [
+     {
+      "t": "There is evidence that can check the spread forecast",
+      "hit": "in3a1"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that self-serving forecasts about technology are usually wrong."
+   }
   },
   {
    "id": "in3a1",
@@ -270,7 +489,30 @@
     "This reply answers the point that who benefits from a claim doesn't decide whether it is true, so the forecast that AI will keep spreading has to be checked against evidence.",
     "It takes up that challenge and says the evidence for that forecast is weak. In a 2025 paper, the researchers Fisher and Severini argue that the claim that AI will profoundly transform society carries a heavy burden of proof, partly because long-run predictions about technology have a poor record. The reply adds that today's use is a snapshot, not a trajectory. By Microsoft's own estimate, about one in six people used generative AI in the second half of 2025, up 1.2 percentage points on the first half. Microsoft, which sells AI products, calls that continued growth.",
     "This shows that current usage can't settle where AI is heading. It doesn't show that AI won't keep spreading; the reply below argues that uneven early spread is normal."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Big forecasts need strong evidence.",
+    "a": [
+     {
+      "t": "Today's usage says little about long-run spread",
+      "hit": "in3a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Fisher and Severini say long-run technology forecasts have a poor record",
+      "q": "inq2"
+     },
+     {
+      "t": "Microsoft estimates use rose 1.2 points from the first half of 2025",
+      "q": "inq2"
+     }
+    ],
+    "ch": "Several years of steady growth in AI use across regions."
+   }
   },
   {
    "id": "in3a1a",
@@ -290,7 +532,31 @@
     "This reply answers the point that forecasts of AI's spread are unreliable and that today's use, about one in six people by Microsoft's estimate, is a snapshot rather than a trajectory.",
     "It compares AI with the internet. According to the ITU, the UN's telecommunications agency, about three-quarters of the world was online in 2025, yet 94% of people in high-income countries used the internet against 23% in low-income ones. Technologies can spread unevenly and still spread. On this view, one that is still in the middle of spreading doesn't show that its direction is open.",
     "This shows that uneven uptake is not evidence against eventual spread. It doesn't show that AI will follow the internet's path; an early, uneven curve fits both stories, and what would tell them apart is whether use keeps climbing outside the places it started."
-   ]
+   ],
+   "q": "inq2",
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Uneven spread is still spread.",
+    "a": [
+     {
+      "t": "The internet is a fair comparison for how AI will spread"
+     }
+    ],
+    "f": [
+     {
+      "t": "About three-quarters of the world was online in 2025, per the ITU",
+      "q": "inq2"
+     },
+     {
+      "t": "Internet use was 94% in high-income and 23% in low-income countries",
+      "q": "inq2"
+     }
+    ],
+    "ch": "AI use stalling outside the places it started."
+   }
   },
   {
    "id": "in2a1a",
@@ -318,7 +584,26 @@
     "control_call_aj",
     "control_call_2026",
     "pace_frontier_rits"
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "A limit only one rival keeps is a loss.",
+    "a": [
+     {
+      "t": "Racing rivals can't trust each other to keep a shared limit",
+      "hit": "in2a1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Neither the US nor China signed the September 2026 call for control",
+      "q": "inq5"
+     }
+    ],
+    "ch": "The US and China opening talks on frontier limits."
+   }
   },
   {
    "id": "in2a1a1",
@@ -340,7 +625,29 @@
    "src": [
     "cnas_verify26",
     "cfr_aideal26"
-   ]
+   ],
+   "q": "inq5",
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Checks can stand in for trust between rivals.",
+    "a": [
+     {
+      "t": "Cold War arms control is a fair model for AI limits"
+     }
+    ],
+    "f": [
+     {
+      "t": "In 1972 the US and Soviet Union capped missiles while still competing"
+     },
+     {
+      "t": "CNAS says satellites, purchase records and power sensors could check compute limits",
+      "q": "inq5"
+     }
+    ],
+    "ch": "Verification failing in practice, or hidden computing too large to check."
+   }
   },
   {
    "id": "in1a1a1",
@@ -361,7 +668,31 @@
     "This reply answers the point that few workers have a union's leverage, since only about one in ten US wage and salary workers belonged to a union in 2025.",
     "It says unions aren't the only lever. Two examples came through other routes. In July 2026 a judge approved a $1.5 billion settlement over pirated books in Anthropic's training data, which came from a lawsuit. Since February 2025 the EU has banned a defined list of AI uses, which came from legislation. Neither needed a union. On this view, collective action also runs through lawsuits, professional bodies and votes.",
     "This shows that people without a union still have ways to shape AI. It doesn't show that most people can use them, since both routes run through courts and legislatures rather than through individual workers."
-   ]
+   ],
+   "q": "inq6",
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Courts and votes are open to everyone.",
+    "a": [
+     {
+      "t": "Lawsuits and elections are within reach of ordinary people"
+     }
+    ],
+    "f": [
+     {
+      "t": "A judge approved a $1.5 billion settlement over pirated training books",
+      "q": "inq6"
+     },
+     {
+      "t": "The EU has banned a defined list of AI uses since February 2025",
+      "q": "inq6"
+     }
+    ],
+    "ch": "Evidence that AI lawsuits and laws come only from the well-funded."
+   }
   },
   {
    "id": "in1a2",
@@ -381,7 +712,31 @@
    ],
    "n": [
     "in1a2a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Rules shouldn't go to the highest spender.",
+    "a": [
+     {
+      "t": "Industry spending strongly shapes how AI rules turn out",
+      "hit": "in1a2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI super PACs spent about $79 million on 68 races in 2026",
+      "q": "inq6"
+     },
+     {
+      "t": "More than $8 million was spent against a RAISE Act co-author, who lost",
+      "q": "inq6"
+     }
+    ],
+    "ch": "AI rules passing regularly against heavy industry spending."
+   }
   },
   {
    "id": "in1a2a",
@@ -404,7 +759,31 @@
     "ca_sb53",
     "tc_raise_signed",
     "rf_raise_watered"
-   ]
+   ],
+   "q": "inq6",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Laws that pass count more than money spent.",
+    "a": [
+     {
+      "t": "A narrowed law still counts as a win for the rules route"
+     }
+    ],
+    "f": [
+     {
+      "t": "California's SB 53 became law in September 2025",
+      "q": "inq6"
+     },
+     {
+      "t": "New York's law requires safety-incident reports within 72 hours",
+      "q": "inq6"
+     }
+    ],
+    "ch": "Evidence that the laws were narrowed until they changed nothing."
+   }
   },
   {
    "id": "in1b",
@@ -424,7 +803,26 @@
     "This reply answers the point that calling AI inevitable hides real choices about who owns it, who is liable and which uses are banned.",
     "It explains what 'inevitable' may be pointing at. In his 1980 book The Social Control of Technology, David Collingridge described a double bind. Early in a technology's life, its harms aren't known well enough to support effective control. By the time they are known, the technology is entrenched and change is costly. On this view, the time when change is easiest is also the time when the least is known about what to change.",
     "This shows why AI can feel inevitable even when choices remain. It doesn't show that nothing can be changed, and the reply says as much: the dilemma makes control harder, not impossible."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Admit how little is known early on.",
+    "a": [
+     {
+      "t": "The dilemma makes early control hard enough to feel inevitable",
+      "hit": "in1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Collingridge described the double bind in his 1980 book",
+      "q": "inq7"
+     }
+    ],
+    "ch": "Cases where AI's harms were understood and controlled early."
+   }
   },
   {
    "id": "in1b1",
@@ -444,7 +842,225 @@
     "This reply answers the point, from David Collingridge's 1980 double bind, that a technology is easiest to steer when least is known about its harms.",
     "It says the double bind doesn't mean giving up. A 2025 position paper notes that Collingridge did not claim the dilemma is insurmountable; he advocated governance that adapts as evidence arrives. One practical reading, which the paper does not itself spell out, is rules written to be reviewed and revised rather than fixed once. The paper argues this matters for AI because deploying it in high-stakes areas can embed problems before anyone recognizes them.",
     "This shows that Collingridge's own answer points toward adaptive rules rather than resignation. It doesn't show that such rules can be written and enforced in practice; waiting risks harms becoming visible too late, and acting early risks locking in a wrong guess."
-   ]
+   ],
+   "q": "inq7",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Act early, and keep rules open to change.",
+    "a": [
+     {
+      "t": "Rules can be revised fast enough as evidence arrives"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2025 paper notes Collingridge called for governance that adapts",
+      "q": "inq7"
+     }
+    ],
+    "ch": "Adaptive AI rules failing in practice, or locking in early mistakes."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "inq1",
+   "kind": "facts",
+   "q": "Is capable AI getting cheaper and easier to reach?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Epoch AI finds the cost of reaching a given level of capability keeps falling, and that models anyone can download trail the best closed ones by about four months. How many people use AI is a separate matter: the map's only figure, about one in six people in the second half of 2025, is an estimate by Microsoft, which sells AI products.",
+   "quality": "independent trend analysis of prices and of the gap between downloadable and closed models, from one research group",
+   "change": "Independent analysis showing costs no longer falling, or downloadable models falling further behind closed ones.",
+   "src": [
+    "epoch_price",
+    "epoch_open",
+    "ms_h2_2025"
+   ],
+   "indep": [
+    "epoch_price",
+    "epoch_open"
+   ],
+   "moves": {
+    "in0": "fits",
+    "in2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq2",
+   "kind": "prediction",
+   "q": "Will AI use keep spreading beyond the places it started?",
+   "level": "unknown",
+   "says": "Unknown; it's early",
+   "basis": "Microsoft estimates about one in six people used generative AI in the second half of 2025, up 1.2 percentage points on the first half, and calls that continued growth. Fisher and Severini argue that long-run forecasts about technology have a poor record. The internet spread unevenly and still reached about three-quarters of the world by 2025, according to the ITU, with 94% use in high-income countries against 23% in low-income ones.",
+   "quality": "one company's usage estimates, a historical argument and an analogy with the internet",
+   "change": "Several years of independent usage data showing use climbing, or stalling, outside the places it started.",
+   "src": [
+    "ms_h2_2025",
+    "fisher_arxiv",
+    "itu_2025"
+   ],
+   "moves": {
+    "in0": "partly",
+    "in1": "partly",
+    "in3a1": "partly",
+    "in3a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq3",
+   "kind": "facts",
+   "q": "Has a widely used technology been phased out by global agreement before?",
+   "level": "settled",
+   "says": "Strong consensus: yes, ozone-depleting chemicals",
+   "basis": "The Montreal Protocol, signed in 1987, regulates nearly 100 man-made chemicals. A UN-backed scientific panel reported in 2023 that nearly 99% of the banned ozone-depleting substances had been phased out, and that the ozone layer is on track to recover to 1980 levels by about 2040 over most of the world if current policies hold. Whether that case transfers to AI is a separate question the debate takes up.",
+   "quality": "a UN-backed scientific assessment and the UN environment agency's account of the treaty",
+   "change": "Evidence that the phase-out figures are wrong or that the banned chemicals are back in wide use.",
+   "src": [
+    "wmo_ozone",
+    "unep_montreal"
+   ],
+   "indep": [
+    "wmo_ozone"
+   ],
+   "moves": {
+    "in2": "fits",
+    "in2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq4",
+   "kind": "facts",
+   "q": "Is the computing behind the most capable AI concentrated in a few places?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Epoch AI, working from customs and production data, estimates the US accounted for 72% of the AI computing power added worldwide since 2022 and 78% in the first half of 2026, against about 10% for China since 2022, as reported by OfficeChai. Stanford's 2026 AI Index, as cited by Al Jazeera, says that among chip designers, Nvidia accounts for over 60% of global AI computing capacity. Microsoft reported that the US and China host 86% of the world's data-center capacity, without saying how it measured that. Epoch notes its China figures leave out smuggled chips, and data centers in general aren't the same as frontier AI.",
+   "quality": "estimates from independent trackers, reported second-hand, plus one company's unexplained figure",
+   "change": "Data showing frontier training spread across many countries, or large hidden stocks of chips.",
+   "src": [
+    "epoch_us_share_oc",
+    "aj_ai_race_charts",
+    "epoch_chip_owners",
+    "ms_diffusion_nov2025"
+   ],
+   "indep": [
+    "epoch_us_share_oc",
+    "aj_ai_race_charts",
+    "epoch_chip_owners"
+   ],
+   "moves": {
+    "in2a1": "fits",
+    "in2a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq5",
+   "kind": "prediction",
+   "q": "Will the US and China agree to limit frontier AI?",
+   "level": "unknown",
+   "says": "Unknown; no agreement so far",
+   "basis": "In September 2026, 22 leaders from 20 countries and the EU signed a call for control of the most advanced AI; neither the US nor China signed, and Al Jazeera reported both had rejected calls to slow AI development. President Trump told reporters that whoever wins AI wins. A CNAS analysis says limits on AI computing could be checked with satellite images of data centers, records of chip purchases, sensors on power use and operator reports, though checks can't rule out cheating. A former US official writing for CFR called a deal exceedingly unlikely under current conditions.",
+   "quality": "official statements, expert analysis and one former official's forecast",
+   "change": "Formal US-China talks on frontier limits, or a signed agreement with checks.",
+   "src": [
+    "control_call_aj",
+    "control_call_2026",
+    "pace_frontier_rits",
+    "cnas_verify26",
+    "cfr_aideal26"
+   ],
+   "moves": {
+    "in2a1a": "partly",
+    "in2a1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq6",
+   "kind": "facts",
+   "q": "Can people without a union or big money still shape AI rules?",
+   "level": "contested",
+   "says": "Contested",
+   "basis": "Rules have come through several routes: Hollywood writers, through their union, won AI terms in the contract that ended a 148-day strike in 2023; a judge approved a $1.5 billion settlement over pirated books in Anthropic's training data in July 2026; the EU has banned a defined list of AI uses since February 2025; and California's SB 53 and New York's RAISE Act became law in 2025. Against that, 10.0% of US wage and salary workers were union members in 2025 (5.9% in the private sector); AI super PACs spent about $79 million on 68 congressional races in 2026; more than $8 million was spent against a RAISE Act co-author, who lost his primary; and Route Fifty called the signed RAISE Act watered down. TechCrunch called the super PACs' results mixed.",
+   "quality": "official statistics, legal records and news reports; no study of who can use which route",
+   "change": "Studies of who brings and wins AI lawsuits and policy fights, and whether groups without money or unions succeed.",
+   "src": [
+    "wga_harvard",
+    "wga_authors",
+    "bartz",
+    "eu_ai_first_rules",
+    "ca_sb53",
+    "tc_raise_signed",
+    "rf_raise_watered",
+    "bls_union",
+    "tc_aipacs26",
+    "tnw_aipacs26"
+   ],
+   "moves": {
+    "in1a": "partly",
+    "in1a1": "partly",
+    "in1a1a": "partly",
+    "in1a1a1": "partly",
+    "in1a2": "partly",
+    "in1a2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq7",
+   "kind": "prediction",
+   "q": "Can rules that adapt as evidence arrives work for AI?",
+   "level": "unknown",
+   "says": "Unknown; untested in practice",
+   "basis": "David Collingridge described a double bind in 1980: early on, a technology's harms aren't known well enough to control it; once they are, it is entrenched and change is costly. A 2025 position paper notes he did not call the dilemma insurmountable and advocated governance that adapts as evidence arrives. No source on the map tests whether such rules have worked for AI.",
+   "quality": "a classic argument and one position paper; no test in practice",
+   "change": "Cases where AI rules were revised as evidence came in and held up, or where they failed or locked in early mistakes.",
+   "src": [
+    "ucla_collingridge",
+    "collingridge_wiki",
+    "arxiv_innov_rights"
+   ],
+   "moves": {
+    "in1b": "partly",
+    "in1b1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq8",
+   "kind": "values",
+   "q": "Is effort better spent shaping AI's rules than refusing AI?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says refusal rarely stops anything and costs influence over how AI is used; the other says refusal is a legitimate choice and that calling AI inevitable shuts out the question of whether to use it at all.",
+   "moves": {
+    "in0": "fits",
+    "in1a": "fits",
+    "in1": "partly",
+    "in3": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "inq9",
+   "kind": "values",
+   "q": "How much should a claim's usefulness to its makers count against it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says a claim that serves the people making it deserves closer scrutiny; the other says it still has to be judged on the evidence, whoever makes it.",
+   "moves": {
+    "in3": "fits",
+    "in3a": "fits",
+    "in3a1": "partly"
+   }
   }
  ]
 }
