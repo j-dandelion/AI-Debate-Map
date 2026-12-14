@@ -65,8 +65,26 @@
    "body": [
     "This reply answers the question of whether the most powerful AI models should be open for anyone to download. The parent says that in 2026 a coalition of more than 270 companies argued that open-weight models (models whose trained settings are public) are essential, and that Anthropic's CEO argued the most powerful ones carry risks that can't be undone once they're released.",
     "The reply says that once released, the safeguards can be stripped out. It says downloaded models can be modified to remove their safety training and used by anyone, including for cyberattacks or abuse imagery, and that a release can't be taken back.",
-    "The reply below says openness lets the world test and check. It says stripped-down models are the ones defenders most need to study, and they can only do that if the model's trained settings (its weights) are public, and that independent researchers can only verify safety claims they can examine. It adds that three providers handle about 88% of US business use of AI through their APIs (the connections businesses use to access the models), and that open models reduce that dependence."
-   ]
+    "The reply below says openness lets the world test and check. It says stripped-down models are the ones defenders most need to study, and they can only do that if the model's trained settings (its weights) are public, and that independent researchers can only verify safety claims they can examine."
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Some releases can't be undone, so caution comes first.",
+    "a": [
+     {
+      "t": "The harm from stripped models outweighs the benefits"
+     }
+    ],
+    "f": [
+     {
+      "t": "Downloaded models can have safety training removed",
+      "q": "opq1"
+     }
+    ],
+    "ch": "Safety methods that survive modification."
+   }
   },
   {
    "id": "op1a",
@@ -84,9 +102,28 @@
    "checked": "2026-12",
    "body": [
     "This reply answers the worry that once a model's weights (its learned settings) are released, its safeguards can be stripped out and the release can't be taken back. It doesn't deny that. It says openness is also what lets outsiders test and check these systems.",
-    "It makes two points about checking. Stripped-down models are the ones defenders most need to study, and they can only study them if the weights are public. More broadly, independent researchers can verify only the safety claims they can examine. Its third point is about power. A September 2026 World Economic Forum opinion piece, by an AI governance lead at an open-model company, cites a Menlo Ventures estimate that three providers account for about 88% of production use of AI through APIs among US companies. It argues that open weights let organizations compete without depending on a single provider.",
+    "It makes two points about checking. Stripped-down models are the ones defenders most need to study, and they can only study them if the weights are public. More broadly, independent researchers can verify only the safety claims they can examine. Its third point is about power. A September 2026 World Economic Forum opinion piece, by an AI governance lead at an open-model company, cites an estimate from Menlo Ventures, an investor in AI companies whose method isn't described, that three providers account for about 88% of production use of AI through APIs among US companies. It argues that open weights let organizations compete without depending on a single provider.",
     "This shows that closing models has costs too, both for outside scrutiny and for who controls access. It doesn't show that those benefits outweigh the misuse the parent describes, which depends on how capable a given model is."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Claims should be checkable by outsiders.",
+    "a": [
+     {
+      "t": "Defenders gain more from open weights than attackers"
+     }
+    ],
+    "f": [
+     {
+      "t": "Menlo Ventures: three providers, about 88% of US firms' production API use",
+      "q": "opq2"
+     }
+    ],
+    "ch": "Evidence that outside testing finds little closed testing misses."
+   }
   },
   {
    "id": "op2",
@@ -111,7 +148,22 @@
     "This reply answers the question of whether the most powerful AI models should be open for anyone to download. The parent says that in 2026 a coalition of more than 270 companies argued that open-weight models (models whose trained settings, or weights, are released for anyone to download) are essential, and that Anthropic's CEO argued the most powerful ones carry risks that can't be undone once they're released.",
     "The reply says closed models concentrate power. It says keeping the best AI behind a few companies' walls gives them enormous control, and that even Geoffrey Hinton, who has concerns, says the fight over open models is already lost.",
     "The reply below says open models just move the power. It says Dario Amodei argues that releasing a model's weights for download shifts power to whoever has the most chips rather than spreading it out."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "No few companies should control the best AI.",
+    "a": [
+     {
+      "t": "Open weights spread power out",
+      "hit": "op2a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that open releases concentrate power anyway."
+   }
   },
   {
    "id": "op2a",
@@ -131,7 +183,97 @@
     "This reply answers the point that keeping the best AI behind a few companies' walls gives those companies enormous control, so open models spread power out.",
     "It says openness moves power rather than spreading it. Dario Amodei, chief executive of Anthropic, argued in August 2026, as The New Stack reported, that releasing a model's weights (the trained numbers that make it work) shifts power to whoever has the most chips rather than spreading it out. Anthropic does not release its main models openly, so Amodei is arguing for his own company's approach. On this view, open weights help those who already have the hardware most.",
     "This shows that openness alone doesn't remove the advantage of concentrated computing power. It doesn't show that open models help no one, or how much they help where computing is scarce."
-   ]
+   ],
+   "q": "opq3",
+   "an": {
+    "v": [
+     "fairness"
+    ],
+    "vx": "Look at who can actually use the power.",
+    "a": [
+     {
+      "t": "Chips, not weights, decide who benefits"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that small players gain most from open weights.",
+    "p": [
+     {
+      "t": "Open weights shift power to the biggest chip owners"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "opq1",
+   "kind": "facts",
+   "q": "Can the safety training of a downloaded model be removed?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "MIT Technology Review reports that downloaded models can be modified to remove their safety training and used by anyone, including for cyberattacks or abuse imagery.",
+   "quality": "press reporting on research and observed misuse",
+   "change": "Safety methods that survive modification.",
+   "src": [
+    "open_mittr"
+   ],
+   "indep": [
+    "open_mittr"
+   ],
+   "moves": {
+    "op1": "fits",
+    "op1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "opq2",
+   "kind": "facts",
+   "q": "Is business use of AI concentrated in a few providers?",
+   "level": "unknown",
+   "says": "Unknown; one investor's estimate",
+   "basis": "A World Economic Forum opinion piece cites a Menlo Ventures estimate that three providers account for about 88% of US companies' production use of AI through APIs. Menlo Ventures invests in AI companies, and the method isn't described.",
+   "change": "An independent survey of which providers businesses use.",
+   "src": [
+    "open_wef"
+   ],
+   "moves": {
+    "op1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "opq3",
+   "kind": "prediction",
+   "q": "Would open weights shift power to whoever has the most chips?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Anthropic's chief executive argued in August 2026 that releasing weights shifts power to whoever has the most chips; Anthropic doesn't release its main models openly. No study on the map tests the claim.",
+   "change": "Evidence on who gains most from open-weight releases.",
+   "src": [
+    "amodei_open"
+   ],
+   "moves": {
+    "op2a": "fits",
+    "op2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "opq4",
+   "kind": "values",
+   "q": "Are the benefits of openness worth risks that can't be taken back?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side weighs misuse that can't be undone once weights are out; the other weighs outside testing, avoiding lock-in and not leaving the best AI to a few companies.",
+   "moves": {
+    "op1": "fits",
+    "op1a": "fits",
+    "op2": "fits",
+    "op2a": "partly"
+   }
   }
  ]
 }
