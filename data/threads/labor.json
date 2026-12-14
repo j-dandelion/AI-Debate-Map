@@ -298,17 +298,20 @@
    "id": "lq3",
    "kind": "facts",
    "q": "Does AI data work pay better than workers' local alternatives?",
-   "level": "unknown",
-   "says": "Unknown; no wage comparison on the map",
-   "basis": "The reply on the map says many young people seek these jobs because unemployment is high, but no source on the map compares the pay with local alternatives.",
-   "change": "Wage data comparing AI data work with similar local jobs.",
+   "level": "contested",
+   "says": "Contested; it depends on the country, and the surveys are small",
+   "basis": "A 2026 WageIndicator survey of 57 members of Kenya's Data Labelers Association found that most earned at least the minimum wage for similar jobs, adjusted for hours, but only one in five women and one in four men said their pay covered living costs; no women and only two in ten men reached the survey's living-cost benchmark. A study of data workers in Venezuela, Argentina and Brazil, surveyed in 2021 to 2023, found that in Venezuela even the smallest tasks paid in dollars compared favourably with local wages. Neither study is representative of all data workers.",
+   "change": "Representative pay surveys of data workers in several countries, compared with similar local jobs.",
    "src": [
-    "kenya"
+    "kenya",
+    "wageindicator_kenya26",
+    "diplab_latam"
    ],
    "moves": {
     "l1": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "one small member survey in Kenya and one larger regional study with older data"
   },
   {
    "id": "lq4",

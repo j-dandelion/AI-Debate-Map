@@ -3270,5 +3270,13 @@
  "challenger_nov26": {
   "title": "Challenger, Gray & Christmas: November 2026 job cuts report (Dec 2026)",
   "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+ },
+ "wageindicator_kenya26": {
+  "title": "WageIndicator Foundation (Tijdens and Bhattacharya): Work and Wages of Data Workers in Kenya (Sep 2026)",
+  "url": "https://wageindicator.org/what-we-do/publications/2026/data-labelers-kenya"
+ },
+ "diplab_latam": {
+  "title": "DiPLab: The digital labour of artificial intelligence in Latin America: Argentina, Brazil and Venezuela",
+  "url": "https://cnrs.hal.science/hal-04935984/document"
  }
 }
