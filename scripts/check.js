@@ -115,6 +115,10 @@ console.log(`\n${NODES.length} moves, ${THREADS.length} threads, ${ends.length} 
 console.log(`openings: against ${ops[0]}, for ${ops[1]}, question ${ops[2]}`);
 console.log(`strong: c ${NODES.filter(n => n.w === "c" && n.s === 3).length}/${NODES.filter(n => n.w === "c").length}, d ${NODES.filter(n => n.w === "d" && n.s === 3).length}/${NODES.filter(n => n.w === "d").length}`);
 console.log(`last word: c ${ends.filter(n => n.w === "c").length}, d ${ends.filter(n => n.w === "d").length}`);
+{ // the same question asked in two debates should carry the same verdict
+  const seen = Object.create(null), norm = x => String(x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  for (const t of THREADS) for (const q of t.qs) (seen[norm(q.q)] = seen[norm(q.q)] || []).push(`${t.id} ${q.id} (${q.level})`);
+  for (const k in seen) { const l = seen[k]; if (l.length > 1 && new Set(l.map(x => x.split("(")[1])).size > 1) warn.push(`same question, different verdicts: ${l.join(", ")}`); } }
 { const qs = THREADS.flatMap(t => t.qs), lv = l => qs.filter(q => q.level === l).length;
   console.log(`evidence verdicts: ${qs.length} questions in ${THREADS.filter(t => t.qs.length).length} debates (strong consensus ${lv("settled")}, leans ${lv("leans")}, contested ${lv("contested")}, unknown ${lv("unknown")}, values ${lv("values")}); anatomies ${NODES.filter(n => n.an).length}/${NODES.length}; end points following a verdict ${NODES.filter(n => n.q).length}`); }
 const deep = NODES.filter(n => n.body), words = n => (n.body || []).join(" ").split(/\s+/).length;
