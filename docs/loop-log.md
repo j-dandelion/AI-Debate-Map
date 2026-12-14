@@ -365,7 +365,7 @@ Owner's ask (relayed): "Well done, continue work please." Converted eleven debat
 
 - **Request:** owner (relayed): "Check the status of the project, we've been changing debates to the new question based approach. Continue work for 2 hours while checking real time using tools. Don't stop until hour is over. If you finish task during that time, find a new one that builds on or improves the last."
 - **Agent:** Claude (Anthropic). Reviewer subagents ran on Opus, because Haiku isn't offered in this environment.
-- **Shipped (77 commits plus 37 page rebuilds; artifact versions 1797265739-eebe through 1797268504-7468):**
+- **Shipped (78 commits plus 37 page rebuilds; artifact versions 1797265739-eebe through 1797268504-7468):**
   - Evidence verdicts and anatomies for the last 26 debates (c68b82f to 07ab4f2). All 63 debates now use the question-based approach.
   - Older move text brought in line with the verdicts (380e611); anatomies for every move (f5543f5, d5f1114: 665 of 665); check-by months for all 74 prediction questions (0373f24).
   - Listening pass (28fc1dd) and 14 new moves from it across agents, kids, open, career and power (e1ca267 to 5339931); EU product liability date fixed (5867912).
