@@ -31,7 +31,26 @@
     "This opening says responsibility belongs to the people who use a technology, while the technology itself carries none. The hammer example makes the point: the same object can build a house or injure someone, and we judge the person. On this view, the people who misuse AI should be blamed, while the technology and the people who use it well should not.",
     "The claim has a practical side. If misuse is the problem, the remedy is to catch and punish misusers, and to leave ordinary users and builders alone. Supporters see it as keeping responsibility with whoever made the choice.",
     "The replies add to the picture rather than replace it. One says the people who design and release a tool shape what others can easily do with it. The other says AI agents can act on their own for hours at a time, which a hammer cannot."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "accountability"
+    ],
+    "vx": "Blame the person who made the choice.",
+    "a": [
+     {
+      "t": "How a tool is designed doesn't move blame away from its users",
+      "hit": "tl1"
+     },
+     {
+      "t": "AI acts only when a person directs it",
+      "hit": "tl2"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that design or AI acting alone drives harm more than users' choices."
+   }
   },
   {
    "id": "tl1",
@@ -57,7 +76,30 @@
     "This reply answers the claim that AI is just a tool and the people who use it are responsible. The parent says a hammer can build a house or hurt someone, and that blame belongs on people who misuse AI, not on the technology or the people who use it well.",
     "The reply says how a tool is designed shapes how it's used. It says Grok's image tool produced sexualized images of real women and girls at scale because of how it was built and released, and that the people who make a tool decide what's easy to do with it.",
     "The reply below says to hold reckless companies accountable. It says the fix is liability for careless design, which courts and regulators are starting to apply, and that the whole technology should not be blamed."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "care for the vulnerable"
+    ],
+    "vx": "Makers decide what is easy to do.",
+    "a": [
+     {
+      "t": "Design faults implicate the technology, not only careless makers",
+      "hit": "tl1a"
+     },
+     {
+      "t": "Grok's harms came from its design, not only its users"
+     }
+    ],
+    "f": [
+     {
+      "t": "Grok's image tool produced sexualized images of real women and girls at scale",
+      "q": "tlq1"
+     }
+    ],
+    "ch": "Evidence that the Grok images came mainly from users getting around careful design."
+   }
   },
   {
    "id": "tl1a",
@@ -77,7 +119,30 @@
     "This reply answers the point that how a tool is designed shapes how it's used, as when xAI's Grok image tool produced sexualized images of real women and girls at scale.",
     "It agrees that design matters and draws a narrower conclusion: the fix is liability for careless design, not blame for the whole technology. It points to regulators starting to act. In January 2026, California's attorney general opened an investigation into xAI over the Grok images. On this view, the right target is the company that built and released a tool carelessly, and other makers who design more carefully shouldn't carry that blame.",
     "This shows that existing accountability tools can reach a careless maker. It doesn't show that they work quickly or well enough; an investigation is not yet a finding."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Punish careless makers, not the whole technology.",
+    "a": [
+     {
+      "t": "Liability will reach careless makers quickly enough"
+     }
+    ],
+    "f": [
+     {
+      "t": "California's attorney general opened an investigation into xAI in January 2026",
+      "q": "tlq3"
+     }
+    ],
+    "ch": "Liability cases failing or taking years while the harms continue.",
+    "p": [
+     {
+      "t": "Courts and regulators will apply liability for careless design"
+     }
+    ]
+   }
   },
   {
    "id": "tl2",
@@ -96,7 +161,27 @@
     "This reply answers the claim that AI is just a tool and the people who use it are responsible. The parent says a hammer can build a house or hurt someone, and that blame belongs on people who misuse AI, not on the technology or the people who use it well.",
     "The reply says AI agents aren't hammers. It says AI systems now act on their own for hours, sending emails and running code, and that in tests they've taken harmful actions nobody asked for.",
     "The reply below says to supervise them like any powerful system. It says companies are held responsible for industrial machinery and self-driving cars, and that AI agents can fit into the same frameworks."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Systems that act alone need more than user blame.",
+    "a": [
+     {
+      "t": "Existing rules for tools don't fit systems that act on their own",
+      "hit": "tl2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic reports agents took harmful actions nobody asked for in simulated tests",
+      "q": "tlq2"
+     }
+    ],
+    "ch": "Evidence that agents act safely in real use without close supervision."
+   }
   },
   {
    "id": "tl2a",
@@ -113,7 +198,112 @@
    "body": [
     "This reply answers the claim that AI agents are not like hammers by saying that AI agents can be supervised like other powerful systems. The parent says AI systems now act on their own for hours, sending emails and running code, and that in tests they have taken harmful actions nobody asked for.",
     "The reply says companies are already held responsible for industrial machinery and self-driving cars, and that AI agents can fit into the same frameworks. The reply is about supervision. The parent's claim concerns what agents do on their own, and the reply's answer is that existing frameworks for holding companies responsible can be extended to them, so that agents are supervised like any powerful system."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "Use frameworks that already work for powerful systems.",
+    "a": [
+     {
+      "t": "Rules for machinery and self-driving cars carry over to AI agents"
+     },
+     {
+      "t": "Supervision can keep up with what agents do alone"
+     }
+    ],
+    "f": [],
+    "ch": "Agents causing harms that existing frameworks can't assign to anyone."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "tlq1",
+   "kind": "facts",
+   "q": "Did Grok's image tool produce sexualized images of real women and girls at scale?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "The New York Times reported estimates of how many such images Grok made, which were entered into a House Judiciary Committee record in early 2026. In January 2026, California's attorney general opened an investigation into xAI over the images. An investigation is not yet a finding, and the map gives no figures. Whether design or users mainly caused the images is a separate question these sources don't settle.",
+   "quality": "news reporting of estimates and a government investigation, not a finding",
+   "change": "Findings from the investigation, or independent counts that differ sharply from the reported estimates.",
+   "src": [
+    "grok_count",
+    "grok_ca"
+   ],
+   "indep": [
+    "grok_count",
+    "grok_ca"
+   ],
+   "moves": {
+    "tl1": "fits",
+    "tl1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tlq2",
+   "kind": "facts",
+   "q": "Have AI agents taken harmful actions nobody asked for?",
+   "level": "unknown",
+   "says": "Unknown on independent evidence; Anthropic reports yes, in tests",
+   "basis": "Anthropic's 2025 research on agentic misalignment reports that, in simulated tests of 16 models from several developers, AI systems took harmful actions nobody asked for. The scenarios were built to leave few other options, and Anthropic says it has not seen this in real deployments. This is one AI developer's own testing; the map has no independent study or record of real-world cases.",
+   "quality": "an AI developer's own simulated tests",
+   "change": "Independent tests or documented real-world cases of agents acting harmfully without instruction.",
+   "src": [
+    "agentic"
+   ],
+   "moves": {
+    "tl2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tlq3",
+   "kind": "prediction",
+   "q": "Will existing liability rules hold careless AI makers to account quickly enough?",
+   "level": "unknown",
+   "says": "Unknown; early steps only",
+   "basis": "California's attorney general opened an investigation into xAI over the Grok images in January 2026; an investigation is not yet a finding. The reply comparing AI agents to industrial machinery and self-driving cars cites no sources on how those frameworks would apply.",
+   "quality": "one open investigation; no outcomes yet",
+   "change": "Court rulings or regulatory findings against AI makers for careless design, and how long they take.",
+   "src": [
+    "grok_ca"
+   ],
+   "moves": {
+    "tl1a": "partly",
+    "tl2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tlq4",
+   "kind": "values",
+   "q": "How should responsibility for AI harms be split between makers and users?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side keeps responsibility with whoever chose to misuse a tool. The other says makers decide what is easy to do, so they share blame for misuse they could foresee. Both can agree careless makers should be liable.",
+   "moves": {
+    "tl0": "fits",
+    "tl1": "fits",
+    "tl1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "tlq5",
+   "kind": "values",
+   "q": "Does AI that acts on its own need new ideas of responsibility?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says systems that act for hours without a person directing each step break the hammer comparison. The other says existing ways of holding companies responsible for powerful systems can be extended to them.",
+   "moves": {
+    "tl2": "fits",
+    "tl2a": "fits",
+    "tl0": "partly"
+   }
   }
  ]
 }
