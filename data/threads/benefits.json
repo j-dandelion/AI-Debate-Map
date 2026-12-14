@@ -42,7 +42,40 @@
      "to": "ne3a",
      "note": "“Every technology has losers; what counts is the net effect”, in the “\"AI is completely fine, there are no real ethical concerns\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Forgone benefits are a real cost, even if harder to see.",
+    "a": [
+     {
+      "t": "Today's wins will continue and spread",
+      "hit": "bn5"
+     },
+     {
+      "t": "Saying no to AI's harms means giving up its benefits",
+      "hit": "bn6"
+     }
+    ],
+    "f": [
+     {
+      "t": "AlphaFold's creators shared the 2024 Chemistry Nobel",
+      "q": "bnq1"
+     },
+     {
+      "t": "Radiologists using AI support find more breast cancers",
+      "q": "bnq2"
+     }
+    ],
+    "ch": "Today's measured wins stalling, or proving narrower than claimed.",
+    "p": [
+     {
+      "t": "The upside could rival electricity or antibiotics"
+     }
+    ]
+   }
   },
   {
    "id": "bn1",
@@ -82,7 +115,35 @@
      "to": "e2",
      "note": "“AI could help cut emissions elsewhere”, in the “\"AI is bad for the environment\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Count results already checked by outsiders.",
+    "a": [
+     {
+      "t": "Lab-announced results are reliable enough to count as benefits",
+      "hit": "bn1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AlphaFold's work won a share of the 2024 Chemistry Nobel",
+      "q": "bnq1"
+     },
+     {
+      "t": "Europe's weather center says its AI model beats the physics model",
+      "q": "bnq1"
+     },
+     {
+      "t": "Proof checkers certified a computer-checked Riemann hypothesis proof",
+      "q": "bnq1"
+     }
+    ],
+    "ch": "The accepted results failing later checks."
+   }
   },
   {
    "id": "bn1a",
@@ -104,7 +165,31 @@
     "Big claims about AI in science sometimes fail to hold up when outside experts look closely. In 2023, Google DeepMind announced that its GNoME tool had found 2.2 million new crystal structures, including about 380,000 stable ones, and described it as an order-of-magnitude expansion in stable materials known to humanity.",
     "Two materials chemists at UC Santa Barbara sampled the list and reported that they hadn't found any strikingly novel compounds. Many entries looked like known structures with atoms swapped. A related claim, that a robotic lab had used AI to make dozens of new materials in a few weeks, was also disputed by chemists who found that many weren't new or weren't what was claimed. In January 2026 the authors corrected their wording, so that 'novel' meant new to their prediction platform, not necessarily new to science.",
     "None of this means AI can't help science. It means headline numbers from companies deserve the same scrutiny as any other result, and that 'AI discovered X' should be read as a claim to check instead of a fact."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Company headlines need the same scrutiny as any result.",
+    "a": [
+     {
+      "t": "Disputed cases like GNoME reflect a wider pattern in AI science claims",
+      "hit": "bn1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Chemists found no strikingly novel compounds in a GNoME sample",
+      "q": "bnq1"
+     },
+     {
+      "t": "A robot lab's 'novel materials' paper was corrected in 2026",
+      "q": "bnq1"
+     }
+    ],
+    "ch": "Most announced AI discoveries holding up when sampled."
+   }
   },
   {
    "id": "bn1a1",
@@ -126,7 +211,27 @@
     "Science is built to sort real results from overclaims, and that process is working here. GNoME's numbers were questioned within months, in a peer-reviewed journal, by experts in the field.",
     "The results this debate's case rests on have passed much tougher tests. AlphaFold's predictions have been checked against laboratory structures for years and are used by researchers worldwide. AI weather models are scored against real weather every day, and Europe's main forecasting center put one into daily use after months of trials, and that model now beats the traditional one on most surface and upper-air measures.",
     "An overstated press release about one tool doesn't undo the tools that work. If anything, the scrutiny is a sign that the real successes have earned their place. A field that publicly corrects its overclaims is one whose remaining claims are easier to trust."
-   ]
+   ],
+   "q": "bnq1",
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Judge a field by results that passed tough tests.",
+    "a": [
+     {
+      "t": "Science reliably sorts real results from hype"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI weather models are scored against real weather daily",
+      "q": "bnq1"
+     }
+    ],
+    "ch": "The tested tools failing later checks, or overclaims going uncorrected."
+   }
   },
   {
    "id": "bn2",
@@ -161,7 +266,36 @@
      "note": "“Most of the risk isn't from medical AI”, in the “\"Slowing AI down costs lives\"” debate."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "progress"
+    ],
+    "vx": "Earlier diagnosis and faster drugs save lives.",
+    "a": [
+     {
+      "t": "Passing early safety trials signals drugs that work",
+      "hit": "bn2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI-supported screening found more cancers without more false alarms",
+      "q": "bnq2"
+     },
+     {
+      "t": "AI-found candidates passed early safety trials 80% to 90% of the time",
+      "q": "bnq3"
+     }
+    ],
+    "ch": "Later trials showing AI-found drugs fail as often as others.",
+    "p": [
+     {
+      "t": "AI could bring treatments to patients years sooner"
+     }
+    ]
+   }
   },
   {
    "id": "bn2a",
@@ -183,7 +317,31 @@
     "For all the promise, no drug discovered by AI had full FDA approval as of October 2026. That matters because most drugs fail in later trials, where the question is no longer whether a drug is safe but whether it works.",
     "The same analysis that found AI-discovered drugs passing early safety trials 80% to 90% of the time found them succeeding about 40% of the time in mid-stage trials, roughly the industry's historical rate. A 2026 PitchBook estimate puts the current average for that stage lower, at 29%. Early trials mostly test whether a molecule is safe and behaves as expected in the body, which AI may be good at predicting. Whether it hits the disease hard enough to help patients is a different, harder question.",
     "The number of AI-discovered drugs that have reached later trials is also small, so even the early numbers could shift. Until approvals arrive, 'AI is transforming medicine' is a hope backed by encouraging signals. It is not a result."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "care for the vulnerable"
+    ],
+    "vx": "A drug counts when it works, not when it's safe.",
+    "a": [
+     {
+      "t": "Mid-stage success rates show AI adds little where it matters",
+      "hit": "bn2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "No AI-discovered drug had full FDA approval by October 2026",
+      "q": "bnq3"
+     },
+     {
+      "t": "Mid-stage success was about 40%, roughly the industry rate",
+      "q": "bnq3"
+     }
+    ],
+    "ch": "AI-discovered drugs winning approvals at higher rates than others."
+   }
   },
   {
    "id": "bn2a1",
@@ -205,7 +363,36 @@
     "Drug development is slow by design. It normally takes 10 to 15 years from discovery to approval, and AI-native drug companies have mostly been taking candidates into trials for under a decade, so the lack of approvals so far isn't surprising.",
     "The pipeline is now reaching the stage where approvals happen. Insilico's rentosertib, found with AI for a fatal lung disease, began its final-stage trial in July 2026. Takeda's zasocitinib beat an approved rival in a final-stage psoriasis trial and is under priority FDA review, though it was designed mostly with physics-based modeling, with some machine learning, so whether it counts as AI-designed is disputed.",
     "On this view, judging AI drug discovery now is like judging a crop before harvest. The next few years of trial results will show whether the early signals hold."
-   ]
+   ],
+   "q": "bnq3",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge a slow pipeline only once it has had time.",
+    "a": [
+     {
+      "t": "Missing approvals reflect the short time elapsed, not weaker drugs"
+     }
+    ],
+    "f": [
+     {
+      "t": "Rentosertib began its final-stage trial in July 2026",
+      "q": "bnq3"
+     },
+     {
+      "t": "Drug development normally takes 10 to 15 years",
+      "q": "bnq3"
+     }
+    ],
+    "ch": "Final-stage trials of AI-found drugs failing at ordinary rates.",
+    "p": [
+     {
+      "t": "Trial results will show whether early signals hold",
+      "by": "2030"
+     }
+    ]
+   }
   },
   {
    "id": "bn3",
@@ -239,7 +426,30 @@
      "note": "The accessibility debate's case that AI opens access to expert help."
     }
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "an": {
+    "v": [
+     "access",
+     "fairness"
+    ],
+    "vx": "Expertise shouldn't be rationed by money and geography.",
+    "a": [
+     {
+      "t": "Results from guided programs carry over to everyday use",
+      "hit": "bn3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Nigeria trial gains equaled 1.5 to 2 years of schooling",
+      "q": "bnq4"
+     },
+     {
+      "t": "Blind users read mail and labels with Be My AI"
+     }
+    ],
+    "ch": "Unsupervised use showing little or no learning gain."
+   }
   },
   {
    "id": "bn3a",
@@ -268,7 +478,31 @@
     "The Nigerian tutoring trial is impressive, but look at how it worked. Students worked in pairs in after-school sessions, and teachers guided each one. The authors point to the whole package, teacher support plus prompts built to reward reasoning, as the likely source of the gains.",
     "In a survey of US teens published in February 2026, 59% said students at their school use chatbots to cheat at least somewhat often. The survey measured what teens believe their classmates do. It did not measure what students actually do. Without a teacher and a careful design, the same tool that tutored Nigerian students can do the homework instead.",
     "There's also the problem of confident errors. In a 2026 study of 115 participants, people who reported low health literacy trusted chatbot medical advice slightly more, so a confident error can land harder on them. Cheap expertise helps most when it's right, and it can hurt most the people least able to check it."
-   ]
+   ],
+   "q": "bnq4",
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "truth"
+    ],
+    "vx": "Help that can't be checked can hurt the least equipped.",
+    "a": [
+     {
+      "t": "Most people will get AI help without supervision"
+     }
+    ],
+    "f": [
+     {
+      "t": "The Nigeria authors credit teacher support and prompt design",
+      "q": "bnq4"
+     },
+     {
+      "t": "59% of US teens said classmates cheat with chatbots",
+      "q": "bnq4"
+     }
+    ],
+    "ch": "Unsupervised AI tutoring matching supervised gains in trials."
+   }
   },
   {
    "id": "bn4",
@@ -298,7 +532,35 @@
      "note": "Continues in 'AI is already safer than people at some jobs'"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Harms prevented count as benefits.",
+    "a": [
+     {
+      "t": "Defensive gains aren't matched by attackers' gains",
+      "hit": "bn4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Waymo reports 82% fewer injury crashes; IIHS found fewer crashes too",
+      "q": "bnq5"
+     },
+     {
+      "t": "Anthropic says Glasswing reported over 10,000 serious flaws",
+      "q": "bnq6"
+     }
+    ],
+    "ch": "Independent data showing no safety gain from driverless cars.",
+    "p": [
+     {
+      "t": "Gains hold up at larger scale"
+     }
+    ]
+   }
   },
   {
    "id": "bn4a",
@@ -322,7 +584,31 @@
     "This is the 'dual use' problem: the same capability can serve good and harmful ends, and it shows up across the benefits list. Models that help design drugs could help design toxins.",
     "By 2026 this was no longer only a warning. On May 11, 2026, Google's threat intelligence group described the first zero-day exploit it had traced to a threat actor, which it judges was developed with AI; Google worked with the software's developer on a patch, and mistakes in the attackers' implementation appear to have reduced the chances of success at scale. On November 16, it described attackers using AI agents to automate parts of attacks, such as vulnerability scanning and credential harvesting, and said one actor, using an AI coding chatbot, went from planning to deploying a mass credential-harvesting campaign in under six hours. Google's May report draws partly on investigations of abuse of its own Gemini models, so these are a developer's own findings.",
     "None of that cancels the benefits, but it changes the accounting. Each benefit has to be weighed against what the same capability makes easier for people who want to cause harm, and who gets access first matters as much as what the tool can do."
-   ]
+   ],
+   "q": "bnq6",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Count what the same tool makes easier for harm.",
+    "a": [
+     {
+      "t": "Attackers get capabilities as fast as defenders"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google traced a zero-day exploit to attackers using AI",
+      "q": "bnq6"
+     },
+     {
+      "t": "A 2022 paper warned drug-design models could help design toxins",
+      "q": "bnq6"
+     }
+    ],
+    "ch": "Evidence that defenders consistently fix AI-found flaws before attackers exploit them."
+   }
   },
   {
    "id": "bn5",
@@ -355,7 +641,34 @@
      "note": "The same point in the abundance debate"
     }
    ],
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Claims of world-changing benefit need measured results.",
+    "a": [
+     {
+      "t": "Measured wins so far are limited to a few specialized projects",
+      "hit": "bn3"
+     },
+     {
+      "t": "Early economy-wide numbers say much about the long run",
+      "hit": "bn5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Fed Board staff found AI's productivity effect so far small",
+      "q": "bnq7"
+     },
+     {
+      "t": "Acemoglu estimated about 0.7% over ten years",
+      "q": "bnq7"
+     }
+    ],
+    "ch": "Economy-wide productivity rising clearly with AI use."
+   }
   },
   {
    "id": "bn5a",
@@ -382,7 +695,31 @@
      "to": "pd2a",
      "note": "Why new technology can take years to pay off."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge a general-purpose technology over decades.",
+    "a": [
+     {
+      "t": "AI is a general-purpose technology like electricity",
+      "hit": "bn5a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Electricity's productivity leap came about four decades after it arrived",
+      "q": "bnq8"
+     }
+    ],
+    "ch": "Businesses reorganizing around AI with no productivity gain.",
+    "p": [
+     {
+      "t": "Gains come once work is reorganized around AI"
+     }
+    ]
+   }
   },
   {
    "id": "bn5a1",
@@ -403,7 +740,26 @@
     "In 1954, Lewis Strauss, then head of the US Atomic Energy Commission, forecast in a speech that our children would have electricity too cheap to meter. He framed it as a personal view, separate from the commission's position. Whether he meant fission or fusion is disputed.",
     "In 1971, a later AEC chairman, Glenn Seaborg, predicted that nuclear plants would make nearly all the world's electricity by 2000. Nuclear power did become important, but according to IEEE Spectrum its share peaked near 18% in 1996 and had fallen to about 11% by 2015.",
     "Defenders of the optimistic view would answer that these were personal predictions, never official policy, and that nuclear's shortfall says little about AI. That's a fair reply. It still means early forecasts for a general-purpose technology were wrong about how fast it would spread."
-   ]
+   ],
+   "q": "bnq8",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A slow start doesn't promise a big finish.",
+    "a": [
+     {
+      "t": "Failed forecasts for nuclear power say something about AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "Nuclear's share peaked near 18% in 1996",
+      "q": "bnq8"
+     }
+    ],
+    "ch": "AI's economy-wide gains arriving on the optimists' schedule."
+   }
   },
   {
    "id": "bn6",
@@ -427,7 +783,26 @@
      "note": "The same point in 'Using AI makes you complicit'"
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Costs shouldn't land on people who never see benefits.",
+    "a": [
+     {
+      "t": "Science tools and consumer products can be separated",
+      "hit": "bn6a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Many of the biggest gains come from specialized tools used by experts"
+     }
+    ],
+    "ch": "Evidence that the harmful products drive the beneficial science."
+   }
   },
   {
    "id": "bn6a",
@@ -453,7 +828,238 @@
     "Critics draw a neat line between specialized science tools and the consumer chatbots that carry most of the harms. That line is getting harder to draw.",
     "Frontier AI models are now used to write and review software and to scan code for security flaws, and not all of them are public chatbots. One of the largest vulnerability-scanning efforts, Project Glasswing, uses an unreleased Anthropic model, Claude Mythos Preview, shared with about 50 vetted partners. It's run by Anthropic, whose figures are self-reported, so weigh that example accordingly.",
     "If the general models drive more of the science each year, then opposing them while supporting 'AI for science' means opposing the engine while cheering the results. The real choice may be about how general models are governed, rather than whether to have them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Govern the general models rather than pick between uses.",
+    "a": [
+     {
+      "t": "General models will drive more of the science each year"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic says an unreleased model scans code with about 50 partners"
+     }
+    ],
+    "ch": "Major science gains continuing to come from separate specialized tools."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "bnq1",
+   "kind": "facts",
+   "q": "Have some AI science tools produced results that hold up under outside checks?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some tools; some headline claims didn't hold up",
+   "basis": "The work behind AlphaFold's protein structure predictions won a share of the 2024 Chemistry Nobel, and researchers worldwide use them. Mathematicians and proof checkers reviewed 2026 AI results on open math problems: Tim Gowers said he would have backed an OpenAI model's Erdős paper had a person submitted it, and the Lean FRO and Mathlib Initiative certified a computer-checked Riemann hypothesis proof written with Claude. Europe's main weather center reports that its AI forecast model, in daily use since February 2025, beats its physics-based model on most measures. Other claims fared worse: two chemists who sampled Google DeepMind's 2.2 million GNoME crystals found no strikingly novel compounds, and a robot lab's 'novel materials' claim was corrected in January 2026.",
+   "quality": "a Nobel award, independent reporting and proof checking, and peer-reviewed critiques; the weather results come from the forecaster that built the model",
+   "change": "Major errors found in the accepted results, or the outside critiques of overclaims being overturned.",
+   "src": [
+    "nobel",
+    "uu",
+    "quanta_erdos",
+    "lean_rh",
+    "nature_rh",
+    "ecmwf_aifs",
+    "aifs_update",
+    "gnome_critique",
+    "gnome_404",
+    "alab_dispute",
+    "alab_correction"
+   ],
+   "indep": [
+    "nobel",
+    "uu",
+    "quanta_erdos",
+    "lean_rh",
+    "nature_rh",
+    "gnome_critique",
+    "alab_correction"
+   ],
+   "moves": {
+    "bn1": "fits",
+    "bn1a": "fits",
+    "bn1a1": "fits",
+    "bn0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq2",
+   "kind": "facts",
+   "q": "Does AI-supported mammogram reading find more cancers without more false alarms?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In Sweden's MASAI trial, mammograms for more than 100,000 women were read either the usual way or with AI support. The AI-supported group found more cancers without more false alarms, had fewer cancers turn up between screenings, and needed less radiologist time. Radiologists still made the calls.",
+   "quality": "one large randomized trial",
+   "change": "Further trials finding no gain, or more false alarms, from AI-supported screening.",
+   "src": [
+    "masai"
+   ],
+   "indep": [
+    "masai"
+   ],
+   "moves": {
+    "bn2": "fits",
+    "bn0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq3",
+   "kind": "prediction",
+   "q": "Will AI-discovered drugs work better in patients, not just pass early safety tests?",
+   "level": "unknown",
+   "says": "Unknown; no approvals yet",
+   "basis": "A peer-reviewed analysis found AI-discovered candidates passed early safety trials 80% to 90% of the time, against a historical 40% to 65%, but succeeded about 40% of the time in mid-stage trials, roughly the industry's rate; the samples are small, especially for mid-stage trials. As of October 2026 no AI-discovered drug had full FDA approval. Insilico's rentosertib began its final-stage trial in July 2026, and Takeda's zasocitinib, designed mostly with physics-based modeling, is under priority FDA review. Drug development normally takes 10 to 15 years.",
+   "quality": "one pipeline analysis on a small sample, plus company trial announcements",
+   "change": "Final-stage trial results and approvals for AI-discovered drugs, compared with the industry's success rates.",
+   "src": [
+    "bcg_drugs",
+    "intuition_fda",
+    "insilico",
+    "drug_timeline",
+    "biospace"
+   ],
+   "moves": {
+    "bn2": "partly",
+    "bn2a": "fits",
+    "bn2a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq4",
+   "kind": "facts",
+   "q": "Do AI tutoring gains hold up without teachers and careful design?",
+   "level": "unknown",
+   "says": "Unknown; the strong result came with supervision",
+   "basis": "In a World Bank randomized trial in Nigeria, six weeks of AI-assisted tutoring raised scores by about 0.3 standard deviations, which the researchers put at 1.5 to 2 years of normal schooling; students worked in pairs with teachers guiding them, and the authors credit the whole package. An October 2026 IZA paper cites gains from trials in Ghana, Nigeria and Sierra Leone, then qualifies them. No study on the map compares the same tool with and without supervision. In a 2026 Pew survey, 59% of US teens said classmates use chatbots to cheat at least somewhat often, a measure of belief, not behavior.",
+   "quality": "one randomized trial of a supervised program, a discussion paper and a survey of perceptions",
+   "change": "Trials comparing supervised and unsupervised use of the same AI tutor.",
+   "src": [
+    "nigeria_tutor",
+    "voxdev_nigeria",
+    "iza_poorschools26",
+    "pew_teens",
+    "chatbot_trust"
+   ],
+   "moves": {
+    "bn3": "partly",
+    "bn3a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq5",
+   "kind": "facts",
+   "q": "Do Waymo's driverless cars crash less often than human drivers?",
+   "level": "leans",
+   "says": "Leans yes, in the cities it serves",
+   "basis": "Waymo reports 82% fewer injury crashes than human drivers in the same cities, across hundreds of millions of driverless miles. Waymo grades its own data, but the insurer-funded IIHS also found its cars crash less often.",
+   "quality": "a company's own data, backed by one independent study",
+   "change": "Independent studies finding crash rates equal to or above human drivers in comparable conditions.",
+   "src": [
+    "waymo",
+    "waymo_iihs"
+   ],
+   "indep": [
+    "waymo_iihs"
+   ],
+   "moves": {
+    "bn4": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq6",
+   "kind": "prediction",
+   "q": "Will defenders gain more than attackers from AI security tools?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Anthropic says its Project Glasswing reported more than 10,000 high- or critical-severity flaws in about a month; the figures are its own and unaudited. Google's threat researchers described in May 2026 the first zero-day exploit they traced to an attacker and judge was built with AI, and in November attackers using AI agents to automate parts of attacks. A 2022 paper warned that models that help design drugs could help design toxins.",
+   "quality": "company reports on both sides, partly covered by security press",
+   "change": "Independent counts of AI-found flaws fixed against flaws exploited over several years.",
+   "src": [
+    "glasswing",
+    "gtig_may26",
+    "gtig_nov26",
+    "bleeping_gtig26",
+    "urbina"
+   ],
+   "moves": {
+    "bn4a": "fits",
+    "bn4": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq7",
+   "kind": "facts",
+   "q": "Has AI noticeably raised productivity across the whole economy so far?",
+   "level": "leans",
+   "says": "Leans no, not much yet",
+   "basis": "Federal Reserve Board staff, writing in their own names in 2026, found AI's effect on overall productivity growth so far appears small, and think recent faster growth has earlier roots. A February 2026 Kansas City Fed bulletin found industries using AI more heavily grew productivity faster, though AI explained little of the economy-wide shift. Daron Acemoglu's estimate of about 0.7% over ten years is a forecast.",
+   "quality": "central-bank staff reviews of early data; long-run figures are forecasts",
+   "change": "Economy-wide productivity data showing a clear rise linked to AI use.",
+   "src": [
+    "fed_ai_econ26",
+    "kcfed_prod26",
+    "acemoglu"
+   ],
+   "indep": [
+    "fed_ai_econ26",
+    "kcfed_prod26"
+   ],
+   "moves": {
+    "bn5": "fits",
+    "bn5a": "partly",
+    "bn0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq8",
+   "kind": "prediction",
+   "q": "Will AI's economy-wide gains arrive later, as electricity's did?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Electric power was commercially available by the early 1880s, but US productivity didn't leap until the 1920s, after factories were redesigned. Computers' gains showed up in the late 1990s, with the cause disputed. Forecasts that nuclear power would make electricity too cheap to meter, or nearly all of it by 2000, fell short; its share peaked near 18% in 1996. The Fed staff review notes broad technologies can take years to show up in growth figures.",
+   "quality": "historical cases pointing both ways; the outcome is a forecast",
+   "change": "Productivity data over the next decade, as businesses reorganize around AI or fail to.",
+   "src": [
+    "david_dynamo",
+    "solow_brookings",
+    "nyfed_2001",
+    "nrc_meter",
+    "ieee_meter",
+    "fed_ai_econ26"
+   ],
+   "moves": {
+    "bn5a": "fits",
+    "bn5a1": "fits",
+    "bn5": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "bnq9",
+   "kind": "values",
+   "q": "How should AI's possible benefits be weighed against its present harms?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that the upside is large enough that saying no carries costs too; the other that promised benefits are used to wave away present costs, and that science tools and consumer products can be judged separately.",
+   "moves": {
+    "bn0": "fits",
+    "bn6": "fits",
+    "bn6a": "fits",
+    "bn5": "partly"
+   }
   }
  ]
 }
