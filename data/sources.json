@@ -3250,5 +3250,13 @@
  "cep_brokenladder26": {
   "title": "LSE Centre for Economic Performance: The broken ladder: AI, remote work, and early-career hiring (discussion paper 2193, May 2026)",
   "url": "https://cep.lse.ac.uk/pubs/download/dp2193.pdf"
+ },
+ "oecd_haip_agents26": {
+  "title": "OECD.AI: Governing agentic AI, early findings from the HAIP 2.0 reporting framework (Dec 2026)",
+  "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2.0-reporting-framework"
+ },
+ "etr_agents26": {
+  "title": "Enterprise Technology Research: Agentic AI Is Live. Enterprise Security Controls Are Not. (Apr 2026)",
+  "url": "https://research.etr.ai/etr-data-drop/agentic-ai-is-live.-enterprise-security-controls-are-not"
  }
 }
