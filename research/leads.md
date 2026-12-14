@@ -8,7 +8,7 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 ### Start here (Dec 14, 2026, v2 completion run)
 
-All 63 debates now use evidence questions and every move has an anatomy. 132 questions are still unknown.
+All 63 debates now use evidence questions and every move has an anatomy. 129 questions are still unknown.
 
 1. **Remaining unknowns worth a search:** smallbiz sbq1 (solo founders beyond Carta), sbq2, sbq4 (Upwork's own data only); privacy pq2; fakes fq2, fq5, fq7; forced fdq2, fdq3 (ACCC v Microsoft outcome), fdq4, fdq5, fdq6 (check the 1,848 procedural decisions first); jobs jq6, jq7.
 2. **Blind verdicts** for today's calls made without one: agtq13, sbq5, rcq3, svq3, pq4, wlq9. wlq9 could move to leans yes once someone reads the World Development Report chapter 4 sentence on whether the gap would still widen.
@@ -16,7 +16,8 @@ All 63 debates now use evidence questions and every move has an anatomy. 132 que
 4. **Body items still open:** open op1's closing sentence; south gs2's uncited chips-and-airplanes comparison; bubble, race and open bodies flagged earlier beyond those fixed today; tn1a1 mismatch; sm3a anatomy; split mtq7 and nvq9; tlq2 sourcing; aq0 "autonomy" wording.
 5. **Watch:** Microsoft's final outage report and the FAA's router findings (agtq13); hq2 class certification due Feb 16, 2027; TRACE Act; CLAIM bill; SAFE Sec. 202(g)(2); FAccT arXiv 2603.06240; ailayoffs.org; TRM Labs.
 6. **Near-duplicate questions with different verdicts** (check.js now warns only on exact matches): aiart aaq4 against copy cyq3 (different scale, probably fine). Career crq2 ("main cause", unknown) against jobs jq3 ("the cause", contested) was checked Dec 14 and kept: they ask different things, and no study yet weighs AI, rates and remote work together; crq2's short verdict now says "Unknown which cause matters most". Move it to contested only if a study compares the causes and they still disagree.
-7. **Tooling:** symmetry report and a negative fixture for check.js; listening rows still Partly: 45, 46, 47, 57, 59.
+7. **mathai mrq7 (Navier-Stokes proof), searched 10:16 AM Dec 14, kept unknown:** still no completed independent check of the written proof. To read at the primary source before changing the basis: Sylvia Serfaty's collected commentaries (NYU Courant, early Dec 2026; Vicol and Novack on OpenAI's proof, not a refereeing); a second group (reported as ETH Zurich: Mao, Sun, Zhang, Vechev) naming more places where the Lean and the manuscript differ (reported Dec 10); independent audits saying the Lean theorem kernel-checks against DeepMind's prior statement of Clay option C. Search found these through trackers only; cite the primary pages.
+8. **Tooling:** symmetry report and a negative fixture for check.js; listening rows still Partly: 45, 46, 47, 57, 59.
 
 ### Start here (Dec 13, 2026, fourth v2 run)
 
