@@ -3038,5 +3038,33 @@
  "cio_rubin_outages26": {
   "title": "CIO (opinion, Howard Rubin): When the fix becomes the failure, part 1 (Dec 2026)",
   "url": "https://www.cio.com/article/4257994/when-the-fix-becomes-the-failure-part-1-aging-systems-ai-generated-code-and-the-forgotten-discipline-of-software-testing.html"
+ },
+ "csm_aitoys26": {
+  "title": "Common Sense Media: AI toys risk assessment (Jan 2026)",
+  "url": "https://institute.commonsensemedia.org/risk-assessments/ai-toys"
+ },
+ "pirg_toyland26": {
+  "title": "U.S. PIRG Education Fund: Trouble in Toyland 2026 (Nov 2026)",
+  "url": "https://pirg.org/resources/trouble-in-toyland-2026/"
+ },
+ "pirg_santa26": {
+  "title": "U.S. PIRG Education Fund: AI-powered Santa describes Epstein files, builds profile on users (Dec 2026)",
+  "url": "https://pirg.org/edfund/media-center/ai-powered-santa-describes-epstein-files/"
+ },
+ "ny_toyban26": {
+  "title": "New York Governor: Hochul signs five-year ban on AI chatbot toys (Nov 2026)",
+  "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+ },
+ "cr_aitoys26": {
+  "title": "Consumer Reports: survey finds Americans concerned about AI chatbots in children's toys (Dec 2026)",
+  "url": "https://advocacy.consumerreports.org/press_release/consumer-reports-survey-finds-americans-concerned-about-ai-chatbots-in-childrens-toys-supportive-of-regulating-them"
+ },
+ "pirg_amazon26": {
+  "title": "U.S. PIRG Education Fund: Amazon de-lists AI chatbot toys for children (Dec 2026)",
+  "url": "https://pirg.org/edfund/media-center/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/"
+ },
+ "apa_aitoys26": {
+  "title": "APA Monitor: The rise of AI toys brings new questions about child development (Nov 2026)",
+  "url": "https://www.apa.org/monitor/2026/11-12/ai-chatbot-toys-early-development.html"
  }
 }
