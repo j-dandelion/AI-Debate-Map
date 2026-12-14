@@ -35,7 +35,28 @@
     "The argument is about responsibility. Whether AI is useful is a separate question. It says that using a product is a form of participation in how it was made: each prompt adds to demand for computing capacity, the data the models were trained on and the work of the people who label that data. If those are harmful, the user shares in them, however small the share.",
     "Some people apply similar reasoning to goods from supply chains they consider exploitative. The claim depends on two things: whether the underlying harms are real and tied to the product (other debates take those up: training data, labor, energy), and whether an individual's use meaningfully adds to them. How much responsibility a user carries is disputed: some say it depends on how directly the user is tied to the harm, others that any link counts.",
     "The replies raise different objections. One says refusing AI also means refusing its benefits. The other says one person's use changes nothing, and the reply to that is that the same reasoning excuses every shared harm."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Taking part in a harmful system carries some responsibility.",
+    "a": [
+     {
+      "t": "The harms are real and tied to the product"
+     },
+     {
+      "t": "Refusing AI costs little that matters",
+      "hit": "o1"
+     },
+     {
+      "t": "One person's use adds meaningfully to the harms",
+      "hit": "o2"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that the harms aren't tied to use, or a convincing case that users bear none."
+   }
   },
   {
    "id": "o1",
@@ -63,7 +84,31 @@
     "This reply answers the claim that using AI makes you complicit. The parent says every prompt adds to demand for the data centers, the scraped data and the underpaid labelers, and that if the system is built on harms, using it endorses them.",
     "The reply says refusing AI means refusing its benefits too. It says AlphaFold won a share of the 2024 Chemistry Nobel and is used by researchers worldwide, that an Anthropic-run AI security project reported over 10,000 serious software vulnerabilities in about a month, and that treating all AI use as complicity means turning those down as well.",
     "The reply below says those benefits don't come from your chatbot use. It says protein folding and security scanning don't depend on anyone generating images, and that a critic can support AI for science and still object to consumer uses that carry the harms without the big payoffs."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "care for the vulnerable"
+    ],
+    "vx": "Refusing a technology means refusing its good too.",
+    "a": [
+     {
+      "t": "The complicity argument covers all AI use, science included",
+      "hit": "o1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AlphaFold's work won a share of the 2024 Chemistry Nobel",
+      "q": "usq1"
+     },
+     {
+      "t": "Anthropic says its project reported over 10,000 serious vulnerabilities",
+      "q": "usq1"
+     }
+    ],
+    "ch": "Showing the big benefits come without the uses critics object to."
+   }
   },
   {
    "id": "o1a",
@@ -86,7 +131,26 @@
      "to": "bn6",
      "note": "“Benefits don't cancel harms”, in the “\"AI could be one of the most beneficial technologies ever\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Judge each use by its own costs and payoffs.",
+    "a": [
+     {
+      "t": "Science uses and consumer uses can be separated",
+      "hit": "o1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "AlphaFold doesn't depend on anyone generating images",
+      "q": "usq2"
+     }
+    ],
+    "ch": "Evidence that consumer use is what pays for the breakthroughs."
+   }
   },
   {
    "id": "o1a1",
@@ -105,7 +169,28 @@
     "The reply says the two are linked by money. Consumer subscriptions and business sales can help fund computing power and research labs. On this view, everyday use helps pay for the research, so refusing consumer AI also withdraws a little support from the breakthroughs.",
     "The link is loose, though. A lab could fund science in other ways, so consumer money is not the only route. Even where consumer money does reach research, the connection runs through company choices that a user doesn't control.",
     "This shows that consumer AI and scientific AI are not fully separate businesses. It doesn't show that any one person's use is needed for the science, or that supporting the research requires using every consumer product. A person can back AI for science and still judge some consumer uses not worth their cost."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Everyday use and breakthroughs are linked by money.",
+    "a": [
+     {
+      "t": "Consumer revenue reaches research labs"
+     },
+     {
+      "t": "Labs wouldn't fund the science some other way"
+     }
+    ],
+    "f": [
+     {
+      "t": "No figures on the map show where consumer revenue goes",
+      "q": "usq2"
+     }
+    ],
+    "ch": "Labs funding the research fully from sources other than consumer products."
+   }
   },
   {
    "id": "o2",
@@ -128,7 +213,25 @@
      "to": "m2b",
      "note": "“Refusing changes little in practice”, in the “\"The hard line against AI is mostly emotion\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "Responsibility should match the difference one makes.",
+    "a": [
+     {
+      "t": "Responsibility comes only from the difference one person's choice makes",
+      "hit": "o2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "One person's prompts are a tiny share of energy and revenue"
+     }
+    ],
+    "ch": "A convincing case that taking part in a shared harm carries responsibility regardless."
+   }
   },
   {
    "id": "o2a",
@@ -145,7 +248,24 @@
     "This reply answers the claim that one person's use changes nothing. The parent says one person's prompts are a rounding error in energy, data and revenue.",
     "The reply says everyone saying that adds up to the whole. It says the same logic excuses every shared harm, from littering to not voting, and that philosophers argue about this (it's called the collective action problem), but 'I'm just one person' doesn't settle it.",
     "The reply below says to use the levers that actually work. It says policy, company decisions and where real money goes shift outcomes far more than one person abstaining, and advises using AI and pushing for better rules."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Shared harms are made of individual choices.",
+    "a": [
+     {
+      "t": "Taking part in a practice carries responsibility, not just impact"
+     },
+     {
+      "t": "Abstaining is the right response to a shared harm",
+      "hit": "o2a1"
+     }
+    ],
+    "f": [],
+    "ch": "A view of responsibility that excuses small contributions without excusing everyone."
+   }
   },
   {
    "id": "o2a1",
@@ -163,7 +283,111 @@
     "This reply answers the point that 'I'm just one person' excuses every shared harm, from littering to not voting, because everyone saying it adds up to the whole.",
     "The reply accepts that small choices add up, and asks which choices add up to the most. On this view, laws, company decisions and where large sums of money go shape how AI is built and used more than one person's abstaining does. On this view, someone who cares about AI's harms will do more by supporting better rules, pressing employers and institutions on how they buy and use AI, and using the tools thoughtfully than by refusing them. Voting is a useful comparison. Each voter's choice seems too small to matter, and on this view the better answer to that problem is to take part rather than stay out.",
     "This shows that personal abstention is not the only lever, and probably not the strongest one. It doesn't show that abstaining is irrational. Some people choose not to use AI as a signal or a form of protest, and the two approaches can be combined. Which lever works best is a question about strategy that this reply doesn't settle."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Pick the choices that change outcomes most.",
+    "a": [
+     {
+      "t": "Laws and company decisions shape AI more than abstaining"
+     },
+     {
+      "t": "Using AI and pushing for rules don't pull against each other"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that consumer boycotts changed how AI is built more than rules did."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "usq1",
+   "kind": "facts",
+   "q": "Has AI produced large benefits that outside bodies recognize?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some tools",
+   "basis": "The work behind AlphaFold won a share of the 2024 Chemistry Nobel, and its protein predictions are used by researchers worldwide. Anthropic says an AI security project it runs reported more than 10,000 serious software vulnerabilities in about a month; that figure is Anthropic's own.",
+   "quality": "a Nobel award and university reporting; the security figure is a company's own",
+   "change": "The recognized results failing later checks.",
+   "src": [
+    "nobel",
+    "uu",
+    "glasswing"
+   ],
+   "indep": [
+    "nobel",
+    "uu"
+   ],
+   "moves": {
+    "o1": "fits",
+    "o1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "usq2",
+   "kind": "facts",
+   "q": "Does everyday consumer use fund the research behind AI's biggest benefits?",
+   "level": "unknown",
+   "says": "Unknown; no figures on the map",
+   "basis": "No figures in this debate show how much consumer revenue reaches research labs. AlphaFold is a specialized science tool, and Anthropic says its security project uses an unreleased model shared with about 50 partners, not a public chatbot, though both come from companies that also sell consumer products. A lab could fund science in other ways, and the link runs through company choices users don't control.",
+   "quality": "no direct evidence either way; one company's description of its own project",
+   "change": "Company accounts or independent analysis showing how consumer revenue is spent on research.",
+   "src": [
+    "glasswing",
+    "uu"
+   ],
+   "moves": {
+    "o1a1": "partly",
+    "o1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "usq3",
+   "kind": "values",
+   "q": "Does using a product built on harms make the user share in them?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that each use adds to demand and so to the harms, and that 'my part is too small' excuses every shared harm; the other that one person's use makes almost no difference to how much harm occurs. Philosophers disagree about whether responsibility comes from the difference one makes or from taking part with others.",
+   "moves": {
+    "o0": "fits",
+    "o2": "fits",
+    "o2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "usq4",
+   "kind": "values",
+   "q": "Can someone back AI for science and still refuse consumer AI consistently?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says science uses and consumer uses can be judged separately; the other that they are linked by money, so refusing one withdraws a little support from the other.",
+   "moves": {
+    "o1": "fits",
+    "o1a": "fits",
+    "o1a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "usq5",
+   "kind": "values",
+   "q": "Should people who object to AI's harms abstain, or use it and push for rules?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side treats abstaining as a way to avoid taking part, or as a signal or protest; the other holds that laws, company decisions and large spending shape outcomes more, so using AI while pressing for rules does more. The two can be combined.",
+   "moves": {
+    "o2a1": "fits",
+    "o2a": "partly",
+    "o0": "partly"
+   }
   }
  ]
 }
