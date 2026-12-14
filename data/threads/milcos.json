@@ -52,7 +52,35 @@
     "This reply answers the debate's question in favor of letting AI companies set limits. It argues that the company that built a model is well placed to know what the model can't yet do reliably, so its limits can be read as a safety judgment.",
     "In the dispute with the Pentagon in early 2026, Anthropic said its models were not yet capable enough to support mass surveillance or fully autonomous weapons safely. It cited the risk of misidentifying a target, of escalating a conflict, and of making a lethal decision that can't be reversed. It said these were not permanent limits, and described them as safety limits tied to current model reliability. On this view, a maker that knows a system's failure modes and says so is giving the buyer information it needs.",
     "This shows the reasoning behind one company's limits. It doesn't show the reasoning is right, or that the company, rather than the government, should make the final call; the next reply argues that elected officials and the chain of command decide how the military operates. The account here is Anthropic's own, and Anthropic is a party to the dispute."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Those who know a system's failure modes should say so.",
+    "a": [
+     {
+      "t": "The maker, not the buyer, should make the final call",
+      "hit": "mc1a"
+     },
+     {
+      "t": "Anthropic's stated limits reflect safety, not other motives"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic says its models aren't yet reliable enough for these uses",
+      "q": "mcq2"
+     }
+    ],
+    "ch": "Independent tests showing the models perform these tasks reliably.",
+    "p": [
+     {
+      "t": "Limits can be lifted as models become more reliable"
+     }
+    ]
+   }
   },
   {
    "id": "mc1a",
@@ -74,7 +102,30 @@
     "This reply answers Anthropic's argument that the makers of a model know its limits, and that its models aren't yet capable enough to support mass surveillance or fully autonomous weapons. It says that even if the model has limits, deciding how to manage them is an operational judgment for elected officials and the chain of command, who answer for it, not for a vendor.",
     "Its case comes from the Pentagon's own statements. Defense Secretary Hegseth argued the department shouldn't be limited by a vendor's rules and should be able to use the technology for any lawful purpose. A Pentagon spokesperson said the department had no interest in mass domestic surveillance or autonomous weapons, but would not let any company dictate how it makes operational decisions. According to Axios, officials also called Anthropic's limits 'philosophical' and 'woke', and the Pentagon's lead AI negotiator called Anthropic's CEO, Dario Amodei, a 'liar', while a senior official said the dispute 'was never personal for us'.",
     "This shows a real principle, civilian and military control over military decisions, behind the government's side. It doesn't show that the model is capable enough for the uses Anthropic ruled out, which is the factual question the limits were about."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "Those who answer to voters should make military decisions.",
+    "a": [
+     {
+      "t": "A vendor's limits intrude on operational decisions",
+      "hit": "mc1a2"
+     },
+     {
+      "t": "Writing its intentions into a contract would cost the department something",
+      "hit": "mc1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A Pentagon spokesperson said it had no interest in those uses"
+     }
+    ],
+    "ch": "Evidence that officials planned the uses the limits rule out."
+   }
   },
   {
    "id": "mc1a1",
@@ -99,7 +150,26 @@
     "This reply answers the point that elected officials and the chain of command, not vendors, decide how the military operates. The Pentagon said it had no interest in mass domestic surveillance or autonomous weapons, but would not let a company dictate its operational decisions.",
     "The reply says that if those uses are off the table anyway, writing that into the contract costs the department nothing. A clause would only record what officials already say they intend. In an expert comment, Brianna Rosen of Oxford's cyber and technology policy programme argues that contract terms can't replace real governance, and that current law falls short on AI surveillance and autonomous weapons. She also notes that DoD Directive 3000.09 on autonomous weapons, from January 2023, is internal policy rather than a statute, which means the department can change it without Congress.",
     "The reply below says limits that a supplier can invoke during an operation create a dependency the military has reasons to avoid. This shows why a vendor might want limits in writing: the rule that now covers these uses is one the department controls. It doesn't show the clause is really free."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Stated intentions should be written down.",
+    "a": [
+     {
+      "t": "A clause recording intent costs the department nothing",
+      "hit": "mc1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "DoD Directive 3000.09 is internal policy, not a statute",
+      "q": "mcq3"
+     }
+    ],
+    "ch": "A binding law covering these uses that the department can't change."
+   }
   },
   {
    "id": "mc1a1a",
@@ -119,7 +189,30 @@
     "This reply answers the point that a contract clause ruling out uses the department doesn't intend would cost it nothing.",
     "The reply says the clause has a real cost: it lets a supplier decide, in the middle of an operation, whether its tool may be used. Military planners need to know a tool will work when it matters, and each vendor could set different limits. In a 2-1 ruling upholding the Pentagon's decision to label Anthropic a supply chain risk, the D.C. Circuit described a dispute over whether Anthropic's contract limits blocked Claude's use in an ongoing overseas military operation. The majority, Judges Katsas and Rao, found the Pentagon had ample support for treating Claude's integration as a national security risk. A January 2026 Pentagon AI strategy memo, as Rosen describes it, had already directed an 'any lawful use' clause into all contracts and told the department that moving too slowly is a bigger risk than imperfect alignment.",
     "Judge Henderson dissented, reading the supply chain law more narrowly, and the reply below says another lab signed 'all lawful purposes' terms while keeping stated limits. This shows that the department had a concrete reason to resist vendor limits, which a 2-1 majority accepted. It doesn't show the limits were unreasonable."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Military tools must work when it matters.",
+    "a": [
+     {
+      "t": "Vendor limits can't be written to avoid mid-operation disputes",
+      "hit": "mc1a1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The D.C. Circuit described a dispute during an overseas operation",
+      "q": "mcq4"
+     },
+     {
+      "t": "A January 2026 memo directed 'any lawful use' clauses into contracts"
+     }
+    ],
+    "ch": "Contracts with vendor limits working without disputes during operations."
+   }
   },
   {
    "id": "mc1a1a1",
@@ -142,7 +235,35 @@
     "This reply answers the point that a supplier able to set conditions during an operation is a dependency the military has reasons to avoid.",
     "The reply says another lab found a way through. By OpenAI's account, it signed a contract letting the department use its models for all lawful purposes. The contract states bans on deliberate domestic surveillance of U.S. persons and on independently directing autonomous weapons where law or policy requires human control. After criticism, OpenAI added language that, by its account, also bars deliberate tracking of U.S. persons through commercially acquired personal information. OpenAI says it holds the same two red lines as Anthropic, and that it told the government Anthropic should not be designated a supply chain risk. On this view, the department did accept written limits, so the dispute was partly about who holds the veto.",
     "On OpenAI's account, limits and 'all lawful purposes' can sit in one contract. That doesn't show the two deals are equivalent. OpenAI's terms rely on running the models only in the cloud, safeguards OpenAI runs and law as it stands today, rather than limits a vendor can invoke on a given mission, and critics say the weapons provision could change. These descriptions come from OpenAI, and whether they hold in practice is untested."
-   ]
+   ],
+   "q": "mcq6",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Limits and reliability can sit in one contract.",
+    "a": [
+     {
+      "t": "OpenAI's terms limit the same uses Anthropic's did"
+     },
+     {
+      "t": "Written limits will hold once the models are in use"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI says its contract bars deliberate domestic surveillance",
+      "q": "mcq6"
+     }
+    ],
+    "ch": "Reporting that OpenAI's limits were changed or not applied.",
+    "p": [
+     {
+      "t": "Contract limits plus vendor safeguards can satisfy both sides"
+     }
+    ]
+   }
   },
   {
    "id": "mc1a2",
@@ -162,7 +283,26 @@
    "cx": "Whether a supplier enforcing its own usage terms against a military customer is ordinary business or an intrusion on decisions that belong to governments.",
    "tk": "Suppliers do enforce terms against military customers, as Microsoft did. Whether that should extend to a company's home government is the open part.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "accountability",
+     "privacy"
+    ],
+    "vx": "Suppliers may refuse uses their terms forbid.",
+    "a": [
+     {
+      "t": "Enforcing terms against a foreign military resembles doing so at home"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft cut services to an Israeli military unit in 2025",
+      "q": "mcq5"
+     }
+    ],
+    "ch": "A principled reason why a home government should be treated differently."
+   }
   },
   {
    "id": "mc2",
@@ -193,7 +333,43 @@
     "This reply answers the debate's question from the side of the AI companies as a group. It says that whatever one thinks of a particular company's limits, punishing a supplier for setting them may send a signal to other labs: limits on military use may cost a company its government business and more.",
     "The administration moved to end federal use of Anthropic's technology after it refused to allow mass surveillance of Americans and fully autonomous weapons. On February 27, 2026, President Trump directed federal agencies to stop using Anthropic's technology, with a six-month phase-out, and the Defense Secretary announced a supply chain risk designation, which the Pentagon formalized in early March and which bars military contractors from dealing with the company. It was the first time that label had been publicly applied to a US company, under laws that an Oxford researcher says were aimed at vendors tied to adversaries such as Huawei. A federal judge in California blocked the designation in March and in August ruled for Anthropic, finding First Amendment retaliation; she rejected its challenge to the presidential directive. In September a divided federal appeals court in D.C. upheld a separate designation under a different law, and, as of the latest source date (late October 2026), appeals in both cases were still pending.",
     "This shows the penalty was unusual and that the two rulings are read as in conflict on the First Amendment, though the D.C. court said its case was different. It doesn't show other labs were deterred: another lab signed an 'all lawful purposes' contract with stated limits of its own (critics note gaps, such as public-data collection, and that the weapons clause could change), which suggests limits can be negotiated. Anthropic is a party to the dispute, and the court findings, not its own statements, carry the weight here."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "safety"
+    ],
+    "vx": "Punishing caution teaches the industry to drop it.",
+    "a": [
+     {
+      "t": "Ending purchases and branding a risk are one penalty",
+      "hit": "mc2a"
+     },
+     {
+      "t": "Other labs will read the penalty as the price of limits"
+     },
+     {
+      "t": "The designation was aimed at the limits, not a real risk",
+      "hit": "mc2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "It was the first public use of the label on a US company",
+      "q": "mcq7"
+     },
+     {
+      "t": "A California judge found the designation was unlawful retaliation",
+      "q": "mcq1"
+     }
+    ],
+    "ch": "Labs keeping their military-use limits after the designation.",
+    "p": [
+     {
+      "t": "Fewer labs will set limits on military use"
+     }
+    ]
+   }
   },
   {
    "id": "mc2a",
@@ -213,7 +389,29 @@
     "This reply answers the worry that penalizing Anthropic over its usage limits could deter other AI companies from setting limits of their own. It separates two steps: deciding not to buy from a vendor, and branding that vendor a risk.",
     "The first step, it says, is an ordinary procurement choice. A government can decline to buy from a supplier whose terms it rejects, and the February 2026 order gave agencies such as the Defense Department six months to switch. The Pentagon's position is that it needs a supplier it can rely on for all lawful uses. The legal fight is over the second step: designating the company a supply chain risk and barring military contractors from dealing with it, which a federal judge later found to be unlawful retaliation. The same judge rejected Anthropic's separate challenge to the presidential directive itself.",
     "This shows that the government's choice not to buy can be defended on its own terms, separate from the designation. It doesn't show whether other companies will read the episode as a warning, which is the deterrence the parent describes."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "autonomy"
+    ],
+    "vx": "A buyer may choose suppliers whose terms it accepts.",
+    "a": [
+     {
+      "t": "Declining to buy and branding a risk can be judged separately"
+     },
+     {
+      "t": "The designation can be set aside when judging the government's response",
+      "hit": "mc2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The order gave agencies six months to switch suppliers"
+     }
+    ],
+    "ch": "Evidence that the choice not to buy was itself retaliation."
+   }
   },
   {
    "id": "mc2a1",
@@ -233,7 +431,31 @@
     "This reply answers the point that declining to buy from a vendor is an ordinary procurement choice, and that the real fight is over the further step of branding Anthropic a risk and barring military contractors from dealing with it.",
     "It says a court found little basis for that step. In August 2026 a federal judge in California called the evidence that Anthropic was a national-security risk slim, according to NPR, and found that the company's public statements were a substantial motivating factor in the designation. She also found that the Pentagon kept pursuing a deal after the designation, which she saw as inconsistent with a genuine fear of sabotage. Anthropic won four of its five claims. Anthropic, a party to the case, says its objections were about how its models would be used, not a security flaw.",
     "This shows that one court found the designation unsupported and retaliatory. It doesn't settle the question; the reply below covers an appeals court that upheld a separate designation."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "truth"
+    ],
+    "vx": "Security labels need evidence behind them.",
+    "a": [
+     {
+      "t": "One trial court's view of the evidence is the right one",
+      "hit": "mc2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "The judge called the security-risk evidence slim, per NPR",
+      "q": "mcq1"
+     },
+     {
+      "t": "Anthropic won four of its five claims",
+      "q": "mcq1"
+     }
+    ],
+    "ch": "Higher courts finding the evidence of risk sufficient."
+   }
   },
   {
    "id": "mc2a1a",
@@ -258,8 +480,224 @@
     "This reply answers the point that a California judge found little basis for treating Anthropic as a security risk.",
     "It points to a different court. On September 25, 2026, a divided D.C. Circuit panel upheld a separate designation under a 2018 supply-chain law. The majority said the question is what Anthropic does, regardless of why it does it. It cited cases where Claude's restrictions stopped it from doing tasks government users asked for, which left the department unsure Claude would perform in an ongoing operation. It rejected Anthropic's free-speech claim, because the company was excluded for refusing a contract term the department deemed essential, not for advocating regulation. It also said it had no reason to doubt the company's good intentions. Judge Henderson dissented, saying the government read the law too broadly and that any replacement contractor would face the same choice between accepting the department's terms and being designated.",
     "This shows that courts have split, by statute and by reasoning. It doesn't settle the matter: Anthropic asked the appeals court to rehear the case on October 13, the government opposed that on November 18, and no ruling had been found as of early December 2026."
-   ]
+   ],
+   "q": "mcq1",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Judge a supplier by what it does, not why.",
+    "a": [
+     {
+      "t": "Refusing a contract term isn't protected speech"
+     },
+     {
+      "t": "The 2018 law reaches domestic suppliers over usage limits"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2-1 D.C. Circuit panel upheld a separate designation",
+      "q": "mcq1"
+     }
+    ],
+    "ch": "The D.C. Circuit granting rehearing and ruling the other way."
+   }
   }
  ],
- "balance": "Anthropic, maker of Claude, is a party to this dispute, and Claude models helped draft this map. Claims come from news reporting, court records and, where labeled, opinion pieces; Anthropic's stated reasons are its own account as reported. A reviewer who did not write the debate checked it twice against sources as of November 28, 2026. One branch ends with a point favoring company limits (OpenAI's deal), the other with a point favoring government discretion (the D.C. Circuit), and the end-point takes stay neutral on who should set the limits."
+ "balance": "Anthropic, maker of Claude, is a party to this dispute, and Claude models helped draft this map. Claims come from news reporting, court records and, where labeled, opinion pieces; Anthropic's stated reasons are its own account as reported. A reviewer who did not write the debate checked it twice against sources as of November 28, 2026. One branch ends with a point favoring company limits (OpenAI's deal), the other with a point favoring government discretion (the D.C. Circuit), and the end-point takes stay neutral on who should set the limits.",
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "mcq1",
+   "kind": "facts",
+   "q": "Was it lawful for the Pentagon to brand Anthropic a supply-chain risk?",
+   "level": "contested",
+   "says": "Contested; two courts split and appeals are pending",
+   "basis": "In August 2026 a federal judge in California held one designation unlawful, finding First Amendment retaliation and that it exceeded the statute's authority; NPR reports she called the evidence of a security risk slim. She rejected Anthropic's separate challenge to the presidential directive. On September 25 a divided D.C. Circuit panel upheld a second designation under a 2018 supply-chain law, saying the test is what Anthropic does regardless of why, and Judge Henderson dissented. Anthropic and The Hill describe the two rulings as in conflict on the First Amendment; the D.C. court said its case was different. Anthropic asked for rehearing on October 13 and the government opposed it on November 18, and the Justice Department filed a notice of appeal of the California ruling on October 26, according to Bloomberg as summarized by AI Weekly.",
+   "quality": "court rulings, as reported by news outlets and law firms; both cases are on appeal",
+   "change": "Rulings on the D.C. rehearing petition and the Ninth Circuit appeal, or a Supreme Court decision.",
+   "src": [
+    "npr_lin_aug",
+    "taft_lin",
+    "ctv_dc",
+    "hill_dc",
+    "cn_dc",
+    "reuters_rehear",
+    "lawfare_enbanc",
+    "aiweekly_appeal"
+   ],
+   "indep": [
+    "npr_lin_aug",
+    "taft_lin",
+    "ctv_dc",
+    "hill_dc",
+    "cn_dc",
+    "reuters_rehear",
+    "lawfare_enbanc"
+   ],
+   "moves": {
+    "mc0": "fits",
+    "mc2": "partly",
+    "mc2a": "partly",
+    "mc2a1": "partly",
+    "mc2a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq2",
+   "kind": "facts",
+   "q": "Are Anthropic's models reliable enough for mass surveillance or fully autonomous weapons?",
+   "level": "unknown",
+   "says": "Unknown; the main account is Anthropic's own",
+   "basis": "Anthropic said its models were not yet capable enough to support mass surveillance or fully autonomous weapons safely, citing the risk of misidentifying a target, escalating a conflict or making a lethal decision that can't be reversed, and said these were not permanent limits. Anthropic is a party to the dispute. A Pentagon spokesperson said the department had no interest in those uses. No independent test of the models for these uses is on the map.",
+   "quality": "a party's own statement, with no outside evaluation",
+   "change": "An independent evaluation of how current models perform at target identification or surveillance tasks.",
+   "src": [
+    "tc_pentagon"
+   ],
+   "moves": {
+    "mc1": "partly",
+    "mc1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq3",
+   "kind": "facts",
+   "q": "Is the main US rule on autonomous weapons one the Pentagon can change itself?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "An Oxford researcher, Brianna Rosen, notes in an opinion piece that DoD Directive 3000.09 on autonomous weapons, from January 2023, is internal policy rather than a statute, so the department can change it without Congress. She also argues that current law falls short on AI surveillance and autonomous weapons, and that contract terms can't replace real governance.",
+   "quality": "one expert's opinion piece on the legal status of a published directive",
+   "change": "A statute or binding rule covering these uses that the department can't change on its own.",
+   "src": [
+    "rosen_ox"
+   ],
+   "indep": [
+    "rosen_ox"
+   ],
+   "moves": {
+    "mc1a1": "fits",
+    "mc1a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq4",
+   "kind": "facts",
+   "q": "Did vendor limits create real uncertainty during a military operation?",
+   "level": "unknown",
+   "says": "Unknown; one court's account, and the other court weighed the risk evidence differently",
+   "basis": "The D.C. Circuit majority described a dispute over whether Anthropic's contract limits barred use of Claude in an ongoing overseas operation, and cited instances where Claude's restrictions stopped it from doing tasks government users asked for. It found the Pentagon had ample support for treating Claude's integration as a national security risk. The California judge called the evidence of a security risk slim, and Anthropic says its objections were about how its models would be used, not a security flaw. The sources on the map don't give the operation's details.",
+   "quality": "findings by two courts that weighed it differently",
+   "change": "Public records of the operation, or a final appeals ruling on the evidence.",
+   "src": [
+    "cn_dc",
+    "ctv_dc",
+    "npr_lin_aug"
+   ],
+   "moves": {
+    "mc1a1a": "partly",
+    "mc2a1": "partly",
+    "mc2a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq5",
+   "kind": "facts",
+   "q": "Has a major supplier cut off services to a military customer under its usage terms?",
+   "level": "settled",
+   "says": "Strong consensus: yes; one documented case",
+   "basis": "In September 2025 Microsoft ended certain subscriptions held by Israel's Ministry of Defense, covering Azure cloud storage and some AI services, after a Guardian report that Unit 8200 stored data from intercepted phone calls on Azure. Microsoft's president said its standard terms bar mass surveillance of civilians. TechCrunch reported the decision while Microsoft's review was still under way. The customer was a foreign government's unit, not the supplier's home government, and the cutoff came after the fact.",
+   "quality": "news reporting of a company's own announced decision",
+   "change": "Reporting that the cutoff was reversed or never took effect.",
+   "src": [
+    "tc_msft_8200"
+   ],
+   "indep": [
+    "tc_msft_8200"
+   ],
+   "moves": {
+    "mc1a2": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq6",
+   "kind": "prediction",
+   "q": "Will limits written into a military AI contract hold in practice?",
+   "level": "unknown",
+   "says": "Unknown; untested",
+   "basis": "OpenAI says its contract lets the department use its models for all lawful purposes while banning deliberate domestic surveillance of U.S. persons and independently directing autonomous weapons where law or policy requires human control; after criticism it added language on commercially acquired personal information. Sam Altman said the Pentagon accepted the same two prohibitions Anthropic had asked for. Critics say the first version didn't bar collecting public or commercially acquired information and that the weapons provision could change. OpenAI describes its terms as resting on cloud-only deployment, safeguards it runs and existing law, rather than limits a vendor invokes on a given mission.",
+   "quality": "one company's description of its own contract, plus critics' readings",
+   "change": "Reporting on how the contract terms are applied or enforced during actual use.",
+   "src": [
+    "openai_dow",
+    "nbc_openai_alter",
+    "axios_openai_mar1"
+   ],
+   "moves": {
+    "mc1a1a1": "partly",
+    "mc1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq7",
+   "kind": "prediction",
+   "q": "Will penalizing Anthropic deter other AI companies from setting military-use limits?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "It was the first time the supply-chain-risk label was publicly applied to a US company, under laws an Oxford researcher says were aimed at vendors tied to adversaries such as Huawei. The Pentagon went on to approve AI models from xAI, Google and six other companies for classified systems. OpenAI signed a contract with stated limits of its own and said it did not think Anthropic should be designated a risk. Nothing on the map measures whether other labs changed their policies.",
+   "quality": "events and an opinion piece; the deterrent effect is a forecast",
+   "change": "Evidence that labs dropped or kept military-use limits after the designation.",
+   "src": [
+    "rosen_ox",
+    "crs_if13217",
+    "hsf_dccir_anthropic",
+    "openai_dow"
+   ],
+   "moves": {
+    "mc2": "partly",
+    "mc2a": "partly",
+    "mc1a1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq8",
+   "kind": "values",
+   "q": "Who should decide how AI may be used in war: its maker or the government that buys it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that the maker knows its system's limits and may refuse uses it judges unsafe; the other that elected officials and the chain of command answer for military decisions and a vendor should not hold a veto over them.",
+   "moves": {
+    "mc0": "fits",
+    "mc1": "fits",
+    "mc1a": "fits",
+    "mc1a1": "fits",
+    "mc1a1a": "fits",
+    "mc1a2": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mcq9",
+   "kind": "values",
+   "q": "May a government go beyond declining to buy and penalize a supplier over its limits?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that branding a domestic supplier a risk for its usage limits punishes it for a policy stance; the other that a supplier whose limits may bind an operation is a real dependency, whatever its reasons.",
+   "moves": {
+    "mc2": "fits",
+    "mc2a": "fits",
+    "mc2a1": "fits",
+    "mc2a1a": "fits"
+   }
+  }
+ ]
 }
