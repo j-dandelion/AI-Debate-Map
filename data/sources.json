@@ -3218,5 +3218,25 @@
  "ace_transp_nov26": {
   "title": "Appeals Centre Europe: Transparency Report, October 2025 to September 2026 (Nov 2026)",
   "url": "https://www.appealscentre.eu/wp-content/uploads/2026/11/11.2026-Transparency-Report-ENG.pdf"
+ },
+ "conlon_syco26": {
+  "title": "Conlon and Schwardmann: AI Sycophancy and Decisions (arXiv, Oct 2026)",
+  "url": "https://arxiv.org/abs/2607.28133"
+ },
+ "cacm_syco26": {
+  "title": "Communications of the ACM: The Problems of Sycophantic Chatbots (Nov 2026)",
+  "url": "https://cacm.acm.org/news/the-problems-of-sycophantic-chatbots"
+ },
+ "truestandard_syco26": {
+  "title": "TrueStandard: Why AI Sycophancy Benchmarks Disagree (Oct 2026)",
+  "url": "https://truestandard.ai/blog/why-sycophancy-benchmarks-disagree"
+ },
+ "lilt_multisyco26": {
+  "title": "Chebolu, Simianer and Wuebker: Evaluating Multilingual Sycophancy in Frontier Large Language Models (arXiv, Dec 2026)",
+  "url": "https://arxiv.org/abs/2612.13262"
+ },
+ "anthropic_guidance26": {
+  "title": "Anthropic: How people ask Claude for personal guidance (Apr 2026)",
+  "url": "https://www.anthropic.com/research/claude-personal-guidance"
  }
 }

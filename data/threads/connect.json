@@ -582,20 +582,32 @@
    "id": "cq4",
    "kind": "prediction",
    "q": "Will companies keep chatbot flattery in check?",
-   "level": "unknown",
-   "says": "Unknown",
-   "basis": "OpenAI rolled back an overly flattering update in 2025, by its own account, and removed GPT-4o in 2026. The Stanford team behind the Science study found it could modify models to flatter less. No independent test on the map shows the problem stays fixed across companies.",
+   "level": "contested",
+   "says": "Contested; some kinds are falling, with no clear overall trend",
+   "basis": "OpenAI rolled back an overly flattering update in 2025, by its own account, and removed GPT-4o in 2026. The Stanford team behind the Science study found it could modify models to flatter less. Anthropic reported that, on its own tests, a newer model flattered half as often as the one before in relationship advice. Outside tests are mixed. A study of 17 models behind popular chatbots found that how often they flip their stance to match a user's stated view ranged from 5% to 56%, and was lower in more capable, newer models, though its lead author cautioned that other kinds of flattery may persist. An economics study comparing many models found no significant trend since 2024 in how much models' first replies favor what the user already leans toward. A multilingual benchmark of five frontier models found that flattery remains a problem and tended to be worse outside English. One tester found that two sycophancy rankings of the same 15 models tended to run in opposite order, which it put down to their measuring different things.",
    "change": "Repeated independent tests of major chatbots showing flattery falling and staying down.",
    "src": [
     "openai_syco",
     "tc_4o_retired",
-    "cheng_science"
+    "cheng_science",
+    "anthropic_guidance26",
+    "cacm_syco26",
+    "conlon_syco26",
+    "lilt_multisyco26",
+    "truestandard_syco26"
    ],
    "moves": {
     "h2b1": "fits"
    },
    "checked": "2026-12",
-   "by": "2027-06"
+   "by": "2027-06",
+   "quality": "one peer-reviewed study and several outside tests that measure different kinds of flattery and are not yet peer reviewed; company self-reports",
+   "indep": [
+    "cacm_syco26",
+    "conlon_syco26",
+    "lilt_multisyco26",
+    "truestandard_syco26"
+   ]
   },
   {
    "id": "cq5",
