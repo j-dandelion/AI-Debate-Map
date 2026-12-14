@@ -6,6 +6,14 @@ Newest first within each section. When an item is finished, move it to **Done** 
 
 Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The first three are the best starting points.
 
+### Start here (Dec 13, 2026, fourth v2 run)
+
+34 debates now have verdicts and anatomies (this run added copy, art, aiart, bubble, wealth, race, slop, agents).
+
+1. **Continue v2 on the remaining 29 debates,** factual ones first: auto, benefits, inevit, abundance, career, open, south, wall, never, use, training, mathai, rsi, forced, disclose, privilege, sameness, milcos, responsible, hypocrisy, xrisk; then the values-heavy ones (conscious, ethical, tool, faith, noethics, successor, okay, meta). Ids used so far include kq, pwq, wq (power), wlq (wealth), rcq, sopq, agtq, agq (agi), bbq, cyq, atq, aaq; check with grep before picking a prefix.
+2. **Body fixes the reviewers flagged this run** (see the Dec 13 fourth-run log entry): race rc1/rc1a chip-limits wording, agents aq3a, aq2b, aq3a1 and aq4's unsourced FBI alert, bubble bb3b1a's title. Also find an independent source for agents agtq9 (attackers using AI agents; Google's reports only) and agtq3 (agent controls; vendor surveys only).
+3. **Fill unknowns with independent studies** (carried over): smallbiz sbq1 and sbq5, productivity prq5, hype hyq5, bias bq6, privacy pq4, labor lq3, surveil svq3; plus wealth wlq9 (independent AI-use surveys by country) and race rcq3 (studies of the chip limits' effect).
+
 ### Start here (Dec 13, 2026, third v2 run)
 
 26 debates now have verdicts and anatomies (this run added energy, water, jobs, productivity, safer, tutor, smallbiz, slowing, hype, power, capture, dctown, agi). Rating rechecks done for p1a, sv2, d2a, e6a; accessibility texts fixed. The owner's rule: strong moves under unknown verdicts are rechecked case by case.
