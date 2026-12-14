@@ -469,7 +469,7 @@
    "w": "d",
    "s": 2,
    "t": "From December 2026, Europe names a maker who pays for some harms",
-   "x": "The EU's new product liability rules treat stand-alone software as a product. For products placed on the EU market after December 9, 2026, the maker answers for harm from a defect without anyone having to prove fault, and courts can presume a defect, subject to rebuttal, when the technology is too complex to prove one.",
+   "x": "The EU's new product liability rules treat stand-alone software as a product. For products placed on the EU market from December 9, 2026, the maker answers for harm from a defect without anyone having to prove fault, and courts can presume a defect, subject to rebuttal, when the technology is too complex to prove one.",
    "src": [
     "gibson_pld26"
    ],
@@ -477,7 +477,7 @@
    "by": "EU lawmakers",
    "body": [
     "This reply answers the worry that no one is clearly responsible when an agent acts, because a developer, a deploying company and a user are all involved. It says lawmakers are already closing that gap, and points to the European Union's revised Product Liability Directive.",
-    "The directive, adopted in 2024, has to be in member states' law by December 9, 2026, and covers products placed on the EU market after that date. It expressly counts stand-alone software and digital features as products, so a defective AI system can be treated like a defective appliance. Liability is strict: an injured person must show a defect, the damage and the link between them, not that anyone was careless. Courts can presume the defect or the link, unless the maker rebuts it, when technical or scientific complexity makes them too hard to prove, which one law firm calls particularly relevant to AI's 'black box'. A company that substantially modifies a product can count as its maker, and several liable parties answer jointly. Covered harms now include medically recognized damage to psychological health and destroyed or corrupted data not used for work.",
+    "The directive, adopted in 2024, had to be in member states' law by December 9, 2026, and covers products placed on the EU market from that day. It expressly counts stand-alone software and digital features as products, so a defective AI system can be treated like a defective appliance. Liability is strict: an injured person must show a defect, the damage and the link between them, not that anyone was careless. Courts can presume the defect or the link, unless the maker rebuts it, when technical or scientific complexity makes them too hard to prove, which one law firm calls particularly relevant to AI's 'black box'. A company that substantially modifies a product can count as its maker, and several liable parties answer jointly. Covered harms now include medically recognized damage to psychological health and destroyed or corrupted data not used for work.",
     "This gives a clear first answer for some agent harms in Europe. It leaves much out. The rules cover death, injury, damage to property and destroyed data, but not property or data used only for work, and they list no purely financial losses such as a wrongful payment. Outside the EU, and for products placed on the market before the date and not substantially changed since, the older questions remain."
    ],
    "cx": "Whether product liability, now extended to software in the EU, will reach the financial harms agents can cause.",
@@ -498,7 +498,7 @@
     ],
     "f": [
      {
-      "t": "EU rules cover software placed on the market after December 9, 2026",
+      "t": "EU rules cover software placed on the market from December 9, 2026",
       "q": "agtq7"
      }
     ],
@@ -832,15 +832,18 @@
    "kind": "facts",
    "q": "Will EU law make software makers pay for defects without proof of fault?",
    "level": "leans",
-   "says": "Leans yes, from December 2026",
-   "basis": "The EU's new product liability rules treat stand-alone software as a product. For products placed on the market after December 9, 2026, the maker answers for harm from a defect without proof of fault, and courts can presume a defect when the technology is too complex to prove one.",
-   "quality": "a law firm's reading of the adopted rules",
+   "says": "Leans yes, for products placed on the market from December 9, 2026",
+   "basis": "The EU's new product liability rules treat stand-alone software as a product. For products placed on the market from December 9, 2026, the maker answers for harm from a defect without proof of fault, and courts can presume a defect when the technology is too complex to prove one. The deadline for member states' own laws was December 9, and several, including Belgium, had not finished by then.",
+   "quality": "the directive's corrected text and lawyers' readings",
    "change": "Courts reading the rules narrowly for AI.",
    "src": [
-    "gibson_pld26"
+    "gibson_pld26",
+    "eu_pld_corr26",
+    "gawel_pld26"
    ],
    "indep": [
-    "gibson_pld26"
+    "gibson_pld26",
+    "eu_pld_corr26"
    ],
    "moves": {
     "aq2b": "fits",
