@@ -3006,5 +3006,21 @@
  "gawel_pld26": {
   "title": "Gawel Legal: EU product liability from 9 December 2026, split map (Dec 2026)",
   "url": "https://gawel.ch/insights/109-eu-product-liability-december-2026-split-map/"
+ },
+ "ncsc_agentic26": {
+  "title": "NCSC: Familiar weaknesses, exploited faster: defending against agentic cyber attacks (Nov 2026)",
+  "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+ },
+ "cisa_aof26": {
+  "title": "CISA: Defending against malicious use of agentic offensive frameworks (Nov 2026, updated Dec 2026)",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+ },
+ "unit42_tipping26": {
+  "title": "Unit 42 (Palo Alto Networks): A tipping point: incident response and this moment in cybersecurity (Dec 2026)",
+  "url": "https://unit42.paloaltonetworks.com/black-october/"
+ },
+ "fbi_artex26": {
+  "title": "FBI Flash: Threat overview of the ARTEX autonomous penetration testing framework (Nov 2026)",
+  "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
  }
 }
