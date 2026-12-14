@@ -3258,5 +3258,13 @@
  "etr_agents26": {
   "title": "Enterprise Technology Research: Agentic AI Is Live. Enterprise Security Controls Are Not. (Apr 2026)",
   "url": "https://research.etr.ai/etr-data-drop/agentic-ai-is-live.-enterprise-security-controls-are-not"
+ },
+ "cma_contrib26": {
+  "title": "UK Competition and Markets Authority: contributor responses to the interim report, Getty Images and Shutterstock merger (Mar 2026)",
+  "url": "https://assets.publishing.service.gov.uk/media/69c67283cdfd19de13d0f794/Contributor_responses_to_the_interim_report_27_March_2026.pdf"
+ },
+ "techcrunch_wirestock26": {
+  "title": "TechCrunch: Wirestock raises $23M to supply creative multimodal data to AI labs (May 2026)",
+  "url": "https://techcrunch.com/2026/05/14/wirestock-raises-23m-to-supply-multi-modal-data-to-ai-labs/"
  }
 }
