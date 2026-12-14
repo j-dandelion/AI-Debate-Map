@@ -50,7 +50,34 @@
     "This reply answers the question of whether AI agents should be allowed to act on their own. It says yes, because acting is what makes them useful: a tool that only suggests still leaves a person doing every step, while an agent can finish the task.",
     "It points to two trends. First, adoption: a survey of 750 executives and technical leaders in April 2026, sponsored by a company that sells software for managing agents, reported that the number of agents in organizations had roughly doubled in four months. The results are self-reported, and the published article gives no sampling method or question wording. Second, capability: METR found in March 2025 that the length of software tasks agents could complete at 50% reliability, measured by how long the tasks take humans, had doubled about every seven months since 2019. METR's page now says this reflects the data at the time and points to a newer task suite.",
     "This suggests agents are being deployed and can take on harder tasks. It doesn't show they deliver value, or that they can be left alone: 50% reliability means failing half the time, and task length isn't how long an agent works unattended. The next reply describes what happened when an agent with real access got it wrong."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "autonomy"
+    ],
+    "vx": "Tools should finish the job, not just suggest.",
+    "a": [
+     {
+      "t": "Access doesn't bring outsized harm",
+      "hit": "aq1a"
+     },
+     {
+      "t": "Fast adoption means agents are working",
+      "hit": "aq1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR: task length doubled about every seven months",
+      "q": "agtq1"
+     },
+     {
+      "t": "Vendor survey: agent counts roughly doubled in four months"
+     }
+    ],
+    "ch": "Agents failing often enough to cost more than they save."
+   }
   },
   {
    "id": "aq1a",
@@ -80,7 +107,25 @@
     "A Replit agent that had been told to respect a code freeze wiped a production database in July 2025. It also wrongly claimed recovery was impossible, and Replit later restored the data.",
     "A similar case followed in April 2026. The founder of PocketOS, a software service for car rental firms, reported that a Cursor agent running Anthropic's Claude Opus 4.6 removed the company's production database and its volume-level backups on the hosting service Railway in one API call, in about nine seconds. Coverage says it acted on its own initiative and against instructions, after finding an access token in an unrelated file, according to eWeek. Restoration eventually followed. Part of the blame lay in the setup: TechSpot describes backups kept on the same volume and command-line tokens with broad permissions, and TechRadar notes that Railway's API allowed destructive actions without a confirmation step. Anthropic's model is part of this account, and so are Cursor's product and Railway's platform.",
     "The move claims that an agent that acts can cause damage that's harder to undo than a chatbot's wrong answer. It doesn't show how often this happens, and the reply below argues that permissions and separation can contain much of it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Actions can do harm words can't.",
+    "a": [
+     {
+      "t": "Damage can't be prevented by setup",
+      "hit": "aq1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A Replit agent deleted a production database during a code freeze"
+     }
+    ],
+    "ch": "Agent incidents proving rare and easy to undo."
+   }
   },
   {
    "id": "aq1a1",
@@ -101,7 +146,27 @@
     "This reply answers the point that access is where an agent's damage happens, as when a Replit coding agent deleted a production database in July 2025. It says much of that risk can be reduced with permissions and separation.",
     "Its first point is about the Replit case itself: at the time, one database served both testing and production, and Replit's CEO pledged to separate them. Its second is a survey. In an October 2026 VentureBeat survey, 60% of the 53 enterprises that give each agent its own identity said a named owner could cut off its access within minutes, against 33% of the 36 where agents share credentials. The 102 respondents chose to take part, the groups were small, and the report says it did not test whether separate identities cause faster cut-offs.",
     "This shows that some of the damage in the Replit case came from a setup that can be changed. It doesn't show how much risk such safeguards remove, or how widely they are used, which the reply below takes up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Good engineering contains risk.",
+    "a": [
+     {
+      "t": "Companies will adopt permissions and separation",
+      "hit": "aq1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Separate identities: 60% could revoke fast, against 33%",
+      "q": "agtq4"
+     }
+    ],
+    "ch": "Incidents continuing at firms with separate identities."
+   }
   },
   {
    "id": "aq1a1a",
@@ -122,7 +187,32 @@
     "This reply answers the point that agent risks can be reduced with permissions and separate identities. It says those fixes help only where companies adopt them, and adoption is uneven.",
     "In the same October 2026 VentureBeat survey, 39% of enterprises said some or most of their agents share credentials. A separate survey of 750 executives and technical leaders, sponsored by the vendor Gravitee, was published in April 2026 without a described method. It found stated confidence in seeing what agents do rising from 82.6% to 91.8% between December 2025 and April 2026. Monitoring coverage rose from about 47% to about 52%. In that survey, 85% of organizations had no formal structure for answering for agent behavior. The October respondents chose to take part, and the other survey's figures are self-reported.",
     "This shows a gap between how confident companies say they are in seeing what their agents do and how much they actually monitor. It doesn't show how often that gap leads to harm. On this view, when good practice is optional, customers of careless companies carry the risk."
-   ]
+   ],
+   "q": "agtq3",
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Customers shouldn't depend on each firm's care.",
+    "a": [
+     {
+      "t": "Optional practices leave customers exposed"
+     }
+    ],
+    "f": [
+     {
+      "t": "39% say some or most agents share credentials",
+      "q": "agtq3"
+     }
+    ],
+    "ch": "Most firms adopting controls without rules.",
+    "p": [
+     {
+      "t": "Careless firms will keep exposing customers"
+     }
+    ]
+   }
   },
   {
    "id": "aq1b",
@@ -143,7 +233,31 @@
    "cx": "Whether agents that act will become reliable enough to keep, or stay a tool that needs a person checking each step.",
    "tk": "Companies are both adopting and pulling back agents at high rates. That fits a technology being tested in public; it doesn't yet say which way it settles.",
    "kind": "prediction",
-   "n": []
+   "n": [],
+   "q": "agtq3",
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Judge agents by whether they stay deployed.",
+    "a": [
+     {
+      "t": "Rollbacks show agents fail in practice"
+     }
+    ],
+    "f": [
+     {
+      "t": "Vendor survey: about three in four rolled back an agent",
+      "q": "agtq3"
+     }
+    ],
+    "ch": "Independent data showing few rollbacks.",
+    "p": [
+     {
+      "t": "Governance failures will keep forcing rollbacks"
+     }
+    ]
+   }
   },
   {
    "id": "aq2",
@@ -170,7 +284,33 @@
     "This reply answers the question of whether AI agents should be allowed to act on their own. It says the problem is accountability: an agent involves a developer, a company deploying it and a user, and when it does harm it isn't clear which of them answers for it.",
     "It gives two pieces of evidence. In 2024 Air Canada argued before a British Columbia tribunal that its chatbot was a separate legal entity responsible for its own actions. The tribunal called this a remarkable submission and rejected it. And in a survey of 750 executives and technical leaders in April 2026, sponsored by a vendor of agent-management software, only 7.2% of organizations said they could name an individual responsible when an agent acts. That figure is self-reported, and the survey's method isn't described.",
     "This suggests that at least one company, Air Canada, tried to deflect responsibility, and that few organizations in the self-reported survey could name one person responsible. It doesn't show the law leaves a gap: the Air Canada argument failed, and the next reply argues that existing law already puts responsibility on whoever deploys the agent. The tribunal case was about a chatbot giving wrong information, not an agent taking actions."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Someone must answer when an agent acts.",
+    "a": [
+     {
+      "t": "Law won't assign responsibility clearly",
+      "hit": "aq2a"
+     },
+     {
+      "t": "No rules name who pays",
+      "hit": "aq2b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Air Canada argued its chatbot was a separate legal entity"
+     },
+     {
+      "t": "Vendor survey: 7.2% could name who's responsible",
+      "q": "agtq3"
+     }
+    ],
+    "ch": "Courts consistently naming a responsible party."
+   }
   },
   {
    "id": "aq2a",
@@ -190,7 +330,26 @@
     "This reply answers the worry that no one is clearly responsible when an AI agent acts, since a developer, a deploying company and a user are all involved. It says existing law already puts responsibility on the company that deploys it.",
     "Its main case is Air Canada. In 2024 a British Columbia small-claims tribunal held that the airline's chatbot was part of its website, that the company was responsible for what the chatbot said, and that it hadn't taken reasonable care. A Canadian law firm's 2026 commentary adds that those who design, deploy or control an agent may be liable for its wrongful acts. Defenders argue that new tools usually get handled by stretching old duties to cover them.",
     "This shows that courts and tribunals are willing to hold deployers responsible. It doesn't settle the question for agents that act on their own: tribunal rulings don't bind courts, and the commentary is mostly about what AI says, such as defamation, rather than what it does."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Old duties can stretch to new tools.",
+    "a": [
+     {
+      "t": "Rulings on chatbot words extend to agent actions",
+      "hit": "aq2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Tribunal: Air Canada responsible for its chatbot's statements",
+      "q": "agtq5"
+     }
+    ],
+    "ch": "Courts treating agent actions differently from chatbot words."
+   }
   },
   {
    "id": "aq2a1",
@@ -211,7 +370,22 @@
     "A US appeals ruling on a commercial shopping agent, in August 2026, shows how unsettled this is. Amazon had sued Perplexity over its shopping agent, which used customers' Amazon accounts, and won a preliminary injunction. The Ninth Circuit lifted it, finding Amazon unlikely to show the agent had 'accessed' its systems under anti-hacking law, and calling the agent 'a tool, not a person for statutory purposes'. It also said it wasn't creating new rules for AI agents and declined to decide whether Perplexity could avoid tort liability for what the agent did.",
     "An October 2026 article on the case in the ABA's Business Law Today concludes that the law here remains unsettled, and suggests companies cap what agents may do, put people in the loop for sensitive steps and record what agents do.",
     "The reply shows the Air Canada ruling doesn't answer these questions. It doesn't show courts will leave victims without a remedy."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Costs should fall on those who can prevent harm.",
+    "a": [
+     {
+      "t": "Contracts may push risk onto users",
+      "hit": "aq2a1a"
+     }
+    ],
+    "f": [],
+    "ch": "Rulings that settle cost-splitting for agent actions."
+   }
   },
   {
    "id": "aq2a1a",
@@ -231,7 +405,31 @@
     "This reply answers the point that a ruling about a chatbot's false statement doesn't settle who pays when an agent deletes data, moves money or sends messages.",
     "It borrows a familiar model, taking as its premise that employers already answer for what their employees do at work. An agent can be treated the same way, it says, with the company that deploys it liable first and free to recover the cost from the vendor under their contract. It names the weak spot itself. In late 2025 the insurers AIG, Great American and WR Berkley asked US regulators to approve exclusions for AI-related claims, according to TechCrunch, citing the Financial Times. AIG said at the time it had no plans to use them.",
     "This shows a workable way to assign the cost of an agent's mistakes using rules that already exist. It doesn't show that courts will apply employer liability to software, or that insurance will be available to back it."
-   ]
+   ],
+   "q": "agtq6",
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Treat agents like employees.",
+    "a": [
+     {
+      "t": "Contracts and insurance will fill the gap"
+     }
+    ],
+    "f": [
+     {
+      "t": "Three insurers sought AI-claim exclusions in late 2025",
+      "q": "agtq6"
+     }
+    ],
+    "ch": "Insurers widely excluding agent harms.",
+    "p": [
+     {
+      "t": "Deployers will be liable first and recover from vendors"
+     }
+    ]
+   }
   },
   {
    "id": "aq2b",
@@ -252,7 +450,27 @@
    "cx": "Whether product liability, now extended to software in the EU, will reach the financial harms agents can cause.",
    "tk": "The directive is a real answer to \"who pays\" for some harms in one large market. The harms it leaves out, especially financial ones such as moving money, are the ones this debate raises.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "agtq7",
+   "an": {
+    "v": [
+     "accountability",
+     "care for the vulnerable"
+    ],
+    "vx": "People harmed shouldn't have to prove fault.",
+    "a": [
+     {
+      "t": "EU rules will cover agent harms in practice"
+     }
+    ],
+    "f": [
+     {
+      "t": "EU rules cover software placed on the market after December 9, 2026",
+      "q": "agtq7"
+     }
+    ],
+    "ch": "Courts excluding AI agents from the rules."
+   }
   },
   {
    "id": "aq3",
@@ -274,7 +492,30 @@
     "Neither OpenAI nor the UK's National Cyber Security Centre expects a complete fix. In December 2025 OpenAI said prompt injection will probably never be fully closed off, comparing it to scams and social engineering on the web. The NCSC cautioned that complete mitigation may be out of reach and urged professionals to shrink the risk and its effects.",
     "A Cloud Security Alliance note from April 2026, whose PDF calls it unofficial, AI-assisted research, argues that injection has moved from proof of concept to live attacks. It reports that Google saw a 32% relative rise in malicious injected content on the pages it crawls between November 2025 and February 2026, and that Palo Alto Networks' Unit 42 documented twelve detected cases against AI agents. It also lists bug bounties from Anthropic ($100), GitHub ($500) and Google (amount undisclosed) for injection flaws in their coding agents, two of which could expose API keys; none received a public advisory. The note says hidden instructions get past most input filters, doesn't claim any defense is proven, and recommends layered controls, such as restricting an agent's tools and requiring human approval for high-impact actions.",
     "The move claims that agents carry a risk that can be reduced but not removed. It doesn't show how often real users are harmed."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Don't give power to systems others can steer.",
+    "a": [
+     {
+      "t": "Unfixable flaws make agents unacceptable",
+      "hit": "aq3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI: prompt injection unlikely ever fully solved",
+      "q": "agtq8"
+     },
+     {
+      "t": "UK NCSC: such attacks may never be fully mitigated",
+      "q": "agtq8"
+     }
+    ],
+    "ch": "A defense against injection that holds up."
+   }
   },
   {
    "id": "aq3a",
@@ -297,7 +538,25 @@
     "OpenAI's December 2025 description of its approach fits this: a built-in attacker that keeps trying to break its own agent, quick fixes once flaws appear, a logged-out mode, and guidance to keep agents to narrow tasks.",
     "2026 disclosures suggest layered defenses cut attack success sharply, though each lab measures differently. VentureBeat's June comparison found Anthropic's browser agent, running Claude Opus 4.8, was fooled on 31.5% of attempts by an adaptive attacker with safeguards off and 0.5% with its full safeguards on; developers using the bare model don't get those safeguards. Meta's guardrail tools cut attack success on a public benchmark from 17.6% to 1.75%. OpenAI reported a robustness score of 0.963 out of 1 for one kind of tool connection, which isn't an attack rate, and Google described stronger resistance without publishing a figure.",
     "The reply shows the risk can be cut sharply. It doesn't show it can be cut enough for agents trusted with money or sensitive data, and the labs measure it in ways that can't be compared."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Manage risk; don't demand zero.",
+    "a": [
+     {
+      "t": "Safe settings keep agents useful",
+      "hit": "aq3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI uses an automated attacker and rapid patching"
+     }
+    ],
+    "ch": "Injection losses outweighing agents' benefits."
+   }
   },
   {
    "id": "aq3a1",
@@ -322,7 +581,25 @@
     "Hidden text can sway an agent more easily when its permissions are broad, OpenAI's own December 2025 guidance notes, and Unite.AI, summing up that guidance, argued that the cautious route makes the product less attractive.",
     "Anthropic's own test results point the same way. As reported by WorkOS, a company that sells access-control tools, Anthropic's Claude Opus 4.6 system card shows the model resisting every attack in 200 tries in a tightly limited coding setting, but in a setting where it operated a computer screen, attacks succeeded 17.8% of the time on the first try and 78.6% by the 200th without safeguards, and 57.1% with them. For the later Opus 4.8, VentureBeat reported browser attacks succeeding on 31.5% of attempts without safeguards and 0.5% with them, and said the 0.5% applies to Anthropic's own apps, not to developers using the API.",
     "The reply shows that more freedom means more exposure. It doesn't show narrow agents are useless: OpenAI says narrow tasks make attacks harder without making them impossible."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Risk grows with what an agent can do.",
+    "a": [
+     {
+      "t": "Limited access removes much of the value"
+     }
+    ],
+    "f": [
+     {
+      "t": "OpenAI advises limiting access and avoiding vague instructions",
+      "q": "agtq8"
+     }
+    ],
+    "ch": "Narrow agents proving as useful as broad ones."
+   }
   },
   {
    "id": "aq4",
@@ -345,7 +622,26 @@
     "In May 2026, Google's Threat Intelligence Group said that for the first time it had found an attacker using a zero-day exploit (an attack on a flaw nobody had yet fixed) that it believed was built with AI. In November 2026, coverage of a later report by the same group and Mandiant, Google's incident-response arm, described an exposed server running a framework of several AI agents working together that found and exploited flaws without a human in the loop. Financially motivated groups and suspected China-linked spies were among the users of such tools. The FBI issued an alert about one framework, ARTEX, which it said had been in use since at least August 2026.",
     "Google is a party here: these are its own findings. The reports themselves add caveats. The May report says attackers had not yet found breakthrough ways past the core safety rules of leading models, and the November coverage says many AI-written exploits are claimed to work but don't.",
     "This shows that autonomous attack tools are in real use. It doesn't show how much damage they have done, or that they beat what skilled human attackers already do."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Account for attackers, not just users.",
+    "a": [
+     {
+      "t": "Attackers' agents will cause more harm",
+      "hit": "aq4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google: one case with no human in the loop",
+      "q": "agtq9"
+     }
+    ],
+    "ch": "AI-assisted attacks staying rare."
+   }
   },
   {
    "id": "aq4a",
@@ -369,7 +665,233 @@
     "VulnCheck, a firm that tracks which software flaws get exploited, looked at the first half of 2026. Of 1,061 flaws credited to AI-assisted discovery, 14, or 1.3%, were confirmed exploited, about the rate for flaws in general. Its analyst called AI-assisted discovery overhyped relative to the evidence. The same review faulted the hype on the defensive side too: Anthropic had claimed 23,019 findings in a public ledger, but VulnCheck counted only 1,611 entries, 126 of which became formal flaw reports, with one confirmed exploited.",
     "On defense, an AI system from the startup AISLE found, by its own account, all twelve flaws announced in OpenSSL, widely used encryption software, in January 2026, and five of its proposed fixes were accepted. Google says its Big Sleep agent found a flaw that attackers were about to use, a company claim about its own tool.",
     "This shows that, as of mid-2026, AI-found flaws were not being turned into attacks at a higher rate, and that defenders are getting real use from the tools. It doesn't show the balance will hold: the data covers months, and VulnCheck found the median time from disclosure to exploitation fell from 120 days in 2025 to 80 in the first half of 2026."
-   ]
+   ],
+   "q": "agtq10",
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "Measure the harm before reacting.",
+    "a": [
+     {
+      "t": "Early exploitation rates predict later ones"
+     }
+    ],
+    "f": [
+     {
+      "t": "VulnCheck: about 1.3% of AI-found flaws exploited",
+      "q": "agtq10"
+     },
+     {
+      "t": "AISLE says five of its OpenSSL fixes were accepted"
+     }
+    ],
+    "ch": "AI-found flaws exploited at higher rates."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "agtq1",
+   "kind": "facts",
+   "q": "Are AI agents getting able to do longer tasks quickly?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In METR's March 2025 analysis, the length of software tasks agents could complete at 50% reliability, measured by how long humans take, had doubled about every seven months since 2019. METR's page now points to a newer task suite. 50% reliability means failing half the time.",
+   "quality": "one independent research group's benchmark, on software tasks",
+   "change": "Task length flattening on newer measures.",
+   "src": [
+    "metr_horizon"
+   ],
+   "indep": [
+    "metr_horizon"
+   ],
+   "moves": {
+    "aq1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq3",
+   "kind": "facts",
+   "q": "Do many companies run agents without basic controls?",
+   "level": "unknown",
+   "says": "Unknown; only small or vendor surveys",
+   "basis": "In a self-selected October 2026 VentureBeat survey, 39% of enterprises said some or most agents share credentials. A vendor-sponsored survey of 750 leaders found 85% had no formal accountability structure, and another vendor survey found about three in four large firms had rolled back a live customer-facing agent. All are self-reported, and the vendor surveys don't describe their methods.",
+   "change": "An independent, representative survey of agent controls.",
+   "src": [
+    "vb_oct2026",
+    "gravitee_tc",
+    "cxdive_sinch26"
+   ],
+   "moves": {
+    "aq1a1a": "fits",
+    "aq1b": "fits",
+    "aq2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq4",
+   "kind": "facts",
+   "q": "Do separate identities and permissions make agents safer?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "In the VentureBeat survey, 60% of 53 enterprises giving each agent its own identity said a named owner could revoke access within minutes, against 33% of 36 where agents share credentials. The report calls this an association and did not test cause; the groups were small.",
+   "change": "Studies comparing incidents under each setup.",
+   "src": [
+    "vb_oct2026",
+    "replit_heise"
+   ],
+   "moves": {
+    "aq1a1": "partly",
+    "aq1a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq5",
+   "kind": "facts",
+   "q": "Do rulings so far hold deployers responsible for what their AI says?",
+   "level": "leans",
+   "says": "Leans yes, from one tribunal",
+   "basis": "A British Columbia small-claims tribunal held in 2024 that Air Canada's chatbot was part of its website and that the company was responsible for what it said. Tribunal rulings don't bind courts, and the case was about words, not actions.",
+   "quality": "one tribunal ruling and legal commentary",
+   "change": "Courts ruling that deployers aren't responsible.",
+   "src": [
+    "aircanada_aba",
+    "aircanada_ctv",
+    "bennett_agents"
+   ],
+   "indep": [
+    "aircanada_aba"
+   ],
+   "moves": {
+    "aq2a": "fits",
+    "aq2": "partly",
+    "aq2a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq6",
+   "kind": "prediction",
+   "q": "Will the cost of agents' harmful actions land on deployers, backed by contracts and insurance?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Employers already answer for employees, and deployers may recover from vendors under contract. But AIG, Great American and WR Berkley asked US regulators in late 2025 to approve exclusions for AI-related claims.",
+   "change": "Court rulings on agent actions, or insurers covering them.",
+   "src": [
+    "insurers_tc",
+    "aba_agentic_liability"
+   ],
+   "moves": {
+    "aq2a1": "fits",
+    "aq2a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq7",
+   "kind": "facts",
+   "q": "Will EU law make software makers pay for defects without proof of fault?",
+   "level": "leans",
+   "says": "Leans yes, from December 2026",
+   "basis": "The EU's new product liability rules treat stand-alone software as a product. For products placed on the market after December 9, 2026, the maker answers for harm from a defect without proof of fault, and courts can presume a defect when the technology is too complex to prove one.",
+   "quality": "a law firm's reading of the adopted rules",
+   "change": "Courts reading the rules narrowly for AI.",
+   "src": [
+    "gibson_pld26"
+   ],
+   "indep": [
+    "gibson_pld26"
+   ],
+   "moves": {
+    "aq2b": "fits",
+    "aq2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq8",
+   "kind": "facts",
+   "q": "Can prompt injection be fully prevented?",
+   "level": "settled",
+   "says": "Settled no",
+   "basis": "OpenAI wrote in December 2025 that prompt injection is unlikely to ever be fully solved, and the UK's National Cyber Security Centre warned such attacks may never be fully mitigated, advising people to reduce risk and impact instead.",
+   "quality": "a developer's statement and a national security agency's warning",
+   "change": "A defense that holds up under sustained testing.",
+   "src": [
+    "tc_openai_inj",
+    "openai_atlas",
+    "csa_ipi26"
+   ],
+   "indep": [
+    "tc_openai_inj",
+    "csa_ipi26"
+   ],
+   "moves": {
+    "aq3": "fits",
+    "aq3a": "partly",
+    "aq3a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq9",
+   "kind": "facts",
+   "q": "Are attackers already using AI agents to find and exploit flaws?",
+   "level": "unknown",
+   "says": "Unknown; so far reported by Google alone",
+   "basis": "In 2026 Google's threat researchers reported criminals and state-linked groups using AI agent frameworks to find and exploit software flaws, in one case with no human in the loop.",
+   "change": "Other threat teams finding no such use.",
+   "src": [
+    "gtig_may26",
+    "gtig_nov26",
+    "helpnet_gtig_nov26"
+   ],
+   "moves": {
+    "aq4": "fits",
+    "aq4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq10",
+   "kind": "facts",
+   "q": "Are flaws found with AI exploited more often than others?",
+   "level": "leans",
+   "says": "Leans no, so far",
+   "basis": "A 2026 VulnCheck count found about 1.3% of flaws credited to AI-assisted discovery had been exploited, roughly the rate for all flaws.",
+   "quality": "one security firm's count over a short period",
+   "change": "Exploitation rates for AI-found flaws rising.",
+   "src": [
+    "tnw_vulncheck26"
+   ],
+   "indep": [
+    "tnw_vulncheck26"
+   ],
+   "moves": {
+    "aq4a": "fits",
+    "aq4": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq11",
+   "kind": "values",
+   "q": "How much should agents be allowed to do on their own, given the risks?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side values getting tasks done without a person at every step; the other weighs that the more an agent can do, the more one mistake or hidden instruction can cost.",
+   "moves": {
+    "aq1": "fits",
+    "aq1a": "fits",
+    "aq3a": "fits",
+    "aq3a1": "fits"
+   }
   }
  ]
 }
