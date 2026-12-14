@@ -3334,5 +3334,13 @@
  "mdpi_chatbot_search25": {
   "title": "Consumer Responses to Generative AI Chatbots Versus Search Engines for Product Evaluation, JTAER (May 2025)",
   "url": "https://www.mdpi.com/0718-1876/20/2/93"
+ },
+ "epoch_chatgpt_energy": {
+  "title": "Epoch AI: How much energy does ChatGPT use? (Feb 2025)",
+  "url": "https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use"
+ },
+ "joule_inference26": {
+  "title": "Joule: Energy use of AI inference, efficiency pathways, and test-time scaling (Microsoft Research, Aug 2026)",
+  "url": "https://www.cell.com/joule/fulltext/S2542-4351(26)00114-5"
  }
 }

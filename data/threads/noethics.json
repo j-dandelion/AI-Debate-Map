@@ -511,19 +511,24 @@
    "id": "neq3",
    "kind": "facts",
    "q": "Does a typical AI text prompt use little energy?",
-   "level": "unknown",
-   "says": "Unknown beyond Google's own figure",
-   "basis": "Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. That is Google's measure of its own product. The IEA's work on energy demand from AI, cited on the map, is about data centers' total demand, which a critic's reply treats as a planning problem for whole regions.",
-   "quality": "a company's report on its own product",
-   "change": "Independent measurements of per-prompt energy across several AI services.",
+   "level": "leans",
+   "says": "Leans yes for a short text prompt, about a third of a watt-hour; long or reasoning prompts use far more",
+   "basis": "Google reported in 2025 that a median text prompt to its Gemini assistant uses about 0.24 watt-hours, roughly what a TV uses in under nine seconds. Epoch AI, an independent research group, estimated in 2025 that a typical GPT-4o text query uses roughly 0.3 watt-hours, a negligible to small share of everyday electricity use, but 2.5 to 40 watt-hours for very long inputs; other assumptions move it between 0.1 and 4. A 2026 peer-reviewed study by Microsoft researchers in Joule estimated a median of 0.31 watt-hours for models over 200 billion parameters in highly optimized production serving, and found the published estimates (0.24 to 0.42) consistent with it. Reasoning, image and video tasks use far more (see the energy debate). Per-prompt figures don't show total demand: the IEA's work on AI's energy use is about data centers' total demand, which a critic's reply treats as a planning problem for whole regions.",
+   "quality": "one independent estimate and a peer-reviewed comparison that agree with company figures; all are estimates or a company's own measurement",
+   "change": "Measurements across services showing typical prompts using several watt-hours, or typical use shifting to long and reasoning prompts.",
    "src": [
     "google",
-    "iea_dem"
+    "iea_dem",
+    "epoch_chatgpt_energy",
+    "joule_inference26"
    ],
    "moves": {
     "ne2a": "partly",
     "ne2a1": "partly"
-   }
+   },
+   "indep": [
+    "epoch_chatgpt_energy"
+   ]
   },
   {
    "checked": "2026-12",
