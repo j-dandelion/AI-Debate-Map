@@ -62,7 +62,35 @@
     "This reply answers the opening question, 'Will AI take my job, and should I still learn skills like coding?' The parent calls it a practical question many people are asking, especially students and people early in their careers.",
     "The reply says ways into many careers are shrinking. It says employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would otherwise be, that recent computer science graduates had about 7% unemployment, among the highest of any major, and that computer science enrollment fell in 2025.",
     "One reply below says skilled people who use AI are still in demand; another says part of the drop has other causes. The first says computer science graduates still earn some of the highest starting salaries and rarely end up in jobs that don't need their degree, that freelancers with AI skills earn more, and that the skill isn't worthless, the bar has moved."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "care for the vulnerable"
+    ],
+    "vx": "Young people need a way in.",
+    "a": [
+     {
+      "t": "Skills no longer protect beginners",
+      "hit": "cr1a"
+     },
+     {
+      "t": "AI is the main cause of the drop",
+      "hit": "cr1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Early-career jobs in exposed roles about 19% below less-exposed peers' pace",
+      "q": "crq1"
+     },
+     {
+      "t": "Recent computer science graduates: about 7% unemployment",
+      "q": "crq3"
+     }
+    ],
+    "ch": "Early-career hiring in exposed jobs recovering."
+   }
   },
   {
    "id": "cr1a",
@@ -82,7 +110,27 @@
     "This reply answers the claim that the ways into many careers are shrinking, with young workers in the jobs most exposed to AI and recent computer science graduates facing some of the highest unemployment of any major. It doesn't deny those numbers. It says skilled people who use AI are still in demand, and that the bar has moved rather than the skill becoming worthless.",
     "Its first point comes from the same Federal Reserve Bank of New York data that shows high unemployment for recent computer science graduates: they still earn some of the highest starting salaries of any major, and rarely end up in jobs that don't need their degree. Its second point comes from Upwork, the freelancing platform, whose research reports that freelancers with AI skills earn more. That figure is Upwork's own research about the market it runs and earns fees from.",
     "This shows that the skills still pay for the people who get hired. It doesn't show that the entry points are as open as before, which is what the parent is about."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "progress"
+    ],
+    "vx": "Skills still pay; the bar moves.",
+    "a": [
+     {
+      "t": "Beginners can still build skills on the job",
+      "hit": "cr1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Computer science graduates earn some of the highest starting salaries",
+      "q": "crq3"
+     }
+    ],
+    "ch": "Pay for skilled graduates falling."
+   }
   },
   {
    "id": "cr1b",
@@ -105,7 +153,26 @@
    "cx": "How much of the entry-level slump is AI, and whether it grows or fades as rates and hiring settle.",
    "tk": "The other causes are real and the authors themselves stress them. The same studies still find a gap that rates do not explain, so the reply narrows the claim more than it overturns it.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "crq2",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Name the right cause before reacting.",
+    "a": [
+     {
+      "t": "Other causes explain much of the drop"
+     }
+    ],
+    "f": [
+     {
+      "t": "Census: up to a quarter tied to interest-rate shocks",
+      "q": "crq2"
+     }
+    ],
+    "ch": "Studies pinning most of the drop on AI."
+   }
   },
   {
    "id": "cr2",
@@ -130,7 +197,27 @@
      "to": "j3a",
      "note": "“Then it depends which jobs”, in the “\"AI will take people's jobs\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "livelihood"
+    ],
+    "vx": "Jobs change before they vanish.",
+    "a": [
+     {
+      "t": "Partial automation keeps jobs intact",
+      "hit": "cr2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Where AI works alongside people, employment flat or rising",
+      "q": "crq1"
+     }
+    ],
+    "ch": "Jobs shrinking where AI takes only some tasks."
+   }
   },
   {
    "id": "cr2a",
@@ -148,7 +235,26 @@
     "This reply answers the point that most jobs are bundles of tasks, that AI usually takes over only some of them, and that employment is flat or rising where AI works alongside people.",
     "The reply says losing the easy tasks can still cost jobs. If AI does the routine half of five people's work, a company may decide it only needs three of them to cover the rest. Looking task by task can make it seem that every job survives, while the number of people doing that job falls.",
     "This shows that 'AI only does some tasks' doesn't rule out job cuts. It doesn't show cuts will follow. If cheaper work raises demand for what a company sells, it may keep or even add staff. Which happens depends on the company and its market, which is why a person's industry may matter more than their job title."
-   ]
+   ],
+   "q": "crq5",
+   "an": {
+    "v": [
+     "livelihood"
+    ],
+    "vx": "Count jobs, not tasks.",
+    "a": [
+     {
+      "t": "Firms will cut staff once tasks are automated"
+     }
+    ],
+    "f": [],
+    "ch": "Firms keeping staff and shifting their work.",
+    "p": [
+     {
+      "t": "Fewer people needed when routine tasks go"
+     }
+    ]
+   }
   },
   {
    "id": "cr1a1",
@@ -167,7 +273,27 @@
     "This reply answers the point that skilled people who use AI are still in demand, since computer science graduates still earn high starting salaries and freelancers with AI skills earn more.",
     "It accepts that experienced people are doing well and asks where the next experienced people will come from. Its evidence is Stanford's study of payroll data. It finds that employment of 22- to 25-year-olds in highly AI-exposed jobs is about 19% below where it would be had it kept pace with less-exposed peers, mainly because fewer young workers are being hired. If companies let AI do beginner work and stop hiring beginners, the reply argues, fewer people get the years of practice that make them experts.",
     "This shows that the entry point into exposed jobs is narrowing. It doesn't show that the pipeline of future experts will actually run short, since the study describes a pattern and doesn't establish that AI caused it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "progress"
+    ],
+    "vx": "Expertise needs years of practice.",
+    "a": [
+     {
+      "t": "Firms will stop hiring beginners",
+      "hit": "cr1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Early-career employment in exposed jobs is already down",
+      "q": "crq1"
+     }
+    ],
+    "ch": "Firms keeping junior hiring steady."
+   }
   },
   {
    "id": "cr1a1a",
@@ -187,7 +313,139 @@
     "This reply answers the worry that if companies stop hiring beginners, fewer people will ever become experts.",
     "It points to an industry leader making the same argument. In August 2025 Matt Garman, chief executive of Amazon Web Services, said replacing junior staff with AI was a bad idea. He argued that junior staff are the cheapest employees and the most engaged with AI tools, and asked who will have learned anything in ten years. On this view, companies have their own reasons to keep training beginners.",
     "This shows that one executive, at a company that sells AI tools, sees cutting junior hiring as a mistake. It doesn't show what companies are actually doing; hiring data will settle that, and the Stanford data in the parent point toward less hiring so far."
-   ]
+   ],
+   "q": "crq4",
+   "flags": [
+    {
+     "f": "narrow",
+     "why": "The evidence is one executive's view, from a company that sells AI tools."
+    }
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Juniors are an investment.",
+    "a": [
+     {
+      "t": "Firms will follow leaders who say keep hiring juniors"
+     }
+    ],
+    "f": [
+     {
+      "t": "AWS's CEO called replacing juniors 'the dumbest thing'",
+      "q": "crq4"
+     }
+    ],
+    "ch": "Junior hiring falling at firms that say this.",
+    "p": [
+     {
+      "t": "Juniors who use AI tools will stay worth hiring"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "crq1",
+   "kind": "facts",
+   "q": "Is early-career employment down in the jobs most exposed to AI?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Stanford researchers found employment for 22- to 25-year-olds in the most AI-exposed jobs about 19% below where it would otherwise be. In the same data, where AI works alongside people rather than automating tasks, employment is flat or rising.",
+   "quality": "one large payroll study",
+   "change": "Later data showing the gap closing.",
+   "src": [
+    "canaries",
+    "canaries_rates26"
+   ],
+   "indep": [
+    "canaries"
+   ],
+   "moves": {
+    "cr1": "fits",
+    "cr1a1": "fits",
+    "cr2": "partly",
+    "cr1b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq2",
+   "kind": "facts",
+   "q": "Is AI the main cause of the early-career decline?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The researchers who found the decline say AI isn't its only cause; with the broadest controls, the drop in AI-exposed jobs is significant only from 2024. A Census study ties up to a quarter of the wider early-career decline to interest-rate shocks. The Census paper also finds an immediate drop in young hires in the most exposed industries after ChatGPT's release, and the Stanford note finds those jobs less sensitive to rates than average.",
+   "change": "Studies separating AI from rates and the wider hiring slowdown.",
+   "src": [
+    "canaries_rates26",
+    "census_early26",
+    "npr_grads26"
+   ],
+   "moves": {
+    "cr1b": "fits",
+    "cr1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq3",
+   "kind": "facts",
+   "q": "Do recent computer science graduates still do well in the job market?",
+   "level": "contested",
+   "says": "Mixed",
+   "basis": "New York Fed data show recent computer science graduates with about 7% unemployment, among the highest of any major, yet some of the highest starting salaries and rarely in jobs that don't need their degree. Computer science enrollment fell in 2025.",
+   "quality": "one central-bank dataset showing both",
+   "change": "Newer graduate data moving clearly one way.",
+   "src": [
+    "nyfed_cs",
+    "cs_enroll"
+   ],
+   "indep": [
+    "nyfed_cs"
+   ],
+   "moves": {
+    "cr1": "partly",
+    "cr1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq4",
+   "kind": "prediction",
+   "q": "Will firms cut junior hiring enough to thin the path to expertise?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Early-career employment in AI-exposed jobs is already down. Amazon Web Services' CEO, whose company sells AI tools, called replacing juniors with AI 'the dumbest thing I've ever heard'; what firms do over years isn't yet measured.",
+   "change": "Hiring data on junior roles over several years.",
+   "src": [
+    "canaries",
+    "garman_juniors"
+   ],
+   "moves": {
+    "cr1a1": "fits",
+    "cr1a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "crq5",
+   "kind": "prediction",
+   "q": "Will AI taking some tasks in a job lead to fewer jobs?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "If AI does the routine part of several people's work, a company may need fewer of them; the map's sources don't measure how often firms cut staff after partial automation; the nearest, the Stanford study, reports only that employment is flat or rising where AI works alongside people.",
+   "change": "Firm-level studies of headcount after partial automation.",
+   "src": [
+    "canaries"
+   ],
+   "moves": {
+    "cr2a": "fits",
+    "cr2": "partly"
+   }
   }
  ]
 }
