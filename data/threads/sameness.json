@@ -24,7 +24,33 @@
     "This opening is a prediction about what happens when many people lean on the same tools. If millions of people draft, design and compose with the same few models, their work may start to converge on the same styles and ideas, and the variety that makes culture interesting may thin out.",
     "The worry is about the sum rather than any one piece of work. Each output can be fine and the overall effect still narrower, in the way a few dominant chains can make every town look alike. Supporters say tools that favor common patterns could pull work toward the typical.",
     "The one reply argues that AI can lift individual creativity, so sameness is not a given. It cites an experiment in which writers given AI ideas produced stories rated more creative and better written, especially less experienced writers. That evidence covers individual stories. It doesn't speak to how varied culture is overall."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity"
+    ],
+    "vx": "A culture's variety matters, not only each piece's quality.",
+    "a": [
+     {
+      "t": "Many people will lean on the same few models"
+     },
+     {
+      "t": "Tools that favor common patterns pull work toward the typical"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI-assisted stories were more alike in one experiment",
+      "q": "smq2"
+     }
+    ],
+    "ch": "Long-run measures showing variety holding up as AI use grows.",
+    "p": [
+     {
+      "t": "Work made with the same models will converge in style"
+     }
+    ]
+   }
   },
   {
    "id": "sm1",
@@ -45,7 +71,31 @@
     "This reply answers the claim that AI will make culture bland and the same. The parent says that if millions of people draft, design and compose with the same few models, their work starts to converge on the same styles and ideas.",
     "The reply says AI can lift individual creativity. It says that, so sameness isn't a given, citing an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
     "Three replies below respond to it. One says the same study found the AI-assisted stories were more similar to each other: each writer gained, and the group lost variety. One says the gains don't reach speakers of smaller languages. One says that even if writers gain, AI output competes with human work."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "access"
+    ],
+    "vx": "Help for beginners widens who can create.",
+    "a": [
+     {
+      "t": "Individual gains mean culture as a whole won't narrow",
+      "hit": "sm1a"
+     },
+     {
+      "t": "The gains reach everyone who uses the tools",
+      "hit": "sm2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Writers given AI ideas wrote stories rated more creative",
+      "q": "smq1"
+     }
+    ],
+    "ch": "Evidence that the gains vanish outside the experiment."
+   }
   },
   {
    "id": "sm1a",
@@ -66,7 +116,25 @@
     "This reply answers the claim that AI can lift individual creativity, so sameness isn't a given. It uses the very study the claim cites, an experiment by Anil Doshi and Oliver Hauser published in Science Advances.",
     "In that experiment, writers given story ideas from AI produced stories rated more creative and better written, and the gains were especially large for less experienced writers. But the same study also compared the stories with one another, and found the AI-assisted stories were more similar to each other. Each writer gained, and the group as a whole lost variety. The study's own title puts both findings side by side: generative AI enhances individual creativity but reduces collective diversity.",
     "This shows that a gain for each person and a loss for the group can come from the same tool at the same time. It doesn't show how large the loss of variety is outside one experiment, or whether writers who use AI differently would avoid it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity"
+    ],
+    "vx": "Collective variety counts alongside individual quality.",
+    "a": [
+     {
+      "t": "The loss of variety in one study extends to wider culture"
+     }
+    ],
+    "f": [
+     {
+      "t": "The same study found AI-assisted stories more alike",
+      "q": "smq2"
+     }
+    ],
+    "ch": "Studies of wider bodies of work finding no loss of variety."
+   }
   },
   {
    "id": "sm2",
@@ -91,7 +159,32 @@
      "to": "gs3",
      "note": "“Access doesn't answer consent”, in the “\"AI is built on the Global South, for the Global North\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "access"
+    ],
+    "vx": "AI's gains should reach speakers of every language.",
+    "a": [
+     {
+      "t": "Weaker tools leave speakers of smaller languages behind",
+      "hit": "sm2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Models perform much worse in many African languages",
+      "q": "smq4"
+     }
+    ],
+    "ch": "Models matching their English performance in smaller languages.",
+    "p": [
+     {
+      "t": "Online content will tilt further toward English"
+     }
+    ]
+   }
   },
   {
    "id": "sm2a",
@@ -111,7 +204,35 @@
     "This reply answers the point that AI's gains don't reach speakers of smaller languages, since models perform much worse in many African and other less-documented languages.",
     "It says performance in these languages is improving. Researchers are building test sets and data for dozens of African languages, and AfroBench found newer models doing better on them. They are still well behind their performance in English. On this view, the problem is now being measured language by language, which is the first step to fixing it.",
     "This shows that performance in African languages is improving and that the tools to track it exist. It doesn't show that the gap will close; without deliberate investment in smaller languages, it may persist even as every language improves."
-   ]
+   ],
+   "q": "smq5",
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Measuring a gap is the first step to closing it.",
+    "a": [
+     {
+      "t": "Better measurement will lead to closing the gap"
+     },
+     {
+      "t": "Investment in smaller languages will keep coming"
+     }
+    ],
+    "f": [
+     {
+      "t": "Newer models do better on AfroBench but trail English",
+      "q": "smq4"
+     }
+    ],
+    "ch": "Repeated benchmarks showing the gap with English not shrinking.",
+    "p": [
+     {
+      "t": "Performance in African languages will keep improving"
+     }
+    ]
+   }
   },
   {
    "id": "sm3",
@@ -130,7 +251,27 @@
     "This reply answers the claim that AI can lift individual creativity, so sameness isn't a given. The parent cites an experiment published in Science Advances in which writers given AI ideas produced stories rated more creative and better written, especially the less experienced writers.",
     "The reply says that even if writers gain, AI output competes with human work. Even if each writer is helped, it says the amount of AI-made work competes with human work for attention, and that more than half of the new tracks uploaded to the music service Deezer each day are now fully AI-generated, about 90,000 a day.",
     "The reply below says that, on Deezer, listeners mostly ignore it. It says those AI tracks get only 1% to 3% of plays on Deezer, and that up to 85% of their plays were found to be fake and removed from royalty payments."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "creativity"
+    ],
+    "vx": "Human work needs room to be found.",
+    "a": [
+     {
+      "t": "Uploads of AI-made work take attention from human work",
+      "hit": "sm3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Deezer says over half its daily uploads are fully AI-generated",
+      "q": "smq6"
+     }
+    ],
+    "ch": "Listening data showing AI uploads draw almost no attention."
+   }
   },
   {
    "id": "sm3a",
@@ -157,7 +298,179 @@
     "This reply answers the point that AI output competes with human work for attention, since more than half of the new tracks uploaded to Deezer each day are fully AI-generated, according to Deezer's July 2026 figures.",
     "It says listeners mostly ignore those tracks. According to Deezer's own April 2026 figures, AI tracks drew only 1% to 3% of plays, and up to 85% of their plays were found to be fake and removed from royalty payments. On this view, uploads measure supply, not attention, and the attention is still going to human-made music.",
     "This shows that, on one platform, audiences are not choosing AI music in large numbers. It doesn't show that the flood is harmless: fake plays still have to be caught, and the figures come from Deezer itself."
-   ]
+   ],
+   "q": "smq6",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge a flood by what people choose, not what's uploaded.",
+    "a": [
+     {
+      "t": "Deezer's figures reflect what listeners actually choose"
+     },
+     {
+      "t": "Fake plays will keep being caught"
+     }
+    ],
+    "f": [
+     {
+      "t": "Deezer says AI tracks draw 1% to 3% of plays",
+      "q": "smq6"
+     }
+    ],
+    "ch": "Independent data showing AI tracks' share of listening rising."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "smq1",
+   "kind": "facts",
+   "q": "Do AI ideas make individual writers' stories more creative?",
+   "level": "leans",
+   "says": "Leans yes, in one experiment",
+   "basis": "In an experiment by Anil Doshi and Oliver Hauser, published in Science Advances, writers given story ideas from AI produced stories rated more creative and better written, with the largest gains for writers who scored lower on a creativity test.",
+   "quality": "one controlled experiment on short stories",
+   "change": "Repeated experiments, or studies of real writing work, finding no gain.",
+   "src": [
+    "doshi"
+   ],
+   "indep": [
+    "doshi"
+   ],
+   "moves": {
+    "sm1": "fits",
+    "sm1a": "fits",
+    "sm3": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq2",
+   "kind": "facts",
+   "q": "Does AI help make a group's creative work more alike?",
+   "level": "leans",
+   "says": "Leans yes, in one experiment",
+   "basis": "The same Science Advances experiment compared the stories with one another and found the AI-assisted stories were more similar to each other. Its title states both findings: generative AI enhances individual creativity but reduces collective diversity. How large the effect is outside one experiment isn't known.",
+   "quality": "one controlled experiment on short stories",
+   "change": "Studies of larger bodies of work, or of writers using AI in other ways, finding no loss of variety.",
+   "src": [
+    "doshi"
+   ],
+   "indep": [
+    "doshi"
+   ],
+   "moves": {
+    "sm1a": "fits",
+    "sm0": "fits",
+    "sm1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq3",
+   "kind": "prediction",
+   "q": "Will AI make culture as a whole less varied?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "The one experiment on the map found AI-assisted stories more alike within that experiment. No study on the map measures variety across a whole culture or field over time.",
+   "quality": "one experiment, extended by forecast",
+   "change": "Long-run measures of variety in published writing, music or design as AI use grows.",
+   "src": [
+    "doshi"
+   ],
+   "moves": {
+    "sm0": "partly",
+    "sm1": "partly",
+    "sm1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq4",
+   "kind": "facts",
+   "q": "Do AI models perform much worse in many African languages?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "AfroBench, an academic benchmark that tests models on dozens of African languages, finds they perform much worse in many of them than in English. Newer models do better, but are still well behind their English performance.",
+   "quality": "an academic benchmark study",
+   "change": "Benchmarks showing models at or near their English performance in these languages.",
+   "src": [
+    "afrobench"
+   ],
+   "indep": [
+    "afrobench"
+   ],
+   "moves": {
+    "sm2": "fits",
+    "sm2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq5",
+   "kind": "prediction",
+   "q": "Will AI narrow the gap between big and small languages?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "AfroBench found newer models doing better in African languages, and researchers are building test sets and data for dozens of them. The models are still well behind English. Nothing on the map shows whether the gap is closing or only every language is improving.",
+   "quality": "one benchmark study at a point in time",
+   "change": "Repeated benchmarks over several model generations showing the gap with English shrinking or growing.",
+   "src": [
+    "afrobench"
+   ],
+   "moves": {
+    "sm2": "partly",
+    "sm2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq6",
+   "kind": "facts",
+   "q": "Do listeners play AI-made music much?",
+   "level": "unknown",
+   "says": "Unknown beyond Deezer's own figures, which show few plays",
+   "basis": "Deezer says fully AI-generated tracks made up more than half of its daily uploads in July 2026, about 90,000 a day. Its April 2026 figures put AI tracks at 1% to 3% of plays, with up to 85% of their plays found to be fake and removed from royalty payments. These are one platform's own figures, with no outside check on the map.",
+   "quality": "one platform's own data",
+   "change": "Independent data on AI tracks' share of listening, on Deezer or across platforms.",
+   "src": [
+    "deezer",
+    "deezer_apr"
+   ],
+   "moves": {
+    "sm3": "partly",
+    "sm3a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq7",
+   "kind": "values",
+   "q": "Does a loss of variety across a group outweigh gains for each person?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that better work for each writer, especially beginners, is what counts; the other that a culture where everyone's work converges loses something no single piece shows.",
+   "moves": {
+    "sm0": "fits",
+    "sm1": "fits",
+    "sm1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "smq8",
+   "kind": "values",
+   "q": "Does a flood of AI-made work matter if audiences don't choose it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that uploads measure supply, and attention still goes to human-made work; the other that the flood still costs platforms, artists who share the royalty pool and anyone searching for music.",
+   "moves": {
+    "sm3": "fits",
+    "sm3a": "fits"
+   }
   }
  ]
 }
