@@ -3322,5 +3322,17 @@
  "bham_lfr25": {
   "title": "University of Birmingham: Police facial recognition trials resemble a 'Wild West' (Dec 2025)",
   "url": "https://www.birmingham.ac.uk/news/2025/police-facial-recognition-trials-resemble-a-wild-west-with-inadequate-safeguards-and-oversight"
+ },
+ "zaman_garimella26": {
+  "title": "Zaman and Garimella (Rutgers): Inferential Privacy Leakage in Anonymized Conversational AI Logs, arXiv (May 2026)",
+  "url": "https://arxiv.org/html/2605.23820v1"
+ },
+ "tran_aies25": {
+  "title": "Tran et al.: Understanding Privacy Norms Around LLM-Based Chatbots, AIES 2025",
+  "url": "https://ojs.aaai.org/index.php/AIES/article/view/36735"
+ },
+ "mdpi_chatbot_search25": {
+  "title": "Consumer Responses to Generative AI Chatbots Versus Search Engines for Product Evaluation, JTAER (May 2025)",
+  "url": "https://www.mdpi.com/0718-1876/20/2/93"
  }
 }

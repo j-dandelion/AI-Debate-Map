@@ -386,18 +386,22 @@
    "id": "pq4",
    "kind": "facts",
    "q": "Do people tell chatbots more personal things than they tell search engines?",
-   "level": "unknown",
-   "says": "Unknown; no source on the map compares them",
-   "basis": "Meta says more than a billion people chat with Meta AI monthly, often at length, but no source on the map measures how personal chats are compared with searches.",
-   "change": "Studies comparing the sensitivity of chat and search data from the same users.",
+   "level": "contested",
+   "says": "Contested; chats hold a lot of personal information, but one study found search histories about as revealing of users' traits",
+   "basis": "A 2026 Rutgers study of over 1,000 donated ChatGPT histories from Brazil, India, Nigeria and Pakistan found that 34.5% of users' messages contained personal information. For 212 Indian users who also donated Google Search and YouTube histories, no single source best predicted every trait: chat logs gave away age, education and voting preference best, while searches gave away gender, religion and income best, and the authors say chat logs are not uniformly more invasive. In a 2025 survey of 300 US ChatGPT users, 82% rated their chatbot conversations as sensitive, more than email or social media posts, and nearly half had discussed health. A 2025 experiment on product searches found people said they were more willing to give personal details to a search engine than to a chatbot. Meta says more than a billion people chat with Meta AI monthly.",
+   "change": "More studies comparing the same users' chat and search data, especially in the US and Europe.",
    "src": [
-    "tc_meta_ads"
+    "tc_meta_ads",
+    "zaman_garimella26",
+    "tran_aies25",
+    "mdpi_chatbot_search25"
    ],
    "moves": {
     "p2": "partly",
-    "p2a": "fits"
+    "p2a": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "one study comparing the same users' chat and search histories (India only), one US survey, one experiment on stated willingness"
   },
   {
    "id": "pq5",
