@@ -34,7 +34,34 @@
     "This opening argues that AI is being put in front of people who never asked for it. It says assistants now sit in search engines, office software and customer service, often switched on by default, so that using them is less a choice than a setting someone else picked.",
     "Its evidence is how Americans say they feel. In a Pew Research Center survey of 5,023 US adults in June 2025, 61% said they want more control over how AI is used in their lives, up 6 points from 2024, and only 17% were comfortable with the control they have. Half said they were more concerned than excited about AI in daily life, up from 37% in 2021. Yet 73% said they would let AI help at least a little with day-to-day tasks.",
     "This shows a wide wish for more say over AI, alongside a willingness to let it help with everyday tasks. It doesn't show how many people use AI features only because they are on by default. The replies below take up use figures, support bots, and automated bans."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "People should choose whether AI is in their lives.",
+    "a": [
+     {
+      "t": "Use of default-on features doesn't show people want them",
+      "hit": "fo1"
+     },
+     {
+      "t": "Support bots are imposed on customers, not wanted by them",
+      "hit": "fo2"
+     }
+    ],
+    "f": [
+     {
+      "t": "In a 2025 Pew survey, 61% wanted more control over AI",
+      "q": "fdq1"
+     },
+     {
+      "t": "Only 17% were comfortable with the control they have",
+      "q": "fdq1"
+     }
+    ],
+    "ch": "Evidence that most people would choose these features if asked first."
+   }
   },
   {
    "id": "fo1",
@@ -53,7 +80,27 @@
     "This reply answers the claim that AI is being pushed on people who didn't ask for it. It says that whatever the rollout looked like, the scale of use points to demand: people keep using features that help them.",
     "Its evidence is Google's own figure, given by Google's CEO, Sundar Pichai, at its I/O conference in 2026: AI Overviews in Google search reach more than 2.5 billion people a month. Companies argue that use at this scale shows demand.",
     "This shows the features are seen by a very large number of people. It doesn't show they were wanted. The figure is self-reported, and a reach number can't tell apart people who chose the feature from people who got it switched on by default in a product they already used. The next reply makes that point, with a case from Australia."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "What people keep using shows what they value.",
+    "a": [
+     {
+      "t": "Reaching people means they chose the feature",
+      "hit": "fo1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google says AI Overviews reach over 2.5 billion people a month",
+      "q": "fdq2"
+     }
+    ],
+    "ch": "Use falling sharply where people can easily turn the feature off."
+   }
   },
   {
    "id": "fo1a",
@@ -78,7 +125,27 @@
     "This reply answers the claim that huge use shows demand, such as Google's own figure that AI Overviews in its search reach more than 2.5 billion people a month.",
     "It says counting users doesn't show that people wanted a feature that came switched on. Its example is a lawsuit. In 2025 Australia's competition regulator, the ACCC, sued Microsoft, alleging that it told about 2.7 million subscribers they had to accept its Copilot AI along with a price rise of up to 45%, or cancel. According to the regulator, a cheaper plan without Copilot was shown only once people started to cancel.",
     "This shows a case where staying with an AI feature may have reflected a hidden choice rather than a wish for it. The claims are the regulator's allegations, and it doesn't show how common such tactics are."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "fairness"
+    ],
+    "vx": "Consent needs a real way out.",
+    "a": [
+     {
+      "t": "Many people can't easily turn AI features off",
+      "hit": "fo1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Australia's regulator alleges Microsoft showed a cheaper plan only at cancellation",
+      "q": "fdq3"
+     }
+    ],
+    "ch": "Easy, visible off switches in the most-used products."
+   }
   },
   {
    "id": "fo1a1",
@@ -100,7 +167,29 @@
     "This reply answers the point that use isn't consent when there's no way out, as alleged in the Australian case against Microsoft.",
     "It says some ways out now exist. In 2026 Firefox added a single setting that blocks its current and future AI features, and DuckDuckGo offers a version of its search without AI answers. After the Australian lawsuit, Microsoft apologized and offered refunds to subscribers who switched to the plan without Copilot. On this view, where people can turn AI off, continued use says more about what they want.",
     "This shows that some off switches exist. It doesn't show that most people have one: the clearest examples come from smaller rivals, and many people stay with the defaults of the biggest products."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "Choice can come from rival products and regulators.",
+    "a": [
+     {
+      "t": "Switching to a rival product counts as a real way out"
+     }
+    ],
+    "f": [
+     {
+      "t": "Firefox added one setting that blocks its AI features",
+      "q": "fdq3"
+     },
+     {
+      "t": "Microsoft apologized and offered refunds after the Australian lawsuit"
+     }
+    ],
+    "ch": "Evidence that most people still can't turn AI off in products they rely on."
+   }
   },
   {
    "id": "fo2",
@@ -119,7 +208,30 @@
     "This reply answers the claim that AI is being pushed on people who didn't ask for it, using customer service as the example. It says support bots give customers something they do want: quick answers to routine questions at any hour, while human agents handle the harder cases.",
     "Its evidence is Klarna. In 2024 Klarna said its AI assistant handled two-thirds of its customer service chats in its first month, about 2.3 million conversations. These are the company's own figures, and they say how much work the bot took on, not how satisfied customers were.",
     "This shows a bot can take on a large share of routine contacts. It doesn't show customers preferred it, or that the answers were right. The next reply cites a survey in which most customers said they'd rather companies didn't use AI for service, and a case where a chatbot's wrong answer left Air Canada liable. Klarna itself later started hiring people again so customers could always reach a human, which a later reply covers."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Fast answers at any hour serve customers.",
+    "a": [
+     {
+      "t": "Customers mainly want quick answers to routine questions",
+      "hit": "fo2a"
+     },
+     {
+      "t": "Bot answers are accurate enough to rely on",
+      "hit": "fo2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Klarna says its bot handled two-thirds of chats in its first month"
+     }
+    ],
+    "ch": "Customer satisfaction falling where bots replace people."
+   }
   },
   {
    "id": "fo2a",
@@ -139,7 +251,29 @@
     "This reply answers the point that support bots answer easy questions quickly, citing Klarna's own figure that its AI assistant handled two-thirds of its customer service chats in its first month.",
     "It makes two points. The first is what customers say they want. In a 2024 Gartner survey, 64% of customers said they would prefer companies didn't use AI for customer service, and 53% said they would consider switching to a competitor if a company did. The second is cost. In 2024 a British Columbia tribunal held Air Canada liable after its chatbot gave a customer wrong information about bereavement fares.",
     "This shows that many customers dislike AI service and that a bot's mistakes can cost the company. It doesn't show how customers behave in practice, since saying they would consider switching isn't the same as switching."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "autonomy"
+    ],
+    "vx": "Companies should answer for their bots' mistakes.",
+    "a": [
+     {
+      "t": "What customers say in surveys reflects how they act"
+     }
+    ],
+    "f": [
+     {
+      "t": "In a 2024 Gartner survey, 64% preferred companies not use AI for service",
+      "q": "fdq1"
+     },
+     {
+      "t": "A tribunal held Air Canada liable for its chatbot's wrong answer"
+     }
+    ],
+    "ch": "Customers staying with, or preferring, firms that use bots."
+   }
   },
   {
    "id": "fo2a1",
@@ -167,7 +301,36 @@
     "This reply answers the point that customers don't want AI support and that wrong answers cost money.",
     "It says the fix is to keep a human within reach, and that some companies have already moved that way. In 2025 Klarna began hiring people again so customers could always reach a person, after its CEO said the AI-first approach had led to lower quality. A Gartner survey published in November 2026 found that some service leaders who had cut human agents because of AI had already rehired, or planned to.",
     "This shows that at least one early adopter, Klarna, has moved back toward human agents. It doesn't show how many companies offer an easy route to a person, or how well it works for the customers who need it."
-   ]
+   ],
+   "q": "fdq4",
+   "an": {
+    "v": [
+     "access",
+     "care for the vulnerable"
+    ],
+    "vx": "Keep a person within reach for those who need one.",
+    "a": [
+     {
+      "t": "An easy route to a person answers the main complaint"
+     }
+    ],
+    "f": [
+     {
+      "t": "Klarna began rehiring people after its CEO cited lower quality",
+      "q": "fdq4"
+     },
+     {
+      "t": "Some service leaders who cut agents for AI have rehired",
+      "q": "fdq4"
+     }
+    ],
+    "ch": "Firms cutting human agents further despite customer complaints.",
+    "p": [
+     {
+      "t": "More firms pair bots with an easy route to a person"
+     }
+    ]
+   }
   },
   {
    "id": "fo3",
@@ -189,7 +352,34 @@
     "This branch takes the complaint about AI being pushed on people to a place where users have no choice at all: the systems that decide whether they keep their accounts. It says automated moderation now bans people, and that when it gets it wrong there is often no person to appeal to.",
     "Its main case is Meta. In July 2026 The New York Times reported on Facebook and Instagram users, including the owner of a business, whose accounts were banned for alleged fraud; one appeal was denied with a notice that the decision could not be reviewed again, and users described how hard it was to reach anyone at the company. More than 60,000 people signed a petition from the advocacy group People Over Platforms. Earlier, in May 2026, the OECD's AI incident tracker recorded an AI-driven sweep, enforcing age limits and removing fake or inactive accounts, that also suspended legitimate users and celebrities, especially in Taiwan.",
     "The complaint shows real people losing accounts to automated decisions they could not get a person to look at. It doesn't show how common such mistakes are compared with human moderation, which the reply below takes up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "People judged by a system should be able to reach a person.",
+    "a": [
+     {
+      "t": "Mistaken automated bans are common enough to matter",
+      "hit": "fo3a"
+     },
+     {
+      "t": "Appeals often don't reach a person",
+      "hit": "fo3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A banned business owner's appeal was refused further review",
+      "q": "fdq6"
+     },
+     {
+      "t": "A May 2026 sweep also suspended legitimate users, especially in Taiwan"
+     }
+    ],
+    "ch": "Published error rates showing few mistaken bans, and human appeals everywhere."
+   }
   },
   {
    "id": "fo3a",
@@ -211,7 +401,35 @@
     "This reply answers the complaint that Meta's AI bans accounts and that users often find it hard to reach anyone at the company.",
     "Its evidence is Meta's own. The company says its tests show its newer AI systems make 13% fewer mistakes than human reviewers did and catch 10% more violations, and that users can appeal. It also points to the law in one region: in the EU, the Digital Services Act requires that an appeal against a ban be decided with qualified staff involved, not by automated tools alone. On this view, automation at Meta's scale can be more accurate than people, with a human check where it matters.",
     "This shows what Meta claims and what EU law requires. It doesn't show that the claim holds, since the figures are Meta's own, or that users outside the EU get the same human review."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "progress"
+    ],
+    "vx": "Moderation at this scale needs automation.",
+    "a": [
+     {
+      "t": "Meta's own tests reflect real-world accuracy",
+      "hit": "fo3a1"
+     },
+     {
+      "t": "Human review where the law requires it is enough",
+      "hit": "fo3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Meta says its newer AI makes 13% fewer mistakes than human reviewers",
+      "q": "fdq5"
+     },
+     {
+      "t": "The EU requires qualified staff to supervise decisions on ban appeals",
+      "q": "fdq6"
+     }
+    ],
+    "ch": "Outside audits finding more errors than Meta reports."
+   }
   },
   {
    "id": "fo3a1",
@@ -235,7 +453,188 @@
     "This reply answers Meta's claim that its newer AI systems make 13% fewer mistakes than human reviewers.",
     "It says a company's own test isn't an audit. None of the reports give Meta's method or error rates for the 13% figure. When The New York Times raised five banned accounts with Meta, the company said two were banned by mistake, two had been hacked and one was banned for a legitimate reason, and that all five bans came from its older tools. Insiders quoted by The Guardian, as reported by bdnews24, said some moderation teams had been cut by half or two-thirds. And the EU's appeal rule protects users there, not everywhere.",
     "This shows that Meta's accuracy claim can't yet be checked from outside. It doesn't show that the newer systems are worse than people; published error rates and a human appeal in every region would settle much of the dispute."
-   ]
+   ],
+   "q": "fdq5",
+   "an": {
+    "v": [
+     "accountability",
+     "truth"
+    ],
+    "vx": "A company's accuracy claims need outside checking.",
+    "a": [
+     {
+      "t": "Cuts to moderation teams weaken human review"
+     }
+    ],
+    "f": [
+     {
+      "t": "Meta said two of five accounts the Times raised were banned by mistake",
+      "q": "fdq5"
+     },
+     {
+      "t": "Insiders said some moderation teams were cut by half or two-thirds"
+     }
+    ],
+    "ch": "Published error rates and a human appeal in every region."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "fdq1",
+   "kind": "facts",
+   "q": "Do most people say they want more say over how AI is used?",
+   "level": "leans",
+   "says": "Leans yes, in surveys, mainly US",
+   "basis": "In a Pew Research Center survey of 5,023 US adults in June 2025, 61% said they want more control over how AI is used in their lives, up 6 points from 2024, and only 17% were comfortable with the control they have; yet 73% said they would let AI help at least a little with day-to-day tasks. In a 2024 Gartner survey, 64% of customers said they'd prefer companies didn't use AI for customer service.",
+   "quality": "two independent surveys of stated views, mainly in the US; what people say isn't always what they do",
+   "change": "Surveys finding most people comfortable with the say they have, or behavior showing the stated wish doesn't hold.",
+   "src": [
+    "pew_control",
+    "gartner_cs"
+   ],
+   "indep": [
+    "pew_control",
+    "gartner_cs"
+   ],
+   "moves": {
+    "fo0": "fits",
+    "fo2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq2",
+   "kind": "facts",
+   "q": "Does wide use of AI features show that people want them?",
+   "level": "unknown",
+   "says": "Unknown; reach figures can't tell choice from default",
+   "basis": "Google says AI Overviews in its search reach more than 2.5 billion people a month, its own figure. A reach number can't separate people who chose a feature from people who got it switched on in a product they already used. Pew found 73% of US adults would let AI help at least a little with daily tasks, alongside a wide wish for more control.",
+   "quality": "a company's own reach figure and one survey",
+   "change": "Data on how many people keep using AI features once an easy off switch is offered.",
+   "src": [
+    "google_io26",
+    "pew_control"
+   ],
+   "moves": {
+    "fo1": "partly",
+    "fo1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq3",
+   "kind": "facts",
+   "q": "Can people easily turn off AI features in the products they use?",
+   "level": "unknown",
+   "says": "Unknown; some can, how many is unclear",
+   "basis": "Australia's competition regulator alleged in 2025 that Microsoft told about 2.7 million subscribers to accept its Copilot AI and a price rise of up to 45% or cancel, and showed a cheaper plan without Copilot only once they started to cancel; Microsoft later apologized and offered refunds. Firefox added a single setting in 2026 that blocks its current and future AI features, and DuckDuckGo offers search without AI answers. No source on the map measures how many products offer an off switch.",
+   "quality": "a regulator's allegations and a few product examples",
+   "change": "A survey of major products' AI settings, or the outcome of the Australian case.",
+   "src": [
+    "accc_ms",
+    "ms_apology",
+    "firefox_ai",
+    "ddg_noai"
+   ],
+   "moves": {
+    "fo0": "partly",
+    "fo1a": "partly",
+    "fo1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq4",
+   "kind": "prediction",
+   "q": "Will companies keep an easy route to a person as they add support bots?",
+   "level": "unknown",
+   "says": "Unknown; some early adopters have moved back",
+   "basis": "Klarna said its AI assistant handled two-thirds of its customer service chats in its first month in 2024, its own figure; in 2025 it began hiring people again so customers could always reach a human, after its CEO said the AI-first approach had led to lower quality. A Gartner survey published in November 2026 reported that 21% of service leaders had reduced human agent headcount because of AI, and that some of them had already rehired or planned to.",
+   "quality": "one company's statements and one industry survey",
+   "change": "Surveys tracking how many firms offer an easy route to a person, and how well it works for customers.",
+   "src": [
+    "klarna_cx",
+    "klarna_ceo",
+    "gartner_rehire"
+   ],
+   "moves": {
+    "fo2": "partly",
+    "fo2a": "partly",
+    "fo2a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq5",
+   "kind": "facts",
+   "q": "Does Meta's AI moderation make fewer mistakes than human reviewers did?",
+   "level": "unknown",
+   "says": "Unknown; only Meta's own figures",
+   "basis": "Meta says its tests show its newer AI systems make 13% fewer mistakes than human reviewers and catch 10% more violations; none of the reports give its method or error rates. Of five banned accounts The New York Times raised, Meta said two were banned by mistake, two had been hacked and one was banned for a legitimate reason, all by its older tools. Insiders told The Guardian that some moderation teams had been cut by half or two-thirds.",
+   "quality": "a company's own figures and press reports of individual cases",
+   "change": "An outside audit, or published error rates comparing the newer systems with human reviewers.",
+   "src": [
+    "tnw_meta_bans",
+    "bdnews_meta_mod",
+    "nyt_meta_bans"
+   ],
+   "moves": {
+    "fo3": "partly",
+    "fo3a": "partly",
+    "fo3a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq6",
+   "kind": "facts",
+   "q": "Can users banned by automated systems get a person to review their appeal?",
+   "level": "unknown",
+   "says": "Required in the EU; unclear elsewhere",
+   "basis": "The EU's Digital Services Act requires platforms to decide appeals of bans under the supervision of qualified staff, not by automated means alone. The New York Times reported a banned business owner's appeal that came back with a notice that no further review was possible, and users described how hard it was to reach anyone at Meta; more than 60,000 people signed a petition. Meta says users can appeal.",
+   "quality": "EU law and press reports of individual cases; no data on how often appeals reach a person",
+   "change": "Data from platforms or regulators on how many appeals a person reviews, by region.",
+   "src": [
+    "dsa_art20",
+    "nyt_meta_bans",
+    "tnw_meta_bans"
+   ],
+   "moves": {
+    "fo3": "partly",
+    "fo3a": "partly",
+    "fo3a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq7",
+   "kind": "values",
+   "q": "Should AI features be opt-in, or on by default with a way out?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that people should choose before AI enters products they already use; the other that defaults are fine where people can turn the feature off.",
+   "moves": {
+    "fo0": "fits",
+    "fo1": "fits",
+    "fo1a": "fits",
+    "fo1a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "fdq8",
+   "kind": "values",
+   "q": "Is faster help for most customers worth a harder route to a person for some?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side weighs quick answers to routine questions at any hour; the other weighs customers who need a person and can't reach one, and bot mistakes they have to live with.",
+   "moves": {
+    "fo2": "fits",
+    "fo2a": "fits",
+    "fo2a1": "fits"
+   }
   }
  ]
 }
