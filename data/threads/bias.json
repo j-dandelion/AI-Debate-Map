@@ -377,18 +377,27 @@
    "id": "bq6",
    "kind": "facts",
    "q": "Are AI hiring tools less biased than the people they replace?",
-   "level": "unknown",
-   "says": "Unknown; no study on the map compares them",
-   "basis": "The studies on the map test AI tools or models on their own. The 2026 resume audit compares its 2023 model's tilt with classic studies of human recruiters, but no study measures the same hiring done both ways.",
-   "change": "Studies comparing outcomes of AI and human screening of the same applicants.",
+   "level": "contested",
+   "says": "Contested; it depends on the tool and the setting",
+   "basis": "Three 2026 studies now compare AI and human screening on the same job platform or applicant pool, and they point different ways. On an Italian hospitality job platform that moved screening to a large language model in 2025, human screeners shortlisted applicants with immigrant-sounding names 27% less often than similar applicants; the AI cut that penalty by 63% and also removed an age penalty, though employers' own hiring decisions brought the age penalty back. In a field experiment by Monash University economists with over 3,000 applicants, a commercial AI tool for scoring recorded interviews rated women and minority applicants higher than professional recruiters did, and its scores better predicted later employment. On a recruitment platform studied for a fairness conference, recruiters searching on their own produced fairer gender lists than the AI matching alone, and a mix of both was fairest. The first two are working papers, not yet peer reviewed, and neither the Italian platform nor the unnamed tool's maker is an independent party. The 2026 resume audit on the map tests models alone, comparing an older model's tilt with classic studies of human recruiters.",
+   "change": "More head-to-head studies across other tools, countries and jobs, or replications of these three.",
    "src": [
-    "llm_hire_audit26"
+    "llm_hire_audit26",
+    "barbareschi_hire26",
+    "avery_asynch26",
+    "kaya_facct26"
    ],
    "moves": {
     "b0": "partly",
     "b1": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "three studies comparing AI and human screening in different settings, two not yet peer reviewed",
+   "indep": [
+    "barbareschi_hire26",
+    "avery_asynch26",
+    "kaya_facct26"
+   ]
   },
   {
    "id": "bq4",

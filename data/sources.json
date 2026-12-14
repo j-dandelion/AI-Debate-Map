@@ -3190,5 +3190,17 @@
  "yougov_think_jul26": {
   "title": "YouGov survey: AI Thinking (Jul 16 to 20, 2026; 1,110 US adult citizens), question 3",
   "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/AI_Thinking_poll_results.pdf"
+ },
+ "barbareschi_hire26": {
+  "title": "Barbareschi et al. (Tilburg University): Humans, Generative AI, and Disparities in Access to Employment (working paper, Nov 2026)",
+  "url": "https://silviabarbareschi.github.io/Files/HumansGenerativeAIandDisparities.pdf"
+ },
+ "avery_asynch26": {
+  "title": "Avery, Ip, Leibbrandt and Vecci: A Brave New World of Hiring: a natural field experiment on asynchronous interviews and AI assessment (Monash working paper, 2026)",
+  "url": "https://www.monash.edu/__data/assets/pdf_file/0009/4296042/wp05-26.pdf"
+ },
+ "kaya_facct26": {
+  "title": "Kaya and Bogers: Human, Algorithm, or Both? Gender Bias in Human-Augmented Recruiting (FAccT 2026)",
+  "url": "https://dl.acm.org/doi/10.1145/3805689.3806756"
  }
 }
