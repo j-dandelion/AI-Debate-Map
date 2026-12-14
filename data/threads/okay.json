@@ -31,7 +31,22 @@
     "This debate asks what one person should do when using AI for school, work or art, rather than what society should do about it.",
     "The map splits it three ways. For school, the question is whether the work exists to build a skill: one move says handing it to AI defeats the point, and the reply says the order matters, with writing done without AI first and AI brought in afterwards. At work, one move treats AI like any other tool as long as the person owns the result and follows the employer's rules, and the reply says that passing AI's output off as your own judgment can mislead people paying for your expertise. For art, one move says it depends on whether the making itself is what you value, and notes that many artists object to how the models were trained; the reply points to artists who use AI for reference or mockups and finish the work themselves.",
     "Other questions sit next to this one. Whether to say you used AI has its own debate, as do whether AI-assisted art counts as real art and what would make an AI product ethical enough to use. People who object to using AI on ethical grounds, whatever the task, will find their case in the debate on never using it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "truth",
+     "creativity"
+    ],
+    "vx": "Turns on what the work is for: building a skill, selling judgment, or making.",
+    "a": [
+     {
+      "t": "The same use of AI can be fine in one setting and wrong in another",
+      "shared": true
+     }
+    ],
+    "ch": "Clear rules from schools, employers and art communities."
+   }
   },
   {
    "id": "ok1",
