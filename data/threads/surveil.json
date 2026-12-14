@@ -309,20 +309,27 @@
    "id": "svq3",
    "kind": "facts",
    "q": "Does live facial recognition help police catch wanted people?",
-   "level": "unknown",
-   "says": "Police figures say yes; no independent check",
-   "basis": "West Yorkshire Police's live system led to 82 arrests of wanted suspects in under a year, and the UK policing minister cited 580 Metropolitan Police arrests over a year. These are police and government figures; no independent study on the map weighs arrests against false matches or crime rates.",
-   "quality": "arrest counts reported by police and government, not independent evaluations",
-   "change": "Independent evaluations finding few arrests that wouldn't have happened anyway.",
+   "level": "leans",
+   "says": "Leans yes for finding people on watchlists; whether it adds arrests that wouldn't happen otherwise hasn't been measured",
+   "basis": "A University of Cambridge study commissioned by Essex Police (March 2026) concluded that live facial recognition can identify wanted people with high accuracy under the right conditions, though in its field test with volunteers at Essex's setting the system identified about half of the watchlisted people who passed the cameras, that mistaken identifications appear very rare in operations, and that it identifies some groups more successfully than others; it found no short-term drop in nearby crime. London's independent policing ethics panel (2025) said the Met's own unpublished data show arrests of people wanted, sometimes for considerable periods, but that the overall gains for policing remain unclear. A 2025 University of Birmingham study of trials from 2016 to 2020 in London, Wales, Berlin and Nice found the trials failed to demonstrate clear benefits. Police and government figures report many arrests (82 in under a year in West Yorkshire; 580 by the Met in a year, per the policing minister), but no study compares them with what other methods would have achieved.",
+   "quality": "one academic study commissioned by a police force, an independent ethics panel's review, and police and government arrest counts; no comparison with other methods",
+   "change": "Studies comparing arrests with and without the cameras, or finding that the people caught would have been caught anyway.",
    "src": [
     "frt_westyorks",
-    "lfr_ind"
+    "lfr_ind",
+    "lfr_cambridge26",
+    "lpep_lfr25",
+    "bham_lfr25"
    ],
    "moves": {
     "sv1": "fits",
     "sv1a": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "indep": [
+    "lfr_cambridge26",
+    "lpep_lfr25"
+   ]
   },
   {
    "id": "svq4",
