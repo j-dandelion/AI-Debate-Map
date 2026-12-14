@@ -55,7 +55,52 @@
     "This opening states the case for racing: on this view, powerful AI is coming either way, and if democracies slow down, an authoritarian rival will build it first and set the terms for how it is used. On this view, the safest course is for democratic countries to stay ahead.",
     "The case rests on how close China is. Epoch AI, which tracks AI progress, reported in January 2026 that every model at the frontier since 2023 was developed in the US. On its Epoch Capabilities Index, Chinese models trailed by an average of seven months, with the gap ranging from four to 14 months. Stanford's 2026 AI Index, as reported by The Next Web, found that on a leaderboard based on people's preferences, the top American and Chinese models were 2.7% apart as of March 2026. In May 2023 the gap across major benchmarks had been 17.5 to 31.6 percentage points, though that is a different measure. It also found US private AI investment was about 23 times China's, though China's state-directed spending is likely undercounted.",
     "This shows that the US lead is real but narrow, and on some measures shrinking. The two measures also track different things. Several replies argue that racing pushes safety aside, that winning has no clear finish line, and that racing and slowing down aren't the only choices. The evidence doesn't show that a few months' lead decides who sets the terms, or that racing is the best way to keep it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "safety"
+    ],
+    "vx": "Democracies, not autocracies, should shape powerful AI.",
+    "a": [
+     {
+      "t": "Racing doesn't cost safety",
+      "hit": "rc1"
+     },
+     {
+      "t": "Who leads decides how AI is used",
+      "hit": "rc2"
+     },
+     {
+      "t": "The contest is democracy against dictatorship",
+      "hit": "rc3"
+     },
+     {
+      "t": "There is a race with a clear winner",
+      "hit": "rc4"
+     },
+     {
+      "t": "Racing and slowing are the only choices",
+      "hit": "rc5"
+     },
+     {
+      "t": "Only two countries matter",
+      "hit": "rc6"
+     }
+    ],
+    "f": [
+     {
+      "t": "Chinese models trail by about seven months on Epoch's index",
+      "q": "rcq1"
+     }
+    ],
+    "ch": "Evidence that China's lead would not change how AI is used.",
+    "p": [
+     {
+      "t": "If democracies slow down, China sets the terms"
+     }
+    ]
+   }
   },
   {
    "id": "rc1",
@@ -78,7 +123,26 @@
     "This reply answers the claim that democracies must build AI before authoritarian rivals do. The parent says that if democracies slow down, China sets the terms, and that Chinese models are only months behind US ones.",
     "The reply says racing pressure pushes safety aside. It says the case for building first rests on a rival being close behind, and that the same pressure justifies cutting corners on testing, and it adds that arms-race thinking has led to dangerous outcomes before.",
     "The reply below says you can compete and stay careful. It says competing doesn't require cutting safety, because US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs, and it cites experts at the Council on Foreign Relations who judged in 2026 that the US lead is holding."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Safety shouldn't bend to competition.",
+    "a": [
+     {
+      "t": "Competition pressure leads labs to cut testing",
+      "hit": "rc1a"
+     }
+    ],
+    "f": [],
+    "ch": "Labs keeping full testing while racing.",
+    "p": [
+     {
+      "t": "Racing pressure will push safety aside"
+     }
+    ]
+   }
   },
   {
    "id": "rc1a",
@@ -98,7 +162,31 @@
     "This reply answers the claim that racing pressure pushes safety aside. The parent says the case for building first rests on a rival being close behind, that the same pressure justifies cutting corners on testing, and that arms-race thinking has led to dangerous outcomes before.",
     "The reply says you can compete and stay careful. It says competing doesn't require cutting safety, that US limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs, and that experts at the Council on Foreign Relations judged in 2026 that the US lead is holding.",
     "One reply below says the chip limits may be backfiring; another says pause pledges were loosened, with the race as a stated reason. The first says some analysts argue the export limits pushed China to build its own chips, and that DeepSeek's 2026 model was tuned to run on chips from the Chinese company Huawei."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "progress"
+    ],
+    "vx": "Compete and stay careful.",
+    "a": [
+     {
+      "t": "Chip limits slow China without hurting US safety",
+      "hit": "rc1a1"
+     },
+     {
+      "t": "US labs keep their safety programs under pressure",
+      "hit": "rc1a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "CFR experts judged in 2026 that the US lead is holding",
+      "q": "rcq3"
+     }
+    ],
+    "ch": "Labs cutting safety work to keep pace."
+   }
   },
   {
    "id": "rc1a1",
@@ -118,14 +206,38 @@
     "This reply answers the point that the US can compete and stay careful, since limits on exporting advanced chips slowed China's ability to scale while US labs kept their safety programs.",
     "It says the chip limits may be backfiring. Some analysts, as a June 2026 National Review piece described, argue that the export limits pushed China to build its own chips. As one sign, DeepSeek's 2026 model was tuned to run on chips from the Chinese company Huawei. On this view, a policy meant to hold China back may be speeding up the independence it was meant to prevent.",
     "This shows that the export limits have costs that the first claim leaves out. It doesn't show that they have failed overall, or that competing and staying careful can't go together; that takes deliberate effort either way."
-   ]
+   ],
+   "q": "rcq3",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge policies by their side effects.",
+    "a": [
+     {
+      "t": "Export limits are speeding China's chip independence"
+     }
+    ],
+    "f": [
+     {
+      "t": "DeepSeek's 2026 model was tuned for Huawei chips",
+      "q": "rcq3"
+     }
+    ],
+    "ch": "China's chipmaking stalling under the limits.",
+    "p": [
+     {
+      "t": "Limits may backfire by building China's own supply"
+     }
+    ]
+   }
   },
   {
    "id": "rc1a2",
    "w": "c",
    "s": 2,
    "t": "Pause pledges were loosened, with the race as a stated reason",
-   "x": "In February 2026 Anthropic dropped its pledge to pause if it couldn't put required safeguards in place, arguing that some commitments only make sense if rivals match them. In July, reviewers for a Future of Life Institute index said Anthropic, OpenAI, Google DeepMind and Meta had all weakened or dropped earlier pause commitments.",
+   "x": "In February 2026 Anthropic dropped its implied promise to pause if its safeguards fell short, arguing that some commitments only make sense if rivals match them. In July, reviewers for a Future of Life Institute index said Anthropic, OpenAI, Google DeepMind and Meta had all weakened or dropped earlier pause commitments.",
    "src": [
     "anthropic_rsp3",
     "govai_rsp3",
@@ -140,14 +252,38 @@
    ],
    "n": [
     "rc1a2a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Hold labs to their safety promises.",
+    "a": [
+     {
+      "t": "Voluntary pledges are the only check on labs",
+      "hit": "rc1a2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic dropped its implied pause promise in February 2026",
+      "q": "rcq2"
+     },
+     {
+      "t": "FLI reviewers: four labs weakened pause commitments",
+      "q": "rcq2"
+     }
+    ],
+    "ch": "Labs restoring binding pause commitments."
+   }
   },
   {
    "id": "rc1a2a",
    "w": "d",
    "s": 2,
    "t": "Laws now make the largest developers follow their own safety plans",
-   "x": "Voluntary pledges are no longer the only check. Since January 2026, California law has required the largest AI developers to write, follow and publish a plan for catastrophic risks and to report critical safety incidents. New York and Illinois laws take effect in 2027, and EU enforcement of its rules for the most capable models began in August 2026.",
+   "x": "Voluntary pledges are no longer the only check. Since January 2026, California law has required the largest AI developers to write, follow and publish a plan for catastrophic risks and to report critical safety incidents. New York and Illinois laws take effect in 2027, and EU rules for the most capable models became enforceable in August 2026.",
    "src": [
     "ca_sb53",
     "cdt_tfaia26",
@@ -163,7 +299,30 @@
    ],
    "n": [
     "rc1a2a1"
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "Binding law beats voluntary pledges.",
+    "a": [
+     {
+      "t": "State laws will hold",
+      "hit": "rc1a2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "California's SB 53 in force since January 2026",
+      "q": "rcq4"
+     },
+     {
+      "t": "EU rules for the most capable models enforceable since August 2026"
+     }
+    ],
+    "ch": "The laws being struck down or not enforced."
+   }
   },
   {
    "id": "rc1a2a1",
@@ -186,7 +345,31 @@
    "cx": "Whether state disclosure laws will survive federal pressure, and whether disclosure without approval powers can hold back racing pressure.",
    "tk": "Whether US state rules hold depends on courts and Congress, and the record so far cuts both ways. The EU rules sit outside this question.",
    "kind": "prediction",
-   "n": []
+   "n": [],
+   "q": "rcq4",
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Check whether laws will last.",
+    "a": [
+     {
+      "t": "Federal action may override state safety laws"
+     }
+    ],
+    "f": [
+     {
+      "t": "December 2025 order set up a task force against state AI laws",
+      "q": "rcq4"
+     }
+    ],
+    "ch": "Courts or Congress leaving state laws in place.",
+    "p": [
+     {
+      "t": "State safety laws may be replaced by a weaker national standard"
+     }
+    ]
+   }
   },
   {
    "id": "rc2",
@@ -203,7 +386,21 @@
     "This reply questions what winning the race would actually deliver. Being ahead does not by itself guarantee that AI is used well at home, and the harms listed elsewhere on this map happen wherever the models are built.",
     "If the main problems come from how AI is used, then racing to lead addresses only part of them. The argument shifts attention from who leads to what is done with the technology.",
     "The reply below answers that leadership matters for another reason: the countries that lead set the norms on surveillance, speech and access, which is a reason to prefer democracies in front. The replies differ on whether the harms that matter most depend on who builds the systems or on how they are used."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable"
+    ],
+    "vx": "Focus on how AI is used, not who builds it.",
+    "a": [
+     {
+      "t": "Leadership doesn't shape norms",
+      "hit": "rc2a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that a US lead reduces harms at home."
+   }
   },
   {
    "id": "rc2a",
@@ -221,7 +418,26 @@
     "This reply answers the point that who 'wins' the AI race matters less than how AI is used, since a US lead doesn't guarantee good uses at home and many harms happen whichever country builds the models.",
     "The reply says the values built into the leading systems still matter. On this view, the countries and companies that lead can set the defaults others adopt: what a chatbot will discuss, how much data is collected, who can use the tools and on what terms. A world where the most widely used systems come from democracies is likely, on this view, to have better norms on surveillance, speech and access. Democracies have a free press, courts and elections that can push back, which governments without those checks lack. That is a reason to prefer democracies in the lead.",
     "This shows why the identity of the leader isn't irrelevant. It doesn't show that leadership by a democracy is enough on its own. The parent's point stands that the harms on this map happen whichever country builds the models, and leading would need to include safety and rights protections for the advantage to show up in people's lives."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "privacy"
+    ],
+    "vx": "Defaults on speech and data matter.",
+    "a": [
+     {
+      "t": "Leading systems set others' defaults"
+     }
+    ],
+    "f": [],
+    "ch": "Countries adopting models without their makers' norms.",
+    "p": [
+     {
+      "t": "Democracies in the lead mean better norms on surveillance and speech"
+     }
+    ]
+   }
   },
   {
    "id": "rc3",
@@ -248,7 +464,29 @@
     "This reply challenges the democracy-versus-authoritarian framing in the case for racing, which says democracies must build powerful AI before authoritarian rivals do. It doesn't deny that the two kinds of government differ. It says the slogan draws the line too cleanly, on both sides, and that a race framed as democracy against dictatorship hides how AI is actually controlled and used in each.",
     "On the US side, the leading models are built by private companies, not by the democratic government the slogan invokes, and that government is itself adopting AI for surveillance. The Brennan Center, a civil-liberties research group, reports that immigration agents use a face-recognition app on people they stop. It also reports that a 2025 White House budget-office memo, otherwise similar to a 2024 one, dropped some protections, such as requiring agencies to measure and mitigate bias in the AI they use. On the Chinese side, a 2025 legal study by Cheng and Lim argues that the state is usually a minority investor without control in its AI firms, and that limits on sharing data with the state apply in practice.",
     "This shows the line between the two systems is blurrier than the slogan suggests. It doesn't show the systems are alike, and the next reply sets out real differences in censorship rules, required cooperation with the state and independent courts. The Brennan Center is a civil-liberties research group, and the legal study is one reading of how Chinese firms are governed."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "privacy"
+    ],
+    "vx": "Look at how AI is actually controlled.",
+    "a": [
+     {
+      "t": "The two systems differ less than claimed",
+      "hit": "rc3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Brennan Center: immigration agents use a face-recognition app on people stopped"
+     },
+     {
+      "t": "A 2025 study: China's state is usually a non-controlling investor"
+     }
+    ],
+    "ch": "Evidence of sharply stronger state control in China."
+   }
   },
   {
    "id": "rc3a",
@@ -273,7 +511,35 @@
     "This reply answers the point that the democracy-versus-dictatorship split is messier than the slogan, since US models come from private companies, the US government is adopting AI surveillance, and a 2025 legal study argues that China's state is usually a non-controlling investor in its AI firms.",
     "The reply grants that the line is blurry and says the differences are still real. Beijing requires generative AI to follow 'core socialist values', and the Financial Times reported in 2024 that regulators test models on political topics and that popular chatbots decline subjects such as Tiananmen. In testimony to a US commission, Nigel Cory argues that China's National Intelligence Law obliges companies to cooperate with intelligence work, with no independent court to limit state access. US firms, by contrast, face warrants and court orders that judges review, and publish transparency reports. Cory notes that Jeremy Daum of China Law Translate reads the law more narrowly. A peer-reviewed study found that Chinese facial-recognition firms benefit from government surveillance data through public-security contracts.",
     "This shows that the two systems differ in censorship, state access to data and independent courts. It doesn't show the US side is clean: the ACLU has sued over immigration-enforcement practices that include facial scans. Nor does it show that winning a race is what protects those differences, which the replies below take up."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "accountability"
+    ],
+    "vx": "Independent courts and free speech matter.",
+    "a": [
+     {
+      "t": "The differences justify racing",
+      "hit": "rc3a1"
+     },
+     {
+      "t": "Only China sets content rules for AI",
+      "hit": "rc3a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "China requires AI to follow 'core socialist values'",
+      "q": "rcq5"
+     },
+     {
+      "t": "Chatbots tested on politics decline topics like Tiananmen",
+      "q": "rcq5"
+     }
+    ],
+    "ch": "Evidence that Chinese AI firms resist state access in practice."
+   }
   },
   {
    "id": "rc3a1",
@@ -293,7 +559,22 @@
     "This reply answers the point that the differences between the US and China are real: Beijing requires generative AI to follow 'core socialist values', and testimony to a US commission argues that China's intelligence law obliges companies to cooperate with intelligence work, while US firms face warrants and independent courts.",
     "It grants that the systems differ and says that still isn't the argument for racing. What has to be shown is that moving first is what keeps democratic values ahead. It cites Mathew Burrows of the Stimson Center, who argued in January 2026 that the contest will be decided by trusted deployment, meaning safety testing, transparent governance and protections for workers, and that Western governments should not just copy China's approach. Read this way, what counts is trust and careful use, not speed.",
     "This shows that the values gap and the case for speed are separate claims. It doesn't show that speed doesn't matter; the reply below argues that the models that spread first set the defaults abroad."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "autonomy"
+    ],
+    "vx": "Trust and careful use protect democracy.",
+    "a": [
+     {
+      "t": "Speed isn't what keeps democratic values ahead",
+      "hit": "rc3a1a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that first movers set lasting norms."
+   }
   },
   {
    "id": "rc4",
@@ -314,7 +595,30 @@
     "This reply answers the case for racing, which says that if democracies slow down, China sets the terms. It says the argument never defines what winning would be, so it can't say when a lead is enough or what falling behind would cost.",
     "Winning could mean having the best single model, the widest everyday use of AI, or a military advantage, and these can come apart. Estimates of the gap also differ. After the September 2026 summit, President Trump said the US leads by at least a year, maybe a year and a half, a claim by one of the two rivals. The case for racing, citing a CSIS analysis, says Chinese models are only months behind. The two figures measure different things, and neither says which kind of lead decides the outcome.",
     "This shows the racing argument rests on an undefined goal, and that a lead of months may not hold. It doesn't show a lead is worthless. The next reply argues that the frontier of model capability and computing power is where a lasting lead would come from."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Define the goal before racing toward it.",
+    "a": [
+     {
+      "t": "There is no clear finish line",
+      "hit": "rc4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Trump: US leads by at least a year",
+      "q": "rcq1"
+     },
+     {
+      "t": "Epoch: Chinese models trail by about seven months",
+      "q": "rcq1"
+     }
+    ],
+    "ch": "A shared definition of what winning means."
+   }
   },
   {
    "id": "rc4a",
@@ -342,7 +646,30 @@
     "This reply answers the objection that the AI race has no clear finish line, since nobody says whether winning means the best model, the widest use or military advantage. It says the finish line, if there is one, is at the frontier: the most capable models and the computing power to build them.",
     "Its evidence is a May 2026 analysis by JPMorgan Chase's Center for Geopolitics, which found the US still ahead in frontier models and advanced compute. The analysis describes the two countries as making different bets: the US on turning its frontier lead into a lasting advantage, China on adoption, getting AI into wide everyday use. Some supporters of racing add a further step. If AI starts to speed up AI research itself, as a 2026 preprint on automated research considers, an early lead could widen rather than shrink.",
     "This shows one coherent answer to what winning would mean. It doesn't show that a frontier lead will last, or that it matters more than China's bet on adoption; the self-improvement debate covers whether AI is speeding up its own research."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "The frontier is where advantage lasts.",
+    "a": [
+     {
+      "t": "A frontier lead turns into lasting advantage",
+      "hit": "rc4a1"
+     },
+     {
+      "t": "Frontier leads decide what gets used",
+      "hit": "rc4a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "JPMorgan: US ahead in frontier models and compute",
+      "q": "rcq10"
+     }
+    ],
+    "ch": "China gaining lasting advantage without the frontier."
+   }
   },
   {
    "id": "rc4a1",
@@ -365,7 +692,35 @@
     "This reply answers the point that a lasting lead would come from the frontier, the US bet that JPMorgan's Center for Geopolitics described in May 2026, with the US ahead in frontier models and advanced computing.",
     "It says a lead in everyday use may matter more. Some analysts, such as Mathew Burrows of the Stimson Center, argue that the lasting advantage comes from how widely AI is used, and that China may be years ahead on that. The Center for Strategic and International Studies (CSIS) found the data mixed. A 2024 survey by the software firm SAS had 83% of Chinese organizations using generative AI against 65% of US ones, though the US was slightly ahead in full implementation. Microsoft's own estimate had 15.4% of working-age people in China using AI against 26.3% in the US.",
     "This shows that a lead in models and a lead in use can point in different directions. It doesn't show that China leads in use; CSIS concluded that it is unclear China has an advantage in adoption."
-   ]
+   ],
+   "q": "rcq7",
+   "an": {
+    "v": [
+     "access"
+    ],
+    "vx": "Advantage comes from wide use.",
+    "a": [
+     {
+      "t": "Adoption matters more than frontier models"
+     }
+    ],
+    "f": [
+     {
+      "t": "SAS: 83% of Chinese organizations used generative AI, 65% in US",
+      "q": "rcq7"
+     },
+     {
+      "t": "Microsoft: 15.4% use in China, 26.3% in US",
+      "q": "rcq7"
+     }
+    ],
+    "ch": "Frontier leaders capturing most of the gains.",
+    "p": [
+     {
+      "t": "A lead in everyday use may outlast a model lead"
+     }
+    ]
+   }
   },
   {
    "id": "rc4a2",
@@ -387,7 +742,35 @@
    "cx": "Whether a lasting advantage comes from having the best models or from having the most widely built-on ones.",
    "tk": "The data shows two different leads: the US at the top, China in open models developers adopt. Which one lasts is the open question.",
    "kind": "prediction",
-   "n": []
+   "n": [],
+   "q": "rcq6",
+   "an": {
+    "v": [
+     "access"
+    ],
+    "vx": "Watch what developers actually pick.",
+    "a": [
+     {
+      "t": "Developer downloads predict what gets used widely"
+     }
+    ],
+    "f": [
+     {
+      "t": "Chinese models: 41% of Hugging Face downloads, spring 2026",
+      "q": "rcq6"
+     },
+     {
+      "t": "About 61% of OpenRouter tokens by May 2026",
+      "q": "rcq6"
+     }
+    ],
+    "ch": "Chinese open models' share falling.",
+    "p": [
+     {
+      "t": "A frontier lead may not decide what gets used"
+     }
+    ]
+   }
   },
   {
    "id": "rc5",
@@ -423,7 +806,29 @@
     "This reply answers the case for racing, which sets building faster against falling behind. It says those aren't the only options: rivals can keep competing while also setting up ways to manage the risks they share.",
     "It points to recent steps. In September 2026 the US and China agreed to set up a channel for reporting AI incidents and a dialogue on AI risks, while Trump said the US would not slow its AI work. In 2024 Presidents Biden and Xi affirmed that humans, not AI, should decide on using nuclear weapons. There is precedent from the Cold War: a US-Soviet hotline set up in 1963 was followed in 1987 by Nuclear Risk Reduction Centers, created while the two rivals kept competing.",
     "This shows that competition and risk-reduction can run side by side, so racing need not mean racing with no limits. It doesn't show the new channel will change anything. The next reply notes that it sets no limits on development, that China's readout was brief, and that no way to verify it has been published."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Rivals can manage shared risks while competing.",
+    "a": [
+     {
+      "t": "Talks can reduce risk without slowing work",
+      "hit": "rc5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "September 2026: channel for AI incidents agreed",
+      "q": "rcq8"
+     },
+     {
+      "t": "1963 hotline was followed by 1987 risk-reduction centers"
+     }
+    ],
+    "ch": "Talks collapsing or producing nothing."
+   }
   },
   {
    "id": "rc5a",
@@ -445,7 +850,32 @@
     "This reply answers the point that racing and slowing down aren't the only choices, since the US and China agreed in September 2026 to set up a channel for AI incidents and a dialogue on AI risks. It says those talks don't change what either side builds.",
     "Its argument is about scope. The September channel covers reporting incidents and discussing risks; it sets no limits on development. China's account of the summit ran to a single page with few details, and no method for verification has been published. Brookings commentators who favor the talks would keep them to technical exchanges rather than arms control.",
     "This shows that the channel, as agreed, leaves the race itself in place. It doesn't show that such channels are useless: the 1963 hotline and the 1987 risk-reduction centers that the parent cites were set up while the rivals kept competing."
-   ]
+   ],
+   "q": "rcq8",
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "Judge agreements by what they limit.",
+    "a": [
+     {
+      "t": "Incident channels don't change development"
+     }
+    ],
+    "f": [
+     {
+      "t": "No verification method has been published",
+      "q": "rcq8"
+     }
+    ],
+    "ch": "Talks producing limits with verification.",
+    "p": [
+     {
+      "t": "Talks will stay technical exchanges, not arms control"
+     }
+    ]
+   }
   },
   {
    "id": "rc3a1a",
@@ -466,7 +896,31 @@
     "This reply answers the point that a values gap between the US and China doesn't show that speed is what protects democracy, since trusted deployment may matter more.",
     "It says speed matters because the model that spreads widest sets the defaults. Microsoft reported in January 2026 that DeepSeek, an open-source Chinese model, was gaining popularity in Africa, helped by partnerships with firms such as Huawei, and that its strongest adoption is in China, Russia, Iran, Cuba and Belarus. These are a US company's own figures, from a firm that sells competing AI products. Supporters of the race argument add that countries tend to adopt whatever models are cheap, capable and easy to get, so their makers shape the defaults, including rules on speech and data.",
     "This shows that Chinese open models are spreading in some regions. It doesn't show that their makers' rules and values travel with them once they are in use elsewhere, which is the open question."
-   ]
+   ],
+   "q": "rcq9",
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "Speed matters because defaults spread.",
+    "a": [
+     {
+      "t": "Countries adopt cheap, capable, easy models"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft: DeepSeek gaining in Africa",
+      "q": "rcq9"
+     }
+    ],
+    "ch": "Countries choosing models on trust rather than price.",
+    "p": [
+     {
+      "t": "The widest-spread model shapes speech and data rules abroad"
+     }
+    ]
+   }
   },
   {
    "id": "rc3a2",
@@ -486,7 +940,25 @@
    "cx": "Whether the political differences between the US and China make the race a contest of values, or whether the two governments differ mainly in degree.",
    "tk": "The US rules are much narrower than China's, and US firms still face warrants and judicial review. Whether procurement rules stay narrow is the open part.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "autonomy",
+     "truth"
+    ],
+    "vx": "Apply the same standard to both governments.",
+    "a": [
+     {
+      "t": "Purchase rules are a form of content control"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2025 order set 'ideological neutrality' rules for federal AI purchases"
+     }
+    ],
+    "ch": "The rules being dropped or proving toothless."
+   }
   },
   {
    "id": "rc6",
@@ -512,7 +984,26 @@
     "This reply answers the claim that democracies must build AI before authoritarian rivals do. The parent says that if democracies slow down, China sets the terms, and that Chinese models are only months behind US ones.",
     "The reply says the argument pictures a US-China contest, but many other countries use and buy AI. In Microsoft's data the United Arab Emirates had the highest adoption at the end of 2025, with 64.0% of working-age people using AI, ahead of Singapore at 60.9% and well above the US at 28.3%. On this view, those buyers' choices help decide which models spread.",
     "The reply below says computing power and the best models sit mostly in two countries. It cites Microsoft's November 2025 report, which said the US and China together host 86% of the world's data-center capacity, and notes that the report does not state how either figure was measured."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "fairness"
+    ],
+    "vx": "Other countries' choices matter too.",
+    "a": [
+     {
+      "t": "Buyers decide which models spread",
+      "hit": "rc6a"
+     }
+    ],
+    "f": [
+     {
+      "t": "UAE adoption 64.0%, Singapore 60.9%, US 28.3% (Microsoft)"
+     }
+    ],
+    "ch": "Buyers having no real choice of models."
+   }
   },
   {
    "id": "rc6a",
@@ -539,6 +1030,274 @@
     "This reply answers the point that the AI race isn't just two countries, since many others use and buy AI, and the United Arab Emirates and Singapore lead in adoption. It says use is spread out, but the means of building the most capable systems is not.",
     "Its evidence is a November 2025 Microsoft report, which said the US and China together host 86% of the world's data-center capacity, and that the US remains at the frontier with China less than six months behind. These are Microsoft's own figures. On this view, many countries choose which models to use, but only two can build the most capable ones, so the terms are set in two places.",
     "This shows that capacity and frontier models are concentrated, even where use is not. It doesn't show that buyers have no influence: which models countries adopt can still shape which ones spread, as the parent argues."
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Power sits with those who can build.",
+    "a": [
+     {
+      "t": "Building capacity matters more than use"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft: US and China host 86% of data-center capacity",
+      "q": "rcq10"
+     }
+    ],
+    "ch": "Other countries building frontier models."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "rcq1",
+   "kind": "facts",
+   "q": "How far behind the US are China's best AI models?",
+   "level": "leans",
+   "says": "Leans months, not years",
+   "basis": "Epoch AI found every frontier model since 2023 was built in the US, with Chinese models trailing by an average of seven months (four to 14). Microsoft put the gap at under six months. President Trump said after the September 2026 summit that the US leads by at least a year, a claim by one of the two rivals.",
+   "quality": "one tracking group's index plus company and political claims",
+   "change": "Chinese models reaching or passing the frontier.",
+   "src": [
+    "epoch_uschina_eci",
+    "csis_china",
+    "ms_diffusion_nov2025",
+    "pbs_summit"
+   ],
+   "indep": [
+    "epoch_uschina_eci"
+   ],
+   "moves": {
+    "rc0": "fits",
+    "rc4": "partly",
+    "rc6a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq2",
+   "kind": "facts",
+   "q": "Have leading AI labs loosened pause pledges amid competition?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In February 2026 Anthropic's revised scaling policy dropped its implied pause promise, by GovAI's analysis, and Anthropic gave rivals' behavior as a reason. In July, reviewers for a Future of Life Institute index said Anthropic, OpenAI, Google DeepMind and Meta had all weakened or dropped earlier pause commitments. Only Anthropic gave competition as a reason; it kept its existing protections, and GovAI said its new risk reports partly make up for the change.",
+   "quality": "the labs' own documents read by outside analysts",
+   "change": "Labs restoring binding pause commitments.",
+   "src": [
+    "anthropic_rsp3",
+    "govai_rsp3",
+    "axios_fli_jul26"
+   ],
+   "indep": [
+    "govai_rsp3",
+    "axios_fli_jul26"
+   ],
+   "moves": {
+    "rc1": "fits",
+    "rc1a": "partly",
+    "rc1a2": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq3",
+   "kind": "facts",
+   "q": "Have US chip export limits slowed China's AI?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Council on Foreign Relations experts judged in 2026 that the US lead is holding; other analysts argue the limits pushed China to build its own chips, and DeepSeek's 2026 model was tuned for Huawei chips. Both are expert judgments, not measurements of the limits' effect.",
+   "change": "Studies separating the limits' effect from other causes of China's progress.",
+   "src": [
+    "cfr_ds4",
+    "natrev_controls"
+   ],
+   "moves": {
+    "rc1a": "partly",
+    "rc1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq4",
+   "kind": "prediction",
+   "q": "Will federal action override state AI safety laws?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "A December 2025 executive order set up a task force to challenge state AI laws, and a March 2026 White House framework asked Congress to override state laws. California's SB 53 has been in force since January 2026.",
+   "change": "Congress passing preemption, or courts ruling on the challenges.",
+   "src": [
+    "tnw_preempt26",
+    "ca_sb53"
+   ],
+   "moves": {
+    "rc1a2a": "partly",
+    "rc1a2a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq5",
+   "kind": "facts",
+   "q": "Do Chinese rules restrict what chatbots say about politics?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Beijing requires generative AI to follow 'core socialist values', and the Financial Times reported in 2024 that regulators test models on politics and that popular chatbots decline topics such as Tiananmen.",
+   "quality": "official rules and press reporting",
+   "change": "Evidence that Chinese chatbots answer such questions freely.",
+   "src": [
+    "techcrunch_cn_genai",
+    "euronews_cac"
+   ],
+   "indep": [
+    "techcrunch_cn_genai",
+    "euronews_cac"
+   ],
+   "moves": {
+    "rc3a": "fits",
+    "rc3": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq6",
+   "kind": "facts",
+   "q": "Are Chinese open models gaining ground with developers?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Hugging Face's own spring 2026 report put Chinese open-weight models at 41% of its downloads, ahead of US models. An investor's analysis of OpenRouter data put them at about 61% of tokens by May 2026, up from about 2% in late 2024, or near 56% counting only identified vendors; the investor notes downloads don't prove production use.",
+   "quality": "platform data and one investor's analysis",
+   "change": "Chinese models' share of downloads and use falling.",
+   "src": [
+    "tc_openrace26",
+    "eo_hf41_26",
+    "wing_openweight26"
+   ],
+   "indep": [
+    "tc_openrace26"
+   ],
+   "moves": {
+    "rc4a2": "fits",
+    "rc4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq7",
+   "kind": "facts",
+   "q": "Is China ahead of the US in everyday AI use?",
+   "level": "unknown",
+   "says": "Unknown; the measures disagree",
+   "basis": "A 2024 SAS survey had 83% of Chinese organizations using generative AI against 65% of US ones, while Microsoft's estimate had 15.4% of working-age people in China using AI against 26.3% in the US. SAS also found the US slightly ahead in full implementation. CSIS concluded it is unclear China has an adoption advantage.",
+   "change": "Comparable measures of use in both countries.",
+   "src": [
+    "csis_hedged",
+    "stimson_burrows"
+   ],
+   "moves": {
+    "rc4a1": "partly",
+    "rc4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq8",
+   "kind": "prediction",
+   "q": "Will US-China AI talks limit what either side builds?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "In September 2026 the two governments agreed to a channel for AI incidents and a dialogue on risks. It sets no development limits, and no verification method has been published.",
+   "change": "Talks producing agreed limits with a way to check them.",
+   "src": [
+    "pbs_summit",
+    "brookings_uschina",
+    "warrocks_aihotline"
+   ],
+   "moves": {
+    "rc5": "partly",
+    "rc5a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq9",
+   "kind": "prediction",
+   "q": "Will the most widely spread models set speech and data defaults abroad?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Microsoft, a competitor, reported DeepSeek gaining in Africa and strongest in China, Russia, Iran, Cuba and Belarus. Whether wide use carries a model maker's speech and data rules with it hasn't been measured on the map.",
+   "change": "Studies of how imported models change local norms.",
+   "src": [
+    "ms_h2_2025",
+    "stimson_burrows"
+   ],
+   "moves": {
+    "rc3a1a": "fits",
+    "rc2a": "partly",
+    "rc3a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq10",
+   "kind": "facts",
+   "q": "Is the capacity to build frontier AI concentrated in the US and China?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Epoch AI found every frontier model since 2023 was built in the US. Microsoft said the US and China host 86% of the world's data-center capacity (all data centers, not only those for frontier work), without saying how it measured that. JPMorgan's Center for Geopolitics said the US remains ahead in frontier models and compute.",
+   "quality": "one tracking index plus company and bank analyses",
+   "change": "Frontier models coming from other countries.",
+   "src": [
+    "epoch_uschina_eci",
+    "ms_diffusion_nov2025",
+    "jpm_cfg"
+   ],
+   "indep": [
+    "epoch_uschina_eci",
+    "jpm_cfg"
+   ],
+   "moves": {
+    "rc6a": "fits",
+    "rc6": "partly",
+    "rc4a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq11",
+   "kind": "values",
+   "q": "Is staying ahead of China worth the safety risks of racing?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side weighs an authoritarian rival setting the terms; the other weighs corners cut under pressure and harms that happen wherever models are built.",
+   "moves": {
+    "rc0": "fits",
+    "rc1": "fits",
+    "rc2": "fits",
+    "rc2a": "fits",
+    "rc3a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "rcq12",
+   "kind": "values",
+   "q": "Is the gap between US and Chinese state control of AI big enough to justify racing?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "China requires chatbots to follow state values; the US government sets content principles for AI it buys and uses face recognition in immigration enforcement. How much these differences matter is a judgment.",
+   "moves": {
+    "rc3": "fits",
+    "rc3a": "fits",
+    "rc3a2": "fits"
+   },
+   "src": [
+    "techcrunch_cn_genai",
+    "lawfare_omb_woke",
+    "brennan_dhs"
    ]
   }
  ]
