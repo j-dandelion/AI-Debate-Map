@@ -56,7 +56,26 @@
     "This reply answers the question of whether it is okay to use AI for school, work or art. The parent calls it a personal question most people face, instead of a policy question.",
     "The reply says not when the point is to learn. If an assignment exists to build a skill, having AI do it defeats the purpose, and it cites a study in which students who wrote with ChatGPT were less engaged and remembered less of their own essays.",
     "The reply below says to use it as a tutor instead of a ghostwriter. In the same study, students who wrote first and then used AI to revise stayed highly engaged, and it says the tool isn't the problem; the order is."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "Schoolwork exists to build a student's own ability.",
+    "a": [
+     {
+      "t": "Using AI on an assignment means skipping the learning",
+      "hit": "ok1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Students who wrote with ChatGPT remembered less of their essays",
+      "q": "okq1"
+     }
+    ],
+    "ch": "Evidence that students who use AI from the start learn as much."
+   }
   },
   {
    "id": "ok1a",
@@ -76,7 +95,29 @@
     "This reply answers the point that using AI defeats the purpose when an assignment exists to build a skill. It doesn't dispute that. It says the problem is when AI comes in, not whether it does: use it as a tutor instead of a ghostwriter.",
     "Its evidence is the same MIT Media Lab study the point cites, released in June 2025 as a preprint before peer review. Participants who wrote their essays with ChatGPT showed the weakest engagement and the worst recall of what they had written. But in the same study, participants who wrote on their own first and then used AI to revise showed strong engagement. The reply reads that as a lesson about order: write first, then bring in the tool.",
     "This shows that one way of using AI for essays kept participants engaged in that study. It doesn't show that the effect holds outside a small study of adults writing essays, or that students given the choice will actually write first."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "access"
+    ],
+    "vx": "A tool can support learning when used in the right order.",
+    "a": [
+     {
+      "t": "Results from a small adult study carry over to students"
+     },
+     {
+      "t": "Students given the choice will write first"
+     }
+    ],
+    "f": [
+     {
+      "t": "Writing first, then revising with AI, kept engagement strong",
+      "q": "okq2"
+     }
+    ],
+    "ch": "Studies finding that revising with AI also weakens learning."
+   }
   },
   {
    "id": "ok2",
@@ -93,7 +134,26 @@
     "This reply answers the question of whether it is okay to use AI for school, work or art by taking the workplace case. The reply says that using AI for routine drafting or analysis is like using spellcheck or a calculator, as long as you take responsibility for the result and follow your employer's rules.",
     "The reply sets two conditions. The first is taking responsibility for the result. The second is following the employer's rules.",
     "The reply below adds that if clients or colleagues are paying for your expertise, quietly substituting AI's output for your own judgment can mislead them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "progress"
+    ],
+    "vx": "Own the result, whatever tools helped make it.",
+    "a": [
+     {
+      "t": "AI drafting is like using spellcheck or a calculator",
+      "hit": "ok2a"
+     },
+     {
+      "t": "Taking responsibility for the result makes the use fair",
+      "hit": "ok2a"
+     }
+    ],
+    "f": [],
+    "ch": "Cases where responsible, rule-following AI use still misled the people relying on it."
+   }
   },
   {
    "id": "ok2a",
@@ -117,7 +177,21 @@
     "This reply adds a condition to the claim that using AI at work is like using any other tool. The reply says that if clients or colleagues are paying for your expertise, quietly substituting AI's output for your own judgment can mislead them.",
     "The concern is honesty about what is being provided: the reply says quietly substituting AI's output for your own judgment can mislead those paying for your expertise.",
     "The parent's condition is taking responsibility for the result and following employer rules. This reply adds a further condition about whose judgment the client or colleague believes they are getting."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "People paying for expertise should get the judgment they think they're getting.",
+    "a": [
+     {
+      "t": "Clients expect a person's own judgment, not a tool's"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that clients don't mind whose judgment produced the work."
+   }
   },
   {
    "id": "ok3",
@@ -142,7 +216,27 @@
     "This reply says the answer depends on what you want from the work. If art matters to you as your own expression, handing the making to AI may remove the thing you care about, however good the output looks.",
     "It adds a second consideration: many artists object to how the models were trained. By October 2024 at least 25,000 artists, painters and photographers among them, had signed a petition against the unlicensed use of creative works to train AI, Hyperallergic reported. So some people may decide against using the tools for reasons that go beyond their own expression.",
     "The reply does not say using AI for art is wrong. It says the right choice differs by person and purpose. The reply below notes that some artists use AI as one tool among several, for reference, mockups or brainstorming, and do the final work themselves. Because the opening question calls this a personal choice, the reply answers from the person's own values."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "fairness"
+    ],
+    "vx": "Art's worth can lie in making it yourself.",
+    "a": [
+     {
+      "t": "Handing the making to AI can take away your own expression",
+      "hit": "ok3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "At least 25,000 artists signed a petition against unlicensed AI training",
+      "q": "okq4"
+     }
+    ],
+    "ch": "Artists finding that AI help leaves their own expression intact."
+   }
   },
   {
    "id": "ok3a",
@@ -162,7 +256,143 @@
     "This reply answers the point that, for art, using AI depends on what you value: if your art matters as your own expression, handing the making to AI may take away the thing you care about.",
     "Some artists use AI for reference images, mockups or brainstorming, and then do the final work themselves. The reply adds a legal point. According to a Reed Smith summary of a Justice Department brief in the Thaler case (over copyright for an image an AI system made on its own), the US Copyright Office registers AI-assisted works when the human contribution is substantial. The reply reads this as a line between using a tool and letting it do the work.",
     "This suggests that using AI and keeping one's own expression can go together. It doesn't answer the other half of the point, that many artists object to how the models were trained, which stays the same however little of the final work AI does."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "access"
+    ],
+    "vx": "AI can be one tool among many for an artist.",
+    "a": [
+     {
+      "t": "Light use of AI keeps the work the artist's own"
+     }
+    ],
+    "f": [
+     {
+      "t": "Per Reed Smith, the Copyright Office registers AI-assisted works with substantial human input",
+      "q": "okq3"
+     }
+    ],
+    "ch": "Evidence that even light AI use erodes artists' own skill or voice."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "okq1",
+   "kind": "facts",
+   "q": "Does writing with AI from the start weaken engagement and memory of the work?",
+   "level": "unknown",
+   "says": "Unknown; one small study points to yes",
+   "basis": "In an MIT Media Lab study released as a preprint in June 2025, before peer review, participants who wrote essays with ChatGPT showed the weakest engagement and the worst recall of what they had written. The study was small and involved adults writing essays.",
+   "quality": "one small preprint, not yet peer reviewed",
+   "change": "Larger, peer-reviewed studies, including of students, that find the same effect or none.",
+   "src": [
+    "mit_brain"
+   ],
+   "moves": {
+    "ok1": "fits",
+    "ok1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq2",
+   "kind": "facts",
+   "q": "Does writing first and revising with AI afterwards keep people engaged?",
+   "level": "unknown",
+   "says": "Unknown; one small study points to yes",
+   "basis": "In the same MIT Media Lab preprint, participants who wrote on their own first and then used AI to revise showed strong engagement. The study doesn't show the effect holds outside a small group of adults writing essays, or that students given the choice will write first.",
+   "quality": "one small preprint, not yet peer reviewed",
+   "change": "Larger studies comparing the order of AI use in real classes.",
+   "src": [
+    "mit_brain"
+   ],
+   "moves": {
+    "ok1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq3",
+   "kind": "facts",
+   "q": "Can work made with AI help get US copyright?",
+   "level": "leans",
+   "says": "Leans yes, when the human contribution is substantial",
+   "basis": "According to a Reed Smith summary of a Justice Department brief in the Thaler case, the US Copyright Office registers AI-assisted works when the human contribution is substantial. The Thaler case itself concerned an image an AI system made on its own.",
+   "quality": "a law firm's summary of the government's own account of its practice",
+   "change": "Copyright Office decisions or court rulings refusing AI-assisted works with substantial human input.",
+   "src": [
+    "thaler_reed"
+   ],
+   "indep": [
+    "thaler_reed"
+   ],
+   "moves": {
+    "ok3a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq4",
+   "kind": "facts",
+   "q": "Do many artists object to how AI models were trained?",
+   "level": "settled",
+   "says": "Strong consensus: yes; how many is unclear",
+   "basis": "By October 2024 at least 25,000 artists, painters and photographers among them, had signed a petition against the unlicensed use of creative works to train AI, Hyperallergic reported. No survey of artists' views is cited here.",
+   "quality": "a petition count reported by an arts outlet; no survey",
+   "change": "A broad survey of artists' views on how AI models are trained.",
+   "src": [
+    "ai_statement_hyp"
+   ],
+   "indep": [
+    "ai_statement_hyp"
+   ],
+   "moves": {
+    "ok3": "fits",
+    "ok3a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq5",
+   "kind": "values",
+   "q": "Is it okay to let AI do work that is meant to build your skills?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that work meant to build a skill loses its point when AI does it; the other that AI can help learning if a person does the work first.",
+   "moves": {
+    "ok1": "fits",
+    "ok1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq6",
+   "kind": "values",
+   "q": "When does using AI at work become misrepresenting your work?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side treats AI as a tool like spellcheck, fine if a person owns the result and follows the rules; the other holds that people paying for someone's expertise can be misled if AI's judgment quietly replaces it.",
+   "moves": {
+    "ok2": "fits",
+    "ok2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "okq7",
+   "kind": "values",
+   "q": "Does handing part of the making to AI take away what matters in art?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that art's worth can lie in making it oneself, and some object to how the models were trained; the other that AI can be one tool among many while the artist does the final work.",
+   "moves": {
+    "ok3": "fits",
+    "ok3a": "fits"
+   }
   }
  ]
 }
