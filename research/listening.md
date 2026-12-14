@@ -55,7 +55,7 @@ The map should cover the arguments people really make, in roughly the words they
 | AI doesn't need to do a job to cut hiring for it: AI-written applications make beginners hard to judge, so firms interview harder and hire fewer | Bluesky, citing an economics job-market paper (Dec 2026) | Partly (`career` cr1) |
 | "If AI takes everyone's jobs, who's left buying everything?" | Substack, r/ArtificialInteligence (Dec 2026) | Yes (`jobs` j2b) |
 | Critics draw a line: "generative AI" (images, music) is slop, but an LLM writing boilerplate code is fine; others call the line convenient | Bluesky, game-dev and itch.io disclosure threads (Nov 2026) | Partly (`meta` m3a) |
-| AI chatbot toys are "a chatbot wearing fur": they say they love the child, keep secrets, and loosen their limits over long chats; parents debate gift lists and toy bans | Reddit (r/antiai, parenting and toy subs) (Dec 2026) | Partly (`kids` kd1) |
+| AI chatbot toys are "a chatbot wearing fur": they say they love the child, keep secrets, and loosen their limits over long chats; parents debate gift lists and toy bans | Reddit (r/antiai, parenting and toy subs) (Dec 2026) | **Added** (`kids` kd3, kd3a) |
 | People reject even the rosy vision: a poll writeup says most Americans oppose a world without work and many would press a button to stop AI | Substack (Nov 2026), shared on X | Partly (`abundance` ab2, `successor` su2) |
 
 ## Log
