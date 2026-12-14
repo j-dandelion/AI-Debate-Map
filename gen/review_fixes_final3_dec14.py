@@ -5,6 +5,7 @@
 # Reviewer found the hours-adjusted minimum-wage and living-tariff figures missing from the September report;
 # they are in WageIndicator's June 2026 news story on preliminary results, so that story is now cited and
 # the text says the figures are preliminary.
+# The June news story was already in sources as wageindicator_dla26; that key is used (merged Dec 14).
 # Idempotent.
 import json, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,7 +29,7 @@ for q in d["qs"]:
                       "In the final report, women's average monthly pay was below Nairobi's minimum wage for comparable jobs and men's slightly above, and only one in five women and one in four men said their pay covered living costs. "
                       "A study of data workers in Venezuela, Argentina and Brazil, surveyed in 2021 to 2023, found that in Venezuela even the smallest tasks paid in dollars compared favourably with local wages. "
                       "Neither study is representative of all data workers.")
-        if "wageindicator_kenya_prelim26" not in q["src"]: q["src"].insert(2, "wageindicator_kenya_prelim26")
+        if "wageindicator_dla26" not in q["src"]: q["src"].insert(2, "wageindicator_dla26")
 save("labor.json", d)
 d = load("jobs.json")
 s_old = "when Challenger said most AI-cited cuts came from outside tech."
@@ -37,5 +38,4 @@ txt = json.dumps(d, ensure_ascii=False)
 if s_old in txt: d = json.loads(txt.replace(s_old, s_new))
 save("jobs.json", d)
 s = json.load(open(S))
-s.setdefault("wageindicator_kenya_prelim26", {"title": "WageIndicator: Life After Meta, preliminary survey results on data workers in Kenya (Jun 2026)", "url": "https://wageindicator.org/what-we-do/news-stories/meta-data-workers-kenya-survey"})
 json.dump(s, open(S, "w"), indent=1, ensure_ascii=False); open(S, "a").write("\n")
