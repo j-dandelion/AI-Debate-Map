@@ -40,7 +40,35 @@
     "As stated, this is the broadest claim on the map: any use of AI is wrong. Read literally, 'AI' includes spam filters, fraud detection, translation, medical imaging and protein folding. Most people who say it mean generative AI, the chatbots and image generators.",
     "People who hold the view usually point to three things: what the systems were built on (scraped and, in some cases, pirated work), what they cost (energy, water, labor) and what they enable (fakes, surveillance, displaced workers). The rest of this debate takes the strongest version of each in turn and asks whether it supports 'never' or something narrower.",
     "What this move does and doesn't claim: it says no use is acceptable, not that every use is equally harmful. Rated weak as stated because the literal claim has clear counterexamples. Narrower versions, aimed at particular uses or companies, do much better."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "What a tool is built on and enables matters morally.",
+    "a": [
+     {
+      "t": "No use of AI is worth its costs",
+      "hit": "n1"
+     },
+     {
+      "t": "No fix short of refusal can reach AI's harms",
+      "hit": "n2"
+     },
+     {
+      "t": "Using AI makes each user share in its harms",
+      "hit": "n4a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Some AI was built on scraped and, in some cases, pirated work",
+      "q": "nvq2"
+     }
+    ],
+    "ch": "Uses with clear benefits and no link to the harms critics name."
+   }
   },
   {
    "id": "n1",
@@ -62,7 +90,31 @@
     "'Never' is a universal claim, so one clear counterexample is enough to break it, and counterexamples are easy to find. In Sweden's MASAI trial, which covered more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, and fewer cancers turned up between screenings. Radiologists still made the calls.",
     "AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel, and Insilico Medicine's rentosertib, for a fatal lung disease and found with AI, began its final-stage trial in July 2026. Less visible uses are older still: spam filters, fraud detection, captions for deaf viewers.",
     "What this move does and doesn't claim: it defeats 'never' read literally. It doesn't touch the narrower claim that generative AI products built on scraped work should be avoided, which is why the reply narrows the position and the next move tests the narrower version."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "care for the vulnerable"
+    ],
+    "vx": "Judge AI by what particular uses do for people.",
+    "a": [
+     {
+      "t": "The literal claim, all AI, is the one worth answering",
+      "hit": "n1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "AlphaFold's protein predictions shared the 2024 Chemistry Nobel",
+      "q": "nvq1"
+     },
+     {
+      "t": "AI-supported mammograms found more cancers without more false alarms",
+      "q": "nvq1"
+     }
+    ],
+    "ch": "Evidence that the cited benefits don't hold up in practice."
+   }
   },
   {
    "id": "n1a",
@@ -79,7 +131,26 @@
     "This reply answers the claim titled \"'Never' covers far too much\", which is about a rule against all AI use. The parent says AI already catches fraud, filters spam, reads medical scans, captions video for deaf viewers, and helped crack protein folding, which won a share of the 2024 Chemistry Nobel, and that a rule forbidding all of that has to be wrong somewhere.",
     "The reply says 'fine: never use generative AI'. It says that, read charitably, most people mean chatbots and image generators built on scraped work and sold by a few companies, and that narrowing the claim makes it much easier to defend.",
     "The reply below says even generative AI has uses that are hard to call wrong: a blind person getting a photo described, a non-native speaker drafting a work email, a security team finding bugs before attackers do. It says a rule of 'never' still has to say all of those are wrong."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "creativity"
+    ],
+    "vx": "Hold a few companies to account for scraped work.",
+    "a": [
+     {
+      "t": "Generative AI has no uses that clearly outweigh its harms",
+      "hit": "n1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Chatbots and image generators were trained on scraped work"
+     }
+    ],
+    "ch": "Generative tools built only on consented work, sold by many makers."
+   }
   },
   {
    "id": "n1a1",
@@ -105,7 +176,26 @@
     "This reply answers the claim 'Fine: never use generative AI'. The parent says that, read charitably, most people mean chatbots and image generators built on scraped work and sold by a few companies, and that narrowing the claim makes it much easier to defend.",
     "The reply says even generative AI has uses that are hard to call wrong: a blind person getting a photo described, a non-native speaker drafting a work email, a security team finding bugs before attackers do. It says 'never' still has to say all of those are wrong.",
     "The reply below says the harm is in what your use supports. It says the claim is about demand, data and revenue: every use adds them for companies whose practices are the problem, and describing a photo is not evil. In a boycott, who you're paying is what's wrong, and the item you buy is not."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "care for the vulnerable"
+    ],
+    "vx": "Uses that help disabled people and outsiders count.",
+    "a": [
+     {
+      "t": "A use can be judged apart from the company it pays",
+      "hit": "n1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Generative AI can describe photos for blind people"
+     }
+    ],
+    "ch": "Showing these uses feed harms that outweigh the help."
+   }
   },
   {
    "id": "n1a1a",
@@ -123,7 +213,28 @@
     "This reply answers the point that even generative AI has uses that are hard to call wrong, such as describing a photo for a blind person or helping a non-native speaker write a work email.",
     "The reply agrees those uses aren't wrong in themselves. Its claim is about what each use supports. Every prompt adds demand for a company's product, and often revenue too. The reply says those companies' practices are the problem. Critics point to training on work used without consent, the energy and water used, and the push to replace workers. A boycott works the same way. People who refused to buy goods from a company were not saying the goods were evil. They were refusing to pay the company. On this reading, 'never' is about whom you fund and strengthen.",
     "This shows that the strongest form of 'never' doesn't need AI to be wrong in itself. It doesn't show that every user is a wrongdoer. A boycott is a strategy, and whether it is the best one depends on whether it can change how the companies behave, which this reply doesn't settle. It also may not apply to models whose use sends no money to a large company."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Who you pay matters, not only what you buy.",
+    "a": [
+     {
+      "t": "Each use adds meaningful demand or revenue for big companies"
+     },
+     {
+      "t": "A boycott can change how the companies behave"
+     }
+    ],
+    "f": [
+     {
+      "t": "Every prompt adds demand, and often revenue, for the maker"
+     }
+    ],
+    "ch": "Uses that send no money or data to a large company."
+   }
   },
   {
    "id": "n2",
@@ -143,7 +254,29 @@
     "The argument lists the harms critics raise (energy, water, bias, job loss, deepfakes) and notes that each has a remedy that stops short of never using AI: pricing, siting rules, audits, liability, and help for displaced workers. If every harm can be addressed that way, the harms support rules. They don't support abstention.",
     "The test is whether any harm survives all of its fixes. Critics name two candidates: harms they say can't be undone afterward, such as training on pirated work, and catastrophic risk. The branches below test both.",
     "What this move does and doesn't claim: it doesn't say the harms are imaginary. It says they are the kind that policy can reduce, and that 'never' needs a harm policy can't reach."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "accountability"
+    ],
+    "vx": "Fix harms with rules, not abstention.",
+    "a": [
+     {
+      "t": "Every harm of AI can be reduced by policy",
+      "hit": "n2a"
+     },
+     {
+      "t": "The fixes will actually be adopted"
+     }
+    ],
+    "f": [
+     {
+      "t": "Energy, water, bias, job and deepfake harms each have policy remedies"
+     }
+    ],
+    "ch": "A serious harm that no rule or repair could reach."
+   }
   },
   {
    "id": "n2a",
@@ -168,7 +301,27 @@
     "This reply answers the question 'Which harm justifies never?'. The parent says every specific harm on this map has a fix that stops short of never using AI, and that 'never' needs a harm that no fix can reach.",
     "The reply says it was built on theft, and that can't be undone. It says models trained on scraped and pirated work already exist, and that using them benefits from the wrong whatever rules come later, the way buying stolen goods does.",
     "The reply below says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, and we don't refuse the benefits forever."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "creativity"
+    ],
+    "vx": "Benefiting from a wrong shares in it.",
+    "a": [
+     {
+      "t": "Using a product shares in wrongs done to make it",
+      "hit": "n2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "A court found one AI company downloaded millions of pirated books",
+      "q": "nvq2"
+     }
+    ],
+    "ch": "Consent and payment for the work models were trained on."
+   }
   },
   {
    "id": "n2a1",
@@ -185,7 +338,26 @@
     "This reply answers the claim that it was built on theft and that this can't be undone. The parent says models trained on scraped and pirated work already exist, and that using them benefits from the wrong whatever rules come later, the way buying stolen goods does.",
     "The reply says much of modern life has tainted origins. Its examples are medicine built partly on unethical experiments, land taken by force, and industries built on exploited labor, and it says we usually respond with acknowledgment, compensation and better rules, and we don't refuse the benefits forever.",
     "The reply below says that, unlike those cases, the scraping is still going on. It says most creators haven't been paid and the companies are still racing to collect more, and that it's easier to justify 'never' against a harm that's still going on than against one in the past."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "fairness"
+    ],
+    "vx": "Repair a wrong instead of refusing its benefits.",
+    "a": [
+     {
+      "t": "The wrong is in the past, like the cited examples",
+      "hit": "n2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Much of medicine and industry has tainted origins people still use"
+     }
+    ],
+    "ch": "A wrong that is still going on and can't be repaired."
+   }
   },
   {
    "id": "n2a1a",
@@ -205,7 +377,29 @@
     "This reply answers the point that much of modern life has tainted origins, from medicine built partly on unethical experiments to land taken by force. People usually respond to such wrongs with acknowledgment, compensation and better rules, not by refusing the benefits forever.",
     "It says the comparison breaks down because the harm isn't over. Unlike those past cases, it says, the scraping of creators' work is still going on: in its account, most creators haven't been paid and companies are still collecting more data. It points to the Copyright Alliance's tracking of AI copyright lawsuits as a sign that the dispute is live. On this view, 'never' is easier to justify against a harm that is still happening than against one in the past.",
     "This shows why the tainted-origins comparison doesn't fully fit. It doesn't show that refusal is the right response; the wrong could also be met with consent and payment from now on, and some repair, such as the $1.5 billion book settlement, is already under way."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "An ongoing wrong calls for refusal, not later repair.",
+    "a": [
+     {
+      "t": "Most creators haven't been paid for their work"
+     },
+     {
+      "t": "Repair won't come without refusal"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI copyright lawsuits are still being fought and tracked",
+      "q": "nvq2"
+     }
+    ],
+    "ch": "Consent and payment for creators becoming the norm."
+   }
   },
   {
    "id": "n2b",
@@ -230,7 +424,33 @@
     "This reply answers the question 'Which harm justifies never?'. The parent says every specific harm on this map (energy, water, bias, jobs, deepfakes) has a fix that stops short of never using AI, such as pricing, siting rules, audits, liability and help for displaced workers, and that 'never' needs a harm that no fix can reach.",
     "The reply says the catastrophic risk can't be fixed later. It says that if advanced AI could become uncontrollable, the cautious move is to not fuel the race at all, and that every user is demand that justifies building the next, bigger model.",
     "The reply below says caution argues for rules on building AI, not on using it. It says the risk comes from training ever more powerful systems, which a few labs and governments decide, that one person skipping a chatbot doesn't slow that down, and that supporting safety rules might."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Don't feed a race that could end in catastrophe.",
+    "a": [
+     {
+      "t": "Each user's demand helps justify bigger models",
+      "hit": "n2b1"
+     },
+     {
+      "t": "Advanced AI could become uncontrollable"
+     }
+    ],
+    "f": [
+     {
+      "t": "The AI Safety Report 2026, per heise, found safety practices insufficient"
+     }
+    ],
+    "ch": "Evidence that user demand has no effect on labs' training plans.",
+    "p": [
+     {
+      "t": "Without refusal, demand keeps pushing ever bigger models"
+     }
+    ]
+   }
   },
   {
    "id": "n2b1",
@@ -248,7 +468,30 @@
     "This reply answers the worry that catastrophic risk from advanced AI can't be fixed later. The parent says the cautious move is not to fuel the race at all, since every user is demand that justifies building the next, bigger model.",
     "The reply says caution points somewhere else. The risk that worries people comes from training ever more powerful systems, and those choices are made by a few labs and governments. One person skipping a chatbot removes a tiny share of demand. Backing safety rules, such as testing before release or limits on the largest training runs, acts on the decision that matters. On this view, someone who takes extinction risk seriously should spend effort on oversight rather than on personal refusal.",
     "This shows that personal refusal is a weak lever on how frontier AI gets built. It doesn't show refusal has no effect at all: many people refusing together can shift norms and politics, and that is the case the 'never' side would make. It also doesn't say which safety rules would work."
-   ]
+   ],
+   "q": "nvq3",
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Put effort where frontier AI decisions are made.",
+    "a": [
+     {
+      "t": "Safety rules can actually be passed and enforced"
+     },
+     {
+      "t": "Individual refusals won't add up to political pressure"
+     }
+    ],
+    "f": [
+     {
+      "t": "A few labs and governments decide on the largest training runs",
+      "q": "nvq3"
+     }
+    ],
+    "ch": "Evidence that mass refusal changed how labs build AI."
+   }
   },
   {
    "id": "n3",
@@ -265,7 +508,28 @@
     "The argument is about consistency. The same people accept trade-offs on phones, cars and meat. A refusal with no exceptions for AI, the defender says, asks for explanation, because AI is being treated differently from other things that people accept with known costs.",
     "The reading offered is that an absolute rule is often a reaction that did not come from weighing costs and benefits. That is an interpretation of motive, and the replies from the other side ask whether it fits the people making the argument. The reply from the critic side is that in some creative communities an absolute refusal works as a group bargaining position, like a strike, so its firmness has a different explanation from case-by-case judgment.",
     "What the debate turns on is whether a hard line has to be argued for differently from a nuanced position, and whether pointing out inconsistency refutes it. The meta debate takes up the second question."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Weigh AI's trade-offs like those of phones or meat.",
+    "a": [
+     {
+      "t": "AI's harms are like those of other accepted products"
+     },
+     {
+      "t": "An inconsistent line is likely a gut reaction",
+      "hit": "n3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Many critics accept trade-offs on phones, cars and meat"
+     }
+    ],
+    "ch": "A clear difference that sets AI apart from those products."
+   }
   },
   {
    "id": "n3a",
@@ -283,7 +547,29 @@
     "This reply answers the question 'Why a hard line, when everything else gets nuance?'. The parent says the same people accept trade-offs on phones, cars and meat, and that a refusal with no exceptions looks like a gut reaction.",
     "The reply says it's a picket line, not a philosophy. It says that in many creative communities 'never use AI' works like a strike, which only has leverage if nobody crosses the line, that 'just a little, and thoughtfully' is what every strikebreaker says, and that the line is absolute because it's a group's bargaining position, not because each use was weighed and judged evil.",
     "The reply below says strikes have demands and an end date. It says a picket line says what would bring it down, like better wages or conditions, while 'never' sets no conditions, so it can't win anything."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Collective refusal protects creative workers' bargaining power.",
+    "a": [
+     {
+      "t": "'Never' works like a strike, with something to bargain for",
+      "hit": "n3a1"
+     },
+     {
+      "t": "Refusal only has leverage if nobody crosses the line"
+     }
+    ],
+    "f": [
+     {
+      "t": "Many creative communities treat 'never use AI' like a strike"
+     }
+    ],
+    "ch": "A refusal with exceptions keeping the same leverage."
+   }
   },
   {
    "id": "n3a1",
@@ -300,7 +586,25 @@
     "This reply answers the claim that 'never use AI' is a picket line, not a philosophy. The parent says that in many creative communities it works like a strike, which only has leverage if nobody crosses the line, and that the line is absolute because it's a group's bargaining position, not because each use was weighed and judged evil.",
     "The reply says strikes have demands and an end date. A picket line says what would bring it down, like better wages or conditions, while it says 'never' sets no conditions, so it can't win anything.",
     "The reply below says many critics do have demands: consent before training, payment for creators, opt-in data, labels on AI content, and protections for workers. It says that when a product meets them, plenty of critics soften, and that 'never' is shorthand for the demands."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A position should say what would satisfy it.",
+    "a": [
+     {
+      "t": "'Never' has no conditions behind it",
+      "hit": "n3a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Picket lines say what would bring them down"
+     }
+    ],
+    "ch": "Critics naming concrete demands that would end the refusal."
+   }
   },
   {
    "id": "n3a1a",
@@ -324,7 +628,28 @@
     "This reply answers the point that strikes have demands and an end date, while 'never' sets no conditions, so it can't win anything.",
     "The reply says many critics do have demands, and they are concrete. Common ones are consent before a person's work is used for training, payment for creators whose work is used, data use that people opt into rather than out of, labels on AI-made content, and protections for workers whose jobs change. Some critics say they would soften their stance when a product meets some of these. On this view, 'never' is shorthand: a slogan that holds the line until the demands are met, as a picket line does.",
     "This shows that 'never' can be read as a negotiating position with real conditions behind it, which makes it coherent. It doesn't show that everyone who says 'never' means it that way. Some do mean a universal moral rule, which this reply does not defend. It also doesn't show which demands companies will meet."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "autonomy"
+    ],
+    "vx": "Consent and payment come before acceptance.",
+    "a": [
+     {
+      "t": "Critics would soften once their demands are met"
+     },
+     {
+      "t": "Companies can meet the demands"
+     }
+    ],
+    "f": [
+     {
+      "t": "Critics ask for consent, payment, opt-in data, labels and worker protections"
+     }
+    ],
+    "ch": "Critics keeping 'never' after products meet their demands."
+   }
   },
   {
    "id": "n4",
@@ -341,7 +666,28 @@
     "This reply distinguishes two things ethics can be about: keeping your own conduct clean, and producing good outcomes. The charge is that a flat refusal puts the first over the second, since abstaining protects the abstainer while doing little about the harm it is aimed at.",
     "The reply is a philosophical position and reports no finding, and it doesn't claim to know any individual's motives. The critic's reply is that many respected stances are bright lines people don't reargue case by case, such as vegetarianism or not crossing picket lines, and that the real question is whether this one is drawn in the right place.",
     "The meta debate's 'Refusing doesn't change anything anyway' move takes up the related question of what a refusal achieves."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Ethics means weighing outcomes, not keeping clean.",
+    "a": [
+     {
+      "t": "A bright line can't be good ethics",
+      "hit": "n4a"
+     },
+     {
+      "t": "Abstaining does little about the harm it targets"
+     }
+    ],
+    "f": [
+     {
+      "t": "Abstaining protects the abstainer more than it reduces harm"
+     }
+    ],
+    "ch": "Evidence that refusal reduces the harms it targets."
+   }
   },
   {
    "id": "n4a",
@@ -358,7 +704,26 @@
     "This reply accepts part of the charge and defends the practice. Refusing to reargue a question case by case is how many people hold serious commitments, and the examples given (vegetarianism, not crossing a picket line, not buying from a brutal regime) are positions many people respect. A bright line saves effort and resists the pressure to explain away one exception after another.",
     "It also moves the question. If bright lines can be legitimate, calling one 'moral purity' settles nothing; what matters is whether the line is in the right place. A line against all AI use might sit in the wrong place, but showing that takes an argument about AI's specific harms. A general objection to lines doesn't show it.",
     "A skeptic of bright lines can answer that a line can be principled and still wrong, because it is only as good as the facts behind it. The reply does not deny that. It asks for the debate to be about where the line sits."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "accountability"
+    ],
+    "vx": "Firm commitments resist rationalizing and social pressure.",
+    "a": [
+     {
+      "t": "A respected personal bright line can justify a rule for everyone",
+      "hit": "n4a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Vegetarianism and refusing to cross picket lines are respected bright lines"
+     }
+    ],
+    "ch": "An argument that AI's specific harms don't justify this line."
+   }
   },
   {
    "id": "n4a1",
@@ -378,7 +743,24 @@
     "There are two different claims inside 'never use AI'. One is a personal commitment: a person chooses not to use it. The other is a rule for everyone: nobody should, and people who do are doing wrong.",
     "The first needs only the person's own reasons, and it can be respected like any other conscience-based refusal. The second has to show that ordinary use is itself wrong, for instance through complicity in harms, and others dispute that case. Critics can say that some alleged harms, such as the use of creators' work without consent, are tied to the product itself.",
     "Either way, separating the two claims makes the disagreement easier to handle: people can respect a personal refusal while still arguing about whether it should be a universal rule."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "People may hold rules for themselves without imposing them.",
+    "a": [
+     {
+      "t": "Ordinary use isn't itself a wrong"
+     }
+    ],
+    "f": [
+     {
+      "t": "A rule for everyone needs a stronger argument than a personal one"
+     }
+    ],
+    "ch": "A sound case that ordinary use makes users complicit in harms."
+   }
   },
   {
    "id": "n5",
@@ -403,7 +785,26 @@
     "The study behind this reply, 'The Moralization of Artificial Intelligence', ran two studies. Its main finding is that most participants did not oppose using AI. Among those who did, most said their views would stay the same even if AI proved beneficial, which the authors read as evidence that the resistance rests on moral intuition rather than on a weighing of outcomes. They also found that attitudes were best explained by a single factor they call AI moralization.",
     "The summary available here gives no sample size or percentages, so the strength of the result can't be judged from it. Two further cautions apply. Opposing a view regardless of its benefits is also what a principled objection looks like, so the finding shows how the opposition is held, not that it is wrong. And it describes survey respondents in general, not every critic on every platform.",
     "The authors conclude that changing attitudes likely requires engaging the moral concerns, not only the practical ones. The critic's reply is that identity explains why someone holds a view but doesn't show whether it is wrong, that pro-AI identity runs just as hot, and that calling it fear skips the strongest version of the argument, which is the boycott one."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Understand why people hold a view.",
+    "a": [
+     {
+      "t": "A view held regardless of benefits isn't based on reasons",
+      "hit": "n5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "In one study, most AI opponents said benefits wouldn't change their view",
+      "q": "nvq4"
+     }
+    ],
+    "ch": "Studies showing opponents' views shift with evidence of benefit."
+   }
   },
   {
    "id": "n5a",
@@ -423,7 +824,25 @@
     "This reply separates explaining a view from answering it. Showing that a belief is held for reasons of group identity says why people hold it but doesn't show whether it is false. The same test applied to pro-AI views would also find identity, so identity alone would discredit neither side.",
     "It adds a practical point: describing the objection as identity lets a reader skip the strongest version of it, the boycott argument that using a product pays for and normalizes practices the person objects to. Testing a view against its best form says more than testing it against its loudest form.",
     "A defender can answer that, in one study, most opponents said their view would not change even if AI proved beneficial, which bears on how much weight the view deserves in public debate. The reply's claim is only that describing a view as identity is not a rebuttal."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness"
+    ],
+    "vx": "Answer a view's strongest form, on both sides.",
+    "a": [
+     {
+      "t": "Pro-AI views rest on identity just as much"
+     }
+    ],
+    "f": [
+     {
+      "t": "Where a belief comes from doesn't decide whether it's true"
+     }
+    ],
+    "ch": "Showing identity explanations reliably pick out false views."
+   }
   },
   {
    "id": "n6",
@@ -444,7 +863,32 @@
     "The comparison comes from an opinion piece in Startup Fortune that likens the anti-AI backlash to a farmer refusing a tractor. The argument is historical: labor-saving machines in agriculture let a small share of the old workforce supply everyone, and people who opposed them are not remembered as having been right.",
     "The supporting source here is a USDA Economic Research Service report on the 20th-century transformation of US agriculture. Its overview attributes the long-run changes in farms and rural communities to productivity growth, the growing importance of national and global markets, and rising consumer influence; the page itself gives no figures on tractors or employment, so the tractor claim rests on the opinion piece and the report doesn't back it.",
     "The critic's reply is that a farmer who bought a tractor kept farming and kept the gains, while much generative AI replaces a worker's output, so the analogy fits the business that buys the tool better than the person it replaces."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "livelihood"
+    ],
+    "vx": "Labor-saving tools raise living standards over time.",
+    "a": [
+     {
+      "t": "Workers replaced by AI will share in the gains",
+      "hit": "n6a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Machines let a small share of farm workers feed everyone",
+      "q": "nvq5"
+     }
+    ],
+    "ch": "AI displacing workers with no broad rise in living standards.",
+    "p": [
+     {
+      "t": "AI's labor savings will raise living standards, as farm machines did"
+     }
+    ]
+   }
   },
   {
    "id": "n6a",
@@ -469,7 +913,26 @@
     "This reply answers the claim that refusing AI is like refusing a tractor. The parent says nobody remembers the farmers who refused tractors as heroes, that machines let a small share of the old workforce feed everyone, and that calling a new labor-saving tool unethical puts critics on the wrong side of a pattern that has played out many times.",
     "The reply says the farmer owned the tractor. It says a tractor extended what a farmer could do, and the farmer kept farming and kept the gains, while much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. It says the analogy fits the business buying the tool but doesn't fit the person it replaces.",
     "The reply below says farm jobs vanished and living standards rose. It says farms employed close to half of US workers around 1900 and about 2% today, and that living standards rose for nearly everyone. It also says displacement was real, but the long-run record of mechanization is strongly positive."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "fairness"
+    ],
+    "vx": "Ask who keeps the gains from a new tool.",
+    "a": [
+     {
+      "t": "People replaced by AI won't share in the wider gains",
+      "hit": "n6a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Farmers who bought tractors kept farming and kept the gains"
+     }
+    ],
+    "ch": "Displaced workers sharing broadly in the gains from AI."
+   }
   },
   {
    "id": "n6a1",
@@ -500,7 +963,211 @@
     "This reply answers the point that the farmer owned the tractor, while many workers replaced by AI own nothing that replaces them. It grants that and looks at the longer record: farm workers lost those jobs, and living standards still rose for nearly everyone.",
     "Farms employed close to half of US workers around 1900 and about 2% today, according to a 2005 USDA Economic Research Service report on 20th-century farming and a strategy+business article on farm jobs. Machines let a small share of the old workforce feed everyone. Over the same century, living standards rose for nearly everyone.",
     "This shows that mechanization's long-run record is strongly positive, even though displacement was real. It doesn't show the transition was easy for the people who lived through it, or that AI will follow the same path and pace. The farm shift played out over the 20th century."
-   ]
+   ],
+   "q": "nvq6",
+   "an": {
+    "v": [
+     "progress",
+     "livelihood"
+    ],
+    "vx": "Judge mechanization by its long-run record.",
+    "a": [
+     {
+      "t": "AI's displacement will follow farming's path"
+     },
+     {
+      "t": "Long-run gains justify costs borne by those displaced"
+     }
+    ],
+    "f": [
+     {
+      "t": "Farm jobs fell from about 41% of US workers in 1900 to about 2%",
+      "q": "nvq5"
+     }
+    ],
+    "ch": "AI's displacement proving faster or less absorbed than farming's.",
+    "p": [
+     {
+      "t": "Living standards will rise broadly despite AI displacing work"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "nvq1",
+   "kind": "facts",
+   "q": "Do some AI uses have benefits that independent experts recognize?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some uses",
+   "basis": "AlphaFold's protein predictions earned a share of the 2024 Chemistry Nobel. In Sweden's MASAI trial, which covered more than 100,000 women, mammograms read with AI support found more cancers without more false alarms, with radiologists still making the calls. Insilico Medicine says its rentosertib, found with AI, began its final-stage trial in July 2026; that is the company's own report.",
+   "quality": "a Nobel award and a large screening trial; the drug news is a company report",
+   "change": "Follow-up work showing the screening gains or the protein predictions don't hold up.",
+   "src": [
+    "nobel",
+    "masai",
+    "insilico"
+   ],
+   "indep": [
+    "nobel",
+    "masai"
+   ],
+   "moves": {
+    "n1": "fits",
+    "n1a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq2",
+   "kind": "facts",
+   "q": "Did some AI companies obtain pirated work to train their models?",
+   "level": "leans",
+   "says": "Leans yes, for at least one company",
+   "basis": "The Next Web reports that in a June 2025 ruling a judge found Anthropic's download of millions of books from pirate libraries was not fair use; the same ruling found training on lawfully bought books was fair use. Anthropic then settled for $1.5 billion before a jury weighed the piracy claim, and a judge approved the deal in July 2026. A settlement is not a verdict. The Copyright Alliance, which represents copyright owners, tracks other AI copyright lawsuits that are still open.",
+   "quality": "one company's case, known from a news report of a court ruling and settlement; other cases are unresolved",
+   "change": "Court findings, in this or other cases, on what training data was used and how it was obtained.",
+   "src": [
+    "bartz",
+    "lawsuits"
+   ],
+   "indep": [
+    "bartz"
+   ],
+   "moves": {
+    "n2a": "fits",
+    "n2a1": "partly",
+    "n2a1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq3",
+   "kind": "facts",
+   "q": "Does refusing to use AI, by one person or many, slow how the most advanced AI gets built?",
+   "level": "unknown",
+   "says": "Unknown; nothing on the map measures it",
+   "basis": "The case that it doesn't is reasoning: a few labs and governments decide on the largest training runs, and one user is a tiny share of demand. The case that it can is that many people refusing together can shift norms and politics. The International AI Safety Report 2026, as heise reported, found safety practices insufficient, which is the worry behind the call to refuse. No study on the map measures how refusal or user demand affects frontier training.",
+   "quality": "arguments on both sides, with no direct study",
+   "change": "Evidence on whether drops in user demand, alone or in organized campaigns, have changed labs' training plans.",
+   "src": [
+    "iasr_sum"
+   ],
+   "moves": {
+    "n2b": "partly",
+    "n2b1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq4",
+   "kind": "facts",
+   "q": "Do most people who oppose AI say proof of benefit wouldn't change their view?",
+   "level": "unknown",
+   "says": "Unknown; one study says yes, with no figures here",
+   "basis": "A study, 'The Moralization of Artificial Intelligence', found that most participants did not oppose using AI, and that most of those who did said their view would stay the same even if AI proved beneficial. The summary on the map gives no sample size or percentages, and the study describes survey respondents, not every critic.",
+   "quality": "one study, known here only from a summary",
+   "change": "Larger or repeated surveys reporting how often opponents' views shift with evidence of benefit.",
+   "src": [
+    "moral"
+   ],
+   "moves": {
+    "n5": "fits",
+    "n5a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq5",
+   "kind": "facts",
+   "q": "Did US farm jobs fall from about two in five workers to a small share?",
+   "level": "settled",
+   "says": "Strong consensus: yes",
+   "basis": "Farms employed about 41% of US workers in 1900 and about 2% by 2000, according to a 2005 USDA Economic Research Service report and a strategy+business article that cites it. The USDA overview ties the century's changes in farming to productivity growth, wider markets and consumer influence, and gives no figures on tractors themselves.",
+   "quality": "a government report and a business article on long-run employment records",
+   "change": "Historical employment data showing a very different farm share.",
+   "src": [
+    "ers_transform",
+    "sb_farmjobs"
+   ],
+   "indep": [
+    "ers_transform",
+    "sb_farmjobs"
+   ],
+   "moves": {
+    "n6": "partly",
+    "n6a1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq6",
+   "kind": "prediction",
+   "q": "Will AI's displacement of workers be absorbed the way farm mechanization's was?",
+   "level": "unknown",
+   "says": "Unknown; too early to tell",
+   "basis": "Farm employment fell over the whole 20th century while, the reply says, living standards rose for nearly everyone; it grants that the displacement was real. The tractor comparison comes from a Startup Fortune opinion piece. Critics point to a difference: the farmer owned the tractor and kept the gains, while much generative AI replaces a worker's output. Nothing on the map measures the path or pace of AI's displacement.",
+   "quality": "a historical analogy and an opinion piece",
+   "change": "Several years of data on workers whose tasks AI takes over: new jobs, wages, and how long the shift takes.",
+   "src": [
+    "tractor_sf",
+    "ers_transform",
+    "sb_farmjobs"
+   ],
+   "moves": {
+    "n6": "partly",
+    "n6a": "partly",
+    "n6a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq7",
+   "kind": "values",
+   "q": "Is using a product wrong because of whom it pays, even when the use itself does no harm?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that each use adds demand, data and revenue for companies whose practices are the problem, as in a boycott; the other that a boycott is a strategy, and that it doesn't make every user a wrongdoer.",
+   "moves": {
+    "n1a": "fits",
+    "n1a1": "fits",
+    "n1a1a": "fits",
+    "n2b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq8",
+   "kind": "values",
+   "q": "Does a wrong in how AI was built call for refusal or for repair?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that a wrong that is still going on justifies refusing the product; the other that wrongs in how things were made are usually met with acknowledgment, compensation and better rules.",
+   "moves": {
+    "n2a": "fits",
+    "n2a1": "fits",
+    "n2a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "nvq9",
+   "kind": "values",
+   "q": "Can a firm personal line against AI justify condemning people who don't hold it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that bright lines resist rationalizing and pressure, and that 'never' can work as a group's bargaining position; the other that a personal commitment needs little defense, while a rule for everyone needs much more.",
+   "moves": {
+    "n3": "partly",
+    "n3a": "fits",
+    "n3a1": "fits",
+    "n3a1a": "fits",
+    "n4": "fits",
+    "n4a": "fits",
+    "n4a1": "fits"
+   }
   }
  ]
 }
