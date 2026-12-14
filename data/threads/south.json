@@ -33,7 +33,34 @@
     "This opening argues that AI's costs and benefits are split unevenly between rich and poor countries. Poorer countries supply cheap labeling work and data, while the computing power, the profits and the decisions about how AI is built stay in a few rich ones.",
     "Its main evidence is about computing power. A 2025 study by Oxford researchers, reported by TechRepublic, found that only 32 countries, mostly in the Northern Hemisphere, host the specialized data centers used for AI, and that more than 150 have none. US and Chinese companies run over 90% of them. Africa and South America hardly appear on that map, and start-ups and researchers there face a real obstacle in renting computing power from overseas. Vili Lehdonvirta, an Oxford researcher involved in the study, told the New York Times that countries producing computing power could come to have influence like that of oil producers.",
     "This shows that the hardware behind AI is highly concentrated. It doesn't show that people in poorer countries gain nothing from AI, and the figures date from 2025, when India was subsidizing AI infrastructure, Brazil had pledged $4 billion, and a $500 million project aimed to build five data centers in Africa. The replies argue that AI tools reach anyone with a phone, and that countries can rent computing power rather than build it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "autonomy"
+    ],
+    "vx": "Those who supply the work should share the gains and the say.",
+    "a": [
+     {
+      "t": "Poorer countries gain little from AI"
+     },
+     {
+      "t": "Owning computing matters",
+      "hit": "gs2"
+     },
+     {
+      "t": "Access alone isn't enough",
+      "hit": "gs1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Only 32 countries host AI data centers (Oxford, 2025)",
+      "q": "stq1"
+     }
+    ],
+    "ch": "Poorer countries gaining a fair share of AI's benefits."
+   }
   },
   {
    "id": "gs1",
@@ -60,20 +87,40 @@
      "to": "wr5a",
      "note": "“An early usage gap can close fast”, in the “Will AI spread wealth around, or concentrate it?” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Cheap tools can let poorer places skip steps.",
+    "a": [
+     {
+      "t": "Use in poorer countries will catch up",
+      "hit": "gs1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft: more learning use in the Global South",
+      "q": "stq3"
+     }
+    ],
+    "ch": "The usage gap widening in independent data."
+   }
   },
   {
    "id": "gs1a",
    "w": "c",
-   "t": "The gap is widening rather than closing",
-   "x": "By mid-2026, Microsoft measured AI use at 28.8% of working-age people in the Global North versus 16.2% in the South, and the gap has grown in each period it has reported.",
+   "t": "Microsoft's data shows the gap widening",
+   "x": "By mid-2026, Microsoft measured AI use at 28.8% of working-age people in the Global North versus 16.2% in the South, and the gap has grown across the Microsoft reports cited here.",
    "src": [
     "ms_q2_2026",
     "ms_h2_2025"
    ],
    "n": [],
    "checked": "2026-11",
-   "s": 3,
+   "s": 2,
    "cx": "Whether the AI gap is a lag that closes, like mobile phones, or a divide that hardens.",
    "tk": "Every new technology starts uneven. The worrying part is the trend: so far this gap is growing, and the infrastructure behind it is concentrating too.",
    "kind": "prediction",
@@ -92,7 +139,31 @@
     "This reply answers the claim that AI helps poorer countries leapfrog, since AI tools reach anyone with a phone and people in the Global South use them more for learning than people in the North. It says the gap is widening rather than closing, and it uses the same company's data.",
     "Microsoft measures the share of working-age people who use AI. By mid-2026 it put that share at 28.8% in the Global North and 16.2% in the Global South, and the gap between them grew across the Microsoft reports cited here. These are Microsoft's own figures, from a company that sells AI tools.",
     "This shows that the share of people using AI is rising faster in richer countries, so the gap in percentage points is getting larger. It doesn't show that people in the South gain nothing, or that the gap can't close later as phones and cheap open models spread."
-   ]
+   ],
+   "q": "stq2",
+   "an": {
+    "v": [
+     "fairness"
+    ],
+    "vx": "Check whether the gap is closing.",
+    "a": [
+     {
+      "t": "Today's widening gap will continue"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft: 28.8% use in the North, 16.2% in the South",
+      "q": "stq2"
+     }
+    ],
+    "ch": "Use in the South growing faster than in the North.",
+    "p": [
+     {
+      "t": "Poorer countries will fall further behind on AI use"
+     }
+    ]
+   }
   },
   {
    "id": "gs2",
@@ -109,7 +180,21 @@
     "This reply answers the claim that AI is built on the Global South for the Global North by pointing out that few countries make their own chips or airplanes either. The parent says poorer countries supply cheap labeling work and data, while the computing power, profits and decisions stay in a few rich countries.",
     "The reply says cloud access lets anyone use top models without building a data center.",
     "The reply below says renting means depending on someone else. Africa and Latin America together have about 3% of global AI computing capacity, so their data is mostly processed abroad, under foreign companies and laws, and a Kenyan startup building African-language models says it has to rent servers far away."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access"
+    ],
+    "vx": "Use matters more than ownership.",
+    "a": [
+     {
+      "t": "Renting carries no real dependence",
+      "hit": "gs2a"
+     }
+    ],
+    "f": [],
+    "ch": "Cloud access being cut off or priced out of reach."
+   }
   },
   {
    "id": "gs2a",
@@ -130,7 +215,26 @@
     "This reply answers the point that countries can rent computing instead of building it, since few countries make their own chips or airplanes either and cloud access lets anyone use top models.",
     "It says renting means depending on someone else. According to Brookings, Africa and Latin America together have about 3% of the world's AI computing capacity, so their data is mostly processed abroad, under foreign companies and laws. A Kenyan startup building African-language models says it has to rent servers far away. Vili Lehdonvirta, one of the Oxford researchers behind a 2025 study of where AI data centers sit, has compared countries that produce computing power to oil producers.",
     "This shows that renting carries a dependence on foreign companies and laws. It doesn't show that building local capacity would be affordable for most countries, or that it would remove every outside dependence."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "privacy"
+    ],
+    "vx": "Countries should control their own data.",
+    "a": [
+     {
+      "t": "Foreign hosting means foreign control"
+     }
+    ],
+    "f": [
+     {
+      "t": "Africa and Latin America: about 3% of global AI computing",
+      "q": "stq1"
+     }
+    ],
+    "ch": "Local rules governing data held abroad."
+   }
   },
   {
    "id": "gs3",
@@ -155,13 +259,32 @@
     "This reply answers the point that AI helps poorer countries leapfrog, since AI tools reach anyone with a phone and Microsoft's own usage data shows people in the Global South using AI more for education and learning than people in the North.",
     "It says access doesn't answer consent: tools can reach people while being built from their community's data without its say. Its example comes from New Zealand, as reported by Context. When OpenAI released its Whisper speech model with Māori among its languages, Māori groups objected that their language had been used without their say, and a Māori ethicist compared data to land and natural resources. The case isn't from a poor country, but it shows a problem the leapfrogging claim leaves out.",
     "This shows that reaching people and asking them are separate questions. It doesn't show how widespread the problem is, and it rests on one case. The reply below argues for building AI on the community's own terms."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "human dignity"
+    ],
+    "vx": "Communities should consent to use of their data.",
+    "a": [
+     {
+      "t": "Refusal is the only answer to taken data",
+      "hit": "gs3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Māori groups objected to Whisper including their language"
+     }
+    ],
+    "ch": "Communities choosing to share data freely."
+   }
   },
   {
    "id": "gs3a",
    "w": "d",
    "t": "Then build AI on the community's terms",
-   "x": "Te Hiku Media, a Māori broadcaster, built its own speech recognition for te reo Māori with about 92% accuracy, keeping the recordings under community control instead of handing them to big platforms. The answer to taken data is ownership instead of refusing AI.",
+   "x": "Te Hiku Media, a Māori broadcaster, built its own speech recognition for te reo Māori, which NVIDIA reported at about 92% accuracy, keeping the recordings under community control instead of handing them to big platforms. The answer to taken data is ownership instead of refusing AI.",
    "src": [
     "nvidia_tehiku",
     "mittr_tehiku"
@@ -176,7 +299,111 @@
     "This reply answers the point that AI can be built from a community's data without its say, as Māori groups objected when OpenAI's Whisper model included their language.",
     "It says the answer is ownership, not refusing AI. Te Hiku Media, a Māori broadcaster, built its own speech recognition for te reo Māori and kept the recordings under community control instead of handing them to big platforms. NVIDIA, whose chips the project used, reported an accuracy of about 92% in a company blog post, and MIT Technology Review covered the project in 2022. On this view, a community can get the benefits of AI and keep its data.",
     "This shows that community-owned AI can work at small scale. It doesn't show that it can hold up when large labs can still scrape the same language freely; that depends on laws or norms the reply doesn't supply."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "human dignity"
+    ],
+    "vx": "Ownership, not refusal, answers taken data.",
+    "a": [
+     {
+      "t": "Communities can build their own AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "NVIDIA: Te Hiku Media's te reo Māori model about 92% accurate"
+     }
+    ],
+    "ch": "Community-run models failing for lack of resources."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "stq1",
+   "kind": "facts",
+   "q": "Is AI computing capacity concentrated in a few rich countries?",
+   "level": "settled",
+   "says": "Settled yes",
+   "basis": "A 2025 Oxford study found only 32 countries host AI data centers, with US and Chinese companies running over 90% of them. Brookings puts Africa and Latin America together at about 3% of global AI computing capacity.",
+   "quality": "an academic mapping study and a think-tank analysis",
+   "change": "New capacity spreading to many more countries.",
+   "src": [
+    "oxford_compute",
+    "brookings_divide"
+   ],
+   "indep": [
+    "oxford_compute",
+    "brookings_divide"
+   ],
+   "moves": {
+    "gs0": "fits",
+    "gs2a": "fits",
+    "gs2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "stq2",
+   "kind": "facts",
+   "q": "Is the AI usage gap between richer and poorer countries widening?",
+   "level": "unknown",
+   "says": "Unknown; one company's data says yes",
+   "basis": "Microsoft measured AI use at 28.8% of working-age people in the Global North and 16.2% in the South by mid-2026, and says the gap keeps widening. That rests on Microsoft's own telemetry, with no independent survey on the map.",
+   "change": "Independent surveys of AI use by country.",
+   "src": [
+    "ms_q2_2026",
+    "ms_h2_2025"
+   ],
+   "moves": {
+    "gs1a": "fits",
+    "gs1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "stq3",
+   "kind": "facts",
+   "q": "Do people in poorer countries use AI more for learning?",
+   "level": "unknown",
+   "says": "Unknown; one company's data says yes",
+   "basis": "Microsoft's consumer Copilot data shows a higher share of education and learning use in the Global South. No independent source on the map checks it.",
+   "change": "Independent studies of what AI is used for by region.",
+   "src": [
+    "ms_q2_2026"
+   ],
+   "moves": {
+    "gs1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "stq4",
+   "kind": "values",
+   "q": "Is renting AI computing from abroad good enough, or do countries need their own?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side compares it to chips and airplanes few countries make; the other weighs data processed abroad under foreign companies and laws.",
+   "moves": {
+    "gs2": "fits",
+    "gs2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "stq5",
+   "kind": "values",
+   "q": "Should communities control whether their language and data train AI?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "Māori groups objected when a speech model included their language without their say; a Māori broadcaster built its own model under community control.",
+   "moves": {
+    "gs3": "fits",
+    "gs3a": "fits"
+   }
   }
  ]
 }
