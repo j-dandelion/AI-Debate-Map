@@ -74,7 +74,36 @@
     "The skeptic's case is about the old recipe for progress: make models bigger and train them on more text. Critics say each step up now buys less, that good training text is running short, and that some big 2025 releases, such as GPT-5, brought only modest gains on benchmarks. Gary Marcus argued in a February 2025 Fortune column that pure scaling had failed to produce AGI, and Yoshua Bengio has also warned of a coming barrier.",
     "A 2026 paper sharpens the statistical point. In a February preprint, Haosen Ge, Hamsa Bastani and Osbert Bastani of the University of Pennsylvania argued that METR's exponential-growth finding is not well supported, because a curve that levels off fits its task-length data about as well. Their S-shaped fit put the turning point on June 6, 2025, already passed, and they treat a near-term plateau as a live possibility if no breakthroughs follow. They say they aim to show how fragile exponential forecasts are rather than to issue a definitive forecast. The preprint came before METR's later data, including a 12-hour horizon reported in May 2026.",
     "The replies point to outside trackers that report the climb continuing through late 2026, to the newest data showing no slowdown yet, to new methods such as reasoning models and agents, and to AI that now helps with AI research. The move claims that the recipe behind recent gains is weakening, but it doesn't claim progress has stopped."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Forecasts should rest on what the data supports.",
+    "a": [
+     {
+      "t": "The gains that matter come mainly from bigger models"
+     },
+     {
+      "t": "Good training text is running short"
+     }
+    ],
+    "f": [
+     {
+      "t": "Some big 2025 releases brought modest benchmark gains"
+     },
+     {
+      "t": "A levelling-off curve fits METR's earlier data about as well",
+      "q": "waq1"
+     }
+    ],
+    "ch": "Independent trackers continuing to rise for years after scaling slowed.",
+    "p": [
+     {
+      "t": "Without breakthroughs, measured progress could level off"
+     }
+    ]
+   }
   },
   {
    "id": "wl1a",
@@ -96,7 +125,31 @@
     "This reply answers the claim that scaling is running out of steam. The parent says bigger models are paying off less, good training text is running out, and some big releases, like GPT-5 in 2025, brought only modest gains on benchmarks, and that Yoshua Bengio has warned the field could hit a wall nobody foresees.",
     "The reply says outside trackers show the climb continuing. Epoch AI's capabilities index, which combines results from many benchmarks, has advanced about 14 points a year since reasoning models appeared, against about 6 for non-reasoning models. METR's measure of how long a task, in human working time, agents can complete has doubled about every 131 days since 2023. Epoch's own April 2026 report found that three of its four metrics show acceleration and one benchmark index shows none. Both groups are nonprofits that don't sell models, though an Epoch paper behind the index was co-authored by Google DeepMind staff, and Google DeepMind financially supported it.",
     "The reply below says one benchmark isn't the world. It says benchmarks max out and can be gamed, that METR says its test suite is nearly saturated, that Epoch rates ARC-AGI-3 flawed because scores swing with the test setup, and that real-world adoption lags."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "progress"
+    ],
+    "vx": "Trust repeated outside measurement over impressions.",
+    "a": [
+     {
+      "t": "Benchmark scores track the capability people care about",
+      "hit": "wl1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Epoch's index gains about 14 points a year",
+      "q": "waq1"
+     },
+     {
+      "t": "METR's task length doubles about every 131 days",
+      "q": "waq1"
+     }
+    ],
+    "ch": "Trackers flattening, or evidence that their tests stopped meaning much."
+   }
   },
   {
    "id": "wl1a1",
@@ -128,7 +181,30 @@
     "This reply answers the point that outside trackers show AI capabilities still climbing fast, with Epoch's capability index and METR's measure of task length both rising steadily.",
     "It says benchmarks aren't the world. Tests max out and can be gamed, and METR's tasks are mostly software; METR itself says its suite is nearly saturated. Epoch rates the ARC-AGI-3 test as flawed: GPT-6 Astra scored 62.7% in the standard setup and 98.6% in a setup that keeps the model's reasoning between steps. And a 2025 MIT report, as Fortune covered it, found that most generative AI pilots at companies had no measurable effect on profits.",
     "This shows that rising scores don't by themselves mean rising value in use. It doesn't show that the measured trend is false; the two sides are watching different numbers."
-   ]
+   ],
+   "q": "waq3",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Value in use matters more than test scores.",
+    "a": [
+     {
+      "t": "Tests that max out or can be gamed mislead about progress"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR says its suite is nearly saturated",
+      "q": "waq2"
+     },
+     {
+      "t": "Most company AI pilots showed no measurable profit effect",
+      "q": "waq3"
+     }
+    ],
+    "ch": "Real-world gains rising in step with benchmark scores."
+   }
   },
   {
    "id": "wl1b",
@@ -147,7 +223,35 @@
     "This reply answers the claim that scaling is running out of steam. It says the newest measurements show no slowdown yet, and that the pace may even be rising.",
     "On Nov 5, 2026, METR, an evaluator that took no payment from Anthropic (though Anthropic provided free tokens for the work), published an assessment estimating that the growth rate of Anthropic's version of Epoch's capability index has been 1.9 times its earlier rate since October 2025, with a 95% range of 1.5 to 2.8 times. METR's staff estimate that about 80% of the current acceleration is due to AI being used in AI research, with substantial uncertainty. Two things limit how much weight this carries. Anthropic supplied the scores and held redaction rights, and removed most of the evidence METR found most informative. METR also says the evidence leans on tasks that are easy to grade automatically, so it may overstate real-world impact. Its check that includes all frontier models, not only Anthropic's, shows less acceleration, and on one of two readings METR gives for that, about 1.4 times is more accurate. And it is only a trend.",
     "The reply below says the instruments may run out before the progress does."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "The newest measurements should count most.",
+    "a": [
+     {
+      "t": "Company-supplied scores reflect the real trend"
+     },
+     {
+      "t": "The index's benchmarks still have room to show a slowdown",
+      "hit": "wl1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR: Anthropic's index grew about 1.9 times faster since October 2025",
+      "q": "waq4"
+     }
+    ],
+    "ch": "An independent check across labs showing no acceleration.",
+    "p": [
+     {
+      "t": "AI-assisted research keeps raising the pace"
+     }
+    ]
+   }
   },
   {
    "id": "wl1b1",
@@ -168,7 +272,26 @@
     "This reply answers the claim that the newest data shows no slowdown. It says a line can look unbroken while the instruments that draw it run out, so the lack of a visible slowdown is weaker evidence than it looks.",
     "METR says Anthropic's most capable internal model scores above 50% on all 15 benchmarks in the capability index, which makes METR 'somewhat nervous' about measuring it now and in future. In its separate report on public frontier models, METR says its time-horizon suite was nearly saturated, can't reliably measure horizons above 16 hours, and supports only highly uncertain conclusions. METR's June 2026 test of OpenAI's GPT-5.6 Sol ran into a similar limit: depending on whether the model's cheating attempts counted, its estimate ran from 11.3 hours to beyond 270, and METR called none of the figures robust. The worry is not that progress has stopped but that nobody could tell if it had, and that forecasts built on these lines rest on shakier ground each month.",
     "The reply below says the estimate held when the saturated benchmarks were dropped."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A measure that saturates can't show a slowdown.",
+    "a": [
+     {
+      "t": "Saturated benchmarks bias the trend estimate",
+      "hit": "wl1b1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR's suite can't reliably measure above 16 hours",
+      "q": "waq2"
+     }
+    ],
+    "ch": "New tests with headroom showing the same trend."
+   }
   },
   {
    "id": "wl1b1a",
@@ -187,7 +310,8 @@
    "body": [
     "This reply answers the claim that the tests may max out before progress stops. It says the saturation concern was tested, and the main finding survived.",
     "METR's report says that excluding benchmarks once they pass 85% still gives an acceleration of about 1.9 times, with a range of 1.4 to 2.3, compared with 1.5 to 2.8 for the full set. Supporters add that benchmarks being maxed out is what fast progress looks like. Skeptics reply that the check covers the past estimate only: as more of the index saturates, there is less left to measure from, and the evidence behind the headline figure was largely redacted by Anthropic. The disagreement is about whether a sound estimate of the recent past gives a sound forecast."
-   ]
+   ],
+   "q": "waq4"
   },
   {
    "id": "wl2",
@@ -206,7 +330,26 @@
     "This reply answers the question of whether AI progress is hitting a wall. The opening notes that since 2024 critics have argued bigger models pay off less, while others point to measures that keep climbing.",
     "The reply grants that plain scaling, making models bigger and training them on more data, has paid off less. Its point is what followed. Labs turned to reasoning models, which work through a problem in steps before answering, and to agents that carry out longer tasks. On Epoch AI's capabilities index, a composite of many benchmarks, progress has run at about 14 points a year since reasoning models arrived, compared with about 6 for models without that step. On this view, a wall for one technique has so far sent the field on a detour rather than stopping it.",
     "This shows that one method slowing hasn't stopped measured progress so far. It doesn't show that a new method will always turn up, and the reply below points to earlier AI booms that ended in 'AI winters' when promises outran results."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge the field by results, not one method.",
+    "a": [
+     {
+      "t": "A new method will keep turning up when one slows",
+      "hit": "wl2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Reasoning models lifted the index to about 14 points a year",
+      "q": "waq1"
+     }
+    ],
+    "ch": "A stall with no new method taking over."
+   }
   },
   {
    "id": "wl2a",
@@ -224,7 +367,8 @@
     "This reply answers the argument that new methods keep taking over by pointing to earlier cycles. AI booms in the 1970s and 1980s ended in what became known as 'AI winters', when promises outran results, and the reply says that confidence that a new trick will always turn up is not evidence.",
     "The argument is about what the record shows: the reply says earlier booms ended in 'AI winters' when promises outran results, and that confidence a new trick will turn up is not evidence.",
     "The reply does not say the wall is here. It says confidence in new methods is not evidence they will keep appearing."
-   ]
+   ],
+   "q": "waq8"
   },
   {
    "id": "wl3",
@@ -251,7 +395,26 @@
      "note": "The full debate on AI speeding up AI research."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Faster research tools speed up the whole field.",
+    "a": [
+     {
+      "t": "Faster coding means faster research",
+      "hit": "wl3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic says Claude wrote over 80% of its merged code",
+      "q": "waq4"
+     }
+    ],
+    "ch": "Independent evidence that research output isn't speeding up despite AI help."
+   }
   },
   {
    "id": "wl3a",
@@ -277,7 +440,25 @@
     "This reply answers the claim that AI is now helping build the next AI. The parent says Anthropic says AI writes most of its code, that both it and OpenAI say AI runs growing parts of their research, and that if the tools that make AI better are themselves AI, progress doesn't have to depend on bigger models alone.",
     "The reply says faster coding isn't faster progress. Writing code is one step in research, and deciding what to try, reviewing results and getting enough computing power can become the limits. It says Anthropic's own essay names these limits and says progress could flatten.",
     "The reply below says that, in one lab test, AI agents ran whole experiments. It cites Anthropic's report that in an April 2026 test, nine AI agents recovered 97% of a performance gap in about 800 hours (roughly $18,000 of computing), versus 23% for two human researchers in about a week, that humans still chose the problem and the scoring rule, and that Anthropic says the result didn't transfer cleanly to production-scale models."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Count the whole research loop, not one step.",
+    "a": [
+     {
+      "t": "Choosing problems and computing power stay the limits",
+      "hit": "wl3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Anthropic's own essay says progress could flatten"
+     }
+    ],
+    "ch": "AI running whole research loops that lead to faster progress."
+   }
   },
   {
    "id": "wl3a1",
@@ -305,7 +486,8 @@
     "This reply answers the point that faster coding isn't faster progress, since deciding what to try, reviewing results and getting enough computing power can become the limits.",
     "It says AI can now run whole experiments, at least in one lab test. Anthropic reports that in an April 2026 test, nine AI agents, each given a vague starting direction, came up with their own research ideas, ran the experiments and recovered 97% of a performance gap in about 800 hours of work, roughly $18,000 of computing. Two human researchers recovered 23% in about a week. Anthropic chose the problem, set up the scoring and reported the result itself.",
     "This shows AI doing more of the research loop than writing code, in this one trial. It doesn't show faster progress for the field: Anthropic says the best method showed no significant gain on a production-scale model, which its authors say may reflect how early the trial was."
-   ]
+   ],
+   "q": "waq4"
   },
   {
    "id": "wl4",
@@ -336,7 +518,31 @@
      "note": "The full debate on AI doing real research."
     }
    ],
-   "checked": "2026-11"
+   "checked": "2026-11",
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Results experts can check are hard to fake.",
+    "a": [
+     {
+      "t": "Math results reflect general reasoning ability",
+      "hit": "wl4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "An OpenAI model disproved a 1946 Erdős conjecture",
+      "q": "waq5"
+     },
+     {
+      "t": "A Riemann hypothesis proof was certified as computer-checked",
+      "q": "waq5"
+     }
+    ],
+    "ch": "Errors found in the proofs, or experts rejecting them."
+   }
   },
   {
    "id": "wl4a",
@@ -367,7 +573,26 @@
    "body": [
     "This reply answers the claim that AI is now producing new math and proofs. It says math and code are the fields where software can check an answer, which makes them the easiest places for AI to prove itself, so the results say little about fields where nothing can.",
     "METR's May 2026 report found that agents did best on tasks that are easy to verify and iterate on, and worse on open-ended, judgment-heavy work. Its November assessment of Anthropic lists the capability index's focus on verifiable tasks as a reason progress could be overestimated. Results outside math show the problem. In a November guest post on OpenAI's science blog, a physicist who is also an OpenAI visiting scientist described GPT-6 Astra leading the detailed proof work on a proposed lattice version of the Standard Model, and is reported by VentureBeat to have said it was more an answer in principle than in practice, with reflection positivity and the continuum limit still open. Supporters of the parent reply that math results are real evidence of general reasoning, and that physics is only starting."
-   ]
+   ],
+   "q": "waq6",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Easy-to-check fields flatter AI.",
+    "a": [
+     {
+      "t": "Fields without checkable answers resist AI more"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR found agents weaker on open-ended work",
+      "q": "waq6"
+     }
+    ],
+    "ch": "Accepted AI results in fields where nothing checks the answer."
+   }
   },
   {
    "id": "wl5",
@@ -389,7 +614,222 @@
     "This reply answers the question of whether AI progress is hitting a wall. It says the limit that matters may be money. The physical inputs for bigger training runs look available, but paying for them is a choice that can stop.",
     "Epoch AI finds that training compute for frontier language models has grown about 5 times a year since 2020, with training costs rising about 3.5 times a year. Its 2024 analysis found that training runs of about 2e29 FLOP, roughly 10,000 times GPT-4's, are likely feasible by 2030, with power the constraint most likely to bind first. The International AI Safety Report 2026 reaches a similar view for the period to 2030, while noting that experts disagree about what happens after. Epoch adds that whether those runs happen depends on developers' willingness to invest hundreds of billions of dollars.",
     "Skeptics say further spending is a bet on future returns rather than a measurement. Supporters of the 'no wall' view reply that spending has so far followed results."
-   ]
+   ],
+   "q": "waq7",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Spending is a choice, not a law of nature.",
+    "a": [
+     {
+      "t": "Returns may not justify costs rising about 3.5 times a year"
+     }
+    ],
+    "f": [
+     {
+      "t": "Training costs rise about 3.5 times a year",
+      "q": "waq7"
+     }
+    ],
+    "ch": "Spending continuing to rise with returns that justify it.",
+    "p": [
+     {
+      "t": "Financing, not chips or power, sets the limit first",
+      "by": "2030"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "waq1",
+   "kind": "facts",
+   "q": "Are measured AI capabilities still rising fast in 2026?",
+   "level": "leans",
+   "says": "Leans yes, on the measures that exist",
+   "basis": "Two nonprofit trackers report steady, fast rises: Epoch's capability index has gained about 14 points a year since reasoning models arrived, and METR's task-length measure has doubled about every 131 days since 2023, with a November 2026 report putting it at about 3.6 months. Stanford's 2026 AI Index says capability is not plateauing. A 2026 Penn preprint found a curve that levels off fits METR's earlier data about as well, and the AI Index reports a review that found invalid questions in 2% to 42% of items, depending on the test.",
+   "quality": "independent trackers built on benchmarks, some of them flawed or near their ceiling; Google DeepMind co-authored and funded a paper behind Epoch's index",
+   "change": "Independent trackers showing a sustained flattening across several measures.",
+   "src": [
+    "epoch_eci",
+    "epoch_accel",
+    "metr_th",
+    "metr_q4_26",
+    "aiindex_2026",
+    "ge_plateau26"
+   ],
+   "indep": [
+    "epoch_eci",
+    "metr_th",
+    "metr_q4_26",
+    "aiindex_2026"
+   ],
+   "moves": {
+    "wl0": "fits",
+    "wl1": "partly",
+    "wl1a": "fits",
+    "wl1b": "fits",
+    "wl2": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq2",
+   "kind": "facts",
+   "q": "Are the main measures of progress close to maxed out?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "METR says its public task-length suite is nearly saturated and can't reliably measure horizons above 16 hours, and that Anthropic's most capable internal model scores above 50% on all 15 benchmarks in Anthropic's version of Epoch's capability index. Its June 2026 estimate for GPT-5.6 Sol ran from 11.3 hours to beyond 270. METR's check that dropped benchmarks above 85% still found the recent speed-up.",
+   "quality": "the evaluators' own statements about their tests",
+   "change": "New tests with room above today's best models that track the same trend.",
+   "src": [
+    "metr_risk",
+    "metr_anthropic",
+    "metr_sol"
+   ],
+   "indep": [
+    "metr_risk",
+    "metr_sol"
+   ],
+   "moves": {
+    "wl1a1": "fits",
+    "wl1b1": "fits",
+    "wl1b1a": "partly",
+    "wl1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq3",
+   "kind": "prediction",
+   "q": "Do benchmark gains turn into real-world value at the same pace?",
+   "level": "leans",
+   "says": "Leans no, so far",
+   "basis": "METR found agents weaker on open-ended, judgment-heavy tasks than on tasks with a clear right answer, and says the capability index's focus on checkable tasks may overstate real-world impact. A 2025 MIT report, as Fortune covered it, found most company AI pilots had no measurable effect on profits. No study on the map links benchmark trends to real-world value directly.",
+   "quality": "an evaluator's caveats and one report, as covered by Fortune",
+   "change": "Studies that track the same tasks in benchmarks and in paid work over time.",
+   "src": [
+    "metr_risk",
+    "metr_anthropic",
+    "mit95"
+   ],
+   "indep": [
+    "metr_risk",
+    "mit95"
+   ],
+   "moves": {
+    "wl1a1": "fits",
+    "wl1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq4",
+   "kind": "prediction",
+   "q": "Is AI help with AI research speeding up progress?",
+   "level": "unknown",
+   "says": "Unknown; the main evidence is a company's own data",
+   "basis": "METR estimated in November 2026 that Anthropic's capability index has grown about 1.9 times faster since October 2025 (range 1.5 to 2.8), and its staff put about 80% of that down to AI-assisted research, with substantial uncertainty. Anthropic supplied the scores and redacted most of the evidence METR found most informative, and METR's check across all frontier models shows less acceleration. Anthropic says Claude wrote over 80% of its merged code, and OpenAI that its agents ran about 3.1 workdays per human workday; Anthropic says its agents' best research method showed no significant gain on a production-scale model.",
+   "quality": "an outside assessment of company-supplied data, plus company reports",
+   "change": "Independent measurement of research speed across several labs.",
+   "src": [
+    "metr_anthropic",
+    "anthropic_rsi",
+    "openai_accel",
+    "anthropic_aar"
+   ],
+   "moves": {
+    "wl1b": "partly",
+    "wl1b1a": "partly",
+    "wl3": "partly",
+    "wl3a": "partly",
+    "wl3a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq5",
+   "kind": "facts",
+   "q": "Has AI produced new math results that experts accept?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some problems",
+   "basis": "OpenAI announced, and Quanta reported, that one of its models disproved Erdős's 1946 unit distance conjecture, and Tim Gowers wrote that, had a human submitted the paper to Annals of Mathematics, he would have recommended acceptance; mathematicians improved on it within weeks. The Lean FRO and Mathlib Initiative certified a computer-checked proof of the Riemann hypothesis, written by an Anthropic mathematician with Claude, on Nov 21, 2026. DeepMind reports its agent solved 9 of 353 lesser-known open Erdős problems. Anthropic, OpenAI and Google DeepMind are each parties to their own results.",
+   "quality": "independent reporting and independent proof checking of company-announced results",
+   "change": "Errors found in the checked proofs, or experts rejecting the results.",
+   "src": [
+    "quanta_erdos",
+    "lean_rh",
+    "nature_rh",
+    "dm_formal"
+   ],
+   "indep": [
+    "quanta_erdos",
+    "lean_rh",
+    "nature_rh"
+   ],
+   "moves": {
+    "wl4": "fits",
+    "wl4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq6",
+   "kind": "prediction",
+   "q": "Will gains in checkable fields carry into fields without a clear right answer?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "METR found agents did best on tasks that are easy to verify and worse on open-ended work. In physics, an OpenAI visiting scientist is reported to have called a November 2026 result more an answer in principle than in practice, with key steps still open.",
+   "quality": "one evaluator's findings and early, partly self-reported results",
+   "change": "Accepted results in fields where software can't check the answer.",
+   "src": [
+    "metr_risk",
+    "vb_nov"
+   ],
+   "moves": {
+    "wl4a": "fits",
+    "wl4": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq7",
+   "kind": "prediction",
+   "q": "Will money for bigger training runs run out before the physical limits?",
+   "level": "unknown",
+   "says": "Unknown; physical limits look unlikely to bind before 2030",
+   "basis": "Epoch finds training compute has grown about 5 times a year since 2020 and costs about 3.5 times a year, and its 2024 analysis found runs about 10,000 times GPT-4's likely feasible by 2030, with power the first likely limit. The International AI Safety Report 2026 reaches a similar view. Epoch notes that those runs depend on developers' willingness to invest hundreds of billions of dollars; skeptics call that a bet on future returns.",
+   "quality": "trend analysis and an expert report; the financing question is a forecast",
+   "change": "Training spending flattening while compute and power remain available, or the reverse.",
+   "src": [
+    "epoch_trends",
+    "epoch_scaling",
+    "iasr"
+   ],
+   "moves": {
+    "wl5": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "waq8",
+   "kind": "prediction",
+   "q": "Will new methods keep arriving when old ones slow down?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "When plain scaling paid off less, reasoning models lifted Epoch's index to about 14 points a year, against about 6 without them. AI booms in the 1970s and 1980s ended in 'AI winters' when promises outran results. Neither record settles what comes next.",
+   "quality": "one recent trend and a historical pattern",
+   "change": "A sustained stall with no new method replacing the old one, or a further method lifting the trend.",
+   "src": [
+    "epoch_eci"
+   ],
+   "moves": {
+    "wl2": "partly",
+    "wl2a": "partly"
+   }
   }
  ]
 }
