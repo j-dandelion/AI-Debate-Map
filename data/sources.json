@@ -3138,5 +3138,37 @@
  "accttoday_review26": {
   "title": "Accounting Today: 97% of firms that use AI have people check at least some outputs (Nov 2026)",
   "url": "https://www.accountingtoday.com/news/97-of-firms-that-use-ai-have-people-check-at-least-some-outputs"
+ },
+ "ms_storm0940_26": {
+  "title": "Microsoft Threat Intelligence: AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise (Oct 21, 2026)",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
+ },
+ "cccs_ai_tools26": {
+  "title": "Canadian Centre for Cyber Security: Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks (Nov 21, 2026)",
+  "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks"
+ },
+ "rf_ai_threats26": {
+  "title": "Recorded Future Insikt Group: AI Is Both Target and Tool for Threat Actors (Nov 2026)",
+  "url": "https://www.recordedfuture.com/research/ai-cyber-threat-trends-2026"
+ },
+ "cloudsek_lynx26": {
+  "title": "CloudSEK: Off the Rails: Inside an Exposed Silent Lynx Server (Nov 11, 2026)",
+  "url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server"
+ },
+ "record_lynx26": {
+  "title": "The Record: Kazakhstan-linked hackers used AI agent to spy on Central Asian governments (Nov 12, 2026)",
+  "url": "https://therecord.media/kazakhstan-hackers-central-asia"
+ },
+ "meta_esem26": {
+  "title": "Mockus, Rigby et al. (Meta, ESEM 2026): A Preliminary Analysis of the Impact of AI Assisted/Generated Code on Quality, Centrality and Review Time at Scale",
+  "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.93/LIPIcs.ESEM.2026.93.pdf"
+ },
+ "zhong_review26": {
+  "title": "Zhong, Noei, Zou and Adams: Human-AI Synergy in Agentic Code Review (arXiv, 2026)",
+  "url": "https://arxiv.org/abs/2603.15911"
+ },
+ "liu_aidebt26": {
+  "title": "Liu et al.: Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild (arXiv, 2026)",
+  "url": "https://arxiv.org/abs/2603.28592"
  }
 }

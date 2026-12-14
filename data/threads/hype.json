@@ -392,17 +392,26 @@
    "id": "hyq5",
    "kind": "facts",
    "q": "Has a state-backed group already used an AI agent for cyber-espionage?",
-   "level": "unknown",
-   "says": "Reported by one company",
-   "basis": "Anthropic reported disrupting what it called the first AI-orchestrated cyber-espionage campaign, by a state-backed group using an AI agent. The account is the company's own, and no independent investigation is on the map.",
-   "change": "An independent investigation confirming or contradicting the account.",
+   "level": "leans",
+   "says": "Leans yes, by company reports",
+   "basis": "Anthropic first reported disrupting such a campaign. Since then, companies other than Anthropic have described similar cases. Microsoft says a China-state aligned group it calls Storm-0940 used the ARTEX agent framework to target hundreds of organizations for data theft, mostly without success, and Canada's cyber agency cites that report without making its own attribution. Recorded Future, relaying another firm's report, describes a campaign against government bodies in Taiwan run by up to eight AI agents with little human help, without naming who ran it. CloudSEK found an espionage group, which it links to Kazakhstan with medium confidence, using an AI agent for reconnaissance, document collection and cleanup; it does not show the group acted for a state. Anthropic and Microsoft both sell AI and security products, and no government has published its own attribution.",
+   "change": "A government attribution, or evidence that the reported cases were not state-backed or not run by AI agents.",
    "src": [
-    "espionage"
+    "espionage",
+    "ms_storm0940_26",
+    "cccs_ai_tools26",
+    "rf_ai_threats26",
+    "cloudsek_lynx26",
+    "record_lynx26"
    ],
    "moves": {
     "hp2": "partly"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "company incident reports, with one state attribution from Microsoft; no government attribution of its own yet",
+   "indep": [
+    "ms_storm0940_26"
+   ]
   },
   {
    "id": "hyq6",

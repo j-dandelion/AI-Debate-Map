@@ -395,18 +395,26 @@
    "id": "prq5",
    "kind": "facts",
    "q": "Does more AI-written code slow review and raise defects?",
-   "level": "unknown",
-   "says": "Unknown",
-   "basis": "Faros AI's 2025 report, and a 2026 follow-up known from a press summary, find longer reviews and more bugs or incidents alongside more merged code. Faros sells developer analytics, its data shows correlations rather than causes, and the 2026 figures come from a press summary. No independent study on the map tests it.",
-   "change": "Independent studies of review times and defects as AI coding spreads.",
+   "level": "contested",
+   "says": "Contested",
+   "basis": "Faros AI's reports find longer reviews, more bugs and more incidents alongside more AI-written code, but Faros sells developer analytics and shows correlations. Independent studies now point both ways. In 300 open-source projects, reviewers went 11.8% more rounds on AI-generated code. Across 302,600 AI-written commits, 7.5% to 14.8% of each assistant's commits added at least one issue flagged by code checkers, mostly code smells (signs of hard-to-maintain code), and 22.7% of those issues were still there in the latest version; there is no comparison with human-written code. At Meta, changes with more code from its completion tool were reviewed somewhat faster and were not linked to more outages, but most authors work for Meta, engineers chose where to use the tool, and the authors say the comparison is muddied because AI code lands more in test files, larger changes and less central code.",
+   "change": "Studies comparing AI and human code on the same kinds of tasks, especially with coding agents rather than autocomplete.",
    "src": [
     "faros_paradox",
-    "faros_2026_hn"
+    "faros_2026_hn",
+    "zhong_review26",
+    "liu_aidebt26",
+    "meta_esem26"
    ],
    "moves": {
     "pd1a1": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "two independent open-source studies, a company study of its own tool with confounds, and a vendor report",
+   "indep": [
+    "zhong_review26",
+    "liu_aidebt26"
+   ]
   },
   {
    "id": "prq6",
