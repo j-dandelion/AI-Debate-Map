@@ -367,10 +367,10 @@
     "ieee_faggella"
    ],
    "n": [],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "s": 2,
    "cx": "Whether we could ever verify that an AI has the inner life and values that would make it a worthy successor.",
-   "tk": "Until the science of consciousness can answer that, the default should be keeping people in the future. Being wrong in that direction can be fixed; the other way can't.",
+   "tk": "The evidence leans no: no one can currently tell whether an AI has conscious experiences, there is no accepted test for its values, and studying the question early doesn't change that yet. A judgment beyond what the evidence shows: until that changes, the safer default is keeping people in the future, since being wrong in that direction can be fixed and the other way can't.",
    "kind": "facts",
    "body": [
     "This reply answers the point that nobody can currently tell whether an AI has experiences or values at all, so handing it the future would bet everything on a question nobody can answer.",

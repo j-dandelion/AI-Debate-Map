@@ -29,7 +29,7 @@
    ],
    "body": [
     "This debate asks what one person should do when using AI for school, work or art, rather than what society should do about it.",
-    "The map splits it three ways. For school, the question is whether the work exists to build a skill: one move says handing it to AI defeats the point, and the reply says the order matters, with drafting first and AI revising afterwards. At work, one move treats AI like any other tool as long as the person owns the result and follows the employer's rules, and the reply says that passing AI's output off as your own judgment can mislead people paying for your expertise. For art, one move says it depends on whether the making itself is what you value, and notes that many artists object to how the models were trained; the reply points to artists who use AI for reference or mockups and finish the work themselves.",
+    "The map splits it three ways. For school, the question is whether the work exists to build a skill: one move says handing it to AI defeats the point, and the reply says the order matters, with writing done without AI first and AI brought in afterwards. At work, one move treats AI like any other tool as long as the person owns the result and follows the employer's rules, and the reply says that passing AI's output off as your own judgment can mislead people paying for your expertise. For art, one move says it depends on whether the making itself is what you value, and notes that many artists object to how the models were trained; the reply points to artists who use AI for reference or mockups and finish the work themselves.",
     "Other questions sit next to this one. Whether to say you used AI has its own debate, as do whether AI-assisted art counts as real art and what would make an AI product ethical enough to use. People who object to using AI on ethical grounds, whatever the task, will find their case in the debate on never using it."
    ]
   },
@@ -51,11 +51,11 @@
      "note": "Whether writing and reasoning are skills worth protecting."
     }
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the question of whether it is okay to use AI for school, work or art. The parent calls it a personal question most people face, instead of a policy question.",
     "The reply says not when the point is to learn. If an assignment exists to build a skill, having AI do it defeats the purpose, and it cites a study in which students who wrote with ChatGPT were less engaged and remembered less of their own essays.",
-    "The reply below says to use it as a tutor instead of a ghostwriter. In the same study, students who wrote first and then used AI to revise stayed highly engaged, and it says the tool isn't the problem; the order is."
+    "The reply below says to use it as a tutor instead of a ghostwriter. In the same study, people who had written three essays without AI and then wrote a new one with ChatGPT, on a topic they had written about before, showed stronger brain engagement, and it says the tool isn't the problem; the order is."
    ],
    "an": {
     "v": [
@@ -82,7 +82,7 @@
    "w": "d",
    "t": "Use it as a tutor instead of a ghostwriter",
    "s": 2,
-   "x": "In the same study, students who wrote first and then used AI to revise stayed highly engaged. The tool isn't the problem; the order is.",
+   "x": "In the same study, people who wrote three essays without AI and then wrote a new one with ChatGPT, on a familiar topic, showed strong brain engagement. The tool isn't the problem; the order is.",
    "src": [
     "mit_brain"
    ],
@@ -90,11 +90,11 @@
    "cx": "Whether people will use it to learn or to skip learning.",
    "tk": "A good test: ask whether you could do it without AI afterwards.",
    "kind": "values",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the point that using AI defeats the purpose when an assignment exists to build a skill. It doesn't dispute that. It says the problem is when AI comes in, not whether it does: use it as a tutor instead of a ghostwriter.",
-    "Its evidence is the same MIT Media Lab study the point cites, released in June 2025 as a preprint before peer review. Participants who wrote their essays with ChatGPT showed the weakest engagement and the worst recall of what they had written. But in the same study, participants who wrote on their own first and then used AI to revise showed strong engagement. The reply reads that as a lesson about order: write first, then bring in the tool.",
-    "This shows that one way of using AI for essays kept participants engaged in that study. It doesn't show that the effect holds outside a small study of adults writing essays, or that students given the choice will actually write first."
+    "Its evidence is the same MIT Media Lab study the point cites, released in June 2025 as a preprint before peer review. Participants who wrote their essays with ChatGPT showed the weakest engagement and the worst recall of what they had written. In a fourth session, people who had written their first three essays without any tools switched to ChatGPT and wrote a new essay on a topic they had already written about. They showed stronger brain connectivity than the group that had used ChatGPT from the start, and better recall. The reply reads that as a lesson about order: write first, then bring in the tool.",
+    "This shows that, in that study, people who had already written on a topic without AI stayed engaged when they then used it. It doesn't test revising your own draft with AI, since they wrote a new essay rather than editing an old one, and only 9 people were in that group, out of 18 in the session. Nor does it show that the effect holds outside a small study of adults writing essays, or that students given the choice will actually write first."
    ],
    "an": {
     "v": [
@@ -112,11 +112,11 @@
     ],
     "f": [
      {
-      "t": "Writing first, then revising with AI, kept engagement strong",
+      "t": "Writing without AI first, then using it on a familiar topic, kept engagement strong",
       "q": "okq2"
      }
     ],
-    "ch": "Studies finding that revising with AI also weakens learning."
+    "ch": "Studies finding that using AI after first writing without it also weakens learning."
    }
   },
   {
@@ -301,12 +301,12 @@
    "checked": "2026-12",
    "id": "okq2",
    "kind": "facts",
-   "q": "Does writing first and revising with AI afterwards keep people engaged?",
+   "q": "Does writing without AI first keep people engaged once they use it?",
    "level": "unknown",
    "says": "Unknown; one small study points to yes",
-   "basis": "In the same MIT Media Lab preprint, participants who wrote on their own first and then used AI to revise showed strong engagement. The study doesn't show the effect holds outside a small group of adults writing essays, or that students given the choice will write first.",
+   "basis": "In the same MIT Media Lab preprint, 9 participants who had written three essays without AI in earlier sessions then wrote a new essay with ChatGPT, on a topic they had written about before. They showed stronger brain connectivity than the group that used ChatGPT from the start, and better recall. The authors call this rewriting, but participants wrote a new essay rather than revising an earlier draft, so it doesn't directly test revising with AI. The study doesn't show the effect holds outside a small group of adults writing essays, or that students given the choice will write first.",
    "quality": "one small preprint, not yet peer reviewed",
-   "change": "Larger studies comparing the order of AI use in real classes.",
+   "change": "Larger studies comparing the order of AI use in real classes, including revising one's own draft with AI.",
    "src": [
     "mit_brain"
    ],

@@ -2978,5 +2978,25 @@
  "bis_aiprod26": {
   "title": "BIS Working Paper 1325: Aldasoro et al., AI adoption, productivity and employment, evidence from European firms (Jan 2026)",
   "url": "https://www.bis.org/publications/working-paper-1325-ai-adoption-productivity-and-employment-evidence-european-firms.pdf"
+ },
+ "markup_mycity26": {
+  "title": "The Markup and THE CITY: Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law (Jan 2026)",
+  "url": "https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law"
+ },
+ "thecity_mycity26": {
+  "title": "THE CITY: Impact, chatbot canceled (city took the chatbot down as of Feb 5, 2026)",
+  "url": "https://www.thecity.nyc/impact-chatbot-cancelled"
+ },
+ "nyc_ll35_26": {
+  "title": "NYC Office of Technology and Innovation: Local Law 35 report on algorithmic tools, calendar year 2025 (Mar 2026; lists the MyCity chatbot as decommissioned in February 2026)",
+  "url": "https://nyc.gov/assets/oti/downloads/pdf/reports/LL35%20Report%202025%20-%20Final%20-%202026-03-27.pdf"
+ },
+ "pew_ai_dec26": {
+  "title": "Pew Research Center: Americans' views of AI turned more negative in 2026 (Dec 2026; survey of 5,273 US adults, Oct 2026)",
+  "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+ },
+ "quinnipiac_ai_sep26": {
+  "title": "Quinnipiac University Poll: The age of artificial intelligence (Sep 2026; survey of 1,202 US adults)",
+  "url": "https://poll.qu.edu/Poll-Release?releaseid=3969"
  }
 }

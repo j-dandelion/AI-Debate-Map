@@ -858,10 +858,11 @@
    "n": [
     "n6a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "The comparison comes from an opinion piece in Startup Fortune that likens the anti-AI backlash to a farmer refusing a tractor. The argument is historical: labor-saving machines in agriculture let a small share of the old workforce supply everyone, and people who opposed them are not remembered as having been right.",
-    "The supporting source here is a USDA Economic Research Service report on the 20th-century transformation of US agriculture. Its overview attributes the long-run changes in farms and rural communities to productivity growth, the growing importance of national and global markets, and rising consumer influence; the page itself gives no figures on tractors or employment, so the tractor claim rests on the opinion piece and the report doesn't back it.",
+    "The supporting source is a 2005 USDA Economic Research Service report on the 20th-century transformation of US agriculture. Its overview page gives no figures, but the full report it links to does: about 41% of the US workforce was employed in agriculture in 1900 and 1.9% in 2000, while the number of tractors on farms grew from about 920,000 in 1930 to 4.7 million in 1960. The report ties the century's changes to productivity growth, the growing importance of national and global markets, and rising consumer influence, rather than to tractors alone.",
+    "That backs the history: a small share of the old farm workforce now supplies the country's food. It doesn't back the comparison with AI or the claim that opponents of farm machines were wrong; those rest on the opinion piece.",
     "The critic's reply is that a farmer who bought a tractor kept farming and kept the gains, while much generative AI replaces a worker's output, so the analogy fits the business that buys the tool better than the person it replaces."
    ],
    "an": {
@@ -908,11 +909,11 @@
      "note": "Who gets the gains: the wealth debate"
     }
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that refusing AI is like refusing a tractor. The parent says nobody remembers the farmers who refused tractors as heroes, that machines let a small share of the old workforce feed everyone, and that calling a new labor-saving tool unethical puts critics on the wrong side of a pattern that has played out many times.",
     "The reply says the farmer owned the tractor. It says a tractor extended what a farmer could do, and the farmer kept farming and kept the gains, while much generative AI replaces a worker's output instead: a writer whose client switches to AI drafts gets no tractor. It says the analogy fits the business buying the tool but doesn't fit the person it replaces.",
-    "The reply below says farm jobs vanished and living standards rose. It says farms employed close to half of US workers around 1900 and about 2% today, and that living standards rose for nearly everyone. It also says displacement was real, but the long-run record of mechanization is strongly positive."
+    "The reply below says farm jobs vanished and living standards rose. It says farms employed about 41% of US workers in 1900 and about 2% by 2000, and that the country grew far richer. It also says displacement was real, but the long-run record of mechanization is strongly positive."
    ],
    "an": {
     "v": [
@@ -939,7 +940,7 @@
    "w": "d",
    "s": 2,
    "t": "Farm jobs vanished, and living standards rose",
-   "x": "Farms employed close to half of US workers around 1900 and about 2% today, and living standards rose for nearly everyone. Displacement was real, but the long-run record of mechanization is strongly positive.",
+   "x": "Farms employed about 41% of US workers in 1900 and about 2% by 2000, and the country grew far richer. Displacement was real, but the long-run record of mechanization is strongly positive.",
    "src": [
     "ers_transform",
     "sb_farmjobs"
@@ -958,10 +959,10 @@
    "cx": "Whether AI's displacement will be absorbed the way farm mechanization's was, and who pays in the meantime.",
    "tk": "The tractor comparison is better than critics allow and worse than its fans think. Society gained enormously from it, and many farm families paid for that over decades. That's the honest version of the analogy.",
    "kind": "prediction",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
-    "This reply answers the point that the farmer owned the tractor, while many workers replaced by AI own nothing that replaces them. It grants that and looks at the longer record: farm workers lost those jobs, and living standards still rose for nearly everyone.",
-    "Farms employed close to half of US workers around 1900 and about 2% today, according to a 2005 USDA Economic Research Service report on 20th-century farming and a strategy+business article on farm jobs. Machines let a small share of the old workforce feed everyone. Over the same century, living standards rose for nearly everyone.",
+    "This reply answers the point that the farmer owned the tractor, while many workers replaced by AI own nothing that replaces them. It grants that and looks at the longer record: farm workers lost those jobs, and the country still grew far richer.",
+    "Farms employed about 41% of US workers in 1900 and 1.9% in 2000, according to a 2005 USDA Economic Research Service report on 20th-century farming; a strategy+business article on farm jobs cites the same figures. Machines let a small share of the old workforce feed everyone. Over the same century, the country grew far richer.",
     "This shows that mechanization's long-run record is strongly positive, even though displacement was real. It doesn't show the transition was easy for the people who lived through it, or that AI will follow the same path and pace. The farm shift played out over the 20th century."
    ],
    "q": "nvq6",
@@ -1108,7 +1109,7 @@
    "q": "Will AI's displacement of workers be absorbed the way farm mechanization's was?",
    "level": "unknown",
    "says": "Unknown; too early to tell",
-   "basis": "Farm employment fell over the whole 20th century while, the reply says, living standards rose for nearly everyone; it grants that the displacement was real. The tractor comparison comes from a Startup Fortune opinion piece. Critics point to a difference: the farmer owned the tractor and kept the gains, while much generative AI replaces a worker's output. Nothing on the map measures the path or pace of AI's displacement.",
+   "basis": "Farm employment fell over the whole 20th century while, the reply says, the country grew far richer; it grants that the displacement was real. The tractor comparison comes from a Startup Fortune opinion piece. Critics point to a difference: the farmer owned the tractor and kept the gains, while much generative AI replaces a worker's output. Nothing on the map measures the path or pace of AI's displacement.",
    "quality": "a historical analogy and an opinion piece",
    "change": "Several years of data on workers whose tasks AI takes over: new jobs, wages, and how long the shift takes.",
    "src": [

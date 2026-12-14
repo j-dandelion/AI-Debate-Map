@@ -164,9 +164,9 @@
   {
    "id": "tn1a1",
    "w": "c",
-   "t": "Only for copies obtained legally",
-   "s": 3,
-   "x": "The same ruling said downloading pirated books wasn't fair use, which led to a $1.5 billion settlement, approved in July 2026. A settlement sets no precedent, and other courts can rule differently.",
+   "t": "One court drew the line at pirated copies",
+   "s": 2,
+   "x": "The same ruling said downloading pirated books wasn't fair use, which led to a $1.5 billion settlement, approved in July 2026. In the Meta case, another judge judged pirated downloads by their training purpose instead, and a settlement sets no precedent.",
    "src": [
     "bartz",
     "bartz_tc",
@@ -178,7 +178,6 @@
    "tk": "The comparison is partly right about how training works and weak on the economics.",
    "kind": "values",
    "checked": "2026-12",
-   "why": "Accurately states the limit of the ruling it answers, backed by the settlement that followed.",
    "xr": [
     {
      "to": "c1a",
@@ -186,10 +185,10 @@
     }
    ],
    "body": [
-    "The reply narrows what the Anthropic ruling allowed. Judge Alsup split the company's conduct in two. Training on books it had bought and scanned was fair use (the US defense that allows some copying without permission), but downloading millions of titles from pirate sites such as Library Genesis was not, and that part was headed for trial.",
-    "The company agreed to settle rather than face trial. On July 20, 2026, a court approved a $1.5 billion settlement covering roughly half a million works, at about $3,000 per work. A settlement sets no binding precedent, and the training ruling came from a single district court (a trial-level federal court), so other courts can reach different conclusions. Anthropic, a party to the case, says the ruling that training on books is fair use remains the law.",
-    "Other courts have drawn limits too. Judge Chhabria said his ruling for Meta didn't make such training lawful. In September 2026, the Third Circuit, an appeals court, upheld a ruling that a legal research startup, ROSS, couldn't claim fair use for training its tool on Westlaw's headnotes, short editorial summaries of court opinions. That case turned on competition and market harm, not on how the copies were obtained, and the court said ROSS's tool doesn't generate text and left generative AI open.",
-    "The move claims the fair-use win depends on how the copies were obtained and isn't settled law. It doesn't show that training on books bought legally is unlawful."
+    "The reply narrows what the Anthropic ruling allowed. In Bartz v. Anthropic, Judge Alsup split the company's conduct in two. Training on books it had bought and scanned was fair use (the US defense that allows some copying without permission), but downloading millions of titles from pirate sites such as Library Genesis was not, and that part was headed for trial. Anthropic settled instead: on July 20, 2026, a court approved a $1.5 billion settlement covering roughly half a million works, at about $3,000 per work. Anthropic, a party to the case, says the ruling that training on books is fair use remains the law.",
+    "Two days after Alsup's ruling, another judge took the opposite approach. In Kadrey v. Meta, Meta's books also came from shadow libraries, free download sites for pirated works. Judge Chhabria judged those downloads by their end purpose, training, and found they didn't tip that factor against Meta. He still said his ruling didn't make such training lawful.",
+    "Both are trial-level rulings, and a settlement sets no binding precedent. The Third Circuit, an appeals court, ruled in September 2026 against a legal research startup, ROSS, that trained its tool on Westlaw's headnotes, but on competition and market harm, not on how the copies were obtained, and it left generative AI open.",
+    "The move shows that one court treated pirated copies as a separate wrong, which cost a company $1.5 billion to settle, and that the training win isn't settled law. It doesn't show that courts in general will judge how copies were obtained separately from training, since the Meta ruling did the opposite, or that training on books bought legally is unlawful."
    ],
    "an": {
     "v": [
@@ -199,7 +198,7 @@
     "vx": "A legal win on training shouldn't cover how the copies were got.",
     "a": [
      {
-      "t": "Other courts will judge how copies were obtained separately, as Alsup did"
+      "t": "Other courts will treat pirated downloads as a separate wrong"
      }
     ],
     "f": [

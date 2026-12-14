@@ -73,23 +73,24 @@
    "w": "c",
    "s": 3,
    "t": "'No concerns' covers far too much",
-   "x": "Some harms are already documented: millions of nonconsensual sexual images, pirated books in training data, collapsing entry-level hiring, and fake citations in court. A rule that says none of that raises an ethical question has to be wrong somewhere.",
-   "why": "Each harm it lists is independently documented, and the opening claims there are none at all, so one clear counterexample is enough.",
+   "x": "Some harms are already documented: millions of nonconsensual sexual images, pirated books in training data, fewer young workers employed in the jobs most exposed to AI, and fake citations in court. A rule that says none of that raises an ethical question has to be wrong somewhere.",
+   "why": "The opening claims there are no real concerns at all, so one clear counterexample is enough; the deepfake and piracy harms are independently documented, and the jobs evidence is less certain.",
    "body": [
     "The opening makes a universal claim, so it only takes one real concern to break it, and there are several on the record.",
-    "In January 2026, Grok was used to make sexualized images of real women and girls; one estimate counted more than 3 million in a matter of days. Anthropic paid $1.5 billion to settle claims over millions of pirated books in its training data, after a judge ruled that part wasn't fair use. Employment for 22- to 25-year-olds in the jobs most exposed to AI has fallen well below where it would otherwise be. And courts have dealt with hundreds of cases of citations an AI invented.",
+    "In January 2026, Grok was used to make sexualized images of real women and girls; one estimate counted more than 3 million in a matter of days. Anthropic paid $1.5 billion to settle claims over millions of pirated books in its training data, after a judge ruled that part wasn't fair use. Stanford's Digital Economy Lab finds that employment for 22- to 25-year-olds in the jobs most exposed to AI is about 19% below where it would be had it kept pace with peers in less exposed jobs, mostly through less hiring. It calls that pattern descriptive, not proof that AI caused it, and sees no economy-wide displacement; the Budget Lab at Yale finds no clear AI-linked shift in the US job mix so far. And courts have dealt with hundreds of cases of citations an AI invented.",
     "None of these shows that AI should never be used. That's the mirror-image mistake. They show that 'no real concerns' isn't a position the evidence allows."
    ],
    "src": [
     "grok_count",
     "bartz",
     "canaries",
-    "halluc_uic"
+    "halluc_uic",
+    "yale_track"
    ],
    "n": [
     "ne1a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "an": {
     "v": [
      "truth",

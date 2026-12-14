@@ -190,16 +190,19 @@
    "s": 2,
    "x": "The answer to unaffordable lawyers is legal aid rather than a chatbot that's sometimes wrong. Offering AI instead can become an excuse to cut human services.",
    "src": [
-    "markup_mycity"
+    "markup_mycity",
+    "markup_mycity26",
+    "thecity_mycity26",
+    "nyc_ll35_26"
    ],
    "n": [
     "pv2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "If the problem is that poor people can't get lawyers, the direct fix is paying for lawyers: legal aid, right-to-counsel rules for evictions, and properly staffed public services.",
-    "The worry is substitution. Once a cheap chatbot exists, budget-cutters can point to it as good enough, and the people who most need a human get a bot instead. New York City's MyCity chatbot was pitched as a friendlier way to deal with the government. When it was caught giving illegal advice, the city kept it online and added disclaimers.",
-    "The claim is that AI shouldn't become the excuse for not funding human help, especially for problems where a wrong answer can cost someone their home or custody of their children."
+    "The worry is substitution. Once a cheap chatbot exists, budget-cutters can point to it as good enough, and the people who most need a human get a bot instead. New York City's MyCity chatbot was pitched as a friendlier way to deal with the government. When it was caught giving illegal advice in 2024, the city kept it online and added disclaimers, and it stayed up for nearly two more years.",
+    "The claim is that AI shouldn't become the excuse for not funding human help, especially for problems where a wrong answer can cost someone their home or custody of their children. In February 2026 the new mayor's administration took MyCity down, after the mayor called it 'functionally unusable' and named it among ways to save money. The case shows a city keeping a faulty bot running for nearly two years, not a bot replacing human help."
    ],
    "an": {
     "v": [
@@ -218,7 +221,7 @@
     ],
     "f": [
      {
-      "t": "New York City kept its chatbot online after it gave illegal advice",
+      "t": "NYC kept its faulty chatbot online nearly two years, then shut it down in 2026",
       "q": "pvq6"
      }
     ],
@@ -392,11 +395,14 @@
    "q": "Will cheap AI help be used to justify cutting human services?",
    "level": "unknown",
    "says": "Unknown; no study on the map",
-   "basis": "No study on the map tracks whether AI tools have led to cuts in legal aid or other services. When New York City's MyCity chatbot was caught giving illegal advice, the city kept it online and added disclaimers. Legal aid was already short before AI: LSC-funded programs turn away nearly a million people seeking help for lack of resources.",
-   "quality": "one city's case and funding data; no direct study",
+   "basis": "No study on the map tracks whether AI tools have led to cuts in legal aid or other services. New York City's MyCity chatbot, caught giving illegal advice in 2024, stayed online with disclaimers until February 2026, when the new mayor's administration took it down; the mayor called it 'functionally unusable' and named it among ways to close a budget gap. In that case the city cut the bot, not human staff. Legal aid was already short before AI: LSC-funded programs turn away nearly a million people seeking help for lack of resources.",
+   "quality": "one city's case, from news reporting and a city report, plus funding data; no direct study",
    "change": "Budget records showing human services cut, or kept, after AI tools were brought in.",
    "src": [
     "markup_mycity",
+    "markup_mycity26",
+    "thecity_mycity26",
+    "nyc_ll35_26",
     "lsc_aid"
    ],
    "moves": {

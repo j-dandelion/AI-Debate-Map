@@ -392,17 +392,19 @@
    "s": 2,
    "x": "Many critics aren't asking for a ban; they want rules like the ones cars got. 52% of Americans are more concerned than excited, and 37% are equally concerned and excited.",
    "src": [
-    "pew"
+    "pew",
+    "pew_ai_dec26",
+    "quinnipiac_ai_sep26"
    ],
    "n": [],
    "cx": "Whether you're arguing with the typical skeptic or the loudest one.",
-   "tk": "This is the most useful correction to your framing. The absolutists are real but unrepresentative. The typical skeptic wants rules and a slower pace, short of a ban, which is an ordinary position on a nuanced issue.",
+   "tk": "A useful correction to the framing, but one the evidence doesn't settle yet. Pew shows that worry about AI is widespread and growing, not what worried people want done. Polls of all adults lean toward rules and a slower pace, though 30% in one poll want powerful AI stopped until its safety can be evaluated; none has asked worried people to choose between rules and a ban, so how typical the hard line is remains unmeasured.",
    "kind": "facts",
-   "checked": "2026-11",
+   "checked": "2026-12",
    "body": [
     "This reply answers the claim that cars had the same four problems as AI and were regulated rather than refused. It accepts the comparison and says the comparison doesn't count against critics, because, on this reply's reading, most critics want rules rather than a ban.",
     "Its evidence is a Pew Research survey of 3,488 US adults in June 2026. 52% said AI in daily life makes them more concerned than excited, up from 37% in 2021, and 37% said they were equally concerned and excited. Only 9% were more excited than concerned. Among adults under 30, a majority said they were more concerned than excited for the first time. Worry about AI is the most common view in the survey, but it didn't ask about refusing AI, so it can't show how many people hold that view.",
-    "This shows that concern about AI is widespread and growing. It doesn't show what people want done about it: the survey asked only about concern and excitement. That most critics want rules, and that the hard line is a loud minority, is the reply's interpretation; the survey didn't measure it."
+    "This shows that concern about AI is widespread and growing. It doesn't show what people want done about it: the survey asked only about concern and excitement. Later polls of all adults point toward rules and a slower pace. In October 2026, 62% told Pew their bigger worry was that the government would not go far enough in regulating AI, and in September 2026 Quinnipiac found 47% wanted AI companies to slow down powerful AI until its safety could be evaluated and 30% wanted them to stop until then. Quinnipiac's 'stop' option is a pause until safety can be evaluated, not a permanent ban, and neither poll reports worried people separately. That most critics want rules, and that the hard line is a loud minority, is the reply's interpretation; the surveys didn't measure it."
    ],
    "q": "mtq2",
    "an": {
@@ -1038,12 +1040,14 @@
    "kind": "facts",
    "q": "Do most people who worry about AI want rules rather than a ban?",
    "level": "unknown",
-   "says": "Unknown; no survey on the map asks",
-   "basis": "Pew's June 2026 survey found 52% more concerned than excited, 37% equally both and 9% more excited, but it asked only about concern and excitement, not what people want done. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, while most of those who did said their views would not change even if AI proved beneficial. That most critics want rules, and that the hard line is a loud minority, is an interpretation the surveys didn't measure.",
-   "quality": "surveys of concern and one study of attitudes; none asks about bans versus rules",
+   "says": "Unknown; no survey on the map asks worried people directly",
+   "basis": "Pew's June 2026 survey found 52% more concerned than excited, 37% equally both and 9% more excited, but it asked only about concern and excitement, not what people want done. Two later polls of all adults, not just worried ones, lean toward rules and a slower pace without settling the question: in October 2026, 62% told Pew their bigger worry was that the government would not go far enough in regulating AI, against 19% who feared it would go too far; in September 2026 Quinnipiac found 47% wanting AI companies to slow down powerful AI until its safety can be evaluated, 30% wanting them to stop until then, and 19% for the current pace or faster. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, while most of those who did said their views would not change even if AI proved beneficial. That most critics want rules, and that the hard line is a loud minority, is an interpretation the surveys didn't measure.",
+   "quality": "surveys of concern, two polls of all adults on regulation and pace, and one study of attitudes; none asks worried people about bans versus rules",
    "change": "A survey asking concerned people whether they want AI refused, paused or regulated.",
    "src": [
     "pew",
+    "pew_ai_dec26",
+    "quinnipiac_ai_sep26",
     "moral"
    ],
    "moves": {
