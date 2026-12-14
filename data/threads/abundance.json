@@ -31,7 +31,40 @@
     "The boldest versions come from the heads of Anthropic, OpenAI and Google DeepMind, all of which sell AI. In an October 2024 essay, Anthropic's Dario Amodei predicted that AI-enabled biology could deliver within 5 to 10 years what human biologists would otherwise need 50 to 100 years to achieve. In September 2024, OpenAI's Sam Altman wrote in The Intelligence Age that AI could bring shared prosperity on a scale hard to imagine, while warning that without enough infrastructure it could become mostly a tool for rich people. In February 2026, on a Fortune podcast, Google DeepMind's Demis Hassabis said he expects radical abundance and, within 10 or 15 years, a new golden era of discovery.",
     "These are forecasts from people with a stake in them, not measurements. Amodei's essay itself flags the credibility problem: when AI firms talk up the benefits, it can read as spin or as a way to draw attention from the risks. That applies to all three.",
     "The move claims that cheaper thinking work could raise everyone's living standards. It doesn't say how soon, or show that the gains will be shared. The replies question both: one says serious economic estimates are much more modest, and the other asks who will capture the gains."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Cheaper thinking work should raise everyone's living standards.",
+    "a": [
+     {
+      "t": "AI will do much more knowledge work at low cost",
+      "hit": "ab1"
+     },
+     {
+      "t": "The gains will spread to most people, as industrialization's eventually did",
+      "hit": "ab2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Machines made goods cheap, and living standards rose over time"
+     },
+     {
+      "t": "Company heads forecast far larger gains than economists' estimates",
+      "q": "abq1"
+     }
+    ],
+    "ch": "Independent evidence that AI's economic gains stay small, or stay with owners.",
+    "p": [
+     {
+      "t": "Amodei: AI-enabled biology delivers 50 to 100 years of progress in 5 to 10",
+      "by": "2034"
+     }
+    ]
+   }
   },
   {
    "id": "ab1",
@@ -56,7 +89,37 @@
     "This reply answers the claim that AI will create abundance for everyone. The parent says that if AI makes knowledge work cheap, goods and services get cheaper, science speeds up, and everyone ends up richer, the way industrialization raised living standards.",
     "The reply says serious estimates are much more modest. It says economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years, that Goldman Sachs forecast about 7% added to global GDP over ten years, and that neither looks like abundance.",
     "The reply below says early estimates miss what's new. It says Acemoglu's estimate assumed AI could profitably do only about 5% of tasks, and that if capabilities keep compounding, that assumption ages quickly."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "livelihood"
+    ],
+    "vx": "Plans should rest on careful estimates, not forecasts from those selling AI.",
+    "a": [
+     {
+      "t": "Today's estimate of AI's share of tasks will hold",
+      "hit": "ab1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Acemoglu estimated about 0.7% more productivity over ten years",
+      "q": "abq1"
+     },
+     {
+      "t": "Goldman Sachs forecast about 7% added to global GDP over ten years",
+      "q": "abq1"
+     }
+    ],
+    "ch": "Measured growth well above these estimates as AI spreads.",
+    "p": [
+     {
+      "t": "AI's economy-wide gains stay modest over the decade",
+      "by": "2034"
+     }
+    ]
+   }
   },
   {
    "id": "ab1a",
@@ -77,7 +140,35 @@
     "This reply answers the point that serious estimates of AI's economic effect are much more modest than talk of abundance: the economist Daron Acemoglu estimated a productivity gain of only about 0.7% over ten years, and Goldman Sachs forecast about 7% added to global GDP over ten years. It says those estimates are tied to what AI could do when they were made.",
     "Its main target is an assumption inside Acemoglu's estimate: that AI could profitably do only about 5% of tasks. The reply argues that this share is not fixed. It points to METR, a group that measures AI capabilities. Its Time Horizon 1.1 update, from January 2026, tracks how long a task AI systems can complete at a set success rate. If capabilities keep compounding, the reply says, an estimate built on today's share of tasks ages quickly.",
     "This shows that the modest estimates rest on an assumption that may not hold. It doesn't show that capabilities will keep growing at the same pace, or that more capable systems will turn into the large gains that abundance would require."
-   ]
+   ],
+   "q": "abq1",
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Estimates should keep up with what AI can do.",
+    "a": [
+     {
+      "t": "Longer tasks AI can complete become a larger share of useful work"
+     }
+    ],
+    "f": [
+     {
+      "t": "Acemoglu assumed AI could profitably do about 5% of tasks",
+      "q": "abq1"
+     },
+     {
+      "t": "METR tracks how long a task AI systems can complete"
+     }
+    ],
+    "ch": "Capability growth slowing, or more capable systems failing to raise productivity.",
+    "p": [
+     {
+      "t": "Compounding capabilities outdate today's modest estimates"
+     }
+    ]
+   }
   },
   {
    "id": "ab2",
@@ -111,7 +202,30 @@
     "This reply answers the claim that AI will create abundance for everyone. The parent says that if AI makes knowledge work cheap, goods and services get cheaper, science speeds up, and everyone ends up richer, the way industrialization raised living standards.",
     "The reply asks 'Abundance for whom?'. It says industrialization did raise living standards, but only after decades of upheaval and political fights over wages and hours, and that without similar policies AI's gains could pool with the people who own it.",
     "Two replies below respond to it. One says lower prices reach everyone, even if owners capture the profits, the way cheap computing and phones did. The other says abundance breaks up power instead of feeding it, because when a capability gets cheap it stops being a moat."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "Who gets the gains matters as much as how big they are.",
+    "a": [
+     {
+      "t": "Owners keep the gains unless policy makes them share",
+      "hit": "ab2b"
+     },
+     {
+      "t": "Lower prices won't make up for lost or flat wages",
+      "hit": "ab2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Industrialization's gains came after decades of upheaval and fights over wages"
+     }
+    ],
+    "ch": "AI's gains reaching most people through prices or wages without new policy."
+   }
   },
   {
    "id": "ab2a",
@@ -129,7 +243,25 @@
     "This reply answers the worry that AI's gains could pool with the people who own it, unless policy spreads them as it eventually did after industrialization.",
     "It separates two things: who earns the profits, and who gets the benefit. Even if owners capture most of the profits, it says, services that become cheap become cheap for everyone who buys them. It points to computing and phones as examples of things that became cheap enough for most people to own. On this view, falling prices can raise living standards before policy catches up.",
     "This is an argument from analogy, and the reply gives no figures for it. It shows a way gains could spread without new policy. It doesn't show how much of AI's value will reach buyers as lower prices rather than staying with owners, or answer the parent's point about the fights over wages and hours along the way."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Cheaper services for everyone count as shared gains.",
+    "a": [
+     {
+      "t": "Much of AI's value will reach buyers as lower prices"
+     }
+    ],
+    "f": [
+     {
+      "t": "Computing and phones became cheap enough for most people to own"
+     }
+    ],
+    "ch": "Evidence that AI's savings stay with owners instead of lowering prices."
+   }
   },
   {
    "id": "ab2b",
@@ -160,7 +292,31 @@
     "This reply answers the question 'Abundance for whom?'. The parent says industrialization did raise living standards, but only after decades of upheaval and political fights over wages and hours, and that without similar policies AI's gains could pool with the people who own it.",
     "The reply says abundance breaks up power instead of feeding it. When a capability gets cheap, it stops being a moat: the price of a given level of AI performance has fallen about 13 times a year, and open models anyone can download trail the best closed ones by about four months. It says power built on scarce expertise erodes when expertise is nearly free.",
     "The reply below says cheap tools can still come with concentrated ownership. The internet made information nearly free and a few platforms still came to dominate it, running the newest, most capable AI models is getting more expensive rather than cheaper, and historians of technology find that gains were shared only where workers and voters forced it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "fairness"
+    ],
+    "vx": "Cheap capability spreads power instead of feeding it.",
+    "a": [
+     {
+      "t": "Cheap capability erodes power built on scarce expertise",
+      "hit": "ab2b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The price of a given AI performance level falls about 13 times a year",
+      "q": "abq2"
+     },
+     {
+      "t": "Open models trail the best closed ones by about four months",
+      "q": "abq2"
+     }
+    ],
+    "ch": "Frontier models pulling away, or a few firms controlling the chips and platforms."
+   }
   },
   {
    "id": "ab2b1",
@@ -186,7 +342,33 @@
      "to": "sb2",
      "note": "“The platforms take the gains”, in the “\"AI lets anyone start a business\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "accountability"
+    ],
+    "vx": "Ownership decides who holds power, whatever tools cost.",
+    "a": [
+     {
+      "t": "Ownership of frontier models, chips and platforms stays concentrated",
+      "hit": "ab2b1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A few platforms came to dominate the nearly free internet"
+     },
+     {
+      "t": "Running the newest frontier models is getting more expensive",
+      "q": "abq2"
+     },
+     {
+      "t": "Historians find gains were shared only where workers and voters forced it"
+     }
+    ],
+    "ch": "Cheap open models eroding the frontier firms' market power."
+   }
   },
   {
    "id": "ab2b1a",
@@ -206,7 +388,137 @@
     "This reply answers the point that cheap tools can still come with concentrated ownership, as when the internet made information nearly free and a few platforms came to dominate it.",
     "It says AI differs in one way. According to Epoch AI, open-weight models, whose files anyone can download, have stayed roughly four months behind the newest closed frontier models. Once a capable model is released that way, anyone can run it, adapt it and build on it. On this view, the ability to use advanced AI is harder to lock up than internet audiences were.",
     "This shows that capability keeps spreading beyond the companies at the frontier. It doesn't show that ownership of the frontier itself, or of the chips and platforms, is spreading too; the parent argues those are concentrating."
-   ]
+   ],
+   "q": "abq3",
+   "an": {
+    "v": [
+     "access",
+     "autonomy"
+    ],
+    "vx": "If anyone can run a model, lock-in is harder.",
+    "a": [
+     {
+      "t": "The four-month gap behind closed models will hold"
+     },
+     {
+      "t": "Being able to use AI matters more than owning the frontier"
+     }
+    ],
+    "f": [
+     {
+      "t": "Epoch finds open-weight models about four months behind the frontier",
+      "q": "abq2"
+     }
+    ],
+    "ch": "The gap between open and closed models widening.",
+    "p": [
+     {
+      "t": "Capability keeps spreading beyond the frontier companies"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "abq1",
+   "kind": "prediction",
+   "q": "Will AI raise growth far beyond mainstream economic estimates within a decade?",
+   "level": "unknown",
+   "says": "Unknown; forecasts range widely",
+   "basis": "In 2024 the economist Daron Acemoglu estimated AI would raise productivity by only about 0.7% over ten years, assuming it could profitably do about 5% of tasks, and Goldman Sachs forecast about 7% added to global GDP over ten years. The heads of Anthropic, OpenAI and Google DeepMind, whose companies sell AI, forecast far more: Anthropic's Dario Amodei predicted AI-enabled biology could deliver 50 to 100 years of progress in 5 to 10. METR tracks how long a task AI systems can complete, and one reply argues that estimates built on today's share of tasks age quickly if capabilities keep compounding. No source on the map measures economy-wide gains so far.",
+   "quality": "economists' model-based estimates and forecasts, the boldest from company leaders with a stake",
+   "change": "Measured productivity or GDP growth, as AI spreads, running well above the modest estimates or in line with them.",
+   "src": [
+    "acemoglu",
+    "metr_th",
+    "amodei_mlg",
+    "altman_ia_axios",
+    "hassabis_fortune26"
+   ],
+   "moves": {
+    "ab0": "partly",
+    "ab1": "partly",
+    "ab1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "abq2",
+   "kind": "facts",
+   "q": "Is a given level of AI performance getting cheap and widely available?",
+   "level": "leans",
+   "says": "Leans yes, below the newest models",
+   "basis": "Epoch AI, an independent research group, estimates that the price of a given level of AI performance has fallen about 13 times a year, and that open-weight models anyone can download trail the best closed ones by about four months. A 2025 paper by Gundlach and colleagues finds a similar fall, about 5 to 10 times a year, but also that the price of running the newest frontier models is rising, by about 3 to 18 times a year.",
+   "quality": "one independent research group's estimates and one academic paper; prices are for fixed levels of performance",
+   "change": "Independent estimates showing prices for a fixed level of performance levelling off, or open models falling further behind.",
+   "src": [
+    "epoch_price",
+    "epoch_open",
+    "gundlach"
+   ],
+   "indep": [
+    "epoch_price",
+    "epoch_open",
+    "gundlach"
+   ],
+   "moves": {
+    "ab2b": "fits",
+    "ab2b1": "partly",
+    "ab2b1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "abq3",
+   "kind": "prediction",
+   "q": "Will cheap, widely available AI spread economic power or concentrate it?",
+   "level": "unknown",
+   "says": "Unknown; forces point both ways",
+   "basis": "Falling prices and open models spread the ability to use AI. Replies argue that ownership of frontier models, chips and platforms is concentrating, and that the internet made information nearly free while a few platforms came to dominate it. Acemoglu and Johnson's history of technology, Power and Progress, finds that gains were shared only where workers and voters forced it.",
+   "quality": "trend data on prices and open models, a historical argument, and forecasts",
+   "change": "Evidence over several years on whether AI firms' market shares and profits are spreading or concentrating.",
+   "src": [
+    "epoch_price",
+    "epoch_open",
+    "gundlach",
+    "power_progress",
+    "autor_net"
+   ],
+   "moves": {
+    "ab2": "partly",
+    "ab2b": "partly",
+    "ab2b1": "partly",
+    "ab2b1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "abq4",
+   "kind": "values",
+   "q": "Would lower prices make up for gains that flow mostly to owners?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side counts cheaper services as gains everyone shares, as with computing and phones; the other says cheaper services don't pay the rent if wages fall.",
+   "moves": {
+    "ab2": "fits",
+    "ab2a": "fits",
+    "ab2b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "abq5",
+   "kind": "values",
+   "q": "Is long-run abundance worth decades of upheaval for the people who live through it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side points to industrialization raising living standards almost everywhere in the end; the other to the decades of upheaval and fights over wages and hours along the way.",
+   "moves": {
+    "ab0": "fits",
+    "ab2": "fits"
+   }
   }
  ]
 }
