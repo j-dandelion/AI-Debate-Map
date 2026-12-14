@@ -35,7 +35,30 @@
     "A 2026 measurement shows the spread. Pew Research Center ran a detection model over a random sample of 10,000 pages collected in July 2026 and found that about one in ten showed 'significant signs of AI authorship'. That figure includes older pages that couldn't have been AI-written; among pages published since ChatGPT's release, the share was over a third. On .com sites it rose from about 1.1% in mid-2022 to over 9% by January 2026, while .edu and .gov sites rose far less, to about 1% each. Pew notes that detectors can misclassify single pages in either direction and are more reliable across large collections.",
     "The word caught on too: Merriam-Webster named 'slop' its word of the year for 2025.",
     "The move claims that AI-made filler is crowding out human work. It doesn't claim every AI-written page is junk, and the share of AI writing doesn't measure quality or harm. The replies test the claim from several sides: whether readers actually see it, whether feeds push it anyway, whether AI summaries hurt the human sites that do rank, and whether junk content is new at all."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "truth"
+    ],
+    "vx": "Human work deserves to be found.",
+    "a": [
+     {
+      "t": "Slop crowds out human work people would see",
+      "hit": "sp1"
+     },
+     {
+      "t": "This flood differs from past junk",
+      "hit": "sp3"
+     }
+    ],
+    "f": [
+     {
+      "t": "Merriam-Webster named 'slop' its 2025 word of the year"
+     }
+    ],
+    "ch": "Readers reliably finding human work despite the volume."
+   }
   },
   {
    "id": "sp1",
@@ -62,7 +85,30 @@
     "This reply answers the claim that AI slop is ruining the internet. The parent says cheap AI-made articles, videos and images are flooding search results and feeds and burying work by people, and that Merriam-Webster named 'slop' its 2025 word of the year.",
     "The reply says most of it never gets seen. About half of new English-language web articles are now mostly AI-written, but Graphite found 86% of articles that rank in Google Search were written by people, and it says search engines and readers mostly pass over the junk.",
     "Two replies below respond to it. One says feeds push it at people anyway: on a brand-new YouTube account, 104 of the first 500 Shorts were AI slop. The other says even the human-written sites that rank are losing readers, because AI summaries cut the clicks that reach them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Judge harm by what people actually see.",
+    "a": [
+     {
+      "t": "Readers mostly meet content through search",
+      "hit": "sp1a"
+     },
+     {
+      "t": "Ranking well means getting read",
+      "hit": "sp2"
+     }
+    ],
+    "f": [
+     {
+      "t": "86% of ranking articles were human-written (Graphite)",
+      "q": "sopq2"
+     }
+    ],
+    "ch": "Studies showing slop reaching people widely."
+   }
   },
   {
    "id": "sp1a",
@@ -83,7 +129,31 @@
     "This reply answers the claim that most AI-written content never gets seen. The parent says about half of new English-language web articles are now mostly AI-written, but Graphite found 86% of articles that rank in Google Search were written by people, and that search engines and readers mostly pass over the junk.",
     "The reply says feeds push it at people anyway. On a brand-new YouTube account, 104 of the first 500 Shorts were AI slop, and Kapwing also found 278 trending channels that post nothing but slop, with 63 billion views between them. It adds that recommendation feeds don't wait for you to search.",
     "The reply below says platforms are starting to fight it. It says YouTube's CEO used the word 'slop' in his January 2026 annual letter and pledged to build on YouTube's spam and clickbait detection to fight it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "autonomy"
+    ],
+    "vx": "Feeds should not push junk unasked.",
+    "a": [
+     {
+      "t": "Platforms won't fix their feeds",
+      "hit": "sp1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "104 of first 500 Shorts on a new account were slop",
+      "q": "sopq3"
+     },
+     {
+      "t": "278 slop-only channels had 63 billion views",
+      "q": "sopq3"
+     }
+    ],
+    "ch": "Feed audits finding little slop."
+   }
   },
   {
    "id": "sp1a1",
@@ -104,7 +174,26 @@
     "The reply says YouTube is starting to fight it. Neal Mohan, YouTube's chief executive, adopted the term 'slop' in a January 2026 annual letter and promised to use the company's spam and clickbait systems against it, according to Search Engine Journal. On this view, YouTube has named the problem and has existing tools it can turn on it.",
     "A pledge is not a result, though. A Search Engine Journal heading says YouTube is building the flood and the dam at once, and the outlet reported creator complaints about YouTube's AI-driven moderation shutting down channels and rejecting appeals. Slop also draws views: the slop channels in the parent move had 63 billion between them.",
     "This shows that at least one major platform has said it will act. It doesn't show that feeds now carry less slop, and the parent's figures stand until results show otherwise."
-   ]
+   ],
+   "q": "sopq4",
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Platforms can police their own feeds.",
+    "a": [
+     {
+      "t": "A CEO's pledge leads to real change"
+     }
+    ],
+    "f": [],
+    "ch": "Feed tests after the pledge showing no change.",
+    "p": [
+     {
+      "t": "Detection will cut slop in YouTube feeds"
+     }
+    ]
+   }
   },
   {
    "id": "sp2",
@@ -135,7 +224,31 @@
     "The reply says hiding the junk isn't the whole story, because even where rankings favor human writing, AI summaries cut the clicks that reach it. In Pew's tracking of real browsing, Google users clicked a result on 8% of visits when an AI summary appeared, versus 15% without one. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots.",
     "Publisher data from 2026 points the same way. Across Chartbeat's network, mostly news sites, Google Search referrals fell 40.2% from July 2025 to July 2026, after a 21.9% drop the year before, while AI chatbots sent under 1% of publisher page views and so offset little of the loss. Measured across two years, search referral losses reached 60% at small outlets and 22% at large ones. The picture is uneven, though: Similarweb data published by Graphite found Google's organic traffic to the top 40,000 US websites, not only publishers, fell 2.5% in 2025, and a Daily Mail SEO director told Press Gazette the overall impact of AI summaries had not been that severe.",
     "The reply below says people get answers faster, and that's the point: if a summary answers a question in seconds, the reader is better off, even if a website loses a visit."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "creativity"
+    ],
+    "vx": "Writers and sites need readers to survive.",
+    "a": [
+     {
+      "t": "Fewer clicks harm the web",
+      "hit": "sp2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Clicks: 8% with AI summaries, 15% without (Pew)",
+      "q": "sopq5"
+     },
+     {
+      "t": "Wikipedia human pageviews fell about 8% in 2025",
+      "q": "sopq5"
+     }
+    ],
+    "ch": "Clicks recovering as users adjust."
+   }
   },
   {
    "id": "sp2a",
@@ -156,7 +269,26 @@
     "The reply says search exists to answer questions. It says that if a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
     "The same Pew data fits this reading but can't confirm it. Pew tracked the browsing of 900 US adults in March 2025. Users ended their browsing session on 26% of pages showing an AI summary, against 16% of pages showing only ordinary results, which would be consistent with a summary that answered the question. But these figures say nothing about whether the summaries were right or whether users were satisfied, and users clicked a link cited inside the summary on just 1% of visits to such pages, so few clicked through to its sources.",
     "One reply below says that if the sources wither, the answers get worse; another says a fast answer is only better if it holds up. The first says AI answers depend on sites people write, and cites a 2024 study in Nature finding that models trained again and again on AI-made text degrade, losing rare details first."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "The reader's time comes first.",
+    "a": [
+     {
+      "t": "Summaries are reliable",
+      "hit": "sp2a2"
+     },
+     {
+      "t": "Sources will keep being written without visits",
+      "hit": "sp2a1"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that summaries leave readers worse informed."
+   }
   },
   {
    "id": "sp2a1",
@@ -175,7 +307,26 @@
     "This reply answers the point that people get answers faster, and that's the point. The parent says search exists to answer questions, and that if a summary answers one in seconds, the reader is better off, even if a website loses a visit.",
     "The reply says that if the sources wither, the answers get worse. It says AI answers depend on sites people write, and that a 2024 study in Nature found that models trained again and again on AI-made text degrade, losing rare details first.",
     "The reply below says the decline in quality comes from replacing human data with AI-made data, and that adding to it is not the cause. It says follow-up work found the decline doesn't happen when AI-made data is added alongside the original human data instead of replacing it, and that the real question is whether new human writing keeps getting made and paid for."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Answers depend on a living source base.",
+    "a": [
+     {
+      "t": "Models will train on their own output",
+      "hit": "sp2a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "A 2024 Nature study: repeated AI-text training degrades models",
+      "q": "sopq6"
+     }
+    ],
+    "ch": "Answer quality holding as sites lose traffic."
+   }
   },
   {
    "id": "sp2a1a",
@@ -198,7 +349,31 @@
     "A 2024 study by researchers at Stanford and elsewhere tested both setups across language models and other kinds of generative models. Replacing the data each round did make performance worse round after round. Adding each round's AI-made data on top of the original human data avoided that decline in every model and type of data tested, and the authors proved that in a simple model the error then stays below a fixed limit.",
     "Other work complicates the picture. A study by researchers at Meta and NYU, published at ICLR in 2025, found in a simplified statistical setting that even a very small share of AI-made data can stop bigger training sets from improving performance, and that larger models can make this worse; very large ones may soften it without fully preventing it.",
     "The reply shows collapse can be avoided when human data is kept, though the Meta and NYU work suggests small amounts of AI-made data can still stall gains. It doesn't show human writing will keep being produced at the same pace, which the reply itself names as the real question."
-   ]
+   ],
+   "q": "sopq6",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Worries should match how models are really trained.",
+    "a": [
+     {
+      "t": "Human data stays in training sets"
+     }
+    ],
+    "f": [
+     {
+      "t": "Adding AI data beside human data avoided decline in tests",
+      "q": "sopq6"
+     }
+    ],
+    "ch": "Decline appearing in models trained on mixed data.",
+    "p": [
+     {
+      "t": "Quality holds if new human writing keeps being made"
+     }
+    ]
+   }
   },
   {
    "id": "sp2a2",
@@ -218,7 +393,26 @@
    ],
    "n": [
     "sp2a2a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A fast answer must be right.",
+    "a": [
+     {
+      "t": "Hard trivia tests reflect everyday searches",
+      "hit": "sp2a2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "NYT test: over half of right answers not fully backed",
+      "q": "sopq7"
+     }
+    ],
+    "ch": "Broad tests finding summaries well backed."
+   }
   },
   {
    "id": "sp2a2a",
@@ -238,7 +432,26 @@
    ],
    "n": [
     "sp2a2a1"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Measure accuracy on real searches.",
+    "a": [
+     {
+      "t": "Cited support means the answer is sound",
+      "hit": "sp2a2a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "About 89% of claims backed across 55,393 trending searches",
+      "q": "sopq7"
+     }
+    ],
+    "ch": "Larger studies finding weak support."
+   }
   },
   {
    "id": "sp2a2a1",
@@ -258,7 +471,27 @@
    "cx": "Whether AI summaries become accurate and checkable enough that skipping the source costs readers little.",
    "tk": "Claim-level support is a useful check but not a complete one. No source here measures how often missing context changes what readers do.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "sopq7",
+   "an": {
+    "v": [
+     "safety",
+     "care for the vulnerable"
+    ],
+    "vx": "Context matters, especially for health.",
+    "a": [
+     {
+      "t": "Missing context can mislead even with sources"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google pulled liver-test summaries after a Guardian investigation",
+      "q": "sopq7"
+     }
+    ],
+    "ch": "Context errors proving rare in audits."
+   }
   },
   {
    "id": "sp3",
@@ -277,7 +510,25 @@
     "This reply answers the claim that AI slop is ruining the internet. The parent says cheap AI-made articles, videos and images are flooding search results and feeds and burying work by people, and that Merriam-Webster named 'slop' its 2025 word of the year.",
     "The reply says junk content is nothing new. The web was full of low-quality 'content farm' articles long before AI, and Google's 2011 Panda update was built to push them down and affected almost 12% of searches.",
     "The reply below says it now costs almost nothing to make. Content farms had to pay writers, and within a year of ChatGPT's launch, mostly AI-written articles were about 36% of new web articles, and around half since 2025."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "The web has handled junk before.",
+    "a": [
+     {
+      "t": "AI junk is like past content farms",
+      "hit": "sp3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google's 2011 Panda update affected almost 12% of searches"
+     }
+    ],
+    "ch": "Search engines failing to keep up with AI volume."
+   }
   },
   {
    "id": "sp3a",
@@ -301,7 +552,203 @@
     "The clearest numbers come from Graphite, a digital marketing agency. Its 2026 study ran about 55,400 English-language articles from the Common Crawl web archive, published from January 2020 to March 2026, through three AI detectors: Pangram, Copyleaks and GPTZero. A year after ChatGPT launched, 35.9% of new articles were classed as mostly AI-written, rising to 48% a year later. The estimate for early 2026 was 49.9%, roughly where it has been since early 2025.",
     "The same company's findings also limit the point. The share has stopped climbing, and Graphite's 2025 follow-up found that 86% of the articles appearing in Google results and 82% of those appearing on ChatGPT and Perplexity were human-written. Researchers told Axios a definitive count of AI-made content isn't possible with today's tools and definitions.",
     "The figures show mostly AI-written articles reached about half of new ones in the sample. They don't show how much of that is junk, or that most of it reaches readers."
-   ]
+   ],
+   "q": "sopq1",
+   "an": {
+    "v": [
+     "truth",
+     "creativity"
+    ],
+    "vx": "Scale changes the problem.",
+    "a": [
+     {
+      "t": "Cheaper production means far more junk"
+     }
+    ],
+    "f": [
+     {
+      "t": "Mostly AI-written share: about 36% after a year, about half since 2025",
+      "q": "sopq1"
+     }
+    ],
+    "ch": "AI-written share leveling off or falling.",
+    "p": [
+     {
+      "t": "Volume will grow faster than filters can handle"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "sopq1",
+   "kind": "facts",
+   "q": "Are about half of new English-language web articles now mostly AI-made?",
+   "level": "leans",
+   "says": "Leans yes, by one study",
+   "basis": "Graphite, a digital marketing agency, ran about 55,400 English-language articles from 2020 to March 2026 through three AI detectors. Mostly AI-written articles rose to 35.9% a year after ChatGPT's launch and about 49.9% by early 2026.",
+   "quality": "one agency's study using AI detectors, which can misclassify",
+   "change": "Other studies finding a much lower share.",
+   "src": [
+    "graphite_2026",
+    "axios_graphite_2026",
+    "graphite"
+   ],
+   "indep": [
+    "graphite_2026"
+   ],
+   "moves": {
+    "sp1": "partly",
+    "sp3a": "fits",
+    "sp0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq2",
+   "kind": "facts",
+   "q": "Do people-written articles still dominate Google's rankings?",
+   "level": "leans",
+   "says": "Leans yes, by one study",
+   "basis": "Graphite found 86% of articles that rank in Google Search were written by people.",
+   "quality": "one agency's study",
+   "change": "Ranking studies finding AI-written pages gaining.",
+   "src": [
+    "graphite"
+   ],
+   "indep": [
+    "graphite"
+   ],
+   "moves": {
+    "sp1": "fits",
+    "sp2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq3",
+   "kind": "facts",
+   "q": "Do recommendation feeds push AI slop at new users?",
+   "level": "leans",
+   "says": "Leans yes, by one test",
+   "basis": "Kapwing found 104 of the first 500 Shorts on a brand-new YouTube account were AI slop, and 278 trending channels posting only slop with 63 billion views between them.",
+   "quality": "one company's test on one platform",
+   "change": "Larger audits finding little slop in feeds.",
+   "src": [
+    "kapwing"
+   ],
+   "indep": [
+    "kapwing"
+   ],
+   "moves": {
+    "sp1a": "fits",
+    "sp1": "against"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq4",
+   "kind": "prediction",
+   "q": "Will YouTube's detection efforts cut slop in feeds?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "YouTube's CEO pledged in January 2026 to build on spam and clickbait detection to fight slop. No later measurement is on the map.",
+   "change": "A repeat feed test showing less slop.",
+   "src": [
+    "sej_slop",
+    "kapwing"
+   ],
+   "moves": {
+    "sp1a1": "fits",
+    "sp1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq5",
+   "kind": "facts",
+   "q": "Do AI summaries cut clicks to the sites that wrote the answers?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "In Pew's tracking of real browsing, Google users clicked a result on 8% of visits with an AI summary against 15% without. Wikipedia's human pageviews fell about 8% in 2025, which it blamed on AI summaries and chatbots, and 2026 publisher data from Chartbeat points the same way. Against that, Similarweb found Google's organic traffic to the top 40,000 US sites fell only 2.5% in 2025.",
+   "quality": "independent browsing data plus site and publisher reports",
+   "change": "Studies finding clicks recover as users adjust.",
+   "src": [
+    "pew_aio",
+    "wiki_traffic",
+    "sej_chartbeat26",
+    "axios_chartbeat26"
+   ],
+   "indep": [
+    "pew_aio",
+    "axios_chartbeat26"
+   ],
+   "moves": {
+    "sp2": "fits",
+    "sp2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq6",
+   "kind": "facts",
+   "q": "Does training on AI-made text make models worse?",
+   "level": "contested",
+   "says": "Contested; depends on how the data is mixed",
+   "basis": "A 2024 Nature study found models trained again and again on AI-made text degrade, losing rare details first. A 2024 follow-up found the decline when AI data replaced the original each round, and no decline in the tests run when it was added alongside the original human data. A 2025 ICLR study found, in a simplified setting, that a small share of AI-made data can stop larger training sets from improving.",
+   "change": "Evidence of decline in real models trained on today's web.",
+   "src": [
+    "shumailov",
+    "gerstgrasser",
+    "strong_collapse"
+   ],
+   "moves": {
+    "sp2a1": "partly",
+    "sp2a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq7",
+   "kind": "facts",
+   "q": "Do Google's AI summaries hold up against their sources?",
+   "level": "leans",
+   "says": "Leans no: many answers aren't fully backed by their links",
+   "basis": "In a test for the New York Times in February 2026, the summaries got about 9 in 10 hard factual questions right, but for more than half of the right answers the linked pages didn't fully back them; Google disputes the test. A 2026 study of 55,393 trending searches found about 89% of claims clearly or broadly supported by cited pages and about 4% conflicting, though only about 42% of overviews were fully grounded. The Times questions were picked because at least one AI model had failed them. In January 2026 Google pulled summaries for two liver-test searches after a Guardian investigation found they ignored age, sex and ethnicity.",
+   "quality": "one press test and one academic study, on different kinds of searches",
+   "change": "A larger test across many kinds of searches.",
+   "src": [
+    "sel_aio_acc26",
+    "decoder_aio_acc26",
+    "xu_aio26",
+    "washu_aio26",
+    "tc_aio_health26"
+   ],
+   "indep": [
+    "sel_aio_acc26",
+    "xu_aio26"
+   ],
+   "moves": {
+    "sp2a2": "partly",
+    "sp2a2a": "partly",
+    "sp2a2a1": "partly",
+    "sp2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "sopq8",
+   "kind": "values",
+   "q": "Is a faster answer worth fewer visits to the sites that wrote it?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side puts the reader's time first; the other weighs whether the people and sites who write the answers can keep going.",
+   "moves": {
+    "sp2": "fits",
+    "sp2a": "fits"
+   }
   }
  ]
 }
