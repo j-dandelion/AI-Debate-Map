@@ -66,7 +66,7 @@
    "id": "gs1",
    "w": "d",
    "t": "It helps poorer countries leapfrog",
-   "x": "AI tools reach anyone with a phone. Microsoft's data shows people in the Global South use AI more for education and learning than people in the North, and cheap open models have helped it spread.",
+   "x": "AI tools reach anyone with a phone. Microsoft's data shows people in the Global South use AI more for education and learning than people in the North, and Microsoft reported in January 2026 that DeepSeek, an open-source Chinese model, was gaining popularity in Africa.",
    "src": [
     "ms_q2_2026",
     "ms_h2_2025"
@@ -79,7 +79,7 @@
    "s": 2,
    "body": [
     "This reply answers the claim that AI is built on the Global South, for the Global North. The parent says poorer countries supply cheap labeling work and data, while the computing power, profits and decisions stay in a few rich countries, and cites a 2025 Oxford study finding only 32 countries host AI data centers, with US and Chinese companies running over 90% of them.",
-    "The reply says it helps poorer countries leapfrog. It says AI tools reach anyone with a phone, that Microsoft's data shows people in the Global South use AI more for education and learning than people in the North, and that cheap open models have helped it spread.",
+    "The reply says it helps poorer countries leapfrog. It says AI tools reach anyone with a phone, that Microsoft's data shows people in the Global South use AI more for education and learning than people in the North, and that Microsoft reported in January 2026 that DeepSeek, an open-source Chinese model, was gaining popularity in Africa.",
     "Two replies below respond to it. One says the gap is widening rather than closing: by mid-2026, Microsoft measured AI use at 28.8% of working-age people in the Global North versus 16.2% in the South. The other says access doesn't answer consent, citing Māori groups who objected that their language had been used without their say when OpenAI released its Whisper speech model with Māori among its languages."
    ],
    "xr": [
