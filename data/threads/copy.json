@@ -720,16 +720,17 @@
    "id": "cyq2",
    "kind": "facts",
    "q": "Was downloading pirated books for an AI library fair use?",
-   "level": "leans",
-   "says": "Leans no, in the one ruling",
-   "basis": "In Bartz v. Anthropic, Judge Alsup found that downloading millions of books from pirate sites was not fair use. Anthropic settled for $1.5 billion, about $3,000 for each of more than 480,000 works, approved in July 2026. A settlement isn't a verdict and binds no one else.",
-   "quality": "one trial-court ruling and a settlement",
-   "change": "An appeals court finding such copying fair use.",
+   "level": "contested",
+   "says": "Contested; two trial courts split",
+   "basis": "In Bartz v. Anthropic, Judge Alsup found that downloading millions of books from pirate sites was not fair use. Anthropic settled for $1.5 billion, about $3,000 for each of more than 480,000 works, approved in July 2026. A settlement isn't a verdict and binds no one else. In the Meta case, Judge Chhabria judged Meta's downloads from shadow libraries by their end purpose, training, and found they didn't tip that factor against Meta. No appeals court has ruled.",
+   "quality": "two trial-court rulings that took different approaches, and the settlement that followed one of them",
+   "change": "An appeals court ruling on pirated copies used for training.",
    "src": [
     "bartz",
     "bartz_order",
     "jurist",
-    "bartz_ag"
+    "bartz_ag",
+    "kadrey_goodwin"
    ],
    "indep": [
     "bartz_order",
