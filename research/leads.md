@@ -8,10 +8,10 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 
 ### Start here (Dec 13, 2026, fourth v2 run)
 
-34 debates now have verdicts and anatomies (this run added copy, art, aiart, bubble, wealth, race, slop, agents).
+37 debates now have verdicts and anatomies (this run added copy, art, aiart, bubble, wealth, race, slop, agents, open, career, south).
 
-1. **Continue v2 on the remaining 29 debates,** factual ones first: auto, benefits, inevit, abundance, career, open, south, wall, never, use, training, mathai, rsi, forced, disclose, privilege, sameness, milcos, responsible, hypocrisy, xrisk; then the values-heavy ones (conscious, ethical, tool, faith, noethics, successor, okay, meta). Ids used so far include kq, pwq, wq (power), wlq (wealth), rcq, sopq, agtq, agq (agi), bbq, cyq, atq, aaq; check with grep before picking a prefix.
-2. **Body fixes the reviewers flagged this run** (see the Dec 13 fourth-run log entry): race rc1/rc1a chip-limits wording, agents aq3a, aq2b, aq3a1 and aq4's unsourced FBI alert, bubble bb3b1a's title. Also find an independent source for agents agtq9 (attackers using AI agents; Google's reports only) and agtq3 (agent controls; vendor surveys only).
+1. **Continue v2 on the remaining 26 debates,** factual ones first: auto, benefits, inevit, abundance, wall, never, use, training, mathai, rsi, forced, disclose, privilege, sameness, milcos, responsible, hypocrisy, xrisk; then the values-heavy ones (conscious, ethical, tool, faith, noethics, successor, okay, meta). Ids used so far include kq, pwq, wq (power), wlq (wealth), rcq, sopq, agtq, agq (agi), bbq, cyq, atq, aaq, opq, crq, stq; run check chains with `set -o pipefail`, since `| tail -1` hides a failing check; check with grep before picking a prefix.
+2. **Body fixes the reviewers flagged this run** (see the Dec 13 fourth-run log entry): race rc1/rc1a chip-limits wording, agents aq3a, aq2b, aq3a1 and aq4's unsourced FBI alert, bubble bb3b1a's title, open op1's closing sentence, south gs2's uncited chips-and-airplanes comparison and gs1's uncited "cheap open models". Also find an independent source for agents agtq9 (attackers using AI agents; Google's reports only) and agtq3 (agent controls; vendor surveys only).
 3. **Fill unknowns with independent studies** (carried over): smallbiz sbq1 and sbq5, productivity prq5, hype hyq5, bias bq6, privacy pq4, labor lq3, surveil svq3; plus wealth wlq9 (independent AI-use surveys by country) and race rcq3 (studies of the chip limits' effect).
 
 ### Start here (Dec 13, 2026, third v2 run)
