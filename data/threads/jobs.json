@@ -14,10 +14,11 @@
    "w": "c",
    "t": "AI will take people's jobs",
    "s": 2,
-   "x": "In a June 2026 Pew survey, 71% of Americans said AI will mean fewer US jobs over the next 20 years, up from 64% in 2024. Employers also cited AI for 121,401 announced US job cuts through October 2026, more than double all of 2025 (a count of stated reasons, which does not prove cause).",
+   "x": "In a June 2026 Pew survey, 71% of Americans said AI will mean fewer US jobs over the next 20 years, up from 64% in 2024. Employers also cited AI for 142,393 announced US job cuts through November 2026, more than double all of 2025 (a count of stated reasons, which does not prove cause).",
    "src": [
     "pew",
-    "hcamag_challenger"
+    "hcamag_challenger",
+    "challenger_nov26"
    ],
    "n": [
     "j1",
@@ -25,7 +26,7 @@
     "j3",
     "j4"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "cr0",
@@ -42,7 +43,7 @@
    ],
    "body": [
     "Two kinds of evidence support the worry. The first is expectation: in a Pew survey of 3,488 US adults in June 2026, 71% said AI will lead to fewer jobs in the US over the next 20 years, up from 64% in 2024. That measures what people expect, rather than what has happened.",
-    "The second is what employers say. Outplacement firm Challenger, Gray & Christmas counted 121,401 announced US job cuts through October 2026 that employers attributed to AI, more than double the 54,836 attributed to it in all of 2025. That is about 20% of the 617,189 total cuts announced through October, and total announced cuts were down 44% from the same period in 2025. AI citations were 38,579 in May, about 40% of that month's cuts, and fell to 1,265 in October, under 3% of that month's cuts and the lowest monthly count of the year.",
+    "The second is what employers say. Outplacement firm Challenger, Gray & Christmas counted 142,393 announced US job cuts through November 2026 that employers attributed to AI, more than double the 54,836 attributed to it in all of 2025. That is about 21% of the 692,510 total cuts announced through November, and total announced cuts were down 41% from the same period in 2025. AI citations were 38,579 in May, about 40% of that month's cuts, fell to 1,265 in October, the lowest monthly count of the year, then rose to 20,992 in November, 28% of that month's cuts.",
     "The caveat is that the count reflects the reasons employers give in their announcements. It is not an independent measure of what drove each cut. Lightcast economist Elena Magrini told HRD America 'we are not seeing that in the labor data' about stories of AI replacing workers en masse, though the article gives no figures for that claim. Andy Challenger, the firm's chief revenue officer, said the gold standard for measuring AI's effect on staff is asking employees directly. The replies ask whether new technology has always created more jobs, whether productivity gains make everyone richer, and whether AI helps workers more than it replaces them."
    ],
    "an": {
@@ -66,7 +67,7 @@
       "t": "71% of Americans expect AI to mean fewer jobs in 20 years"
      },
      {
-      "t": "Employers cited AI for 121,401 announced cuts through October 2026",
+      "t": "Employers cited AI for 142,393 announced cuts through November 2026",
       "q": "jq5"
      }
     ],
@@ -621,7 +622,8 @@
     "oxford_fortune",
     "forrester26",
     "hcamag_challenger",
-    "yale_track"
+    "yale_track",
+    "challenger_nov26"
    ],
    "n": [
     "j4a"
@@ -630,7 +632,7 @@
    "body": [
     "The claim is that a company's stated reason for a layoff isn't proof of its cause. Firms that overhired in the past may find it easier to tell investors the cuts come from AI efficiency than to admit a mistake.",
     "In 2025 the numbers looked small. Challenger, Gray & Christmas counted about 55,000 AI-cited cuts in the first 11 months, 4.5% of all reported cuts, while market and economic conditions were cited about four times as often. A January 2026 Oxford Economics briefing found firms didn't appear to be replacing workers with AI on a significant scale and suspected some were presenting layoffs as good news. Wharton's Peter Cappelli describes 'phantom layoffs', announced cuts that never happen, which he ties to markets rewarding job-cut news. Forrester predicts half of AI-attributed layoffs will be quietly reversed.",
-    "2026 complicates the picture. Through October, employers cited AI for 121,401 announced cuts, about 20% of the 617,189 total and more than double all of 2025, including a record 38,579 in May, about 40% of that month's cuts. Total announced cuts were down 44% on 2025, and AI's share fell below 3% in October. These remain employers' stated reasons; a Lightcast economist said the wider labor data doesn't show mass replacement, and Yale Budget Lab's October tracking found no link between AI use and employment.",
+    "2026 complicates the picture. Through November, employers cited AI for 142,393 announced cuts, about 21% of the 692,510 total and more than double all of 2025, including a record 38,579 in May, about 40% of that month's cuts. Total announced cuts were down 41% on 2025. AI's share fell below 3% in October, then rose to 28% in November, when Challenger said most AI-cited cuts came from outside tech. These remain employers' stated reasons; a Lightcast economist said the wider labor data doesn't show mass replacement, and Yale Budget Lab's October tracking found no link between AI use and employment.",
     "The move claims stated AI reasons are weak evidence of cause. It doesn't show AI isn't costing jobs, and the reply below argues that a poorly grounded cut can still cost someone a job."
    ],
    "an": {
@@ -847,13 +849,14 @@
    "q": "Has AI caused job losses across the US economy so far?",
    "level": "leans",
    "says": "Leans no, so far",
-   "basis": "Yale's Budget Lab, in its October 2026 update, finds no clear AI-linked shift in the US occupational mix and no link between AI use and employment. Stanford's payroll study through June 2026 sees no widespread, economy-wide displacement. Employers cited AI for 121,401 announced cuts through October 2026, but those are stated reasons, not measured causes. The exception is young workers: Stanford finds declines where AI mostly automates tasks, concentrated among 22- to 25-year-olds (see the next question).",
+   "basis": "Yale's Budget Lab, in its October 2026 update, finds no clear AI-linked shift in the US occupational mix and no link between AI use and employment. Stanford's payroll study through June 2026 sees no widespread, economy-wide displacement. Employers cited AI for 142,393 announced cuts through November 2026, but those are stated reasons, not measured causes. The exception is young workers: Stanford finds declines where AI mostly automates tasks, concentrated among 22- to 25-year-olds (see the next question).",
    "quality": "payroll and occupation data a few years into wide AI use; effects could lag",
    "change": "Labor data showing employment falling in AI-exposed jobs across age groups.",
    "src": [
     "yale_track",
     "canaries",
-    "hcamag_challenger"
+    "hcamag_challenger",
+    "challenger_nov26"
    ],
    "indep": [
     "yale_track",
@@ -955,7 +958,8 @@
     "hcamag_challenger",
     "gartner_rehire",
     "revelio_scapegoat26",
-    "oecd_aiemploy26"
+    "oecd_aiemploy26",
+    "challenger_nov26"
    ],
    "moves": {
     "j0": "partly",
