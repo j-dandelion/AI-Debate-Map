@@ -43,7 +43,43 @@
      "to": "j2a1",
      "note": "“Cheap expertise reaches ordinary people”, in the “\"AI will take people's jobs\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "fairness"
+    ],
+    "vx": "Judge a rule by who pays its costs.",
+    "a": [
+     {
+      "t": "AI help is good enough to be worth having",
+      "hit": "pv1"
+     },
+     {
+      "t": "Human help won't become affordable soon",
+      "hit": "pv2"
+     }
+    ],
+    "f": [
+     {
+      "t": "Low-income Americans lack enough legal help for 92% of serious civil problems",
+      "q": "pvq1"
+     },
+     {
+      "t": "Self-represented federal filings rose from about 11% to 17%",
+      "q": "pvq2"
+     },
+     {
+      "t": "GPT-4 tutoring in Nigeria matched 1.5 to 2 years of schooling",
+      "q": "pvq4"
+     },
+     {
+      "t": "AI detectors wrongly flagged non-native English writers far more often",
+      "q": "pvq5"
+     }
+    ],
+    "ch": "Evidence that people without alternatives end up worse off using AI than not."
+   }
   },
   {
    "id": "pv1",
@@ -66,7 +102,39 @@
     "Even tools built for lawyers get things wrong. Stanford researchers found that leading AI legal research tools gave incorrect or misleading answers between 17% and 33% of the time, and general-purpose chatbots did far worse on legal questions. Courts have sanctioned filers in hundreds of cases over citations the AI invented, and people without lawyers are the least able to catch those errors before a judge does.",
     "Official tools have failed too. In 2024, New York City's MyCity chatbot, launched to help business owners navigate city rules, told them they could take workers' tips and refuse tenants with housing vouchers, both illegal. And so far, AI help hasn't measurably improved self-represented people's chances of winning in court.",
     "The claim isn't that AI never helps. It's that 'better than nothing' only holds when people can tell when the help is wrong, and the people with the fewest alternatives are usually the least equipped to check."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "care for the vulnerable"
+    ],
+    "vx": "Protect the people least able to catch errors.",
+    "a": [
+     {
+      "t": "Bad advice leaves people worse off than none",
+      "hit": "pv1a"
+     },
+     {
+      "t": "People without lawyers are least able to catch AI's errors",
+      "hit": "pv1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Legal AI tools gave wrong or misleading answers 17% to 33% of the time",
+      "q": "pvq3"
+     },
+     {
+      "t": "No measured gain yet in self-represented people's chances of winning",
+      "q": "pvq2"
+     },
+     {
+      "t": "New York City's MyCity chatbot gave illegal advice",
+      "q": "pvq3"
+     }
+    ],
+    "ch": "Studies showing people who use AI legal help do better than those without it."
+   }
   },
   {
    "id": "pv1a",
@@ -87,7 +155,33 @@
     "The right comparison isn't AI versus a lawyer. For most low-income people facing an eviction or a debt lawsuit, it's AI versus filling out the forms alone, since they get no legal help, or not enough, for the vast majority of serious problems.",
     "Judges report clearer, better-organized filings from people without lawyers who use AI, which helps courts as well as the people in front of them. AI errors are real, but so are the mistakes people make on their own, like missing a deadline or not knowing a defense exists. Those mistakes rarely make headlines because nobody tracks them.",
     "The fix for bad answers is checking instead of abstaining: tools that link to their sources, courts that publish plain-language guides, and clear warnings to verify every citation. Better isn't perfect, but for someone with no other help it is still better."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "fairness"
+    ],
+    "vx": "Compare with the real alternative, not the ideal one.",
+    "a": [
+     {
+      "t": "People will check AI answers when warned to"
+     },
+     {
+      "t": "AI's errors cost less than the mistakes it prevents"
+     }
+    ],
+    "f": [
+     {
+      "t": "Judges report better-written filings from people without lawyers who use AI",
+      "q": "pvq2"
+     },
+     {
+      "t": "Low-income people lack enough help for most serious legal problems",
+      "q": "pvq1"
+     }
+    ],
+    "ch": "Evidence that people using AI alone fare worse in court than those with no help."
+   }
   },
   {
    "id": "pv2",
@@ -106,7 +200,35 @@
     "If the problem is that poor people can't get lawyers, the direct fix is paying for lawyers: legal aid, right-to-counsel rules for evictions, and properly staffed public services.",
     "The worry is substitution. Once a cheap chatbot exists, budget-cutters can point to it as good enough, and the people who most need a human get a bot instead. New York City's MyCity chatbot was pitched as a friendlier way to deal with the government. When it was caught giving illegal advice, the city kept it online and added disclaimers.",
     "The claim is that AI shouldn't become the excuse for not funding human help, especially for problems where a wrong answer can cost someone their home or custody of their children."
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "accountability"
+    ],
+    "vx": "Public duties shouldn't be handed to a cheap bot.",
+    "a": [
+     {
+      "t": "Funding for human help can be won",
+      "hit": "pv2a"
+     },
+     {
+      "t": "Cheap AI will be used to justify cuts"
+     }
+    ],
+    "f": [
+     {
+      "t": "New York City kept its chatbot online after it gave illegal advice",
+      "q": "pvq6"
+     }
+    ],
+    "ch": "Evidence that AI tools came with more funding for human services, not less.",
+    "p": [
+     {
+      "t": "Budget-cutters will point to chatbots as good enough"
+     }
+    ]
+   }
   },
   {
    "id": "pv2a",
@@ -126,7 +248,188 @@
     "Legal aid has been underfunded for decades. Of the problems low-income Americans bring to LSC-funded legal aid programs, 63% to 70% get no help or not enough, and nearly a million people seeking help are turned away for lack of resources. Waiting for full funding means millions facing courts alone in the meantime.",
     "AI can also stretch the help that does exist: drafting routine documents, translating, and helping legal aid offices sort cases so lawyers spend their time where it matters most.",
     "The claim is 'both,' not 'instead.' The risk of AI being used to justify cuts is real and worth fighting, but it isn't a reason to keep the tool away from people who need help now."
-   ]
+   ],
+   "an": {
+    "v": [
+     "access",
+     "progress"
+    ],
+    "vx": "Help people now while pushing for more.",
+    "a": [
+     {
+      "t": "AI can be added without being used to justify cuts"
+     }
+    ],
+    "f": [
+     {
+      "t": "LSC-funded programs turn away nearly a million people for lack of resources",
+      "q": "pvq1"
+     }
+    ],
+    "ch": "Evidence that legal aid offices using AI serve no more people.",
+    "p": [
+     {
+      "t": "AI will stretch the help legal aid offices already give"
+     }
+    ]
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "pvq1",
+   "kind": "facts",
+   "q": "Do low-income Americans go without legal help for most serious civil problems?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "The Legal Services Corporation's 2022 Justice Gap study finds that low-income Americans get no legal help, or not enough, for 92% of the civil legal problems that seriously affect them, such as evictions, custody fights and debt collection, and that about half doubt they could find a lawyer they could afford. LSC also reports that 63% to 70% of the problems brought to the programs it funds get no help or not enough, and that nearly a million people seeking help are turned away for lack of resources.",
+   "quality": "a nationally representative survey run by NORC at the University of Chicago for the Legal Services Corporation, which funds legal aid and uses the study in its advocacy, plus LSC's own program data",
+   "change": "Independent surveys finding that most serious civil problems of low-income people do get legal help.",
+   "src": [
+    "lsc_gap",
+    "lsc_aid"
+   ],
+   "indep": [
+    "lsc_gap"
+   ],
+   "moves": {
+    "pv0": "fits",
+    "pv1a": "fits",
+    "pv2": "fits",
+    "pv2a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq2",
+   "kind": "facts",
+   "q": "Does AI legal help improve the results of people without lawyers?",
+   "level": "unknown",
+   "says": "Unknown; better filings, no measured gain in outcomes yet",
+   "basis": "MIT Technology Review reported in June 2026 that judges see clearer, better-organized filings from people without lawyers who use AI. It also reported a study of 4.5 million federal civil cases: the share filed by people without a lawyer rose from about 11% in 2022 to 17% in 2025, and they still lose far more often than people with lawyers, with no change since AI arrived. That data can't show who used AI or how much of the rise AI caused.",
+   "quality": "news reporting on one large study of federal court records, which can't tell who used AI, and on judges' accounts",
+   "change": "Studies comparing court outcomes for people without lawyers who did and didn't use AI.",
+   "src": [
+    "prose_mittr"
+   ],
+   "moves": {
+    "pv0": "partly",
+    "pv1": "partly",
+    "pv1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq3",
+   "kind": "facts",
+   "q": "Do AI legal tools often give wrong answers?",
+   "level": "leans",
+   "says": "Leans yes, in a sizeable share of answers",
+   "basis": "Stanford researchers found that leading AI legal research tools gave incorrect or misleading answers between 17% and 33% of the time, and that general-purpose chatbots did far worse on legal questions. Bloomberg Law reports that courts have sanctioned filers in hundreds of cases over citations an AI invented. The Markup found in 2024 that New York City's MyCity chatbot told business owners they could take workers' tips and refuse tenants with housing vouchers, both illegal.",
+   "quality": "an independent benchmark study, news reporting on court sanctions and one investigation; error rates may differ for newer tools",
+   "change": "Independent tests showing that current legal tools rarely give wrong or misleading answers.",
+   "src": [
+    "stanford_legal",
+    "halluc_bl",
+    "markup_mycity"
+   ],
+   "indep": [
+    "stanford_legal",
+    "halluc_bl",
+    "markup_mycity"
+   ],
+   "moves": {
+    "pv1": "fits",
+    "pv1a": "partly",
+    "pv2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq4",
+   "kind": "facts",
+   "q": "Can AI tutoring raise learning where private tutors are out of reach?",
+   "level": "leans",
+   "says": "Leans yes, from one trial",
+   "basis": "In a randomized World Bank trial in Nigeria, six weeks of after-school tutoring with GPT-4 produced learning gains equal to 1.5 to 2 years of ordinary schooling, in a country where private tutors are out of reach for most families. It is one trial in one country.",
+   "quality": "one six-week randomized trial in one country, reported by the World Bank team that ran it",
+   "change": "Repeated trials in other places finding small or no gains.",
+   "src": [
+    "nigeria_tutor"
+   ],
+   "indep": [
+    "nigeria_tutor"
+   ],
+   "moves": {
+    "pv0": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq5",
+   "kind": "facts",
+   "q": "Do AI-detection tools wrongly flag non-native English writers more often?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Stanford HAI reports a 2023 study by its researchers in which seven AI detectors were near-perfect on essays by US eighth-graders but labelled 61% of essays by non-native English students as AI-written. All seven flagged 19% of those essays, and at least one flagged 97%.",
+   "quality": "one study of 2023 detectors, reported by its university; newer detectors may differ",
+   "change": "Tests of current detectors finding no gap between native and non-native writers.",
+   "src": [
+    "detectors"
+   ],
+   "indep": [
+    "detectors"
+   ],
+   "moves": {
+    "pv0": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq6",
+   "kind": "prediction",
+   "q": "Will cheap AI help be used to justify cutting human services?",
+   "level": "unknown",
+   "says": "Unknown; no study on the map",
+   "basis": "No study on the map tracks whether AI tools have led to cuts in legal aid or other services. When New York City's MyCity chatbot was caught giving illegal advice, the city kept it online and added disclaimers. Legal aid was already short before AI: LSC-funded programs turn away nearly a million people seeking help for lack of resources.",
+   "quality": "one city's case and funding data; no direct study",
+   "change": "Budget records showing human services cut, or kept, after AI tools were brought in.",
+   "src": [
+    "markup_mycity",
+    "lsc_aid"
+   ],
+   "moves": {
+    "pv2": "partly",
+    "pv2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq7",
+   "kind": "values",
+   "q": "Is imperfect help better than none for people with no alternative?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that confident wrong advice can leave people worse off than knowing they don't know, especially those least able to check it. The other holds that the real comparison is facing the system alone, and that checking beats abstaining.",
+   "moves": {
+    "pv0": "fits",
+    "pv1": "fits",
+    "pv1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "pvq8",
+   "kind": "values",
+   "q": "Should the answer to unaffordable help be more human services, AI, or both?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that the direct fix is paying for lawyers and staffed services, and that AI risks becoming an excuse for cuts. The other holds that people need help now, and that AI can stretch the services that exist while the push for funding goes on.",
+   "moves": {
+    "pv2": "fits",
+    "pv2a": "fits"
+   }
   }
  ]
 }
