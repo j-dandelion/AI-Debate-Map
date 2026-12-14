@@ -9,7 +9,7 @@ import json
 P = "data/threads/south.json"; d = json.load(open(P)); N = {n["id"]: n for n in d["nodes"]}; Q = {q["id"]: q for q in d["qs"]}
 def r(obj, key, old, new):
     assert old in obj[key], (key, old); obj[key] = obj[key].replace(old, new)
-N["gs1a"]["s"] = 2
+N["gs1a"]["s"] = 2; N["gs1a"].pop("why")
 N["gs1a"]["t"] = "Microsoft's data shows the gap widening"
 r(N["gs1a"], "x", "and the gap has grown in each period it has reported.", "and the gap has grown across the Microsoft reports cited here.")
 r(N["gs3a"], "x", "built its own speech recognition for te reo Māori with about 92% accuracy", "built its own speech recognition for te reo Māori, which NVIDIA reported at about 92% accuracy")
