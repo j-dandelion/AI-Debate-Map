@@ -36,7 +36,43 @@
     "This opening argues that work and care are more than costs. Work gives many people purpose, skill and a place in their community, and care means a person showing up. If AI is used mainly to cut those costs, the case goes, life becomes less human even where it becomes more efficient.",
     "Labor advocates, secular humanists and religious leaders make versions of this case. In May 2026 Pope Leo XIV issued an encyclical, a formal teaching letter, on AI: Magnifica humanitas. As reported by Vatican News, it says AI promises to lift routine tasks off workers but often makes them match the speed of machines, and that technology must not cost people their jobs just to save money. It calls for measuring progress by more than economic output, including the dignity of work. Research on job loss points the same way. Rainer Winkelmann's 2014 review for IZA World of Labor finds that losing a job lowers life satisfaction even after accounting for lost income, that the non-financial cost is larger than the financial one, and that the unemployed show no sign of growing less unhappy over time.",
     "This suggests that work matters to well-being beyond pay, and shows that a major religious voice has made the dignity of work part of its view of AI. It doesn't show AI will take those jobs, or that the work it replaces is the meaningful kind. The review is about unemployment, not automation, and finds that nearly half of people who lost a job reported no drop in satisfaction. The replies argue that many jobs aren't a source of meaning and that the encyclical asks for guardrails, not rejection."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity",
+     "livelihood"
+    ],
+    "vx": "Work and care are more than costs to cut.",
+    "a": [
+     {
+      "t": "Jobs are a main source of meaning for many people",
+      "hit": "fa3"
+     },
+     {
+      "t": "Freeing people from tasks won't give them better lives",
+      "hit": "fa2"
+     },
+     {
+      "t": "The encyclical backs this case, not only limits on AI's use",
+      "hit": "fa1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Losing a job lowers life satisfaction beyond the lost income",
+      "q": "ftq1"
+     },
+     {
+      "t": "Pope Leo XIV's 2026 encyclical warns against cutting jobs to save money"
+     }
+    ],
+    "ch": "Evidence that people who lose work to AI keep their wellbeing and sense of purpose.",
+    "p": [
+     {
+      "t": "Using AI mainly to cut costs will make life less human"
+     }
+    ]
+   }
   },
   {
    "id": "fa3",
@@ -56,7 +92,30 @@
     "This reply answers the claim that AI threatens human dignity and the meaning of work. The parent says work gives many people purpose, skill and a place in their community, and that treating all of that as costs to automate away makes life less human.",
     "The reply says most people don't find meaning in their jobs. It says only about one in five employees worldwide is engaged at work, according to Gallup's 2026 report, and that that for many people a job is a paycheck, with meaning coming from family, community and pursuits outside it.",
     "One reply below says losing work hurts far more than losing pay; another says not being engaged isn't the same as getting nothing from work. The first says decades of research find that unemployment lowers life satisfaction several times more than the lost income alone explains, through lost structure, status and contact with other people."
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy"
+    ],
+    "vx": "Let people find meaning where they actually find it.",
+    "a": [
+     {
+      "t": "Low engagement means a job gives little beyond pay",
+      "hit": "fa3b"
+     },
+     {
+      "t": "Losing a job costs people mainly their income",
+      "hit": "fa3a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Gallup: about one in five employees worldwide is engaged at work",
+      "q": "ftq2"
+     }
+    ],
+    "ch": "Evidence that disengaged workers still lose much more than pay when jobs go."
+   }
   },
   {
    "id": "fa3a",
@@ -83,7 +142,31 @@
     "This reply answers the claim that most people don't find meaning in their jobs. The parent says only about one in five employees worldwide is engaged at work, according to Gallup's 2026 report, and that for many people a job is a paycheck, with meaning coming from family, community and pursuits outside it.",
     "The reply says losing work hurts far more than losing pay. It says decades of research find that unemployment lowers life satisfaction several times more than the lost income alone explains, through lost structure, status and contact with other people.",
     "The reply below says to replace the structure instead of the job. It says income and security can be provided other ways, which covers part of the harm, while structure and status would have to be rebuilt elsewhere, and it cites Finland's national basic-income trial, in which recipients were more satisfied with their lives and felt less mental strain than the control group."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "human dignity"
+    ],
+    "vx": "Wellbeing, not just income, is at stake.",
+    "a": [
+     {
+      "t": "What work provides can't easily be rebuilt elsewhere",
+      "hit": "fa3a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Unemployment lowers life satisfaction several times more than lost income explains",
+      "q": "ftq1"
+     },
+     {
+      "t": "A study of 3.3 million Americans measured the gap",
+      "q": "ftq1"
+     }
+    ],
+    "ch": "Studies finding that job loss costs wellbeing mainly through lost income."
+   }
   },
   {
    "id": "fa3a1",
@@ -102,7 +185,35 @@
     "This reply answers the claim that losing work hurts far more than losing pay. The parent says decades of research find that unemployment lowers life satisfaction several times more than the lost income alone explains, through lost structure, status and contact with other people.",
     "The reply says to replace the structure rather than the job. It says income and security can be provided other ways, which covers part of the harm, while structure and status would have to be rebuilt elsewhere, and it cites Finland's national basic-income trial, in which recipients were more satisfied with their lives and felt less mental strain than the control group.",
     "The reply below says cash alone hasn't done it. In the largest US cash study, $1,000 a month raised recipients' wellbeing in the first year, but it then fell back to the control group's level, and it says money helps but doesn't seem to replace what work provides."
-   ]
+   ],
+   "an": {
+    "v": [
+     "livelihood",
+     "progress"
+    ],
+    "vx": "Protect people, not particular jobs.",
+    "a": [
+     {
+      "t": "Cash support keeps wellbeing up over time",
+      "hit": "fa3a1a"
+     },
+     {
+      "t": "Structure and status can be rebuilt outside paid work"
+     }
+    ],
+    "f": [
+     {
+      "t": "In Finland's trial, basic-income recipients were more satisfied with life",
+      "q": "ftq1"
+     }
+    ],
+    "ch": "Evidence that programs giving structure and status outside paid work fail to restore wellbeing.",
+    "p": [
+     {
+      "t": "Income support plus new sources of structure can cover the loss"
+     }
+    ]
+   }
   },
   {
    "id": "fa3a1a",
@@ -128,7 +239,27 @@
     "This reply answers the idea that if AI shrinks paid work, income and security can be provided another way, citing Finland's basic-income trial, where recipients were more satisfied with their lives.",
     "Its evidence is a large US study of cash with no strings attached, run by OpenResearch and issued as a National Bureau of Economic Research working paper in 2024. Recipients got $1,000 a month. Their wellbeing rose in the first year, but then fell back to the level of a comparison group. On this view, money helps for a while but doesn't replace what work provides, such as structure and a sense of purpose.",
     "This shows that cash alone did not keep wellbeing up in one large study. It doesn't show what would, and it leaves open whether structure and status can be rebuilt in other ways."
-   ]
+   ],
+   "q": "ftq1",
+   "an": {
+    "v": [
+     "livelihood",
+     "truth"
+    ],
+    "vx": "Test remedies against what people actually report.",
+    "a": [
+     {
+      "t": "One US study's fade-out holds for other cash programs"
+     }
+    ],
+    "f": [
+     {
+      "t": "$1,000 a month raised wellbeing only in the first year",
+      "q": "ftq1"
+     }
+    ],
+    "ch": "Cash programs showing wellbeing gains that last for several years."
+   }
   },
   {
    "id": "fa3b",
@@ -148,7 +279,30 @@
    "cx": "Whether low engagement at work means a job gives people little beyond pay.",
    "tk": "The figures cut both ways: most workers have a close friend at work, while a large minority say their job is not important to who they are. Neither side can speak for \"most people\".",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "human dignity",
+     "truth"
+    ],
+    "vx": "Count the social goods jobs give, not just enthusiasm.",
+    "a": [
+     {
+      "t": "Workplace friendships and respect would be hard to find elsewhere"
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew 2023: 65% of US workers had a close friend at work",
+      "q": "ftq2"
+     },
+     {
+      "t": "39% called their job extremely or very important to who they are",
+      "q": "ftq2"
+     }
+    ],
+    "ch": "Evidence that people find those goods as easily outside paid work."
+   }
   },
   {
    "id": "fa4",
@@ -173,7 +327,27 @@
      "to": "ac2",
      "note": "“On-demand AI can become the excuse to withdraw human help”, in the “\"AI is an accessibility breakthrough\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "human dignity"
+    ],
+    "vx": "Care is hands-on contact, not tasks done.",
+    "a": [
+     {
+      "t": "One care home's experience reflects how robots are used widely",
+      "hit": "fa4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "In one Japanese care home, robots added work for staff",
+      "q": "ftq4"
+     }
+    ],
+    "ch": "Wide studies showing that robots free carers' time for residents."
+   }
   },
   {
    "id": "fa4a",
@@ -195,7 +369,31 @@
     "This reply answers a field study (an ethnography) of one Japanese care home, which found that robots added work for staff and cut into the hands-on contact that made the job meaningful.",
     "It cites two larger studies. A Stanford study of about 860 Japanese nursing homes found that adopting robots came with more care workers and nurses rather than fewer, according to Stanford's account of the research. In the US, a study in JAMA Network Open found that the share of clinicians reporting burnout fell from about 52% to 39% within a month of adopting AI note-taking tools. On this view, tools that take paperwork and heavy lifting off carers can leave them more time for people.",
     "This shows that care technology doesn't have to replace or burden staff, across many more settings than one home. It doesn't show that every home will use it that way; the risk remains where cost-cutting treats the tool as a substitute for the person."
-   ]
+   ],
+   "q": "ftq4",
+   "an": {
+    "v": [
+     "care for the vulnerable",
+     "progress"
+    ],
+    "vx": "Judge tools by what they do across many settings.",
+    "a": [
+     {
+      "t": "More staff and less burnout mean more time with people"
+     }
+    ],
+    "f": [
+     {
+      "t": "Robots in about 860 Japanese homes came with more care staff",
+      "q": "ftq4"
+     },
+     {
+      "t": "AI note-taking cut clinician burnout from about 52% to 39%",
+      "q": "ftq4"
+     }
+    ],
+    "ch": "Studies finding that robots or AI tools cut staffing or time with residents."
+   }
   },
   {
    "id": "fa5",
@@ -220,7 +418,31 @@
     "This reply answers the claim that freeing people from drudgery is humane. The parent says machines took over backbreaking and repetitive labor before, and that if AI does the same for tedious mental work, people get more time for relationships and meaningful work.",
     "The reply says offloading tedious work can erode the skill behind it. It says even routine mental work can be where expertise is maintained, and cites a case where, after an AI polyp detector came into four Polish clinics, experienced doctors found fewer precancerous growths in exams done without it, about 22% instead of 28%.",
     "The reply below says one observational study isn't proof. It says the finding came from looking back at records at four clinics, with no experiment comparing similar groups, so other changes in that period could explain the drop, and that fields that rely on automation can keep skills alive by requiring regular practice without it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "safety"
+    ],
+    "vx": "Skills kept through practice protect people when tools fall short.",
+    "a": [
+     {
+      "t": "AI use caused the drop in detection",
+      "hit": "fa5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Detection without AI fell from about 28% to 22%",
+      "q": "ftq3"
+     }
+    ],
+    "ch": "Controlled studies finding no skill loss after regular AI use.",
+    "p": [
+     {
+      "t": "Skills that aren't practiced will be lost"
+     }
+    ]
+   }
   },
   {
    "id": "fa5a",
@@ -240,7 +462,27 @@
     "This reply answers the finding that experienced doctors at four Polish clinics found fewer precancerous growths in exams done without AI, about 22% instead of 28%, after an AI polyp detector came into use.",
     "It questions how much one study can show. The research, published in Lancet Gastroenterology & Hepatology in 2025, looked back at records from four clinics; it wasn't a trial, so other changes during the same period could explain the drop. It also points to a remedy: fields that depend on automation can keep skills alive by requiring regular practice without it.",
     "This shows that the evidence for skill loss is still thin. It doesn't show that skill loss isn't happening, and it leaves open whether institutions will keep making room for practice once AI makes that practice look inefficient."
-   ]
+   ],
+   "q": "ftq3",
+   "an": {
+    "v": [
+     "truth",
+     "safety"
+    ],
+    "vx": "Weigh evidence by how the study was designed.",
+    "a": [
+     {
+      "t": "Institutions will require practice without AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "The study looked back at records from four clinics",
+      "q": "ftq3"
+     }
+    ],
+    "ch": "A controlled trial confirming skill loss after AI use."
+   }
   },
   {
    "id": "fa2",
@@ -259,7 +501,39 @@
     "This reply answers the claim that AI threatens human dignity and the meaning of work. The parent says work gives many people purpose, skill and a place in their community, and that treating all of that as costs to automate away makes life less human.",
     "The reply says freeing people from drudgery is humane. It says machines took over backbreaking and repetitive labor before, and that if AI does the same for tedious mental work, people get more time for relationships and meaningful work.",
     "Three replies below respond to it. One says free time is a blessing only if the gains are shared. One cites a researcher's field study of a Japanese care home, where robots added work for staff and cut into hands-on contact. One says offloading tedious work can erode the skill behind it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "human dignity"
+    ],
+    "vx": "Ending drudgery is a gain for people.",
+    "a": [
+     {
+      "t": "The gains from automation reach the people it frees",
+      "hit": "fa2a"
+     },
+     {
+      "t": "Automating tasks frees time for people",
+      "hit": "fa4"
+     },
+     {
+      "t": "Tedious tasks don't hold skills worth keeping",
+      "hit": "fa5"
+     }
+    ],
+    "f": [
+     {
+      "t": "Machines took over backbreaking and repetitive labor before"
+     }
+    ],
+    "ch": "Evidence that freed time mostly comes as lost income rather than better lives.",
+    "p": [
+     {
+      "t": "AI will free time for relationships and meaningful work"
+     }
+    ]
+   }
   },
   {
    "id": "fa2a",
@@ -285,7 +559,25 @@
     "This reply answers the point that freeing people from drudgery is humane: machines took over backbreaking labor before, and if AI does the same for tedious mental work, people gain time for relationships and meaningful work.",
     "The reply says that is true only if the gains are shared. Free time is a blessing for someone with an income and a curse for someone who has lost theirs. Pope Leo XIV's May 2026 encyclical, Magnifica humanitas, makes this its concern. According to Vatican News, it grants that technology can lift burdensome or repetitive tasks, but says it must not cost people their jobs to save money and raise profits. It also warns against power over technology falling to a small group, and calls for measuring development by shared prosperity and the dignity of work rather than by GDP alone.",
     "This shows that whether automation frees people or discards them depends on economic choices made around it, not on the technology alone. It doesn't show which choices will be made, or that automation must wait until sharing is guaranteed."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "Who gets the gains decides whether freedom is real.",
+    "a": [
+     {
+      "t": "Without deliberate choices, the gains won't be widely shared"
+     }
+    ],
+    "f": [
+     {
+      "t": "The encyclical says technology mustn't cost jobs just to raise profits"
+     }
+    ],
+    "ch": "Automation's gains reaching displaced workers without any change in policy."
+   }
   },
   {
    "id": "fa1",
@@ -304,7 +596,29 @@
     "This reply answers the claim that AI threatens human dignity and the meaning of work. The parent says labor advocates, secular humanists and religious leaders, including Pope Leo XIV in a 2026 encyclical, make versions of this case.",
     "The reply says the encyclical asks for guardrails instead of a rejection. It says the encyclical calls for regulation and for AI to serve the common good, which is a narrower claim than that AI inherently degrades work, and not a ban, and it adds that the Vatican even hosted an Anthropic co-founder at its launch.",
     "The reply below says serving people means accepting limits. It says the encyclical's point is that work, relationships and truth have value beyond efficiency, and that tools which replace them for profit fail that test even when they're legal."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Represent the encyclical's ask accurately.",
+    "a": [
+     {
+      "t": "Guardrails, not rejection, leave room for most uses",
+      "hit": "fa1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "The encyclical calls for regulation and the common good, not a ban"
+     },
+     {
+      "t": "The Vatican hosted an Anthropic co-founder at its launch"
+     }
+    ],
+    "ch": "Church teaching that rules out the uses at issue."
+   }
   },
   {
    "id": "fa1a",
@@ -324,7 +638,151 @@
     "This reply answers the point that the Pope's encyclical on AI asks for guardrails rather than rejection, a narrower claim than saying AI inherently degrades work.",
     "The reply agrees the encyclical is not a ban and says its guardrails still carry real limits. According to Vatican News, Magnifica humanitas says technology is not inherently evil but is never neutral, and warns against a mindset where every choice is decided by efficiency and profit. It says people must not be valued only for what they achieve or produce, since dignity does not have to be earned. It also says AI's promised productivity often pushes workers to keep pace with machines. On this view, a tool that replaces human work or relationships for profit goes against the encyclical's warning about choices driven by efficiency and profit, even if it is legal.",
     "This shows that 'guardrails, not rejection' can still mean firm limits on some uses. It doesn't settle which uses cross the line. The encyclical sets principles rather than rules, and people who share them can still disagree about a given product."
-   ]
+   ],
+   "an": {
+    "v": [
+     "human dignity"
+    ],
+    "vx": "Some things matter beyond efficiency.",
+    "a": [
+     {
+      "t": "A legal tool can still cross a moral line"
+     }
+    ],
+    "f": [
+     {
+      "t": "The encyclical says dignity does not have to be earned"
+     }
+    ],
+    "ch": "A clear case where replacing human work for profit serves the people affected."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "ftq1",
+   "kind": "facts",
+   "q": "Does work give people wellbeing that income alone doesn't replace?",
+   "level": "leans",
+   "says": "Leans yes",
+   "basis": "Rainer Winkelmann's 2014 review for IZA World of Labor finds that losing a job lowers life satisfaction even after accounting for lost income, that the non-financial cost is larger than the financial one, and that the unemployed show no sign of growing less unhappy over time; an NBER study of 3.3 million Americans measures the same gap. In the largest US cash study, run by OpenResearch, $1,000 a month raised recipients' wellbeing in the first year, but it then fell back to the comparison group's level. In Finland's basic-income trial, recipients were more satisfied with their lives and felt less mental strain than the control group. The review also finds that nearly half of people who lost a job reported no drop in satisfaction, and it is about unemployment, not automation.",
+   "quality": "a research review, a very large study and two cash trials; none studies job loss to AI",
+   "change": "Long-running studies in which income support alone keeps people who lost work as well off as those still employed.",
+   "src": [
+    "unemp_iza",
+    "unemp_nber",
+    "orus",
+    "finland_bi"
+   ],
+   "indep": [
+    "unemp_iza",
+    "unemp_nber",
+    "orus"
+   ],
+   "moves": {
+    "fa0": "partly",
+    "fa3": "partly",
+    "fa3a": "fits",
+    "fa3a1": "partly",
+    "fa3a1a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "ftq2",
+   "kind": "facts",
+   "q": "Do most workers get meaning from their jobs?",
+   "level": "contested",
+   "says": "Contested; it depends on the measure",
+   "basis": "Gallup's 2026 report finds only about one in five employees worldwide engaged at work. A 2023 Pew survey of 5,188 US workers found 47% found their job fulfilling all or most of the time, 65% had at least one close friend at work, and 39% called their job or career extremely or very important to who they are, with another 34% saying somewhat important and 27% not important. Engagement and meaning are different measures, and the Pew figures cover US workers only.",
+   "quality": "two large independent surveys that measure different things",
+   "change": "Surveys across countries that ask directly what people would lose without their job.",
+   "src": [
+    "gallup_2026",
+    "pew_jobs23"
+   ],
+   "indep": [
+    "gallup_2026",
+    "pew_jobs23"
+   ],
+   "moves": {
+    "fa0": "partly",
+    "fa3": "partly",
+    "fa3b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "ftq3",
+   "kind": "prediction",
+   "q": "Will people keep up skills that AI takes over day to day?",
+   "level": "unknown",
+   "says": "Unknown; one early study",
+   "basis": "A 2025 study in Lancet Gastroenterology & Hepatology looked back at records from four Polish clinics. After an AI polyp detector came into use, experienced doctors found precancerous growths in about 22% of exams done without it, down from 28%. It wasn't a trial, so other changes in the same period could explain the drop. Fields that depend on automation can require regular practice without it; nothing on the map shows whether institutions will do so once AI makes that practice look inefficient.",
+   "quality": "one retrospective study at four clinics",
+   "change": "Controlled studies tracking the skills of regular AI users over time, with and without required practice.",
+   "src": [
+    "lancet_deskill"
+   ],
+   "moves": {
+    "fa5": "partly",
+    "fa5a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "ftq4",
+   "kind": "facts",
+   "q": "Do robots and AI tools in care replace carers or add to their burden?",
+   "level": "leans",
+   "says": "Leans no, in the larger studies so far",
+   "basis": "A Stanford study of about 860 Japanese nursing homes found that adopting robots came with more care workers and nurses rather than fewer, according to Stanford's account of the research. A JAMA Network Open study found that the share of US clinicians reporting burnout fell from about 52% to 39% within a month of adopting AI note-taking tools. An ethnography of one Japanese care home, reported by MIT Technology Review, found that robots added work for staff and cut into hands-on contact. None of these measures time spent with residents directly.",
+   "quality": "one large study known from its university's account, one study of burnout before and after adoption, and one field study of a single home",
+   "change": "Large studies finding that care robots or AI tools lead to fewer staff or less time with the people cared for.",
+   "src": [
+    "stanford_robots",
+    "jama_scribe",
+    "mittr_japan"
+   ],
+   "indep": [
+    "stanford_robots",
+    "jama_scribe",
+    "mittr_japan"
+   ],
+   "moves": {
+    "fa2": "partly",
+    "fa4": "partly",
+    "fa4a": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "ftq5",
+   "kind": "values",
+   "q": "Can gains in efficiency justify replacing human work and care?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that work, care and relationships have worth beyond efficiency, as Pope Leo XIV's 2026 encyclical argues. The other holds that ending drudgery is itself humane, and notes that the encyclical asks for guardrails, not rejection.",
+   "moves": {
+    "fa0": "fits",
+    "fa1": "fits",
+    "fa1a": "fits",
+    "fa2": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "ftq6",
+   "kind": "values",
+   "q": "Does automation free people only if its gains are shared?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side sees time freed from tedious work as a gain in itself. The other holds that free time is a blessing with an income and a curse without one, so who gets the gains decides whether people are freed or discarded.",
+   "moves": {
+    "fa2": "fits",
+    "fa2a": "fits"
+   }
   }
  ]
 }
