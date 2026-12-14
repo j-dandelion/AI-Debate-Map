@@ -37,7 +37,42 @@
     "The claim is that a total refusal is out of proportion. People accept trade-offs on cars, meat, phones, fast fashion and social media, so the reaction to AI looks like fear and aversion more than a weighing of costs and benefits.",
     "Two sources are cited. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, but among those who did, most said their views would not change even if AI proved beneficial, which the authors read as moral intuition, something different from fear. A Pew survey of 3,488 US adults in June 2026 found 52% more concerned than excited about AI in daily life, up from 37% in 2021, and 55% of 18-to-29-year-olds, the first time a majority of that group said so. Pew measures concern and says nothing about its reasoning, so it shows the size of the mood without its cause.",
     "What the claim doesn't say is that the concern is wrong. The replies ask whether emotion and reason are opposites, whether AI differs from the other examples, whether inconsistency matters, and whether the same description fits enthusiasts."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Positions should follow a weighing of costs and benefits.",
+    "a": [
+     {
+      "t": "Emotion and reason pull in opposite directions",
+      "hit": "m1"
+     },
+     {
+      "t": "A total refusal is out of proportion to what AI involves",
+      "hit": "m2"
+     },
+     {
+      "t": "Treating AI unlike cars or meat reveals the real motive",
+      "hit": "m3"
+     },
+     {
+      "t": "The emotion charge fits critics more than enthusiasts",
+      "hit": "m4"
+     }
+    ],
+    "f": [
+     {
+      "t": "Most who opposed AI said benefits wouldn't change their view",
+      "q": "mtq3"
+     },
+     {
+      "t": "Pew: 52% more concerned than excited, up from 37% in 2021",
+      "q": "mtq1"
+     }
+    ],
+    "ch": "Studies showing objectors weigh AI's costs and benefits as they do elsewhere."
+   }
   },
   {
    "id": "m1",
@@ -59,7 +94,38 @@
     "The reply says a gut reaction can be an early, correct signal: people sometimes sense a wrong before they can state the reason. The evidence offered is from AI art, as described in a Scientific American piece by the researcher Ionela Bara. It is not independent reporting. Researchers at ETH Zurich ran three experiments of 100 participants each. In the first, people rated 40 Impressionist-style images made with DALL-E 3. Those who read a short explanation of how an image generator is trained and works judged it less morally acceptable to make and profit from such images than people who saw them with no context, especially where money or acclaim was involved. Their aesthetic ratings did not change.",
     "The important caveat is that knowledge was manipulated rather than measured: participants were given an explanation, so the study shows that learning how the system works shifted judgments. It does not show that people who already know more object more. It also used one artist's style and one image generator, and the article lists no formal limitations. The author suggests that transparency about how AI art is made may invite criticism but could also build credibility.",
     "So the finding supports the narrower point that resistance isn't simply ignorance. It doesn't show the resistance is correct."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "creativity"
+    ],
+    "vx": "Gut reactions can carry real moral information.",
+    "a": [
+     {
+      "t": "An early gut reaction is often a correct signal",
+      "hit": "m1b"
+     },
+     {
+      "t": "Informed objections rest on arguments that hold up",
+      "hit": "m1a"
+     },
+     {
+      "t": "An informed reaction is worth acting on",
+      "hit": "m2b"
+     }
+    ],
+    "f": [
+     {
+      "t": "Explaining how image generators work lowered moral ratings of AI art",
+      "q": "mtq3"
+     },
+     {
+      "t": "Aesthetic ratings of the images did not change"
+     }
+    ],
+    "ch": "Studies finding objections fade as people learn how AI works."
+   }
   },
   {
    "id": "m1a",
@@ -76,7 +142,25 @@
     "This reply answers the claim that emotion is not the opposite of reason. The parent says gut reactions often pick up real wrongs before people can explain them, and that resistance to AI art grows as people learn how it is made.",
     "The reply says that if the reaction is informed, the arguments have to stand on their own. It says many popular arguments, such as a bottle of water per prompt or 'AI art is legally theft', are weaker than they sound.",
     "The reply below agrees that the arguments should be judged one by one, and says several of them hold up: the collapse in entry-level hiring, harm concentrated on local communities, pirated books in some training data, and nonconsensual deepfakes."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Arguments should be tested one by one.",
+    "a": [
+     {
+      "t": "Weak popular arguments are typical of the case against AI",
+      "hit": "m1a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Claims like a bottle of water per prompt are weaker than they sound"
+     }
+    ],
+    "ch": "The most repeated arguments against AI holding up on the evidence."
+   }
   },
   {
    "id": "m1a1",
@@ -100,7 +184,35 @@
     "This reply answers the claim that arguments against AI have to stand on their own, and that many popular ones are weaker than they sound. It accepts that test and says several arguments pass it.",
     "It names four that have held up under scrutiny, each covered elsewhere on the map. Entry-level hiring has fallen, according to the Stanford Digital Economy Lab's 'Canaries in the Coal Mine' research, updated in August 2026. Some training data came from pirated books: a judge approved Anthropic's $1.5 billion settlement with authors in July 2026. California's attorney general opened an investigation into xAI's Grok over sexual AI images in January 2026. And data centers' public health harm falls heavily on local communities, according to a 2024 preprint on their public health impact, updated in 2026.",
     "This shows that the case against AI doesn't depend on its weakest arguments. It doesn't show those four outweigh AI's benefits, or that each one calls for a hard line rather than rules. A fair test sorts the arguments one by one, rather than judging the whole movement by its weakest voices."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness",
+     "livelihood"
+    ],
+    "vx": "Judge a movement by its best arguments.",
+    "a": [
+     {
+      "t": "The four named harms are well supported elsewhere on the map"
+     },
+     {
+      "t": "The strongest arguments fairly represent the movement"
+     }
+    ],
+    "f": [
+     {
+      "t": "Stanford: entry-level hiring has fallen"
+     },
+     {
+      "t": "A judge approved Anthropic's $1.5 billion book piracy settlement"
+     },
+     {
+      "t": "California's attorney general opened an investigation into Grok's sexual images"
+     }
+    ],
+    "ch": "Independent work showing those four harms are smaller than reported."
+   }
   },
   {
    "id": "m1b",
@@ -117,7 +229,35 @@
     "This reply answers the claim that emotional reactions to AI can be informed by pointing to past reactions to new technology. The parent says gut reactions often pick up real wrongs before people can explain them, and that resistance to AI art grows as people learn how it is made.",
     "The reply says that novels, radio, comics, video games and the internet each set off moral panics, and that most of those fears did not come true.",
     "The reply below says some panics were right: worries about social media were waved off as panic too, and its effects on attention, teens and misinformation are now mainstream concerns. It adds that how often panics have been wrong in the past does not settle any one case."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Learn from how past alarms turned out.",
+    "a": [
+     {
+      "t": "Past panics' track record predicts how this one will turn out",
+      "hit": "m1b1"
+     },
+     {
+      "t": "AI resembles novels, radio and games closely enough to compare",
+      "hit": "m1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Novels, radio, comics, games and the internet each set off moral panics"
+     }
+    ],
+    "ch": "Clear evidence that AI's harms exceed what earlier media caused.",
+    "p": [
+     {
+      "t": "Most current fears about AI will prove overblown"
+     }
+    ]
+   }
   },
   {
    "id": "m1b1",
@@ -136,7 +276,24 @@
     "The reply says some panics were right. Worries about social media were waved off as panic in their time too, and its effects on attention, on teenagers and on the spread of misinformation are now mainstream concerns. A track record of past panics tells people how often alarm has been overblown. It can't say whether this particular alarm is. Each case has to be judged on what the technology actually does.",
     "The reply also points to where the comparison is weakest. AI is moving faster than earlier media, touches many kinds of work at once, and can act on its own. The comparison is weakest where those features are new.",
     "This shows that 'it's just another panic' can't settle the question by itself. It doesn't show that the current fears are right. The track record still leans toward fears being overblown, and the reply grants that it is a fair starting point."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "care for the vulnerable"
+    ],
+    "vx": "Judge each technology on what it does.",
+    "a": [
+     {
+      "t": "AI's speed, reach and ability to act make it new"
+     },
+     {
+      "t": "Mainstream concern about social media shows those worries were right"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that AI's new features cause no more harm than older media."
+   }
   },
   {
    "id": "m2",
@@ -157,7 +314,35 @@
     "The claim is that AI combines four features that rarely come together: harm imposed on people who didn't agree to it (artists whose work was used for training, people who live near data centers), a very fast rollout, a focus on work people tie to who they are, and control held by a few companies. The suggestion is that people draw hard lines when all four are present, which makes a hard line a response to the situation and not only to emotion. That is a hypothesis; the sources below don't test it.",
     "What the sources show. A TechCrunch trend piece from August 2026 reports an Economist/YouGov poll from May in which over 70% of Americans said AI is advancing too quickly, and lists reasons given for the backlash, including AI being added to products whether users want it or not, intellectual-property concerns, and costs without visible benefits. It also reports Wall Street Journal coverage of companies offering sweeteners to communities over data centers. The piece draws mostly on other outlets' reporting, its explanation is speculative, and it doesn't test alternatives such as general distrust of tech companies.",
     "On concentration, Axios reported in February 2026 that the eight largest companies, all tech firms with AI ambitions, make up nearly half of the S&P 500 (the article doesn't name a source for that figure), that more than half of venture-capital dollars went to AI firms in 2025 according to PitchBook, and that AI stocks were responsible for about 70% of the S&P 500's 2025 gains according to JPMorgan. These figures show financial concentration without showing who controls the technology itself, so they support the fourth only in part. The replies from the other side say that accepted technologies like cars also had all four, and that refusing doesn't change anything anyway."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "autonomy",
+     "accountability"
+    ],
+    "vx": "People shouldn't bear harms they didn't agree to.",
+    "a": [
+     {
+      "t": "People draw hard lines when these four features combine",
+      "hit": "m2a"
+     },
+     {
+      "t": "Few accepted technologies combined all four",
+      "hit": "m2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Economist/YouGov: over 70% of Americans say AI advances too quickly",
+      "q": "mtq1"
+     },
+     {
+      "t": "Axios: eight tech firms make up nearly half of the S&P 500"
+     }
+    ],
+    "ch": "Accepted technologies with all four features meeting no hard line."
+   }
   },
   {
    "id": "m2a",
@@ -176,7 +361,29 @@
     "This reply answers the claim that AI really is unlike most nuanced issues. The parent says four things come together here: harm imposed on people who didn't agree to it, a very fast rollout, a focus on work people tie to who they are, and control held by a few companies, and that people tend to draw hard lines when all four show up together.",
     "The reply says accepted technologies had all four too. It says cars brought pollution and road deaths on people who didn't choose them, spread fast, wiped out the carriage trades and were dominated by a few firms, and that cars were regulated instead of refused.",
     "The reply below says regulating is what most critics want. It says most critics aren't asking for a ban but for rules like the ones cars got, that about half of Americans are more concerned than excited and 37% are equally both, and that the hard line comes mostly from a loud online minority."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "safety"
+    ],
+    "vx": "Regulate harms instead of refusing tools.",
+    "a": [
+     {
+      "t": "Critics mainly ask for refusal, not rules",
+      "hit": "m2a1"
+     },
+     {
+      "t": "Rules can handle AI's harms as they did cars'"
+     }
+    ],
+    "f": [
+     {
+      "t": "Cars spread fast, caused road deaths and were dominated by few firms"
+     }
+    ],
+    "ch": "Evidence that rules failed to control a comparable technology's harms."
+   }
   },
   {
    "id": "m2a1",
@@ -196,7 +403,31 @@
     "This reply answers the claim that cars had the same four problems as AI and were regulated rather than refused. It accepts the comparison and says the comparison doesn't count against critics, because, on this reply's reading, most critics want rules rather than a ban.",
     "Its evidence is a Pew Research survey of 3,488 US adults in June 2026. 52% said AI in daily life makes them more concerned than excited, up from 37% in 2021, and 37% said they were equally concerned and excited. Only 9% were more excited than concerned. Among adults under 30, a majority said they were more concerned than excited for the first time. Worry about AI is the most common view in the survey, but it didn't ask about refusing AI, so it can't show how many people hold that view.",
     "This shows that concern about AI is widespread and growing. It doesn't show what people want done about it: the survey asked only about concern and excitement. That most critics want rules, and that the hard line is a loud minority, is the reply's interpretation; the survey didn't measure it."
-   ]
+   ],
+   "q": "mtq2",
+   "an": {
+    "v": [
+     "accountability",
+     "safety"
+    ],
+    "vx": "Answer the typical skeptic, not the loudest.",
+    "a": [
+     {
+      "t": "Concern about AI mostly means wanting rules, not refusal"
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew: 52% more concerned than excited; 37% equally both",
+      "q": "mtq1"
+     },
+     {
+      "t": "Pew didn't ask what concerned people want done",
+      "q": "mtq2"
+     }
+    ],
+    "ch": "A survey finding most concerned people want AI banned or refused."
+   }
   },
   {
    "id": "m2b",
@@ -225,7 +456,25 @@
     "This reply answers the claim that emotion isn't the opposite of reason. The parent says gut reactions often pick up real wrongs before people can explain them, and that resistance to AI art grows as people learn how it is made, which it says points to an informed reaction and not a knee-jerk one.",
     "The reply says that even an informed hard line changes little. AI is already built into search, email, maps and phones, and it says personal boycotts can't stop it, so the hard line is largely symbolic.",
     "The reply below says symbolic acts are how norms form. It says refusing sends a signal to schools, employers and clients about what's acceptable, that creative communities enforce norms with things like bans on AI submissions, and that it is also about not taking part yourself. It cites 'I think it's important I do this myself' as the top reason graduating students gave for avoiding AI."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Judge a stance by what it changes.",
+    "a": [
+     {
+      "t": "A hard line matters only if it can stop AI",
+      "hit": "m2b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI is already built into search, email, maps and phones"
+     }
+    ],
+    "ch": "Evidence that refusals changed what schools, employers or companies do."
+   }
   },
   {
    "id": "m2b1",
@@ -250,7 +499,29 @@
      "to": "in1a1",
      "note": "“Collective action, strikes included, is how some rules got made”, in the “\"AI is inevitable, so resisting it is pointless\"” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "autonomy",
+     "creativity"
+    ],
+    "vx": "Doing one's own work oneself matters.",
+    "a": [
+     {
+      "t": "Anti-AI norms can be enforced without harming people who rely on AI",
+      "hit": "m2b1a"
+     },
+     {
+      "t": "Refusers' signals shape what schools and employers accept"
+     }
+    ],
+    "f": [
+     {
+      "t": "Top reason graduating students gave for avoiding AI: doing it themselves"
+     }
+    ],
+    "ch": "Evidence that anti-AI norms change nothing, or mostly harm vulnerable people."
+   }
   },
   {
    "id": "m2b1a",
@@ -271,7 +542,29 @@
     "This reply answers the point that symbolic refusals are how norms form, by sending signals to schools, employers and clients, backed by steps like creative communities' bans on AI submissions.",
     "It says such norms can land hardest on some of the people who rely on AI, such as non-native English writers. It gives one concrete case. A peer-reviewed Stanford study, reported by Stanford's Institute for Human-Centered AI, found that AI detectors, the tools often used to enforce 'no AI' rules, flagged over half of essays by non-native English speakers as AI-written. On this view, a norm aimed at companies can end up policing individuals.",
     "This shows that enforcing an anti-AI norm has costs, and that they fall unevenly. It doesn't show that the norm itself is wrong; the detector finding is about one way of enforcing it."
-   ]
+   ],
+   "an": {
+    "v": [
+     "fairness",
+     "care for the vulnerable",
+     "access"
+    ],
+    "vx": "Count who bears the cost of a norm.",
+    "a": [
+     {
+      "t": "AI detectors are a common way 'no AI' rules get enforced"
+     },
+     {
+      "t": "Many people who rely on AI are already disadvantaged"
+     }
+    ],
+    "f": [
+     {
+      "t": "Detectors flagged over half of non-native speakers' essays as AI-written"
+     }
+    ],
+    "ch": "Ways of enforcing such norms that don't misjudge non-native writers."
+   }
   },
   {
    "id": "m3",
@@ -291,7 +584,22 @@
     "This reply answers the parent's reading of a total refusal of AI, set beside accepted trade-offs on other technologies, as fear and aversion. It says that treating AI differently from cars or meat isn't evidence of fear, because the objection may rest on reasons specific to AI.",
     "It says someone who eats factory-farmed meat but objects to AI may be inconsistent, which says something about them and nothing about AI. It adds that the fix might be to care more about meat instead of less about AI.",
     "The reply below says that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI, so the inconsistency points to a different motive."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness"
+    ],
+    "vx": "Judge the claim, not the claimant's consistency.",
+    "a": [
+     {
+      "t": "Objections to AI can rest on reasons specific to AI",
+      "hit": "m3a"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that objectors give no reasons specific to AI."
+   }
   },
   {
    "id": "m3a",
@@ -309,7 +617,25 @@
     "This reply answers the claim that treating AI differently doesn't show it's emotion. The parent says accepting trade-offs on cars or meat but refusing AI isn't evidence of fear, because the objection may rest on reasons specific to AI, and that the fix might be to care more about meat instead of less about AI.",
     "The reply says inconsistency shows the real motive. It says that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI.",
     "The reply below says to answer the real motive. It says the real reason is often about meaning: losing a craft, being replaced, being treated as raw material. It calls those claims about values, a different matter from mistakes, and says studies find the strongest bias against AI art in people who see creativity as uniquely human."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Behavior shows what people really care about.",
+    "a": [
+     {
+      "t": "Selective refusal points to a hidden motive",
+      "hit": "m3a2"
+     },
+     {
+      "t": "A motive other than the stated one discredits the objection",
+      "hit": "m3a1"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that selective refusers act consistently where refusing is cheap."
+   }
   },
   {
    "id": "m3a1",
@@ -328,7 +654,28 @@
     "This reply answers the claim that inconsistency shows the real motive. The parent says that if someone happily uses other products that burn energy and rely on exploited labor, then energy and labor probably aren't their real objection to AI.",
     "The reply says to answer the real motive. It says the real reason is often about meaning: losing a craft, being replaced, being treated as raw material. It calls those claims about values rather than mistakes, and says studies find the strongest bias against AI art in people who see creativity as uniquely human.",
     "The reply below says loss of meaning matters, but it can't bind everyone else. Weavers, scribes and typesetters all lost crafts to machines, and it says we honor that loss and help people through it, but we didn't ban looms or presses so the craft could stay paid."
-   ]
+   ],
+   "an": {
+    "v": [
+     "creativity",
+     "human dignity",
+     "livelihood"
+    ],
+    "vx": "Meaning in work deserves weight.",
+    "a": [
+     {
+      "t": "A real loss of meaning can justify limits on AI",
+      "hit": "m3a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Bias against AI art is strongest in those who see creativity as uniquely human",
+      "q": "mtq3"
+     }
+    ],
+    "ch": "Evidence that objectors' stated values don't predict their opposition."
+   }
   },
   {
    "id": "m3a1a",
@@ -346,7 +693,29 @@
     "This reply answers the point that the real objection to AI is often about meaning: losing a craft, being replaced, or being treated as raw material. The parent says these are claims about values, not mistakes.",
     "The reply accepts that the loss is real and says it still can't bind everyone else. Weavers, scribes and typesetters all lost crafts to machines. Societies have often helped people through those changes, with retraining or support, but they didn't ban looms or printing presses so that the old craft could stay paid. On this view, the fact that work matters deeply to the people who do it is a reason to support them. It isn't a reason to stop others from using a tool that helps them.",
     "This shows that 'my work matters to me' doesn't, on its own, give anyone a veto over a technology. It doesn't show that the loss should simply be accepted. Past transitions were often hard on the people who lived through them, and how much support is owed to people losing a craft is a fair question that this reply leaves open."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "access",
+     "livelihood"
+    ],
+    "vx": "Support people through change, without a veto.",
+    "a": [
+     {
+      "t": "Past craft losses are a fair model for AI"
+     },
+     {
+      "t": "Support for people losing a craft can be provided"
+     }
+    ],
+    "f": [
+     {
+      "t": "Weavers, scribes and typesetters lost crafts without looms or presses being banned"
+     }
+    ],
+    "ch": "Evidence that support for displaced workers fails, or AI's losses differ in kind."
+   }
   },
   {
    "id": "m3a2",
@@ -364,7 +733,29 @@
    "cx": "Whether refusing AI while accepting other costly technologies reveals a hidden motive or reflects where refusal is practical.",
    "tk": "Both explanations fit the pattern. Which one holds for a given person can't be read off their behavior alone.",
    "kind": "values",
-   "n": []
+   "n": [],
+   "an": {
+    "v": [
+     "the environment",
+     "fairness"
+    ],
+    "vx": "Act where acting is possible.",
+    "a": [
+     {
+      "t": "Chatbots are still optional for many people"
+     },
+     {
+      "t": "Refusers back rules for technologies they can't avoid"
+     }
+    ],
+    "f": [],
+    "ch": "Studies finding refusers skip cheap ways to cut other energy or labor harms.",
+    "p": [
+     {
+      "t": "Opting out of AI gets harder as it spreads into everyday software"
+     }
+    ]
+   }
   },
   {
    "id": "m4",
@@ -383,7 +774,30 @@
     "The claim is symmetrical: being anti-AI is part of identity for some groups, such as certain artist and online communities, and being pro-AI is part of identity for others, such as tech, investing and 'accelerate' circles. If both sides get an emotional payoff from their position, then an identity explanation applies to both and can't be used against only one.",
     "On the data side, Pew's June 2026 survey shows concern about AI rising, to 52% of US adults and 55% of 18-to-29-year-olds, but the Pew page used here gives no breakdown by party, so the claim that views are splitting along party lines isn't supported by what was checked here. Pew's page links to a separate Pew report on Democrats and Republicans and jobs, which was not checked. Pew also notes that concern among adults 30 and older rose mainly in the first two years, while concern among under-30s kept climbing.",
     "The follow-up reply from the defender's side is that pro-AI views at least come from using the tools, since enthusiasts tend to be heavy users and many critics have never seriously tried them."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "fairness"
+    ],
+    "vx": "Apply the same test to both sides.",
+    "a": [
+     {
+      "t": "Enthusiasts' views come from identity as much as critics' do",
+      "hit": "m4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew: concern rose to 52% of adults and 55% of under-30s",
+      "q": "mtq1"
+     },
+     {
+      "t": "Claimed party split in views on AI; not checked on the map"
+     }
+    ],
+    "ch": "Evidence that enthusiasts' views track use and results, not group identity."
+   }
   },
   {
    "id": "m4a",
@@ -401,7 +815,25 @@
     "This reply answers the claim that identity drives both sides. The parent says that for some people being anti-AI is part of their group identity, for others being pro-AI is, and that both sides get an emotional payoff.",
     "The reply says pro-AI views at least come from using the tools: enthusiasts tend to be heavy users who have seen the benefits firsthand, while many critics have never seriously tried the tools.",
     "One reply below says users overrate it too; another says young adults use it most and also worry most. In METR's controlled trial, experienced developers believed AI had made them about 20% faster, and it had actually made them 19% slower, so firsthand experience comes with its own bias."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Experience is better evidence than opinion.",
+    "a": [
+     {
+      "t": "Firsthand use gives an accurate view of AI's value",
+      "hit": "m4a1"
+     },
+     {
+      "t": "Critics tend not to use the tools",
+      "hit": "m4a2"
+     }
+    ],
+    "f": [],
+    "ch": "Evidence that users misjudge AI, or that heavy users are also critics."
+   }
   },
   {
    "id": "m4a1",
@@ -428,7 +860,26 @@
     "This reply answers the claim that pro-AI views at least come from using the tools. The parent says enthusiasts tend to be heavy users who have seen the benefits firsthand, while many critics have never seriously tried them.",
     "The reply says users overrate AI too. In METR's early-2025 controlled trial, experienced developers believed AI had made them about 20% faster, and it had actually made them 19% slower, so firsthand experience comes with its own bias. METR's February 2026 follow-up said newer tools probably make developers faster, though it called its new measurement unreliable.",
     "The reply below says a larger study does show real gains. In a study of over 5,000 customer-support agents, AI help raised issues resolved per hour by 14% on average and 34% for newer, less-skilled workers, and it says one small trial of experts on their own code doesn't settle the question."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Measure results; don't trust impressions.",
+    "a": [
+     {
+      "t": "A trial of experts on their own code says something general",
+      "hit": "m4a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "METR: developers felt about 20% faster but were 19% slower",
+      "q": "mtq4"
+     }
+    ],
+    "ch": "Trials showing users' own estimates match measured speed."
+   }
   },
   {
    "id": "m4a1a",
@@ -449,7 +900,27 @@
     "This reply answers the point that users overrate AI too, since experienced developers in an early-2025 trial by the research group METR believed AI made them about 20% faster when it had made them 19% slower.",
     "It says a larger study does show real gains. In a National Bureau of Economic Research study of over 5,000 customer-support agents, AI help raised the number of issues resolved per hour by 14% on average and by 34% for newer, less-skilled workers. On this view, one small trial of experienced developers working on their own code can't settle whether AI speeds up work in general.",
     "This shows that AI can measurably raise output, especially for newer workers in customer support. It doesn't overturn the METR finding, which was about experts. The two results are consistent with AI helping newer workers more than experts, though two studies can't establish that pattern, and a user's own sense of speed remains a weak guide."
-   ]
+   ],
+   "q": "mtq5",
+   "an": {
+    "v": [
+     "progress",
+     "access"
+    ],
+    "vx": "Judge AI's effect on work by the broadest evidence.",
+    "a": [
+     {
+      "t": "Customer-support results carry over to other kinds of work"
+     }
+    ],
+    "f": [
+     {
+      "t": "AI help raised issues resolved per hour 14%, and 34% for newer workers",
+      "q": "mtq5"
+     }
+    ],
+    "ch": "Field studies finding no gains, or losses, in other jobs."
+   }
   },
   {
    "id": "m4a2",
@@ -468,7 +939,29 @@
    ],
    "n": [
     "m4a2a"
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Look at who actually uses AI.",
+    "a": [
+     {
+      "t": "Expecting harm to society means being unfavorable to the tools",
+      "hit": "m4a2a"
+     },
+     {
+      "t": "Age-group differences show how use relates to views"
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew: 49% use chatbots, yet 40% expect harm to society and 16% benefit",
+      "q": "mtq6"
+     }
+    ],
+    "ch": "Data showing users are more favorable than non-users of the same age."
+   }
   },
   {
    "id": "m4a2a",
@@ -489,7 +982,211 @@
    "cx": "Whether familiarity with AI tends to win people over, or mainly shows them its limits.",
    "tk": "Both readings fit the survey: users say it helps them and many still fear for society. Neither answers whether trying the tools changes minds.",
    "kind": "facts",
-   "n": []
+   "n": [],
+   "q": "mtq6",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Separate views of the tools from views of society.",
+    "a": [
+     {
+      "t": "Finding the tools useful counts as a favorable view of AI"
+     }
+    ],
+    "f": [
+     {
+      "t": "Pew: 30% say chatbots help productivity, 5% say they hurt",
+      "q": "mtq6"
+     }
+    ],
+    "ch": "Evidence that users' worry about society comes from their own experience with the tools."
+   }
+  }
+ ],
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "mtq1",
+   "kind": "facts",
+   "q": "Is concern about AI widespread and growing among US adults?",
+   "level": "leans",
+   "says": "Leans yes, in the US",
+   "basis": "Pew's survey of 3,488 US adults in June 2026 found 52% more concerned than excited about AI in daily life, up from 37% in 2021, and 55% of 18-to-29-year-olds, the first time a majority of that group said so. A separate Pew survey of 5,119 adults in February 2026 found 40% expected AI to harm society over the next 20 years and 16% expected it to help, and 63% said AI is advancing too quickly. TechCrunch reports an Economist/YouGov poll in which over 70% of Americans said AI is advancing too quickly. The surveys measure concern, not its reasons.",
+   "quality": "large national surveys by an independent pollster, repeated over years; US only; one further poll as reported by TechCrunch",
+   "change": "Later surveys showing concern falling, or other pollsters finding much lower concern.",
+   "src": [
+    "pew",
+    "pew_ai_jun26",
+    "backlash"
+   ],
+   "indep": [
+    "pew",
+    "pew_ai_jun26"
+   ],
+   "moves": {
+    "m0": "partly",
+    "m2": "partly",
+    "m2a1": "fits",
+    "m4": "fits",
+    "m4a2": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq2",
+   "kind": "facts",
+   "q": "Do most people who worry about AI want rules rather than a ban?",
+   "level": "unknown",
+   "says": "Unknown; no survey on the map asks",
+   "basis": "Pew's June 2026 survey found 52% more concerned than excited, 37% equally both and 9% more excited, but it asked only about concern and excitement, not what people want done. In 'The Moralization of Artificial Intelligence', most participants did not oppose using AI, while most of those who did said their views would not change even if AI proved beneficial. That most critics want rules, and that the hard line is a loud minority, is an interpretation the surveys didn't measure.",
+   "quality": "surveys of concern and one study of attitudes; none asks about bans versus rules",
+   "change": "A survey asking concerned people whether they want AI refused, paused or regulated.",
+   "src": [
+    "pew",
+    "moral"
+   ],
+   "moves": {
+    "m2a1": "partly",
+    "m2a": "partly",
+    "m0": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq3",
+   "kind": "facts",
+   "q": "Does objection to AI fade as people learn how it works?",
+   "level": "unknown",
+   "says": "Unknown; small studies point the other way",
+   "basis": "In the first of three ETH Zurich experiments of 100 people each, described by the researcher Ionela Bara in Scientific American, a short explanation of how image generators work made people judge making and profiting from AI art less morally acceptable; their aesthetic ratings didn't change. The study used one artist's style and one image generator, and knowledge was given, not measured. In 'The Moralization of Artificial Intelligence', most opponents said benefits wouldn't change their view, which the authors read as moral intuition rather than fear. UBC reports the strongest bias against AI art among people who see creativity as uniquely human.",
+   "quality": "small experiments, mostly about AI art; the Scientific American piece is the researcher's own account",
+   "change": "Larger studies comparing what people know about AI with how strongly they object, beyond art.",
+   "src": [
+    "sciam_art",
+    "moral",
+    "ubc_art"
+   ],
+   "moves": {
+    "m1": "fits",
+    "m0": "partly",
+    "m3a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq4",
+   "kind": "facts",
+   "q": "Do people judge AI's effect on their own work accurately?",
+   "level": "unknown",
+   "says": "Unknown; one trial found a large gap",
+   "basis": "In METR's early-2025 controlled trial, experienced developers believed AI had made them about 20% faster; it had made them 19% slower. METR's February 2026 follow-up said newer tools probably make developers faster, but called its new measurement unreliable. In Pew's February 2026 survey, 30% of adults said chatbots help their productivity and 5% that they hurt it; no study on the map checks such broad self-reports, outside coding, against measured output.",
+   "quality": "one small controlled trial of experienced developers, plus self-reports",
+   "change": "Trials in several kinds of work comparing workers' own estimates with measured output.",
+   "src": [
+    "metr",
+    "metr_uplift26",
+    "pew_ai_jun26"
+   ],
+   "moves": {
+    "m4a1": "fits",
+    "m4a": "partly",
+    "m4a2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq5",
+   "kind": "facts",
+   "q": "Does AI help measurably raise output at work?",
+   "level": "leans",
+   "says": "Leans yes for newer workers in some jobs; unclear for experts",
+   "basis": "A National Bureau of Economic Research study of over 5,000 customer-support agents found AI help raised issues resolved per hour by 14% on average and by 34% for newer, less-skilled workers. In METR's early-2025 trial, experienced developers working on their own code were 19% slower with AI; METR's February 2026 follow-up said newer tools probably make developers faster but called that measurement unreliable. The two results fit AI helping newer workers more than experts, but two studies in different settings can't establish that pattern.",
+   "quality": "one large field study in one job and one small controlled trial of experts, both by independent researchers; the field study's data came through the AI tool's vendor",
+   "change": "Field studies in other jobs finding no gain, or trials of current tools finding experts slowed again.",
+   "src": [
+    "genai_work",
+    "metr",
+    "metr_uplift26"
+   ],
+   "indep": [
+    "genai_work",
+    "metr",
+    "metr_uplift26"
+   ],
+   "moves": {
+    "m4a1a": "fits",
+    "m4a1": "partly",
+    "m4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq6",
+   "kind": "facts",
+   "q": "Does using AI make people more favorable toward it?",
+   "level": "unknown",
+   "says": "Unknown; use and worry go together in surveys",
+   "basis": "Pew's February 2026 survey of 5,119 US adults found 49% use chatbots, up from 33% in 2024. Users mostly said chatbots help them: 30% of all adults said they help productivity and 5% that they hurt, and 28% against 5% for how informed they are. Yet 40% expected AI to harm society and 16% to help, and adults under 30, who use AI most, were the most wary: 48% expected harm, against 37% of those 50 and older. Pew compares age groups, not users with non-users, so it can't show whether trying the tools changes minds.",
+   "quality": "one large independent survey; age-group comparisons and self-reports",
+   "change": "Studies following the same people as they start using AI, or comparing users with non-users of the same age.",
+   "src": [
+    "pew_ai_jun26",
+    "pew_ai_jun26_age"
+   ],
+   "moves": {
+    "m4a2": "fits",
+    "m4a2a": "partly",
+    "m4a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq7",
+   "kind": "values",
+   "q": "Should alarm about AI be judged by its best arguments, its typical ones, or past panics?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that many popular arguments against AI are weaker than they sound, and that most past tech panics proved overblown; the other that a fair test sorts arguments one by one, and that a track record can't settle any one case.",
+   "moves": {
+    "m1a": "fits",
+    "m1a1": "fits",
+    "m1b": "fits",
+    "m1b1": "fits",
+    "m2a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq8",
+   "kind": "values",
+   "q": "Does objecting to AI while accepting other costly technologies undercut the objection?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that inconsistency shows the stated reasons aren't the real ones; the other that it says something about the person and not about AI, and that people may refuse where refusing is cheap.",
+   "moves": {
+    "m0": "partly",
+    "m3": "fits",
+    "m3a": "fits",
+    "m3a2": "fits",
+    "m2a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mtq9",
+   "kind": "values",
+   "q": "Do meaningful work and anti-AI norms justify limiting a tool others rely on?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that losing a craft, being replaced or being treated as raw material are real losses, and that refusing builds norms; the other that past craft losses led to no bans on looms or presses, and that support is the right answer, and that anti-AI norms can land on the people AI helps most.",
+   "moves": {
+    "m3a1": "fits",
+    "m3a1a": "fits",
+    "m2b1": "fits",
+    "m2b1a": "fits",
+    "m2b": "partly"
+   }
   }
  ]
 }
