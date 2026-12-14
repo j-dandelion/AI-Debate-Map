@@ -3286,5 +3286,21 @@
  "wb_frontier_bg26": {
   "title": "World Bank WDR 2026 background paper: AI Adoption Among Frontier Firms in Emerging Markets (Jul 2026)",
   "url": "https://thedocs.worldbank.org/en/doc/eb0c4ff411fe0b8cca09c4587ba27eb7-0050062026/original/AI-Adoption-Among-Frontier-Firms.pdf"
+ },
+ "csa_outages26": {
+  "title": "Cloud Security Alliance: The November Outage Cluster, Correlated Fragility and Attribution (Nov 2026)",
+  "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-november-outage-cluster-correlated-fragili"
+ },
+ "pbs_clayton_outages26": {
+  "title": "PBS News: As AI detects flaws in computer systems, is it causing more tech outages? (Nov 2026)",
+  "url": "https://www.pbs.org/newshour/nation/as-ai-detects-flaws-in-computer-systems-is-it-causing-more-tech-outages-and-disruptions"
+ },
+ "menlo_ent26": {
+  "title": "Menlo Ventures: 2026, The State of Enterprise AI (Nov 2026)",
+  "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+ },
+ "ramp_aiindex_nov26": {
+  "title": "Ramp AI Index, November 2026 (October data)",
+  "url": "https://ramp.com/data/ai-index-nov-2026"
  }
 }

@@ -148,14 +148,15 @@
    "w": "c",
    "t": "The platforms take the gains",
    "s": 2,
-   "x": "Small businesses that depend on a few AI and cloud providers are renting their capabilities, and those providers can raise prices or change terms. Three providers handle about 88% of US business use of AI through their APIs.",
+   "x": "Small businesses that depend on a few AI and cloud providers are renting their capabilities, and those providers can raise prices or change terms. Two providers now take most enterprise spending on AI model APIs, by one investor's survey.",
    "src": [
-    "open_wef"
+    "open_wef",
+    "menlo_ent26"
    ],
    "n": [
     "sb2a"
    ],
-   "checked": "2026-11",
+   "checked": "2026-12",
    "xr": [
     {
      "to": "k0",
@@ -168,7 +169,7 @@
    ],
    "body": [
     "This reply answers the claim that AI lets anyone start a business. The parent says one person can now do design, copywriting, coding and bookkeeping that used to take a team, which lowers the cost of starting something.",
-    "The reply says the platforms take the gains. It says small businesses that depend on a few AI and cloud providers are renting their capabilities, that those providers can raise prices or change terms, and that three providers handle about 88% of US business use of AI through their APIs, the connections that let other companies' software call their AI models.",
+    "The reply says the platforms take the gains. It says small businesses that depend on a few AI and cloud providers are renting their capabilities, that those providers can raise prices or change terms, and that two providers now take most of US businesses' spending on AI through their APIs (86% of enterprise API spending in 2026, by one investor's survey), the connections that let other companies' software call their AI models.",
     "The reply below says open models are one way out: open-weight models, which anyone can download and run, let small companies run AI themselves and depend less on any one provider."
    ],
    "an": {
@@ -185,7 +186,7 @@
     ],
     "f": [
      {
-      "t": "Three providers handle about 88% of US business AI use through APIs",
+      "t": "Two providers take most US business spending on AI models",
       "q": "sbq5"
      }
     ],
@@ -311,17 +312,23 @@
    "id": "sbq5",
    "kind": "facts",
    "q": "Is business use of AI models concentrated in a few providers?",
-   "level": "unknown",
-   "says": "Unknown: one report says about 88%",
-   "basis": "A World Economic Forum piece reports that three providers handle about 88% of US business use of AI through their APIs. The map has no primary source for the figure.",
-   "change": "Independent market data on which providers businesses use.",
+   "level": "leans",
+   "says": "Leans yes; two providers take most business spending",
+   "basis": "Menlo Ventures, an investor in Anthropic, estimates from a survey of about 400 US enterprise AI decision-makers that Anthropic and OpenAI took 86% of enterprise spending on AI model APIs in 2026, up from 67%, with Google at 9%. Ramp's spending data from its business customers, a different measure, found 44.8% paying Anthropic and 40.6% paying OpenAI in October 2026, with xAI next at 6.3%. Both lean toward larger or tech-forward US firms, and spending on Google's AI inside its cloud and office products may not count as API spending.",
+   "change": "Market data from a source with no stake in an AI provider, including small businesses and non-US firms.",
    "src": [
-    "open_wef"
+    "open_wef",
+    "menlo_ent26",
+    "ramp_aiindex_nov26"
    ],
    "moves": {
-    "sb2": "partly"
+    "sb2": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "one investor survey and one company's transaction data, using different measures that agree",
+   "indep": [
+    "ramp_aiindex_nov26"
+   ]
   },
   {
    "id": "sbq7",

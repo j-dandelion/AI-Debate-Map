@@ -865,7 +865,7 @@
    "w": "d",
    "s": 2,
    "t": "The outages with stated causes had separate, ordinary ones",
-   "x": "The companies and agencies gave separate causes: a network upgrade at Microsoft, a router at the FAA, a software bug in JPMorgan's own hardware systems. PolitiFact found no evidence linking the outages, and no public evidence ties them to AI-written code.",
+   "x": "The companies and agencies gave separate causes: a months-old software defect at Microsoft, a router replacement at the FAA, a software bug in JPMorgan's own hardware systems. PolitiFact found no evidence linking the outages, and no public evidence ties them to AI-written code.",
    "by": "Fact-checkers and the companies involved",
    "src": [
     "politifact_outages26",
@@ -1154,20 +1154,27 @@
    "id": "agtq13",
    "kind": "facts",
    "q": "Did patching AI-found flaws cause the November 2026 outages?",
-   "level": "unknown",
-   "says": "Unknown; officials suspect it, the stated causes are separate",
-   "basis": "Senator Warner and the Director of National Intelligence pointed to the pace of patching, and the DNI tied the NSA outage to it. Microsoft, the FAA and JPMorgan named separate causes: a network upgrade, a router and a software bug. PolitiFact found no evidence linking them. No public evidence ties them to AI-written code.",
-   "change": "Published root-cause reports for the outages.",
+   "level": "leans",
+   "says": "Leans no for most of them; only the NSA's has been officially tied to patching",
+   "basis": "Microsoft's preliminary report traced its outage to a defect in a gateway-server update from July, and officials traced the FAA's outage to a router a contractor installed while moving copper lines to fiber, without yet knowing whether the installation or the device was at fault. The Director of National Intelligence said patching after AI-found flaws in a widely used programming language caused the NSA network outage. A Cloud Security Alliance review found that the claim tying the outages to patches for AI-found flaws rests on anonymous sources, and that several stated causes don't fit it. Investigations at Microsoft, the FAA and the NSA were still open as of December 2026.",
+   "change": "Final root-cause reports from the FAA and NSA, or evidence tying other outages to such patches.",
    "src": [
     "warner_outages26",
     "cyberscoop_outages26",
     "politifact_outages26",
-    "cio_rubin_outages26"
+    "cio_rubin_outages26",
+    "csa_outages26",
+    "pbs_clayton_outages26"
    ],
    "moves": {
     "aq4a1a1": "partly",
-    "aq4a1a1a": "partly"
-   }
+    "aq4a1a1a": "fits"
+   },
+   "quality": "company and agency statements plus one independent review; some root causes still open",
+   "indep": [
+    "politifact_outages26",
+    "csa_outages26"
+   ]
   }
  ]
 }
