@@ -3238,5 +3238,17 @@
  "anthropic_guidance26": {
   "title": "Anthropic: How people ask Claude for personal guidance (Apr 2026)",
   "url": "https://www.anthropic.com/research/claude-personal-guidance"
+ },
+ "hosseini_senior26": {
+  "title": "Hosseini and Lichtinger (Harvard): Generative AI as Seniority-Biased Technological Change (SSRN working paper, revised Dec 2026)",
+  "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555"
+ },
+ "chandar_41c26": {
+  "title": "Chandar and Klein Teeselink (Stanford, King's College London): How Does AI Change Labor Demand? Evidence from 41 Countries (working paper, Nov 2026)",
+  "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf"
+ },
+ "cep_brokenladder26": {
+  "title": "LSE Centre for Economic Performance: The broken ladder: AI, remote work, and early-career hiring (discussion paper 2193, May 2026)",
+  "url": "https://cep.lse.ac.uk/pubs/download/dp2193.pdf"
  }
 }

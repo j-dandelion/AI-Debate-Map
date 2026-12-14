@@ -895,19 +895,29 @@
    "id": "jq3",
    "kind": "facts",
    "q": "Is AI the cause of the early-career decline?",
-   "level": "unknown",
-   "says": "Unknown",
-   "basis": "The Stanford authors say their data can't show how much of the decline AI caused, and some trends start before wide AI use. Danish data shows the drop in AI-exposed occupations but not at the firms adopting AI.",
-   "change": "Firm-level evidence linking AI adoption to fewer young hires.",
+   "level": "contested",
+   "says": "Contested; adopting firms tilt away from juniors, but other causes compete",
+   "basis": "The Stanford authors say their data can't show how much of the decline AI caused, and some trends start before wide AI use. Danish data shows the drop in AI-exposed occupations but not at the firms adopting AI. Two firm-level studies do find a shift at adopting firms. Using US resume data, Harvard economists found that after firms adopt generative AI, their junior employment falls relative to senior employment compared with non-adopters, mainly through slower hiring. Across 41 countries, Stanford and King's College London economists found that foreign affiliates of adopting companies cut the junior share of their workforce by 1.9 percentage points relative to similar non-adopters by March 2026, mostly by adding senior staff; the drop in junior jobs itself was not statistically significant. A London School of Economics study found that once exposure to remote work is accounted for, the link between AI exposure and a smaller junior share of new hires largely fades, while remote work still predicts the decline. It uses occupation-level AI exposure rather than firm adoption, so it does not directly test the two adoption studies. All three are working papers, and the two adoption studies infer adoption from job postings.",
+   "change": "Peer-reviewed firm-level studies that agree, or evidence separating AI from remote work and interest rates.",
    "src": [
     "canaries",
-    "humlum"
+    "humlum",
+    "hosseini_senior26",
+    "chandar_41c26",
+    "cep_brokenladder26"
    ],
    "moves": {
     "j1a1a": "partly",
     "j1a1a1": "fits"
    },
-   "checked": "2026-12"
+   "checked": "2026-12",
+   "quality": "several large working papers using different designs, which disagree on how much is AI",
+   "indep": [
+    "humlum",
+    "hosseini_senior26",
+    "chandar_41c26",
+    "cep_brokenladder26"
+   ]
   },
   {
    "id": "jq4",
