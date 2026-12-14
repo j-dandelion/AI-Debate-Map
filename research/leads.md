@@ -15,7 +15,8 @@ All 63 debates now use evidence questions and every move has an anatomy. 132 que
 3. **open.json still cites Menlo's 88% (a 2025 figure)** at four places; Menlo's 2026 report gives 86% for two providers. Accurate as dated, but worth updating together.
 4. **Body items still open:** open op1's closing sentence; south gs2's uncited chips-and-airplanes comparison; bubble, race and open bodies flagged earlier beyond those fixed today; tn1a1 mismatch; sm3a anatomy; split mtq7 and nvq9; tlq2 sourcing; aq0 "autonomy" wording.
 5. **Watch:** Microsoft's final outage report and the FAA's router findings (agtq13); hq2 class certification due Feb 16, 2027; TRACE Act; CLAIM bill; SAFE Sec. 202(g)(2); FAccT arXiv 2603.06240; ailayoffs.org; TRM Labs.
-6. **Tooling:** symmetry report and a negative fixture for check.js; listening rows still Partly: 45, 46, 47, 57, 59.
+6. **Near-duplicate questions with different verdicts** (check.js now warns only on exact matches): copy cyq2 ("leans no, in the one ruling") against training tnq2 (contested: Alsup and Chhabria split on pirated downloads); career crq2 ("main cause", unknown) against jobs jq3 ("the cause", contested); aiart aaq4 against copy cyq3 (different scale, probably fine).
+7. **Tooling:** symmetry report and a negative fixture for check.js; listening rows still Partly: 45, 46, 47, 57, 59.
 
 ### Start here (Dec 13, 2026, fourth v2 run)
 
