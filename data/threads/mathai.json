@@ -69,7 +69,35 @@
     "The unit distance result is the clearest case. Erdős asked in 1946 how many pairs among n points on a plane can be exactly one unit apart, and conjectured a limit on how fast that number can grow. An OpenAI model found arrangements that beat the limit, using an unexpected link to deep results in algebra. Gowers, a Fields medalist, wrote that if a human had submitted the paper to Annals of Mathematics he would have recommended acceptance, and Noga Alon wrote that AI tools may change mathematical research in a dramatic way. OpenAI chose the outside mathematicians who checked and commented on the proof.",
     "It isn't only one lab. A DeepMind team reported an agent that autonomously solved 9 of 353 open Erdős problems at a reported cost of a few hundred dollars each, excluding the many failed attempts, with proofs written in Lean, a language a computer can check. Amateurs and students using public models also solved some problems earlier in the year.",
     "On this view, the question of whether AI can produce real new mathematics has been answered. The debate is now about how often, at what cost and with what credit."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "A checked new result is the real test.",
+    "a": [
+     {
+      "t": "The solved problems were genuinely open",
+      "hit": "mr1a"
+     },
+     {
+      "t": "A few successes show real ability, despite low rates",
+      "hit": "mr1b"
+     }
+    ],
+    "f": [
+     {
+      "t": "An OpenAI model disproved a 1946 Erdős conjecture",
+      "q": "mrq1"
+     },
+     {
+      "t": "DeepMind's agent solved 9 of 353 formal Erdős problems",
+      "q": "mrq1"
+     }
+    ],
+    "ch": "The results turning out wrong or already known."
+   }
   },
   {
    "id": "mr1a",
@@ -96,7 +124,31 @@
      "to": "wl4a",
      "note": "“Checkable math says little about messy fields”, in the “Is AI progress hitting a wall?” debate."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Claims need checking before credit.",
+    "a": [
+     {
+      "t": "Checking capacity can't keep pace with AI output",
+      "hit": "mr1a2"
+     }
+    ],
+    "f": [
+     {
+      "t": "A shared Erdős 333 'solution' had been settled in 1977",
+      "q": "mrq2"
+     },
+     {
+      "t": "DeepMind's sweep: four new solutions, nine old ones",
+      "q": "mrq2"
+     }
+    ],
+    "ch": "Evidence that AI claims are vetted as fast as they appear."
+   }
   },
   {
    "id": "mr1a1",
@@ -116,7 +168,25 @@
     "This reply answers the worry that AI math claims arrive faster than people can check them, such as long AI-assisted papers no human has read and 'solutions' that turned out to be decades old.",
     "It points to a tool that checks proofs mechanically. Some AI systems now write their proofs in Lean, software that verifies every logical step, as a May 2026 paper from Google DeepMind on AI-driven formal proof search describes. A proof that Lean accepts has passed a mechanical check of every step, so no one has to trust the AI or wait for a human referee. The reply names two limits itself: researchers still have to confirm that the formal statement says what they meant, and Lean can't tell whether a result is new.",
     "This shows that correctness can be checked at machine speed. It doesn't solve the other half of the parent's problem, finding out whether a result was already known, and it says nothing about whether anyone learns from the proof."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A mechanical check removes the need for trust.",
+    "a": [
+     {
+      "t": "Correctness is the main part of the checking problem"
+     }
+    ],
+    "f": [
+     {
+      "t": "Lean checks every logical step of a proof",
+      "q": "mrq3"
+     }
+    ],
+    "ch": "Formal statements often turning out not to say what was meant."
+   }
   },
   {
    "id": "mr2",
@@ -143,7 +213,30 @@
      "to": "mr5a",
      "note": "The Riemann hypothesis proof, where checking came before understanding."
     }
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "access"
+    ],
+    "vx": "Mathematics is about understanding, not only answers.",
+    "a": [
+     {
+      "t": "An unreadable proof adds little method to the field",
+      "hit": "mr2a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Mathematicians say the 166-page proof teaches little so far",
+      "q": "mrq6"
+     },
+     {
+      "t": "NPR estimated $6 to $10 million in computing"
+     }
+    ],
+    "ch": "The proof yielding new methods once rewritten."
+   }
   },
   {
    "id": "mr2a",
@@ -169,7 +262,26 @@
     "This reply answers the point that a proof that teaches people little isn't progress yet, as mathematicians have said of OpenAI's long Navier-Stokes manuscript.",
     "It says early opacity can be temporary, and points to an earlier case. After OpenAI's result on the unit distance problem (how to place points in a plane so that as many pairs as possible sit the same distance apart), human mathematicians substantially improved on it within weeks, as Quanta Magazine reported, and within days related techniques were used to solve other problems. The construction had brought in ideas from a distant branch of mathematics. On this view, a proof that looks unreadable at first can become a source of new methods once people work through it.",
     "This shows that one AI proof did teach people something quickly. It doesn't show that the Navier-Stokes proof will, since that case is still being digested and depends on how much effort mathematicians put in."
-   ]
+   ],
+   "q": "mrq6",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Understanding can follow a result.",
+    "a": [
+     {
+      "t": "Other opaque proofs will be digested like the unit distance one"
+     }
+    ],
+    "f": [
+     {
+      "t": "Mathematicians improved the unit distance result within weeks",
+      "q": "mrq6"
+     }
+    ],
+    "ch": "The Navier-Stokes proof staying opaque despite serious effort."
+   }
   },
   {
    "id": "mr3",
@@ -198,7 +310,28 @@
     "This reply answers the question of whether AI is now doing real research. It doesn't say OpenAI's Navier-Stokes proof is wrong. It says that how the result came about is disputed, so it is not yet clear how much of it was independent discovery by an AI system.",
     "Tristan Buckmaster, who had been working on Navier-Stokes, told NPR he believes OpenAI was tipped off to his team's approach. OpenAI says its own investigation found that his Codex prompts could not have influenced its system. Separately, 25 Fields Medalists issued a statement criticizing what they called misaligned goals between AI companies and mathematicians. OpenAI then announced an advisory group. It will advise on how results are reviewed and shared, but not on how fast OpenAI pursues them.",
     "This shows that credit is contested, and that leading mathematicians have criticized the goals of AI companies. It doesn't show the proof is wrong or that OpenAI used Buckmaster's work: that is his belief, and OpenAI's investigation, which is its own, found otherwise. Both sides of the dispute are interested parties."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability",
+     "fairness"
+    ],
+    "vx": "Credit and process bear on trust.",
+    "a": [
+     {
+      "t": "How a result arose changes how it should be credited"
+     }
+    ],
+    "f": [
+     {
+      "t": "A researcher believes OpenAI was tipped off; OpenAI's inquiry disagrees"
+     },
+     {
+      "t": "25 Fields Medalists criticized AI companies' goals"
+     }
+    ],
+    "ch": "An independent finding that the discovery was independent."
+   }
   },
   {
    "id": "mr4",
@@ -229,7 +362,32 @@
     "The reply says AI tools are finding results in computing and machine learning too. It says Google reports that its AlphaEvolve system found a scheduling trick that has recovered about 0.7% of Google's computing resources, and a faster way to multiply 4x4 complex matrices, the first improvement in that setting in 56 years, and that in 2025 an AI-written paper received passing reviewer scores at a conference workshop.",
     "Nature then published the system behind that paper in March 2026. The AI Scientist, from Sakana AI and university researchers including Jeff Clune, comes up with ideas, writes and runs code, analyzes results, drafts the paper and reviews it. The authors concede the workshop standard was easier than a main conference's. UBC's coverage adds that the team's automated reviewer forecast which papers a conference would accept, with scores near human reviewers'.",
     "The reply below says it works where answers can be scored automatically. It says DeepMind describes AlphaEvolve as most useful where progress can be clearly and systematically measured, like math and computer science, and that the AI-written paper was one of three submitted to a workshop that accepted about 70% of papers, with humans picking the topic and the three papers, and it was withdrawn afterward."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "Useful results outside pure math count too.",
+    "a": [
+     {
+      "t": "Company-reported gains reflect real research ability"
+     },
+     {
+      "t": "Successes in automatically scored fields show general research ability",
+      "hit": "mr4a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Google says AlphaEvolve recovered about 0.7% of its computing"
+     },
+     {
+      "t": "An AI-written paper passed workshop review in 2025",
+      "q": "mrq8"
+     }
+    ],
+    "ch": "Independent checks finding the gains smaller or not new."
+   }
   },
   {
    "id": "mr4a",
@@ -259,7 +417,26 @@
     "It says the clearest successes come where answers can be checked automatically. On DeepMind's own assessment, AlphaEvolve pays off most in math and computer science, where results can be measured systematically. Of the three papers the AI Scientist team sent to a workshop that accepted roughly 70%, one passed review; people picked the topic and the three papers, and all three were withdrawn under a protocol set in advance.",
     "UBC's March 2026 coverage notes shortcomings: the system can turn out thin ideas and faulty references. Its tests covered machine-learning research only.",
     "The move claims that AI research tools work best where a computer can score the result, and that most science has no automatic scorer. It doesn't show that the tools can't spread to other fields."
-   ]
+   ],
+   "q": "mrq8",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Automatic scoring flatters AI.",
+    "a": [
+     {
+      "t": "Fields without automatic scorers will resist these tools"
+     }
+    ],
+    "f": [
+     {
+      "t": "The workshop accepted about 70% of submissions",
+      "q": "mrq8"
+     }
+    ],
+    "ch": "Accepted AI results in fields with no automatic scorer."
+   }
   },
   {
    "id": "mr5",
@@ -286,7 +463,31 @@
     "On November 20, 2026, Levent Alpöge posted a four-page note and a library of about 17 million lines of Lean code. Lean is a programming language in which a computer checks every step of a mathematical proof. He wrote that he believes he has, working with Claude, found a proof of the Riemann hypothesis, a long-standing claim about the zeros of the zeta function, which is tied to how prime numbers are spread out. Nature and Quanta describe him as a mathematician at Anthropic, which makes Claude. His note says a readable version does not exist yet, and that he chose to release only the Lean code.",
     "The next day the Lean Focused Research Organization, which develops Lean, and the Mathlib Initiative, which maintains Lean's main math library, issued a joint statement. It says dozens of people reproduced the build, that two independent tools confirmed the theorem proved is exactly Mathlib's own statement of the Riemann hypothesis, and that several separately written proof checkers accepted the exported proof. They say they have full confidence in the proof and certify both it and the statement. Andrew Sutherland of MIT published a log showing that all 175,187 modules compiled and that the main theorems depend only on three standard logical assumptions. His page says the checks were run with Claude Code.",
     "Alpöge says Claude did much of the technical work. His note also claims the generalized Riemann hypothesis for Dirichlet L-functions, a wider family of functions; the joint statement discusses only the Riemann hypothesis itself. The Clay Mathematics Institute's rules for its prize problems require publication in a qualifying outlet, at least two years since publication, and general acceptance by mathematicians. The replies below ask what the checks leave out, what is understood, and who is announcing."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Machine checking can settle correctness.",
+    "a": [
+     {
+      "t": "Formal checking against a vetted statement establishes the proof",
+      "hit": "mr5b"
+     },
+     {
+      "t": "A certified proof counts before anyone understands it",
+      "hit": "mr5a"
+     }
+    ],
+    "f": [
+     {
+      "t": "The Lean FRO and Mathlib certified the proof on Nov 21",
+      "q": "mrq4"
+     }
+    ],
+    "ch": "A flaw found in the statement, the export or the checkers."
+   }
   },
   {
    "id": "mr5a",
@@ -321,7 +522,30 @@
     "This reply answers the announcement of a computer-checked proof of the Riemann hypothesis. The parent says Alpöge released about 17 million lines of Lean code and that the Lean FRO and Mathlib Initiative certified the statement and the proof.",
     "The reply says a certified proof is not yet an explained one. It cites Maksym Radziwill of NYU, who told Quanta that Lean checks whether symbols follow the rules, while mathematics aims to answer the question of why. It cites Daniel Litt, quoted by The Conversation, who described the situation as a proof that is exceedingly likely to be correct and that no human yet understands. It notes that Alpöge's note says a readable version does not exist, though it includes a sketch of the argument, and that the README of a shorter version, by Luke Sernau, says no mathematician has read it through.",
     "The Association for Human Mathematics, in a statement dated November 20, a day before the Lean certification, argues that nobody can answer for a document like this or follow it, and that no mathematician can be fully certain of its correctness. The statement is about accountability and corporate control of research, and it does not report a check of the proof. The reply below says understanding can follow the proof, pointing to a shorter version and a proposed public effort to produce a readable one."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth",
+     "accountability"
+    ],
+    "vx": "Mathematics should answer why, for people.",
+    "a": [
+     {
+      "t": "Understanding is part of what a proof is for"
+     },
+     {
+      "t": "A proof should be understood when it is announced",
+      "hit": "mr5a1"
+     }
+    ],
+    "f": [
+     {
+      "t": "Alpöge's note says no readable version exists yet",
+      "q": "mrq5"
+     }
+    ],
+    "ch": "A human-readable proof that experts follow."
+   }
   },
   {
    "id": "mr5a1",
@@ -352,7 +576,27 @@
     "This reply answers the point that no one can yet say why the proof works. The parent cites mathematicians who say a Lean check is not an explanation, Alpöge's note that no readable version exists, and a statement by the Association for Human Mathematics.",
     "The reply says understanding can follow the proof, and that work toward it has started. It says Luke Sernau, who writes that the shorter version was produced with his colleagues at Anthropic and with Claude, published two shorter Lean versions on November 25, of about 300,000 and about 76,000 lines. It says Andrew Sutherland, whose page records that his checks were run with Claude Code, reported on November 26 that his checks of both had finished, apart from one re-run on a smaller machine that was stopped for lack of memory and had passed on a larger one. It says Sernau's README describes the result as having passed machine checks only. It says that on November 24 Anurag Sahay, Will Sawin and Lior Silberman proposed a Polymath-style project, meaning an open collaboration with many contributors, whose goals include a human-readable and understandable proof of the Riemann hypothesis and its generalization.",
     "It adds that Alpöge's note says he will try to understand the argument, explain it and write it properly, and that Terence Tao's post of November 20 says that in this case there is a human author to communicate with. The question this leaves open is how long the explaining takes and who does it."
-   ]
+   ],
+   "q": "mrq6",
+   "an": {
+    "v": [
+     "progress",
+     "truth"
+    ],
+    "vx": "Understanding can follow the proof.",
+    "a": [
+     {
+      "t": "Explaining efforts will produce a readable proof"
+     }
+    ],
+    "f": [
+     {
+      "t": "Shorter Lean versions appeared on Nov 25",
+      "q": "mrq6"
+     }
+    ],
+    "ch": "Explaining efforts stalling without a readable proof."
+   }
   },
   {
    "id": "mr5b",
@@ -381,7 +625,30 @@
     "This reply questions what the certification covers. The parent says dozens of people reproduced the build, two tools compared the theorem to Mathlib's statement, and the Lean FRO and Mathlib Initiative certified the proof.",
     "The reply says a passing Lean check and a correct claim can come apart. It cites a preprint, not yet peer reviewed, by mathematicians at King's College London and Cambridge. It says the Lean version of OpenAI's Navier-Stokes proof does not fully match the proof written for human readers, and that in one example the written proof makes a stronger claim than the Lean one. The authors say this does not show OpenAI's proof is wrong, only that checking the Lean version does not settle whether the written one is correct. That case involves a written proof, which the Riemann result lacks, so the reply's closer evidence is a 2025 paper by David Loeffler and Michael Stoll. It reports that the first formal statement of the Riemann hypothesis left out the case s = 1, where Lean assigns zeta a made-up value, and that if the value had been zero the statement would have been trivially false. Buzzard and Ellenberg pointed it out. The authors warn that mistakes in formal statements could lead people to believe a conjecture was proved when a system had proved a much easier one.",
     "The reply also cites Thomas Bloom, who told New Scientist on November 20, before the certification, that even after independent checks an AI could in principle be exploiting a hidden flaw in the code, and that he wanted human experts to discuss whether the overall argument looks plausible. The reply below says the Riemann case was set up to address both problems."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "A passing check can still prove the wrong thing.",
+    "a": [
+     {
+      "t": "Statement errors could go unnoticed in this case",
+      "hit": "mr5b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The first Lean statement of the hypothesis had a flaw at s = 1",
+      "q": "mrq4"
+     },
+     {
+      "t": "A preprint found a Navier-Stokes Lean version mismatched its text",
+      "q": "mrq7"
+     }
+    ],
+    "ch": "Evidence the statement and checkers were independently vetted."
+   }
   },
   {
    "id": "mr5b1",
@@ -404,7 +671,26 @@
     "This reply answers the worry that a passing Lean check can mislead. The parent cites a King's College London and Cambridge preprint on OpenAI's Navier-Stokes proof, where the Lean and written versions differ, a 2025 paper on a flaw in the first formal statement of the hypothesis, and Thomas Bloom's concern about a hidden flaw in the code.",
     "The reply says the Riemann case was set up to address both problems. On the statement, it cites the joint statement from the Lean FRO and Mathlib Initiative: the claim being proved is Mathlib's existing definition of the Riemann hypothesis, which has been vetted by experts, and the community added a file that states it and imports only Mathlib. Two independent tools compared the theorem proved against that file. The definition predates the proof: the 2025 paper by David Loeffler and Michael Stoll describes adding it to Mathlib, including the flaw in the first version, which was caught and fixed, and Sutherland's page shows the current definition with the s ≠ 1 condition. On the checkers, the joint statement says the exported proof was checked by Lean's official checking program, by two checkers, con-leche and con-ron, that come with a formal proof, relative to set theory, that they cannot accept a false proof, and by independent checkers written in other programming languages. It says the checks ran on an inert export, meaning a frozen copy of the proof that cannot run code, out of reach of hypothetical malicious code in the Lean sources.",
     "The reply does not claim the mathematics is understood. It says only that these two specific failures, a mismatched statement and a flawed checker, were addressed, and that the comparison file was added by the community after the announcement."
-   ]
+   ],
+   "q": "mrq4",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Fix the statement before the proof exists.",
+    "a": [
+     {
+      "t": "Mathlib's existing definition is the right target statement"
+     }
+    ],
+    "f": [
+     {
+      "t": "Two tools matched the theorem to Mathlib's definition",
+      "q": "mrq4"
+     }
+    ],
+    "ch": "A flaw found in Mathlib's definition or in the checkers."
+   }
   },
   {
    "id": "mr5c",
@@ -439,7 +725,27 @@
     "This reply challenges the announcement of a computer-checked proof of the Riemann hypothesis. The parent says Alpöge released about 17 million lines of Lean code, that the Lean FRO and Mathlib Initiative certified it, and that the Clay Mathematics Institute's prize rules require outside acceptance.",
     "The reply says the announcer is a party to the result. It says Alpöge works at Anthropic, which makes Claude, and that Nature reports the announcement came just days after Anthropic's initial public offering and that the company's valuation dropped on November 19. It says Andrew Granville told Nature that Alpöge should have prepared a clearer write-up first, called the released document garbled, and linked the timing to the stock value. It also points out that both Sutherland's and Michael Rubinstein's verification pages say their checks were run with Claude Code, Anthropic's coding tool. Alpöge's side, as reported, is that his note says the obvious cynical view of the timing is false and calls the timing horrible, that he obtained the result on November 16 and delayed sharing it, and that he wanted to publish earlier but a constraint to respect delayed him.",
     "The reply does not say the checks failed. It says that who announces a result, and when, bears on how it should be received, and it points to the checks where the checkers used a tool from the same company."
-   ]
+   ],
+   "an": {
+    "v": [
+     "accountability"
+    ],
+    "vx": "Interested parties deserve extra scrutiny.",
+    "a": [
+     {
+      "t": "The announcer's stake could shape what was released, and when"
+     }
+    ],
+    "f": [
+     {
+      "t": "The announcer works at Anthropic, which makes Claude"
+     },
+     {
+      "t": "Some outside checks used Claude Code"
+     }
+    ],
+    "ch": "Checks rerun without the company's tools reaching the same result."
+   }
   },
   {
    "id": "mr1a2",
@@ -461,7 +767,26 @@
     "This reply answers the claim that AI results arrive faster than people can vet them. The parent gives the case of an AI 'solution' that Erdős had already proved in 1977, and warns of long AI-assisted papers that no human has read. A sibling reply says computer-checked proofs address the checking problem.",
     "The reply says AI also helps with vetting. It cites Ravi Vakil, who posted a 940-page manuscript by Alessandro Masullo claiming a proof of the generalized Riemann hypothesis, described by Vakil as all human, with no AI. Vakil wrote that about eight hours later several people had contacted him to report problems in the proof, identified with the assistance of different AI models, and that all issues would need to be resolved to the community's satisfaction before the proof would be accepted as true.",
     "The reply offers this as one example, in which reviewers used AI models to find problems quickly in a proof that Vakil describes as written without AI. It speaks to how fast problems were found. How many claims there are is a separate question."
-   ]
+   ],
+   "q": "mrq3",
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "The same tools can help the checkers.",
+    "a": [
+     {
+      "t": "AI-assisted review scales with AI-assisted claims"
+     }
+    ],
+    "f": [
+     {
+      "t": "Reviewers flagged problems in a 940-page claim within hours",
+      "q": "mrq3"
+     }
+    ],
+    "ch": "Unchecked AI claims piling up despite AI-assisted review."
+   }
   },
   {
    "id": "mr1b",
@@ -481,7 +806,25 @@
     "This reply answers the claim that AI has solved real open math problems. The parent cites OpenAI's unit distance result, Tim Gowers's comment on it, and DeepMind's report that its agent solved 9 of 353 open Erdős problems with computer-checked proofs.",
     "The reply says the rate is low. In the DeepMind paper the full agent was run on all 353 formal statements from a public collection of Erdős problems and solved 9, so it did not solve the other 344. The 353 were not chosen by DeepMind: the set was whatever the open-source community had formalized from the more than 1,200 problems on the Erdős problems site. For the OEIS, a catalog of integer sequences, the paper says the team began with 2,649 open conjectures and had Gemini, Google's AI model, select 500 that were non-trivial, not famous, and good candidates for automated theorem proving. After 8 were dropped for technical reasons, the agent proved 44 of the remaining 492. The reply says these counts show that most of the open problems it tried stayed open.",
     "The reply below says low rates matter less when each success is checked and the per-problem cost is small."
-   ]
+   ],
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Base rates matter when judging a tool.",
+    "a": [
+     {
+      "t": "Low solve rates limit what the successes mean",
+      "hit": "mr1b1"
+     }
+    ],
+    "f": [
+     {
+      "t": "The agent solved 9 of 353 attempted Erdős problems"
+     }
+    ],
+    "ch": "Higher solve rates on problems not chosen as tractable."
+   }
   },
   {
    "id": "mr1b1",
@@ -502,8 +845,251 @@
     "This reply answers the point that DeepMind's success rate is low. The parent says the full agent solved 9 of 353 open Erdős problems and 44 of 492 OEIS conjectures, that the problem sets were set by what had been formalized or by Gemini's selection, and that most of what it tried stayed open.",
     "The reply says the paper's other details change how to read those counts. The paper, written by DeepMind's own team, reports a cost of a few hundred dollars per solved Erdős problem, and says that figure does not capture the full cost of discovery, since running the agent on all 353 problems to find tractable ones was itself a significant computational investment. It says experts on the team checked after each solve that the Lean statement faithfully captured the original conjecture, and that for the OEIS results a manual review found the 44 proved conjectures correctly formalized and previously unproven. It says the agent found proofs of Erdős problems #125 and #741(i) under one reading of the word density, which led to those statements being amended to lower density and upper density, and that the agent still solved them afterward. It says a simpler agent, which only alternated language-model generation with Lean checking, solved all nine as well, at higher cost on the harder ones.",
     "The parent's point that most attempts failed still stands. This reply is about how to weigh the successes."
-   ]
+   ],
+   "an": {
+    "v": [
+     "progress"
+    ],
+    "vx": "A checked success counts whatever it cost to find.",
+    "a": [
+     {
+      "t": "Machine checking makes each success trustworthy"
+     }
+    ],
+    "f": [
+     {
+      "t": "DeepMind reports a few hundred dollars per solved problem"
+     }
+    ],
+    "ch": "Full costs, including failures, outweighing the results."
+   }
   }
  ],
- "balance": "Anthropic, maker of Claude, employs the author of the Riemann hypothesis result discussed here. Claude is credited as a collaborator on that result, Anthropic staff wrote the shorter Lean versions, and some of the verification pages record checks run with Claude Code. Claude models also helped draft this map. Results announced by AI companies, including OpenAI, Google DeepMind and Anthropic, are their own accounts unless outside checks are cited, and the Riemann moves rely on outside verification pages, news reports and statements from mathematicians. A reviewer who did not write the new moves checked them against their sources as of November 29, 2026."
+ "balance": "Anthropic, maker of Claude, employs the author of the Riemann hypothesis result discussed here. Claude is credited as a collaborator on that result, Anthropic staff wrote the shorter Lean versions, and some of the verification pages record checks run with Claude Code. Claude models also helped draft this map. Results announced by AI companies, including OpenAI, Google DeepMind and Anthropic, are their own accounts unless outside checks are cited, and the Riemann moves rely on outside verification pages, news reports and statements from mathematicians. A reviewer who did not write the new moves checked them against their sources as of November 29, 2026.",
+ "qs": [
+  {
+   "checked": "2026-12",
+   "id": "mrq1",
+   "kind": "facts",
+   "q": "Has AI solved genuine open math problems?",
+   "level": "settled",
+   "says": "Strong consensus: yes, for some problems",
+   "basis": "OpenAI announced that one of its models disproved Erdős's 1946 unit distance conjecture; Tim Gowers wrote that, had a human submitted the paper to Annals of Mathematics, he would have recommended acceptance, and human mathematicians improved on it within weeks (Quanta). DeepMind reports its agent solved 9 of 353 formalized Erdős problems with proofs checked by computer. OpenAI chose the outside mathematicians who checked and commented on the proof.",
+   "quality": "expert review, independent reporting and machine-checked proofs",
+   "change": "Errors found in the checked proofs, or the results turning out to be already known.",
+   "src": [
+    "quanta_erdos",
+    "conv_unit",
+    "dm_formal"
+   ],
+   "indep": [
+    "quanta_erdos"
+   ],
+   "moves": {
+    "mr1": "fits",
+    "mr1a": "partly",
+    "mr1b": "partly",
+    "mr1b1": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq2",
+   "kind": "facts",
+   "q": "Are many AI 'solutions' rediscoveries of known results?",
+   "level": "leans",
+   "says": "Leans yes, often",
+   "basis": "A widely shared 'solution' to Erdős problem 333 had been proved by Erdős and Newman in 1977. DeepMind's January 2026 sweep of 700 problems labelled open found four new solutions and old, forgotten solutions for nine more. The Erdős problems site's maintainer warns of long AI-assisted papers no human has read.",
+   "quality": "reported cases and one lab's own sweep",
+   "change": "A systematic count showing rediscoveries are rare among AI-claimed results.",
+   "src": [
+    "quanta_erdos"
+   ],
+   "indep": [
+    "quanta_erdos"
+   ],
+   "moves": {
+    "mr1a": "fits",
+    "mr1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq3",
+   "kind": "prediction",
+   "q": "Does AI speed up checking about as much as claiming?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "In one case, reviewers using different AI models reported problems in a 940-page proof claim that he describes as written without AI, within about eight hours, as the president of the American Mathematical Society noted. Computer-checked proofs settle correctness but not novelty. No count compares claims made with claims checked.",
+   "quality": "single cases",
+   "change": "Data on how long AI-assisted claims take to be confirmed or refuted.",
+   "src": [
+    "vakil_masullo",
+    "dm_formal"
+   ],
+   "moves": {
+    "mr1a2": "fits",
+    "mr1a1": "partly",
+    "mr1a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq4",
+   "kind": "facts",
+   "q": "Is the Lean proof of the Riemann hypothesis a valid proof of the standard statement?",
+   "level": "leans",
+   "says": "Leans yes, as a formal proof",
+   "basis": "The Lean FRO and Mathlib Initiative certified the proof on Nov 21, 2026: dozens of people rebuilt it, two independent tools matched its theorem to Mathlib's existing definition, and several separately written checkers accepted a frozen export. That definition predates the proof, though the comparison file was added after the announcement; a 2025 paper reports an early flaw at s = 1 that was caught and fixed. Some outside checks were run with Claude Code. Anthropic, which employs the announcer and makes Claude, is a party.",
+   "quality": "independent machine checking against a pre-existing statement; no human-readable proof yet",
+   "change": "A flaw found in a checker, the export or the statement, or a reasoned refutation.",
+   "src": [
+    "lean_rh",
+    "sutherland_rh",
+    "loeffler_stoll",
+    "nature_rh"
+   ],
+   "indep": [
+    "lean_rh",
+    "loeffler_stoll",
+    "nature_rh"
+   ],
+   "moves": {
+    "mr5": "fits",
+    "mr5b": "partly",
+    "mr5b1": "fits",
+    "mr5c": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq5",
+   "kind": "facts",
+   "q": "Does any human yet understand why the Riemann proof works?",
+   "level": "settled",
+   "says": "Strong consensus: not yet",
+   "basis": "Alpöge's note says a readable version does not exist yet, though it includes a sketch of the argument. The README of a shorter version says no mathematician has read it through. Daniel Litt, quoted by The Conversation, described a proof exceedingly likely to be correct that no human yet understands; Maksym Radziwill told Quanta that Lean checks rules, not why.",
+   "quality": "the authors' own statements and mathematicians' comments",
+   "change": "A human-readable proof that experts say they follow.",
+   "src": [
+    "alpoge_note",
+    "sernau_grh",
+    "quanta_rh",
+    "conv_rh"
+   ],
+   "indep": [
+    "quanta_rh",
+    "conv_rh"
+   ],
+   "moves": {
+    "mr5a": "fits",
+    "mr5a1": "partly",
+    "mr5": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq6",
+   "kind": "prediction",
+   "q": "Will opaque AI proofs be turned into human understanding?",
+   "level": "unknown",
+   "says": "Unknown; one early case went fast",
+   "basis": "After the unit distance result, mathematicians improved it within weeks and used related techniques within days to solve other problems. For the Riemann proof, shorter Lean versions appeared on Nov 25 and a public project to write a readable proof was proposed on Nov 24. The Navier-Stokes manuscript is still being digested.",
+   "quality": "one completed case and efforts just started",
+   "change": "A readable Riemann or Navier-Stokes proof that experts accept, or efforts stalling.",
+   "src": [
+    "quanta_erdos",
+    "sernau_grh",
+    "tao_polymath",
+    "npr_ns"
+   ],
+   "moves": {
+    "mr2a": "fits",
+    "mr5a1": "fits",
+    "mr2": "partly",
+    "mr5a": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq7",
+   "kind": "facts",
+   "q": "Is OpenAI's Navier-Stokes proof correct?",
+   "level": "unknown",
+   "says": "Unknown; believed correct, not confirmed",
+   "basis": "Mathematicians told NPR they believe the 166-page proof is technically correct. A King's College London and Cambridge preprint, not yet peer reviewed, found its Lean version doesn't fully match the written proof, while saying this doesn't show the proof is wrong.",
+   "quality": "expert comment and a preprint; no full independent check reported",
+   "change": "A completed independent check of the written proof.",
+   "src": [
+    "npr_ns",
+    "kcl_ns",
+    "arxiv_ns"
+   ],
+   "moves": {
+    "mr2": "partly",
+    "mr5b": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq8",
+   "kind": "prediction",
+   "q": "Will AI research results reach fields without automatic checking?",
+   "level": "unknown",
+   "says": "Unknown",
+   "basis": "Google DeepMind says AlphaEvolve pays off most where progress can be measured systematically. The AI Scientist's paper, one of three submitted, passed a workshop that accepted about 70% of submissions, with humans choosing the topic; its tests covered machine-learning research only.",
+   "quality": "the developers' own assessments and one workshop result",
+   "change": "Accepted results in fields with no automatic scorer.",
+   "src": [
+    "alphaevolve",
+    "nature_aiscientist26",
+    "ubc_aiscientist26"
+   ],
+   "moves": {
+    "mr4a": "fits",
+    "mr4": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq9",
+   "kind": "values",
+   "q": "Does a result count as discovery if no one understands it yet?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side holds that a checked proof is a result; the other that mathematics exists to explain why, so understanding is part of the result.",
+   "moves": {
+    "mr1a1": "fits",
+    "mr2": "fits",
+    "mr5a": "fits",
+    "mr5a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq10",
+   "kind": "values",
+   "q": "Should who announces a result, and how, change its weight?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "One side says checked mathematics stands however it was announced; the other that credit, timing and corporate interest bear on trust.",
+   "moves": {
+    "mr3": "fits",
+    "mr5c": "fits"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "mrq11",
+   "kind": "values",
+   "q": "Does a low success rate matter if each success is machine-checked?",
+   "level": "values",
+   "says": "A values question",
+   "basis": "Both sides accept the figures (9 of 353 Erdős problems; 44 of 492 OEIS conjectures). They differ on whether cost and failed attempts count against the results.",
+   "moves": {
+    "mr1b": "fits",
+    "mr1b1": "fits"
+   }
+  }
+ ]
 }
