@@ -778,7 +778,9 @@
     "ncsc_agentic26",
     "cisa_aof26"
    ],
-   "n": [],
+   "n": [
+    "aq4a1a1"
+   ],
    "checked": "2026-12",
    "body": [
     "This reply answers the point that AI-run attacks have surged since October. It doesn't deny the rise. It says the attacks work through the same old gaps, so the answer is familiar.",
@@ -786,10 +788,6 @@
     "The UK agency notes an advantage for defenders: today's tools trade stealth for speed, send a lot of traffic and touch almost anything they find, which makes them easier to detect. CISA likewise advises watching for bursts of activity. The advice is the usual list: know what's exposed, patch, fix settings and use strong sign-in.",
     "This shows that the current wave can be met with known defenses. It doesn't show that defenders have the staff to apply them in time, and the UK agency warns that later tools may be built to be quiet."
    ],
-   "cx": "Whether familiar defenses can keep pace with attacks run at machine speed, and whether quieter tools will follow.",
-   "tk": "Both agencies agree the weaknesses are old. The open question is capacity: responders report each case now takes far more hours, which bears on whether known fixes get applied in time.",
-   "kind": "facts",
-   "q": "agtq12",
    "an": {
     "v": [
      "safety",
@@ -817,6 +815,94 @@
      }
     ],
     "ch": "Attacks that use new kinds of flaw at scale."
+   }
+  },
+  {
+   "id": "aq4a1a1",
+   "w": "c",
+   "s": 2,
+   "t": "The rush to patch is itself breaking systems",
+   "x": "After a week of outages in November 2026, at banks, Microsoft, US air traffic control and an NSA network, Senator Mark Warner said the likely cause was pressure to patch AI-found flaws all at once. The top US intelligence official also pointed to patching.",
+   "by": "Lawmakers and officials",
+   "src": [
+    "warner_outages26",
+    "cyberscoop_outages26",
+    "politifact_outages26"
+   ],
+   "n": [
+    "aq4a1a1a"
+   ],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the point that the attack wave can be met with familiar defenses, such as patching. It says the defense has a cost of its own: when AI finds flaws faster than systems can safely absorb fixes, the fixes break things.",
+    "In mid-November 2026, Microsoft services, the US air traffic system, some banks' services and an internal network at the National Security Agency all went down within about a week. Senator Mark Warner, vice chair of the Senate Intelligence Committee, said there was no sign of a cyberattack. He said AI was making it possible to find flaws across huge numbers of systems at once, putting pressure on companies and agencies to patch them all immediately, on systems not built for that pace of change.",
+    "At a House Homeland Security Committee hearing, Director of National Intelligence Jay Clayton said the rate of patching and upgrading is increasing, though he called the incidents unrelated. In a Fox Business interview he said patching after AI found flaws in a widely used programming language kept some systems from coming back up, including at the NSA.",
+    "This shows that senior officials link the outages to the pace of patching, and the DNI tied the NSA outage to it. It doesn't show a shared cause, and Warner called the evidence early."
+   ],
+   "an": {
+    "v": [
+     "safety",
+     "accountability"
+    ],
+    "vx": "Count the cost of fixes, not just of attacks.",
+    "a": [
+     {
+      "t": "The outages share a common cause in patch pressure",
+      "hit": "aq4a1a1a"
+     }
+    ],
+    "f": [
+     {
+      "t": "Warner: pressure to patch AI-found flaws strained systems",
+      "q": "agtq13"
+     }
+    ],
+    "ch": "Root-cause reports showing unrelated causes."
+   }
+  },
+  {
+   "id": "aq4a1a1a",
+   "w": "d",
+   "s": 2,
+   "t": "The outages with stated causes had separate, ordinary ones",
+   "x": "The companies and agencies gave separate causes: a network upgrade at Microsoft, a router at the FAA, a software bug in JPMorgan's own hardware systems. PolitiFact found no evidence linking the outages, and no public evidence ties them to AI-written code.",
+   "by": "Fact-checkers and the companies involved",
+   "src": [
+    "politifact_outages26",
+    "cio_rubin_outages26"
+   ],
+   "n": [],
+   "checked": "2026-12",
+   "body": [
+    "This reply answers the claim that the rush to patch AI-found flaws caused the November outages. It also answers a louder version heard online, that the outages show what AI-written code looks like.",
+    "PolitiFact checked what each organization reported. Microsoft blamed a network capacity upgrade and said the problem wasn't related to AI. Officials said the nationwide flight stop followed a router upgrade at an FAA site, and ruled out a new FAA AI system. JPMorgan Chase blamed a software bug in its own hardware systems. PolitiFact found no evidence that the outages shared a cause.",
+    "A December opinion piece in CIO by Howard Rubin, a technology economics researcher, warned against treating the outages as one common-cause event. It argued that changes are outpacing testing, and found no public evidence, as of November 23, that AI-generated code caused them.",
+    "This shows that most outages have ordinary stated causes. It doesn't rule out patch pressure as a background factor. The DNI tied the NSA outage to patching, and full root-cause reports are not yet public."
+   ],
+   "cx": "Whether AI-driven patching made outages more likely, even if no single outage can be traced to it.",
+   "tk": "The stated causes are separate and ordinary, and nothing public ties the outages to AI-written code. Officials still see patch pressure as a common background strain; root-cause reports would settle more.",
+   "kind": "facts",
+   "q": "agtq13",
+   "an": {
+    "v": [
+     "truth"
+    ],
+    "vx": "Blame causes that are on the record.",
+    "a": [
+     {
+      "t": "Companies' stated causes are complete and accurate"
+     }
+    ],
+    "f": [
+     {
+      "t": "Microsoft, the FAA and JPMorgan gave separate, ordinary causes",
+      "q": "agtq13"
+     },
+     {
+      "t": "No public evidence that AI-written code caused the outages"
+     }
+    ],
+    "ch": "Root-cause reports naming patches for AI-found flaws."
    }
   }
  ],
@@ -1058,6 +1144,26 @@
    "moves": {
     "aq4a1a": "fits",
     "aq4a1": "partly"
+   }
+  },
+  {
+   "checked": "2026-12",
+   "id": "agtq13",
+   "kind": "facts",
+   "q": "Did patching AI-found flaws cause the November 2026 outages?",
+   "level": "unknown",
+   "says": "Unknown; officials suspect it, the stated causes are separate",
+   "basis": "Senator Warner and the Director of National Intelligence pointed to the pace of patching, and the DNI tied the NSA outage to it. Microsoft, the FAA and JPMorgan named separate causes: a network upgrade, a router and a software bug. PolitiFact found no evidence linking them. No public evidence ties them to AI-written code.",
+   "change": "Published root-cause reports for the outages.",
+   "src": [
+    "warner_outages26",
+    "cyberscoop_outages26",
+    "politifact_outages26",
+    "cio_rubin_outages26"
+   ],
+   "moves": {
+    "aq4a1a1": "partly",
+    "aq4a1a1a": "partly"
    }
   }
  ]

@@ -3022,5 +3022,21 @@
  "fbi_artex26": {
   "title": "FBI Flash: Threat overview of the ARTEX autonomous penetration testing framework (Nov 2026)",
   "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+ },
+ "warner_outages26": {
+  "title": "Sen. Mark Warner: statement on network outages (Nov 2026)",
+  "url": "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chair-warner-statement-on-network-outages"
+ },
+ "cyberscoop_outages26": {
+  "title": "CyberScoop: Consensus mounts that tech outages were fueled by patching of AI-discovered vulnerabilities (Nov 2026)",
+  "url": "https://cyberscoop.com/tech-outages-ai-vulnerability-patching/"
+ },
+ "politifact_outages26": {
+  "title": "PolitiFact: As AI detects flaws in computer systems, is it causing more tech outages? (Nov 2026)",
+  "url": "https://www.politifact.com/article/2026/nov/19/tech-outages-artificial-intelligence-microsoft/"
+ },
+ "cio_rubin_outages26": {
+  "title": "CIO (opinion, Howard Rubin): When the fix becomes the failure, part 1 (Dec 2026)",
+  "url": "https://www.cio.com/article/4257994/when-the-fix-becomes-the-failure-part-1-aging-systems-ai-generated-code-and-the-forgotten-discipline-of-software-testing.html"
  }
 }
