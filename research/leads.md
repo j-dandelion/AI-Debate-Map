@@ -11,7 +11,7 @@ Tidied Dec 3, 2026: finished items moved to **Done**, open ones grouped. The fir
 All 63 debates now use evidence questions and every move has an anatomy. 129 questions are still unknown.
 
 1. **Remaining unknowns worth a search:** smallbiz sbq1 (solo founders beyond Carta), sbq2, sbq4 (Upwork's own data only); privacy pq2; fakes fq2, fq5, fq7; forced fdq2, fdq3 (ACCC v Microsoft outcome), fdq4, fdq5, fdq6 (check the 1,848 procedural decisions first); jobs jq6, jq7.
-2. **Blind verdicts** for today's calls made without one: agtq13, sbq5, rcq3, svq3, pq4, wlq9. wlq9 could move to leans yes once someone reads the World Development Report chapter 4 sentence on whether the gap would still widen.
+2. **Blind verdicts** for today's calls made without one: agtq13, sbq5, rcq3, svq3, pq4, wlq9, neq3, opq2 (aligned with sbq5). wlq9 could move to leans yes once someone reads the World Development Report chapter 4 sentence on whether the gap would still widen.
 3. **open.json still cites Menlo's 88% (a 2025 figure)** at four places; Menlo's 2026 report gives 86% for two providers. Accurate as dated, but worth updating together.
 4. **Body items still open:** open op1's closing sentence; south gs2's uncited chips-and-airplanes comparison; bubble, race and open bodies flagged earlier beyond those fixed today; tn1a1 mismatch; sm3a anatomy; split mtq7 and nvq9; tlq2 sourcing; aq0 "autonomy" wording.
 5. **Watch:** Microsoft's final outage report and the FAA's router findings (agtq13); hq2 class certification due Feb 16, 2027; TRACE Act; CLAIM bill; SAFE Sec. 202(g)(2); FAccT arXiv 2603.06240; ailayoffs.org; TRM Labs.
